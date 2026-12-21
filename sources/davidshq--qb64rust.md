@@ -48,7 +48,7 @@
 
 ## Candidates
 
-Dispositions: `new` (an atom was written), `split` (several atoms from one rule), `skipped`.
+The candidates are grouped under a heading for each file. In each table, **source** names the part of that file the row came from (a rule number, a heading, a quoted phrase), and **disposition**: `new` (a new atom was written), `merged` (the passage was added as a source to an existing atom), `split` (one passage became several atoms), `skipped` (no atom; the note says why).
 
 ### AGENTS.md
 

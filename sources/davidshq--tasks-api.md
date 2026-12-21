@@ -58,7 +58,7 @@ correction or request:
 
 ## Candidates
 
-"R" is `.cursor/rules/<name>.mdc`; "Ledger" is `docs/agent-rules-ledger.md`.
+In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<name>.mdc`, and `Ledger, <topic>` for that topic's entry in `docs/agent-rules-ledger.md`. Other files are named by path or by a short name that is clear from the files read above. Text after a comma names the part of the file the row came from; a semicolon separates passages from different files. In **disposition**: `new` (a new atom was written), `merged` (the passage was added as a source to an existing atom), `split` (one passage became several atoms), `skipped` (no atom; the note says why).
 
 | source | disposition | atom | note |
 |---|---|---|---|

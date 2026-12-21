@@ -87,12 +87,12 @@ translation files, while `.rubocop.yml` turns off the cop that checks this ("we 
 
 ## Candidates
 
-"A" is AGENTS.md; "DG" is DEVELOPER_GUIDE.md.
+In the **source** column, both passes use these short names: `A` is `AGENTS.md`, `DG` is `DEVELOPER_GUIDE.md`, `JT` is `docs/js_tooling.md`, `styleguide` is `docs/ai_coding_styleguide.md`, `screenshot_review` is `docs/screenshot_review.md`, `gallery` is the branch-ui-diff skill's `references/comparison-gallery.md`, `openspec` is `openspec/config.yaml`, and a skill named alone (`manual-testing skill`, `branch-ui-diff`) is its `SKILL.md` under `.agents/skills/`. Other files are named by path. Text after a comma names the part of the file the row came from; a semicolon separates passages from different files. In **disposition**: `new` (a new atom was written), `merged` (the passage was added as a source to an existing atom), `split` (one passage became several atoms), `skipped` (no atom; the note says why).
 
 | source | disposition | atom | note |
 |---|---|---|---|
 | A, Scope and change control, bullets 1-2; DG Error-message policies; openspec rules.proposal | new | workflow/preserve-behavior-unless-authorized | |
-| A, Scope, bullet 2 sub-bullet; js_tooling property tests; DG visual checks | new | testing/never-weaken-a-check-to-make-it-pass | three sources, one decision |
+| A, Scope, bullet 2 sub-bullet; JT property tests; DG visual checks | new | testing/never-weaken-a-check-to-make-it-pass | three sources, one decision |
 | A, Scope, bullet 3 | new | workflow/fix-forward-ask-before-rollback | |
 | A, Scope, bullet 4; openspec rules.design | new | workflow/ask-before-structural-churn | |
 | A, Scope, "Rules go in this repo"; Execution, "fix it in the actual project file" | merged | meta/rules-live-in-the-repo-not-agent-memory | |
@@ -122,10 +122,10 @@ translation files, while `.rubocop.yml` turns off the cop that checks this ("we 
 | A, JavaScript, last caller | new | code/delete-what-loses-its-last-caller | |
 | A, Tests, run and lint commands (several) | skipped | | project commands |
 | A, Tests, missing native dependency | new | testing/reinstall-locked-dependencies-before-reporting-a-blocker | related to, and in tension with, testing/environment-failure-is-not-a-product-failure |
-| js_tooling PR policy; stryker.config.mjs header | new | testing/new-logic-ships-with-its-test | the Stryker comment cites the policy as "CLAUDE.md § Tests", which no longer holds it |
-| js_tooling, nightly mutation workflow | new | testing/mutation-score-floor-in-ci | guard |
-| A, Tests, property-based tests; js_tooling | new | testing/property-tests-for-crisp-invariants | |
-| A, property tests "break the code"; js_tooling; DG visual suite | new | testing/prove-a-new-check-can-fail | |
+| JT PR policy; stryker.config.mjs header | new | testing/new-logic-ships-with-its-test | the Stryker comment cites the policy as "CLAUDE.md § Tests", which no longer holds it |
+| JT, nightly mutation workflow | new | testing/mutation-score-floor-in-ci | guard |
+| A, Tests, property-based tests; JT | new | testing/property-tests-for-crisp-invariants | |
+| A, property tests "break the code"; JT; DG visual suite | new | testing/prove-a-new-check-can-fail | |
 | A, Tests, cross-language contracts | new | testing/shared-fixture-for-cross-language-contracts | |
 | A, Tests, Stryker and Mutant incremental | new | testing/mutation-testing-runs-incrementally | |
 | A, Rails, concurrent suites; E2E, concurrent invocations; DG serial | new | testing/concurrent-runs-share-no-writable-state | |
@@ -187,43 +187,41 @@ translation files, while `.rubocop.yml` turns off the cop that checks this ("we 
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |
 | openspec/config.yaml, as evidence of adoption | merged | workflow/use-openspec-for-significant-work | added 2026-12-21 |
 | DG, perf benchmark | new | testing/benchmark-with-interleaved-runs | |
-| js_tooling, clear lint caches after plugin changes | skipped | | tool detail |
+| JT, clear lint caches after plugin changes | skipped | | tool detail |
 | docs/todo/NOT-DOING.md | skipped | | decision log; used only as the example for docs/keep-a-not-doing-list |
 
 ### Second pass
 
-"G" is DEVELOPER_GUIDE.md; "JT" is docs/js_tooling.md.
-
 | source | disposition | atom | note |
 |---|---|---|---|
-| scripts/eslint/stimulus_conventions.mjs, its baseline; G Stimulus conventions, closing paragraph | new | tooling/lint-ratchet-with-a-per-file-baseline | guard; enforces part of web/server-render-static-markup |
-| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; G Stimulus HTTP conventions, opening | new | tooling/encode-a-house-convention-as-a-lint-rule | pattern, level 3 |
+| scripts/eslint/stimulus_conventions.mjs, its baseline; DG Stimulus conventions, closing paragraph | new | tooling/lint-ratchet-with-a-per-file-baseline | guard; enforces part of web/server-render-static-markup |
+| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; DG Stimulus HTTP conventions, opening | new | tooling/encode-a-house-convention-as-a-lint-rule | pattern, level 3 |
 | .git-blame-ignore-revs; JT Formatting conventions | new | git/bulk-reformat-in-its-own-commit | |
-| bin/pre-commit-rubocop; G Pre-commit hooks | new | tooling/pick-the-instance-that-belongs-to-this-checkout | level 3, from the hook's container choice |
+| bin/pre-commit-rubocop; DG Pre-commit hooks | new | tooling/pick-the-instance-that-belongs-to-this-checkout | level 3, from the hook's container choice |
 | .github/workflows/test.yml `--network none`, Ollama job; mutation.yml | new | testing/unit-tests-run-with-the-network-off | guard |
-| JT "Spec rule sets"; G Turbo navigation, last bullet; G baseline increases; CONTRIBUTING rubocop bullets | new | code/every-exception-carries-its-reason | four passages, one decision |
-| G Stimulus HTTP, "No injected transports"; JT Controller test fixtures, last paragraph | new | code/no-test-hooks-in-production-code | `stack: javascript` |
-| G dependency checklist, step 5 | new | testing/smoke-test-the-app-after-a-dependency-bump | |
+| JT "Spec rule sets"; DG Turbo navigation, last bullet; DG baseline increases; CONTRIBUTING rubocop bullets | new | code/every-exception-carries-its-reason | four passages, one decision |
+| DG Stimulus HTTP, "No injected transports"; JT Controller test fixtures, last paragraph | new | code/no-test-hooks-in-production-code | `stack: javascript` |
+| DG dependency checklist, step 5 | new | testing/smoke-test-the-app-after-a-dependency-bump | |
 | config/javascript_lint_scope.mjs; JT Scope; test.yml lint-security comment | new | tooling/one-definition-of-what-gets-checked | pattern |
-| G Partial inputs | new | rails/partials-declare-their-locals | converts touched partials: a narrow exception to writing/smallest-diff-no-churn |
-| G Turbo navigation, paragraphs one and two | new | code/fix-the-fault-not-the-mechanism | level 3 |
+| DG Partial inputs | new | rails/partials-declare-their-locals | converts touched partials: a narrow exception to writing/smallest-diff-no-churn |
+| DG Turbo navigation, paragraphs one and two | new | code/fix-the-fault-not-the-mechanism | level 3 |
 | eslint.config.mjs `vitest/no-focused-tests`; JT Spec rule sets | new | testing/focused-tests-fail-lint | guard |
 | test/mutation/nightly.config.mjs; mutation.yml | merged | testing/mutation-score-floor-in-ci | adds: threshold a little under the current score |
 | JT, "run the full yarn lint:js command before finishing" | merged | testing/run-the-commit-hook-checks-before-handing-over | adds: the hook sees staged files only |
 | test/playwright/case_helpers.ts, fixture comment | merged | testing/screenshot-tests-capture-only-fixture-controlled-content | adds: recorded responses, not the live service |
-| G Modifying the database | merged | docs/code-change-updates-its-docs-in-the-same-change | adds: derived artifacts |
-| G dependency checklist, step 1 | merged | tooling/one-runtime-version-everywhere | source and variant |
-| G Stimulus conventions, bullets 4-5 | merged | web/server-render-static-markup | adds: browser-built rows clone a server template |
+| DG Modifying the database | merged | docs/code-change-updates-its-docs-in-the-same-change | adds: derived artifacts |
+| DG dependency checklist, step 1 | merged | tooling/one-runtime-version-everywhere | source and variant |
+| DG Stimulus conventions, bullets 4-5 | merged | web/server-render-static-markup | adds: browser-built rows clone a server template |
 | bin/install-git-hooks | merged | tooling/versioned-pre-commit-hook-installed-by-setup | source only |
 | test.yml, push vs fork pull_request split | skipped | | CI plumbing for one host |
 | test.yml lint-security, Brakeman and gem audits | skipped | | standard security scanning, not an agent practice |
 | PULL_REQUEST_TEMPLATE.md | skipped | | stock template |
 | CONTRIBUTING, branch names, commit message form, i18n, review turnaround | skipped | | human team process for this project |
-| G Turbo navigation, status codes, confirm placement, before-cache, stream broadcasts | skipped | | framework usage for one stack |
-| G Turbo on the case page, "who owns the state decides how a region re-renders" | skipped | | architecture of this app; could become a `web` atom if another source says it |
-| G Stimulus conventions, targets/values/outlets, keyed rows, id comparison helper | skipped | | framework idioms and project helpers |
-| G GET side-effect audit | skipped | | an audit of this app's routes |
-| G dependency checklist, step 6 (keep the bot's grouping rules in step) | skipped | | project tooling |
+| DG Turbo navigation, status codes, confirm placement, before-cache, stream broadcasts | skipped | | framework usage for one stack |
+| DG Turbo on the case page, "who owns the state decides how a region re-renders" | skipped | | architecture of this app; could become a `web` atom if another source says it |
+| DG Stimulus conventions, targets/values/outlets, keyed rows, id comparison helper | skipped | | framework idioms and project helpers |
+| DG GET side-effect audit | skipped | | an audit of this app's routes |
+| DG dependency checklist, step 6 (keep the bot's grouping rules in step) | skipped | | project tooling |
 | JT, run Vitest in the container (native bindings) | skipped | | project fact; covered by tooling/run-commands-in-the-existing-dev-container |
 | JT, stylelint --fix before Prettier | skipped | | tool-order detail |
 | JT Controller test fixtures, builder and markup-wiring specs | skipped | | project test helpers |
