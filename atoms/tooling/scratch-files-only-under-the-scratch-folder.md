@@ -4,27 +4,23 @@ title: Scratch files go only under the scratch folder
 kind: guard
 summary: A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or the checks' own folder.
 scope: stack
-applies_to:
-- claude-code
-tags:
-- hooks
-- scratch
-- build-folder
+applies_to: [claude-code]
+tags: [hooks, scratch, build-folder]
+params:
+  build_dir: the build output folder
+  allowed: the subfolders the agent may write to
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  build_dir: the build output folder
-  allowed: the subfolders the agent may write to
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/guard_tool.py
-  locator: TARGET_ROOT_WRITE, TARGET_ALLOWED, check_path
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/guard_tool.py
+    locator: TARGET_ROOT_WRITE, TARGET_ALLOWED, check_path
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

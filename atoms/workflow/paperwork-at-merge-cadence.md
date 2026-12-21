@@ -5,23 +5,21 @@ kind: rule
 summary: Reviews, status rewrites and questions about kept behaviors are done once per merge; open questions wait on a silent list.
 scope: universal
 applies_to: []
-tags:
-- documents
-- cadence
+tags: [documents, cadence]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, "The paperwork around a change goes at the merge cadence"
-  origin: user
-  backed_by: incident
-  date: '2026-10-18'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "The paperwork around a change goes at the merge cadence"
+    origin: user
+    backed_by: incident
+    date: 2026-10-18
 ---
 
 ## Rule

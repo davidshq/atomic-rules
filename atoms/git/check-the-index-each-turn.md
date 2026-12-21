@@ -5,30 +5,27 @@ kind: rule
 summary: Before any review, commit message or statement about staged changes, run the status commands in that same turn and read the result.
 scope: universal
 applies_to: []
-tags:
-- staging
-- review
+tags: [staging, review]
+params: {}
 requires: []
 conflicts: []
-related:
-- git/read-the-diff-before-describing-it
+related: [git/read-the-diff-before-describing-it]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/git.md
-  locator: rule 13, first three bullets
-  origin: user
-  backed_by: stated
-  date: '2026-11-09'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'General Configuration / Execution, "Commit messages must describe the staged patch"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/git.md
+    locator: rule 13, first three bullets
+    origin: user
+    backed_by: stated
+    date: 2026-11-09
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: General Configuration / Execution, "Commit messages must describe the staged patch"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

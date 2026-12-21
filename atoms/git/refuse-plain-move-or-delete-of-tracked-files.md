@@ -4,25 +4,21 @@ title: Refuse a plain move or delete of a tracked file
 kind: guard
 summary: A pre-tool hook that refuses `mv`, `rm` and their PowerShell forms when the first path is tracked by git.
 scope: stack
-applies_to:
-- claude-code
-tags:
-- hooks
-- renames
+applies_to: [claude-code]
+tags: [hooks, renames]
+params: {}
 requires: []
 conflicts: []
-related:
-- git/rename-tracked-files-with-git-mv
+related: [git/rename-tracked-files-with-git-mv]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/guard_tool.py
-  locator: MOVE_OR_DELETE, tracked, check_command
-  origin: unknown
-  backed_by: incident
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/guard_tool.py
+    locator: MOVE_OR_DELETE, tracked, check_command
+    origin: unknown
+    backed_by: incident
 ---
 
 ## Check

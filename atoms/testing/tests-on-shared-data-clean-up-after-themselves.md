@@ -37,7 +37,7 @@ sources:
     locator: fourth paragraph
     origin: unknown
     backed_by: stated
-    date: '2026-09-14'
+    date: 2026-09-14
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/testing/TESTING.md

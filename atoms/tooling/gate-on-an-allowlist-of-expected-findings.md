@@ -19,21 +19,21 @@ sources:
     locator: Phase 3, advisors is a gate, not a read
     origin: unknown
     backed_by: incident
-    date: '2026-09-02'
+    date: 2026-09-02
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: public-table-grant-shapes entry
     origin: unknown
     backed_by: incident
-    date: '2026-09-02'
+    date: 2026-09-02
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: scripts/verify-prod-advisors.sh
     locator: header comment
     origin: unknown
     backed_by: incident
-    date: '2026-09-02'
+    date: 2026-09-02
 ---
 
 ## Check

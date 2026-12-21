@@ -5,23 +5,20 @@ kind: rule
 summary: When weighing whether something is worth doing, estimate how long the agent takes, and name the cost that actually remains.
 scope: universal
 applies_to: []
-tags:
-- estimates
-- recommendations
+tags: [estimates, recommendations]
+params: {}
 requires: []
 conflicts: []
-related:
-- testing/machine-time-is-the-users-time
+related: [testing/machine-time-is-the-users-time]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/panel.md
-  locator: rule 4, "Count effort in Claude's time, not a person's"
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/panel.md
+    locator: rule 4, "Count effort in Claude's time, not a person's"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

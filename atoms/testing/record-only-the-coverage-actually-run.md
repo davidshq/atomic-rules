@@ -9,7 +9,10 @@ tags: [manual-testing, reporting, honesty, evidence]
 params: {}
 requires: []
 conflicts: []
-related: [testing/keep-manual-scenarios-mapped-to-code, workflow/finish-the-batch-not-a-slice, testing/never-overwrite-evidence]
+related:
+  - testing/keep-manual-scenarios-mapped-to-code
+  - workflow/finish-the-batch-not-a-slice
+  - testing/never-overwrite-evidence
 enforced_by: []
 status: draft
 sources:
@@ -37,14 +40,14 @@ sources:
     locator: Ran and Excluded sentences
     origin: unknown
     backed_by: incident
-    date: '2026-08-13'
+    date: 2026-08-13
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/manual-testing-docs.mdc
     locator: third paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-08-30'
+    date: 2026-08-30
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

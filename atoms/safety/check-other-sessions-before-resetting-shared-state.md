@@ -9,7 +9,12 @@ tags: [concurrency, multi-agent, shared-resources]
 params: {}
 requires: []
 conflicts: []
-related: [safety/a-conflict-is-not-permission-to-stop-things, tooling/one-isolated-browser-per-agent-session, testing/compare-versions-side-by-side-not-in-place, tooling/no-pipe-before-and-and-when-the-next-step-mutates, safety/never-discard-changes-you-did-not-make]
+related:
+  - safety/a-conflict-is-not-permission-to-stop-things
+  - tooling/one-isolated-browser-per-agent-session
+  - testing/compare-versions-side-by-side-not-in-place
+  - tooling/no-pipe-before-and-and-when-the-next-step-mutates
+  - safety/never-discard-changes-you-did-not-make
 enforced_by: []
 status: draft
 sources:
@@ -31,7 +36,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-08-23'
+    date: 2026-08-23
 ---
 
 ## Rule

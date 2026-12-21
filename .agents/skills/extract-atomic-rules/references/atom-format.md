@@ -49,6 +49,13 @@ out vague. The diff held a list of specific measured behaviors.
 
 ## Frontmatter
 
+Every atom writes its frontmatter in the one style the template shows. The fields come in the order
+of the table below. Lists of plain values go on one line (`tags: [a, b]`), or as an indented block
+when that line would pass 120 characters. `params` and `sources` are indented blocks. Dates are
+unquoted, and strings are quoted only where YAML needs it. The checker reports any other style as an
+error, and `check_library.py <root> --fix` rewrites it without touching the body. Write it as you
+like, then run `--fix`.
+
 | field | required | meaning |
 |---|---|---|
 | `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. |

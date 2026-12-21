@@ -5,31 +5,26 @@ kind: guard
 summary: Before applying files a CI run produced, refuse any that hold the runner's paths, host name or account; apply without staging.
 scope: universal
 applies_to: []
-tags:
-- privacy
-- ci
-- artifacts
+tags: [privacy, ci, artifacts]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/nothing-private-in-the-repo
-- git/user-owns-the-index
+related: [safety/nothing-private-in-the-repo, git/user-owns-the-index]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/check/fetch_merge.py
-  locator: module docstring, apply_patch
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .github/workflows/macos-suites.yml
-  locator: header comment
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/check/fetch_merge.py
+    locator: module docstring, apply_patch
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .github/workflows/macos-suites.yml
+    locator: header comment
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

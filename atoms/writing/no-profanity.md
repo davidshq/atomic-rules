@@ -5,23 +5,21 @@ kind: rule
 summary: The agent uses no profanity anywhere, and removes it from the repo's own text when found, while copied text keeps its words.
 scope: personal
 applies_to: []
-tags:
-- tone
+tags: [tone]
+params: {}
 requires: []
 conflicts: []
-related:
-- writing/smallest-diff-no-churn
+related: [writing/smallest-diff-no-churn]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/writing.md
-  locator: rule 19
-  origin: user
-  backed_by: stated
-  date: '2026-12-07'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/writing.md
+    locator: rule 19
+    origin: user
+    backed_by: stated
+    date: 2026-12-07
 ---
 
 ## Rule

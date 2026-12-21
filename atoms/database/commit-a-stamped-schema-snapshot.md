@@ -9,7 +9,11 @@ tags: [schema, migrations, generated]
 params: {}
 requires: []
 conflicts: []
-related: [database/migrations-harden-when-another-database-runs-them, code/account-for-every-live-sibling-when-changing-a-rule, testing/drift-checks-read-both-sides, docs/generated-numbers-never-by-hand]
+related:
+  - database/migrations-harden-when-another-database-runs-them
+  - code/account-for-every-live-sibling-when-changing-a-rule
+  - testing/drift-checks-read-both-sides
+  - docs/generated-numbers-never-by-hand
 enforced_by: []
 status: draft
 sources:

@@ -4,32 +4,27 @@ title: Refuse writes into a read-only folder
 kind: guard
 summary: A pre-tool hook on Write and Edit that refuses any file whose resolved path lies under a folder declared read-only.
 scope: stack
-applies_to:
-- claude-code
-tags:
-- hooks
-- reference
+applies_to: [claude-code]
+tags: [hooks, reference]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/reference-clones-are-read-only
-- git/hook-refuses-writes-in-a-marked-clone
+related: [safety/reference-clones-are-read-only, git/hook-refuses-writes-in-a-marked-clone]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/guard_tool.py
-  locator: check_path, the reference clone branch
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: agent-vm/host-claude-settings.json
-  locator: whole file
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/guard_tool.py
+    locator: check_path, the reference clone branch
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: agent-vm/host-claude-settings.json
+    locator: whole file
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

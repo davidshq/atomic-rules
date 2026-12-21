@@ -4,26 +4,22 @@ title: Every Python definition gets a docstring
 kind: rule
 summary: Each module, class, function and method the agent writes or edits gets a docstring, including tests, nested helpers and private names.
 scope: stack
-applies_to:
-- python
-tags:
-- docstrings
-- lint
+applies_to: [python]
+tags: [docstrings, lint]
+params: {}
 requires: []
 conflicts: []
 related: []
-enforced_by:
-- python/lint-enforces-docstrings
-params: {}
+enforced_by: [python/lint-enforces-docstrings]
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 21
-  origin: user
-  backed_by: incident
-  date: '2026-12-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 21
+    origin: user
+    backed_by: incident
+    date: 2026-12-09
 ---
 
 ## Rule

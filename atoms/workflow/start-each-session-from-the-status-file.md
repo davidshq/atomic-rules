@@ -5,24 +5,21 @@ kind: rule
 summary: Keep one status file with the current phase and next steps, and read it at the start of every session.
 scope: universal
 applies_to: []
-tags:
-- session-start
-- status
-requires: []
-conflicts: []
-related:
-- docs/keep-a-dated-decision-log
-enforced_by: []
+tags: [session-start, status]
 params:
   status_file: the path of the status file
+requires: []
+conflicts: []
+related: [docs/keep-a-dated-decision-log]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: '"Start each session by reading docs\todo\STATUS.md"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: '"Start each session by reading docs\todo\STATUS.md"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

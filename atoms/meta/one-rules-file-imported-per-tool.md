@@ -5,38 +5,35 @@ kind: pattern
 summary: Keep the project's rules in one tool-neutral file and make each tool's instructions file a short import of it.
 scope: universal
 applies_to: []
-tags:
-- structure
-- agents-md
-- imports
+tags: [structure, agents-md, imports]
+params: {}
 requires: []
 conflicts: []
 related:
-- meta/topic-files-imported-by-the-root
-- meta/one-skills-folder-for-every-tool
-- meta/human-guides-own-shared-conventions
+  - meta/topic-files-imported-by-the-root
+  - meta/one-skills-folder-for-every-tool
+  - meta/human-guides-own-shared-conventions
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: CLAUDE.md
-  locator: whole file
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: CLAUDE.md
-  locator: 'whole file'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: .claude/commands/review-chat.md
-  locator: 'whole file'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: CLAUDE.md
+    locator: whole file
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: CLAUDE.md
+    locator: whole file
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: .claude/commands/review-chat.md
+    locator: whole file
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

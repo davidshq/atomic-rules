@@ -5,28 +5,24 @@ kind: rule
 summary: No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders.
 scope: universal
 applies_to: []
-tags:
-- privacy
-- secrets
-- fixtures
-requires: []
-conflicts: []
-related:
-- safety/scan-release-artifacts-before-publishing
-enforced_by:
-- safety/scan-tracked-files-for-private-paths
-- safety/mask-local-paths-when-recording-output
-- safety/scan-ci-output-before-it-enters-the-repo
+tags: [privacy, secrets, fixtures]
 params:
   allowed_identity: what is public anyway and may appear
+requires: []
+conflicts: []
+related: [safety/scan-release-artifacts-before-publishing]
+enforced_by:
+  - safety/scan-tracked-files-for-private-paths
+  - safety/mask-local-paths-when-recording-output
+  - safety/scan-ci-output-before-it-enters-the-repo
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: Explicit Human Rules, rule 2
-  origin: user
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: Explicit Human Rules, rule 2
+    origin: user
+    backed_by: stated
 ---
 
 ## Rule

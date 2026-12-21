@@ -19,14 +19,14 @@ sources:
     locator: second paragraph
     origin: user
     backed_by: incident
-    date: '2026-10-03'
+    date: 2026-10-03
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: methodology-agnostic-product entry, 2026-10-03
     origin: user
     backed_by: incident
-    date: '2026-10-03'
+    date: 2026-10-03
 ---
 
 ## Rule

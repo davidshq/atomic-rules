@@ -5,24 +5,21 @@ kind: rule
 summary: Work done in a worktree is brought into the main folder, unstaged and on the branch in progress, one piece after the last is committed.
 scope: personal
 applies_to: []
-tags:
-- worktrees
-- handover
+tags: [worktrees, handover]
+params: {}
 requires: []
 conflicts: []
-related:
-- git/user-owns-the-index
+related: [git/user-owns-the-index]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/git.md
-  locator: rule 18
-  origin: user
-  backed_by: incident
-  date: '2026-11-18'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/git.md
+    locator: rule 18
+    origin: user
+    backed_by: incident
+    date: 2026-11-18
 ---
 
 ## Rule

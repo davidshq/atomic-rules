@@ -5,26 +5,21 @@ kind: rule
 summary: 'Short sentences with one idea each, the point first and references after it, and the specifics kept: names, counts, exact messages.'
 scope: universal
 applies_to: []
-tags:
-- style
-- documents
-- replies
+tags: [style, documents, replies]
+params: {}
 requires: []
 conflicts: []
-related:
-- writing/commit-messages-say-what-and-why
-- writing/smallest-diff-no-churn
+related: [writing/commit-messages-say-what-and-why, writing/smallest-diff-no-churn]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/writing.md
-  locator: rule 10
-  origin: user
-  backed_by: incident
-  date: '2026-11-02'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/writing.md
+    locator: rule 10
+    origin: user
+    backed_by: incident
+    date: 2026-11-02
 ---
 
 ## Rule

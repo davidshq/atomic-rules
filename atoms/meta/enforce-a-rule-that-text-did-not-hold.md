@@ -5,40 +5,38 @@ kind: pattern
 summary: When a written rule is broken more than once, move it into a mechanical check, and note in the rule that it is enforced and by what.
 scope: universal
 applies_to: []
-tags:
-- hooks
-- enforcement
+tags: [hooks, enforcement]
+params: {}
 requires: []
 conflicts: []
 related:
-- meta/guard-messages-say-what-to-do-instead
-- meta/a-guard-has-tests-and-listed-limits
-- meta/gate-invariants-keep-judgment-in-prose
-- git/hook-refuses-writes-in-a-marked-clone
+  - meta/guard-messages-say-what-to-do-instead
+  - meta/a-guard-has-tests-and-listed-limits
+  - meta/gate-invariants-keep-judgment-in-prose
+  - git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/README.md
-  locator: 'first paragraph: "It exists because rule text was not followed"'
-  origin: unknown
-  backed_by: incident
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: human rule 1 and working rule 5, "Enforced by a hook"
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-31'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: docs/agent-rules-ledger.md
-  locator: edit-in-the-vm-not-the-host entry, why three layers
-  origin: unknown
-  backed_by: incident
-  date: '2026-09-02'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/README.md
+    locator: 'first paragraph: "It exists because rule text was not followed"'
+    origin: unknown
+    backed_by: incident
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: human rule 1 and working rule 5, "Enforced by a hook"
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-31
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: edit-in-the-vm-not-the-host entry, why three layers
+    origin: unknown
+    backed_by: incident
+    date: 2026-09-02
 ---
 
 ## Rule

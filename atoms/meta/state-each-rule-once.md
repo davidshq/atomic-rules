@@ -9,7 +9,10 @@ tags: [structure, duplication]
 params: {}
 requires: []
 conflicts: []
-related: [meta/human-guides-own-shared-conventions, meta/plans-name-standing-rules-once, docs/one-home-per-kind-of-information]
+related:
+  - meta/human-guides-own-shared-conventions
+  - meta/plans-name-standing-rules-once
+  - docs/one-home-per-kind-of-information
 enforced_by: []
 status: draft
 sources:

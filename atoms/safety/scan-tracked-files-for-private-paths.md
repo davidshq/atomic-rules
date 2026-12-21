@@ -5,29 +5,26 @@ kind: guard
 summary: A script that flags local paths, home folders, temp folders and network shares in tracked files; run it on every change.
 scope: universal
 applies_to: []
-tags:
-- privacy
-- ci
+tags: [privacy, ci]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/nothing-private-in-the-repo
+related: [safety/nothing-private-in-the-repo]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/repo_check/check_repo.py
-  locator: PATH_PATTERNS, ALLOWED
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .github/workflows/repo-check.yml
-  locator: whole file
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/repo_check/check_repo.py
+    locator: PATH_PATTERNS, ALLOWED
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .github/workflows/repo-check.yml
+    locator: whole file
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

@@ -5,28 +5,26 @@ kind: rule
 summary: Send a run's output to a log and read the result there; never start the run again in order to see it.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- logs
+tags: [test-runs, logs]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: 'rule 6: "Read a run''s output from its log; never start a run again to read it"'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: .agents/skills/branch-ui-diff/SKILL.md
-  locator: 'step 5, "read that log if it fails, don''t just retry blindly"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: 'rule 6: "Read a run''s output from its log; never start a run again to read it"'
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: .agents/skills/branch-ui-diff/SKILL.md
+    locator: step 5, "read that log if it fails, don't just retry blindly"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

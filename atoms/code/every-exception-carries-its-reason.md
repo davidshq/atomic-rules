@@ -9,7 +9,11 @@ tags: [lint, conventions, review]
 params: {}
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass, tooling/lint-ratchet-with-a-per-file-baseline, code/fix-the-fault-not-the-mechanism, tooling/forward-only-gate-from-a-watermark]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
+  - tooling/lint-ratchet-with-a-per-file-baseline
+  - code/fix-the-fault-not-the-mechanism
+  - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
 sources:

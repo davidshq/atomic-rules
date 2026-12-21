@@ -5,24 +5,21 @@ kind: rule
 summary: Before proposing a large run, look at what ran last; an unmerged branch gets no full run, and the agent's own task list is not a reason.
 scope: universal
 applies_to: []
-tags:
-- test-runs
+tags: [test-runs]
+params: {}
 requires: []
 conflicts: []
-related:
-- testing/large-runs-once-at-the-end-of-a-change
-- sourcing/agent-text-is-not-a-user-ruling
+related: [testing/large-runs-once-at-the-end-of-a-change, sourcing/agent-text-is-not-a-user-ruling]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"No extra just merge or just full…"'
-  origin: user
-  backed_by: incident
-  date: '2026-12-16'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"No extra just merge or just full…"'
+    origin: user
+    backed_by: incident
+    date: 2026-12-16
 ---
 
 ## Rule

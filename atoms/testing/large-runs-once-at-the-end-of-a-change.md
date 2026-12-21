@@ -5,25 +5,21 @@ kind: rule
 summary: Within one change, check each step with fast targeted tests and run the large suite once, in the last step, unless one of three conditions holds.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- planning
+tags: [test-runs, planning]
+params: {}
 requires: []
 conflicts: []
-related:
-- testing/no-redundant-large-runs
-- testing/three-tiers-of-checks
+related: [testing/no-redundant-large-runs, testing/three-tiers-of-checks]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"Large runs go once, at the end of a change, not at each step"'
-  origin: user
-  backed_by: incident
-  date: '2026-12-12'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"Large runs go once, at the end of a change, not at each step"'
+    origin: user
+    backed_by: incident
+    date: 2026-12-12
 ---
 
 ## Rule

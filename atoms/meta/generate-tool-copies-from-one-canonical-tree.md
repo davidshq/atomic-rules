@@ -9,7 +9,10 @@ tags: [rules, multi-tool, ci]
 params: {}
 requires: []
 conflicts: []
-related: [meta/one-rules-file-imported-per-tool, meta/one-skills-folder-for-every-tool, meta/planning-tool-config-carries-artifact-rules]
+related:
+  - meta/one-rules-file-imported-per-tool
+  - meta/one-skills-folder-for-every-tool
+  - meta/planning-tool-config-carries-artifact-rules
 enforced_by: []
 status: draft
 sources:
@@ -25,7 +28,7 @@ sources:
     locator: Decision, first paragraph; Consequences
     origin: unknown
     backed_by: stated
-    date: '2026-06-14'
+    date: 2026-06-14
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/guidance-in-repo-not-memory.mdc

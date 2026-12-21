@@ -9,7 +9,10 @@ tags: [migrations, comments, documentation]
 params: {}
 requires: []
 conflicts: []
-related: [database/migrations-harden-when-another-database-runs-them, docs/dev-log-only-what-changes-a-later-decision, code/written-to-be-read-once]
+related:
+  - database/migrations-harden-when-another-database-runs-them
+  - docs/dev-log-only-what-changes-a-later-decision
+  - code/written-to-be-read-once
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: Migration comments, decision not narrative
     origin: unknown
     backed_by: incident
-    date: '2026-09-02'
+    date: 2026-09-02
 ---
 
 ## Rule

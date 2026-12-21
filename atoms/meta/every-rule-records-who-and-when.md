@@ -5,29 +5,26 @@ kind: pattern
 summary: Mark each rule with its author and date, and say so plainly when the agent wrote the rule itself.
 scope: universal
 applies_to: []
-tags:
-- provenance
+tags: [provenance]
+params: {}
 requires: []
 conflicts: []
-related:
-- sourcing/agent-text-is-not-a-user-ruling
-- meta/a-rule-carries-its-incident
+related: [sourcing/agent-text-is-not-a-user-ruling, meta/a-rule-carries-its-incident]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: throughout, e.g. "(user, 2026-12-06)"
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"written by Claude on 2026-12-16, after the user asked whether a rule was needed"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: throughout, e.g. "(user, 2026-12-06)"
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"written by Claude on 2026-12-16, after the user asked whether a rule was needed"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

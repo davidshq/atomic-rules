@@ -9,7 +9,10 @@ tags: [comparison, worktrees, screenshots]
 params: {}
 requires: []
 conflicts: []
-related: [testing/compare-with-the-old-version-before-calling-it-a-regression, safety/check-other-sessions-before-resetting-shared-state, git/user-owns-the-index]
+related:
+  - testing/compare-with-the-old-version-before-calling-it-a-regression
+  - safety/check-other-sessions-before-resetting-shared-state
+  - git/user-owns-the-index
 enforced_by: []
 status: draft
 sources:

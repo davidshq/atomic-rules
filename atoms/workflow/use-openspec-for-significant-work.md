@@ -5,59 +5,54 @@ kind: rule
 summary: Plan work that needs a design as an OpenSpec change; if the CLI or openspec/ folder is missing, ask before installing it, then follow what init generates.
 scope: personal
 applies_to: []
-tags:
-- specs
-- planning
-- openspec
+tags: [specs, planning, openspec]
 params:
-  openspec_version: "the OpenSpec CLI version to install: latest, or the version the project pins"
-requires:
-- workflow/design-docs-only-for-open-questions
+  openspec_version: 'the OpenSpec CLI version to install: latest, or the version the project pins'
+requires: [workflow/design-docs-only-for-open-questions]
 conflicts: []
-related:
-- meta/planning-tool-config-carries-artifact-rules
+related: [meta/planning-tool-config-carries-artifact-rules]
 enforced_by: []
 status: draft
 sources:
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/use-openspec-for-significant-work.mdc
-  locator: whole rule
-  origin: user
-  backed_by: incident
-  date: '2026-11-02'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/use-openspec-for-significant-work-details.mdc
-  locator: Flow
-  origin: user
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: docs/adr/0006-openspec-spec-driven-development.md
-  locator: Decision, Consequences
-  origin: unknown
-  backed_by: stated
-  date: '2026-06-05'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: agent-vm/lima.yaml
-  locator: OpenSpec CLI provisioning step
-  origin: unknown
-  backed_by: incident
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/openspec.md
-  locator: rule 11
-  origin: user
-  backed_by: stated
-  date: '2026-11-02'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: openspec/config.yaml
-  locator: whole file
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/use-openspec-for-significant-work.mdc
+    locator: whole rule
+    origin: user
+    backed_by: incident
+    date: 2026-11-02
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/use-openspec-for-significant-work-details.mdc
+    locator: Flow
+    origin: user
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/adr/0006-openspec-spec-driven-development.md
+    locator: Decision, Consequences
+    origin: unknown
+    backed_by: stated
+    date: 2026-06-05
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: agent-vm/lima.yaml
+    locator: OpenSpec CLI provisioning step
+    origin: unknown
+    backed_by: incident
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/openspec.md
+    locator: rule 11
+    origin: user
+    backed_by: stated
+    date: 2026-11-02
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: openspec/config.yaml
+    locator: whole file
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

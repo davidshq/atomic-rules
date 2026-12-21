@@ -5,32 +5,30 @@ kind: rule
 summary: A done to-do item is removed, not ticked or archived; what is worth keeping about it goes into the permanent document it belongs to.
 scope: universal
 applies_to: []
-tags:
-- todo
-- documents
+tags: [todo, documents]
+params: {}
 requires: []
 conflicts: []
 related:
-- docs/completed-work-moves-to-the-archive
-- docs/keep-a-not-doing-list
-- docs/append-only-histories-are-never-rewritten
+  - docs/completed-work-moves-to-the-archive
+  - docs/keep-a-not-doing-list
+  - docs/append-only-histories-are-never-rewritten
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, "The files in docs\todo\ hold what is still to do, not what is done"
-  origin: user
-  backed_by: stated
-  date: '2026-12-18'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Documentation, second bullet, "Remove an entry when it is done"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "The files in docs\todo\ hold what is still to do, not what is done"
+    origin: user
+    backed_by: stated
+    date: 2026-12-18
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Documentation, second bullet, "Remove an entry when it is done"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

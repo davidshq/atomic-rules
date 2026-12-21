@@ -5,22 +5,21 @@ kind: rule
 summary: Create a branch so that its upstream is a branch of the same name, not the main branch.
 scope: universal
 applies_to: []
-tags:
-- branches
+tags: [branches]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/git.md
-  locator: rule 12
-  origin: unknown
-  backed_by: stated
-  date: '2026-11-07'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/git.md
+    locator: rule 12
+    origin: unknown
+    backed_by: stated
+    date: 2026-11-07
 ---
 
 ## Rule

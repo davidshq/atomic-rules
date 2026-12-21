@@ -1,0 +1,3 @@
+library: https://github.com/davidshq/atomic-rules
+atoms:
+  - git/user-owns-the-index

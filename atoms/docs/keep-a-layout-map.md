@@ -5,23 +5,21 @@ kind: rule
 summary: Maintain one document with a row per file or folder; read it when looking for something and update its row when something is added, moved or repurposed.
 scope: universal
 applies_to: []
-tags:
-- layout
-- navigation
+tags: [layout, navigation]
+params:
+  layout_file: the path of the layout document
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  layout_file: the path of the layout document
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: '"Layout"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: '"Layout"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

@@ -5,22 +5,20 @@ kind: rule
 summary: Never add a co-author trailer or any other line that credits the agent to a commit message or a pull request.
 scope: personal
 applies_to: []
-tags:
-- commits
-- pull-requests
+tags: [commits, pull-requests]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: Explicit Human Rules, rule 3
-  origin: user
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: Explicit Human Rules, rule 3
+    origin: user
+    backed_by: stated
 ---
 
 ## Rule

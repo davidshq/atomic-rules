@@ -9,7 +9,10 @@ tags: [refactoring, migration, scope]
 params: {}
 requires: []
 conflicts: [rails/partials-declare-their-locals]
-related: [workflow/ask-before-structural-churn, code/extract-when-responsibilities-pile-up, tooling/lint-ratchet-with-a-per-file-baseline]
+related:
+  - workflow/ask-before-structural-churn
+  - code/extract-when-responsibilities-pile-up
+  - tooling/lint-ratchet-with-a-per-file-baseline
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: drip conversions and refactor-only PR sentences
     origin: unknown
     backed_by: stated
-    date: '2026-06-23'
+    date: 2026-06-23
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

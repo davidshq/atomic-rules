@@ -5,25 +5,20 @@ kind: guard
 summary: The tools that record expected output replace the machine's local folder with a placeholder before writing, so no path reaches a fixture.
 scope: universal
 applies_to: []
-tags:
-- privacy
-- fixtures
-- golden-files
+tags: [privacy, fixtures, golden-files]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/nothing-private-in-the-repo
-- safety/scan-tracked-files-for-private-paths
+related: [safety/nothing-private-in-the-repo, safety/scan-tracked-files-for-private-paths]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/legacy_tests/mask.py
-  locator: whole file
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/legacy_tests/mask.py
+    locator: whole file
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

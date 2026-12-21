@@ -5,33 +5,30 @@ kind: rule
 summary: Run targeted tests while working, the quick suite before handing files over, and the full suite at a merge; say what ran, what stood and why.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- handover
-requires: []
-conflicts: []
-related:
-- testing/large-runs-once-at-the-end-of-a-change
-enforced_by: []
+tags: [test-runs, handover]
 params:
   targeted: the command for tests of what was touched
   quick: the quick suite
   full: the full suite
+requires: []
+conflicts: []
+related: [testing/large-runs-once-at-the-end-of-a-change]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: rule 6, opening paragraph
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: docs/testing/TESTING.md
-  locator: Gate layers (do not conflate); Integration-gate subset
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: rule 6, opening paragraph
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/testing/TESTING.md
+    locator: Gate layers (do not conflate); Integration-gate subset
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

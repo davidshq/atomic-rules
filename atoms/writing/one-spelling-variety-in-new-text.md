@@ -5,33 +5,29 @@ kind: rule
 summary: New prose, comments, identifiers and file names use one spelling variety; existing text is not swept, and copied text keeps its own.
 scope: personal
 applies_to: []
-tags:
-- spelling
-- style
-requires: []
-conflicts: []
-related:
-- writing/smallest-diff-no-churn
-- writing/plain-ascii-punctuation
-enforced_by: []
+tags: [spelling, style]
 params:
   variety: the spelling variety, with a few examples
+requires: []
+conflicts: []
+related: [writing/smallest-diff-no-churn, writing/plain-ascii-punctuation]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/writing.md
-  locator: rule 9
-  origin: user
-  backed_by: stated
-  date: '2026-10-28'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/us-english-spelling.mdc
-  locator: first paragraph
-  origin: unknown
-  backed_by: stated
-  date: '2026-06-22'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/writing.md
+    locator: rule 9
+    origin: user
+    backed_by: stated
+    date: 2026-10-28
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/us-english-spelling.mdc
+    locator: first paragraph
+    origin: unknown
+    backed_by: stated
+    date: 2026-06-22
 ---
 
 ## Rule

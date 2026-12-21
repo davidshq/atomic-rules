@@ -7,13 +7,27 @@ described in ``references/atom-format.md`` of this skill.
 Usage:
     check_library.py <library-root>            check, then write INDEX.md
     check_library.py <library-root> --check    check only, write nothing
+    check_library.py <library-root> --fix      first rewrite frontmatter into the canonical style
+                                               (--check and --fix cannot be combined)
 
-Exit code 1 when an atom has an error. Warnings do not fail the run.
+The frontmatter of every atom must be in one canonical style: the fields in the order
+atom-format.md gives, lists of plain values on one line (`tags: [a, b]`) unless that line
+would pass 120 characters, then as an indented block, `params` and `sources` as indented
+blocks, and strings quoted only where YAML needs it. An atom in any other style is an
+error; --fix rewrites it, and never touches the body.
+
+Exit code 1 when an atom has an error. Warnings do not fail the run. Under GitHub
+Actions, errors and warnings are also printed as annotations on the files.
+
+The canonical style is what PyYAML 6.0 writes, so the checker needs PyYAML 6.0.x
+(`pip install "pyyaml==6.0.*"`); another version may quote values differently.
 """
 
 from __future__ import annotations
 
 import argparse
+import datetime
+import os
 import re
 import sys
 from pathlib import Path
@@ -34,6 +48,17 @@ REQUIRED = ("id", "title", "kind", "summary", "scope", "status", "sources")
 LINK_FIELDS = ("requires", "conflicts", "related", "enforced_by")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PARAM = re.compile(r"\{\{\s*([a-z0-9_]+)\s*\}\}")
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+# The canonical order of the fields, as atom-format.md lists them. A field not
+# listed here keeps its place after these.
+FIELD_ORDER = (
+    "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
+    "requires", "conflicts", "related", "enforced_by", "status", "sources",
+)
+YAML_SERIES = "6.0."  # the PyYAML series whose output defines the canonical style
+MAX_LINE = 120  # a list whose one-line form is longer goes in block style
+SOURCE_ORDER = ("repo", "commit", "path", "locator", "origin", "backed_by", "date")
 
 # Text that should not reach a shared library: a home folder, a Windows user
 # folder, an e-mail address, or something shaped like a key.
@@ -60,6 +85,68 @@ def load(path: Path) -> tuple[dict | None, str, str]:
     if not isinstance(meta, dict):
         return None, text, "frontmatter is not a mapping"
     return meta, text[end + 4:], ""
+
+
+def normalize(value):
+    """Return the value with ISO date strings turned into dates, recursively.
+
+    The canonical style writes a date unquoted, as the template does, so a quoted
+    date and an unquoted one count as the same value.
+    """
+    if isinstance(value, str) and DATE.match(value):
+        try:
+            return datetime.date.fromisoformat(value)
+        except ValueError:
+            return value
+    if isinstance(value, list):
+        return [normalize(item) for item in value]
+    if isinstance(value, dict):
+        return {key: normalize(item) for key, item in value.items()}
+    return value
+
+
+def scalar(value) -> str:
+    """Write one value in YAML flow style on one line, quoted only if needed."""
+    text = yaml.safe_dump(value, default_flow_style=True, allow_unicode=True, width=10**9)
+    if text.endswith("\n...\n"):
+        text = text[: -len("\n...\n")]
+    return text.strip()
+
+
+def ordered(mapping: dict, order: tuple[str, ...]) -> list[str]:
+    """Return a mapping's keys: those named in order first, then the rest as they are."""
+    return [k for k in order if k in mapping] + [k for k in mapping if k not in order]
+
+
+def canonical_frontmatter(meta: dict) -> str:
+    """Render frontmatter in the library's one style (see the module docstring)."""
+    meta = normalize(meta)
+    lines: list[str] = []
+    for key in ordered(meta, FIELD_ORDER):
+        value = meta[key]
+        if key == "sources" and isinstance(value, list) and value:
+            lines.append("sources:")
+            for source in value:
+                if not isinstance(source, dict) or not source:
+                    lines.append(f"  - {scalar(source)}")
+                    continue
+                for number, field in enumerate(ordered(source, SOURCE_ORDER)):
+                    lead = "  - " if number == 0 else "    "
+                    lines.append(f"{lead}{field}: {scalar(source[field])}")
+        elif isinstance(value, list) and value and len(f"{key}: {scalar(value)}") > MAX_LINE:
+            lines.append(f"{key}:")
+            lines += [f"  - {scalar(item)}" for item in value]
+        elif isinstance(value, dict) and value:
+            lines.append(f"{key}:")
+            lines += [f"  {field}: {scalar(item)}" for field, item in value.items()]
+        else:
+            lines.append(f"{key}: {scalar(value)}")
+    return "\n".join(lines) + "\n"
+
+
+def canonical_text(meta: dict, body: str) -> str:
+    """Return the whole atom with its frontmatter in the canonical style."""
+    return "---\n" + canonical_frontmatter(meta) + "---" + body
 
 
 def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
@@ -118,7 +205,10 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     summary = str(meta.get("summary") or "")
     if len(summary) > 160:
         warnings.append(f"`summary` is {len(summary)} characters; keep it under 160")
+    frontmatter = canonical_frontmatter(meta)
     for pattern, what in PRIVATE:
+        if pattern.search(frontmatter):
+            warnings.append(f"the frontmatter holds {what}")
         if pattern.search(body):
             warnings.append(f"the body holds {what}")
     return errors, warnings
@@ -156,8 +246,15 @@ def main() -> int:
     """Check the library named on the command line and write its index."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("root", type=Path, help="the library's root folder")
-    parser.add_argument("--check", action="store_true", help="write nothing")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="write nothing")
+    mode.add_argument("--fix", action="store_true",
+                      help="rewrite frontmatter that is not in the canonical style")
     args = parser.parse_args()
+
+    if not yaml.__version__.startswith(YAML_SERIES):
+        print(f"warning: PyYAML {yaml.__version__} is installed; the canonical style is defined "
+              f"by {YAML_SERIES}x, so style results may differ from CI", file=sys.stderr)
 
     folder = args.root / "atoms"
     if not folder.is_dir():
@@ -166,17 +263,29 @@ def main() -> int:
 
     atoms: dict[str, dict] = {}
     bad: set[str] = set()
-    problems: list[str] = []
+    problems: list[tuple[str, str, str]] = []  # (level, file, message)
     for path in sorted(folder.rglob("*.md")):
         rel = path.relative_to(args.root).as_posix()
         meta, body, error = load(path)
         if meta is None:
-            problems.append(f"ERROR {rel}: {error}")
+            problems.append(("error", rel, error))
             bad.add(rel)
             continue
         errors, warnings = check_atom(rel, meta, body)
-        problems += [f"ERROR {rel}: {e}" for e in errors]
-        problems += [f"warn  {rel}: {w}" for w in warnings]
+        canonical = canonical_text(meta, body)
+        if canonical != path.read_text(encoding="utf-8"):
+            # Refuse a rewrite that would change what the frontmatter means.
+            fixed = yaml.safe_load(canonical_frontmatter(meta))
+            if normalize(fixed) != normalize(meta):
+                errors.append("frontmatter is not in the canonical style, and --fix cannot "
+                              "rewrite it without changing its meaning; fix it by hand")
+            elif args.fix:
+                path.write_text(canonical, encoding="utf-8")
+                print(f"fixed {rel}")
+            else:
+                errors.append("frontmatter is not in the canonical style; run with --fix")
+        problems += [("error", rel, e) for e in errors]
+        problems += [("warning", rel, w) for w in warnings]
         if errors:
             bad.add(rel)
         atoms[rel[len("atoms/"):-len(".md")]] = meta
@@ -185,11 +294,19 @@ def main() -> int:
         for field in LINK_FIELDS:
             for target in meta.get(field) or []:
                 if target not in atoms:
-                    problems.append(f"ERROR atoms/{atom_id}.md: `{field}` names {target!r}, which does not exist")
+                    problems.append(("error", f"atoms/{atom_id}.md",
+                                     f"`{field}` names {target!r}, which does not exist"))
                     bad.add(f"atoms/{atom_id}.md")
 
     failed = len(bad)
-    print("\n".join(problems) if problems else "no problems")
+    labels = {"error": "ERROR", "warning": "warn "}
+    for level, rel, message in problems:
+        print(f"{labels[level]} {rel}: {message}")
+    if not problems:
+        print("no problems")
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for level, rel, message in problems:
+            print(f"::{level} file={rel}::{message}")
     print(f"{len(atoms)} atoms, {failed} with errors")
     if not args.check and not failed:
         (args.root / "INDEX.md").write_text(render_index(atoms), encoding="utf-8")

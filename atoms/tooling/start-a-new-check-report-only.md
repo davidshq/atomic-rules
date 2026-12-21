@@ -9,7 +9,10 @@ tags: [gates, false-positives, ci]
 params: {}
 requires: []
 conflicts: []
-related: [meta/gate-invariants-keep-judgment-in-prose, testing/prove-a-new-check-can-fail, workflow/check-the-existing-tool-before-building-a-new-check]
+related:
+  - meta/gate-invariants-keep-judgment-in-prose
+  - testing/prove-a-new-check-can-fail
+  - workflow/check-the-existing-tool-before-building-a-new-check
 enforced_by: []
 status: draft
 sources:

@@ -32,7 +32,7 @@ sources:
     locator: supabase-cli-2116-upgrade entry
     origin: unknown
     backed_by: incident
-    date: '2026-09-01'
+    date: 2026-09-01
 ---
 
 ## Rule

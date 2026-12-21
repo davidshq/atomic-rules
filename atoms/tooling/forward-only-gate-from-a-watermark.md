@@ -9,7 +9,11 @@ tags: [gates, migrations, legacy]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/lint-ratchet-with-a-per-file-baseline, database/migrations-harden-when-another-database-runs-them, code/every-exception-carries-its-reason, meta/gate-invariants-keep-judgment-in-prose]
+related:
+  - tooling/lint-ratchet-with-a-per-file-baseline
+  - database/migrations-harden-when-another-database-runs-them
+  - code/every-exception-carries-its-reason
+  - meta/gate-invariants-keep-judgment-in-prose
 enforced_by: []
 status: draft
 sources:

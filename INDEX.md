@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-221 atoms.
+222 atoms.
 
 
 ## code
@@ -109,6 +109,7 @@ Written by `check_library.py`. Do not edit by hand.
 
 ## review
 
+- [Ask for the premises a verdict rests on; do not assume them](atoms/review/ask-for-premises-before-judging.md): Before a review or design verdict, list the facts it depends on (who uses it, scale, lifetime); ask about each one not stated instead of assuming it. (rule, universal, 1 repo, draft)
 - [A review leads with its findings, most severe first](atoms/review/findings-first-by-severity.md): Report actionable findings first, ordered by severity, with file and line; if there are none, say so and describe what was checked. (rule, universal, 2 repos, draft)
 - [A pull request that changes what users see carries screenshots](atoms/review/pr-screenshots-for-visible-changes.md): For a visible change, capture before/after pairs against the merge-base, put them in the pull request without committing images, or state "No UI changes". (procedure, universal, 1 repo, draft)
 - ["Review changes" means the repo the session is working in](atoms/review/review-the-repo-in-session-not-the-open-file.md): A review request refers to the repo the conversation has been working in, not the one whose file the editor happens to show; when in doubt, ask. (rule, universal, 1 repo, draft)

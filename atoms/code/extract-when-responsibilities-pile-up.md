@@ -19,7 +19,7 @@ sources:
     locator: first two paragraphs
     origin: unknown
     backed_by: stated
-    date: '2026-06-23'
+    date: 2026-06-23
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

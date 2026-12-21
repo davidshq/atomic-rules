@@ -5,23 +5,21 @@ kind: pattern
 summary: Where two rules pull against each other, say in the rule's text which one yields and how far.
 scope: universal
 applies_to: []
-tags:
-- structure
-- conflicts
+tags: [structure, conflicts]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/writing.md
-  locator: rule 14 "This limits rules 9 and 10"; rule 19 "This is an exception to rule 14"
-  origin: user
-  backed_by: stated
-  date: '2026-11-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/writing.md
+    locator: rule 14 "This limits rules 9 and 10"; rule 19 "This is an exception to rule 14"
+    origin: user
+    backed_by: stated
+    date: 2026-11-09
 ---
 
 ## Rule

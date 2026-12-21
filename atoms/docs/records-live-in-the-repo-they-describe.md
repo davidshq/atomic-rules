@@ -5,23 +5,21 @@ kind: rule
 summary: When work spans several repos, a piece of work's plan, decisions, status and to-dos go in the repo it changes; only findings about another repo go there.
 scope: universal
 applies_to: []
-tags:
-- multi-repo
-- records
+tags: [multi-repo, records]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 2, "A game port's records go in the game's repo, not here"
-  origin: user
-  backed_by: stated
-  date: '2026-11-06'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 2, "A game port's records go in the game's repo, not here"
+    origin: user
+    backed_by: stated
+    date: 2026-11-06
 ---
 
 ## Rule

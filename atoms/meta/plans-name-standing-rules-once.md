@@ -5,25 +5,22 @@ kind: rule
 summary: 'A plan or task list does not restate the project''s standing rules; it says "Standing rules: <file>" in one line and names only what this change does differently.'
 scope: universal
 applies_to: []
-tags:
-- planning
-- tasks
-- context
+tags: [planning, tasks, context]
+params:
+  rules_file: the root rules file
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  rules_file: the root rules file
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: openspec/config.yaml
-  locator: rules.tasks, first entry
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-16'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: openspec/config.yaml
+    locator: rules.tasks, first entry
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-16
 ---
 
 ## Rule

@@ -16,7 +16,7 @@ sources:
   - repo: o19s/quepid
     commit: 180f2b209fe1
     path: docs/ai_coding_styleguide.md
-    locator: "3. Keep rules in the model and controllers thin"
+    locator: 3. Keep rules in the model and controllers thin
     origin: user
     backed_by: stated
 ---

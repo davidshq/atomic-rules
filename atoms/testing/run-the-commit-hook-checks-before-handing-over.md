@@ -10,7 +10,11 @@ params:
   lint_commands: the project's lint and format-check commands
 requires: []
 conflicts: []
-related: [tooling/versioned-pre-commit-hook-installed-by-setup, code/match-the-style-config-of-the-file, testing/three-tiers-of-checks, tooling/one-definition-of-what-gets-checked]
+related:
+  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - code/match-the-style-config-of-the-file
+  - testing/three-tiers-of-checks
+  - tooling/one-definition-of-what-gets-checked
 enforced_by: [tooling/versioned-pre-commit-hook-installed-by-setup]
 status: draft
 sources:

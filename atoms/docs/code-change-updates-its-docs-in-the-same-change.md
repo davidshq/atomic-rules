@@ -5,56 +5,53 @@ kind: rule
 summary: A change that alters what the reference says edits the hand-written page in the same change; a staleness check cannot find wrong prose.
 scope: universal
 applies_to: []
-tags:
-- documentation
-- reference
+tags: [documentation, reference]
+params: {}
 requires: []
 conflicts: []
-related:
-- testing/keep-manual-scenarios-mapped-to-code
+related: [testing/keep-manual-scenarios-mapped-to-code]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 16
-  origin: user
-  backed_by: stated
-  date: '2026-11-14'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Manual testing tracker, "Feature parity, not just staleness"'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: openspec/config.yaml
-  locator: 'rules.tasks, second and third rules'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: DEVELOPER_GUIDE.md
-  locator: Modifying the database
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/stable-api-surface-inventory.mdc
-  locator: whole rule
-  origin: unknown
-  backed_by: stated
-  date: '2026-08-25'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/manual-testing-docs.mdc
-  locator: first paragraph
-  origin: unknown
-  backed_by: stated
-  date: '2026-07-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 16
+    origin: user
+    backed_by: stated
+    date: 2026-11-14
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Manual testing tracker, "Feature parity, not just staleness"
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: openspec/config.yaml
+    locator: rules.tasks, second and third rules
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: DEVELOPER_GUIDE.md
+    locator: Modifying the database
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/stable-api-surface-inventory.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: 2026-08-25
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/manual-testing-docs.mdc
+    locator: first paragraph
+    origin: unknown
+    backed_by: stated
+    date: 2026-07-09
 ---
 
 ## Rule

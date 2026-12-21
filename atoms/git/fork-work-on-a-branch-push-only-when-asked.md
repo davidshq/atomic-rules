@@ -5,29 +5,26 @@ kind: rule
 summary: Changes to a fork of someone else's project go on a branch, never its main branch, in that project's style; push and open pull requests only when the user asks.
 scope: universal
 applies_to: []
-tags:
-- forks
-- upstream
-- pull-requests
+tags: [forks, upstream, pull-requests]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 2, the fork bullet
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/other-projects.md
-  locator: rule 3, the fork tier
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 2, the fork bullet
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/other-projects.md
+    locator: rule 3, the fork tier
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

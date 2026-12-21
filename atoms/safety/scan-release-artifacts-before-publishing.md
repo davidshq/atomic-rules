@@ -5,25 +5,21 @@ kind: rule
 summary: Build the release files as a candidate that publishes nothing, then scan each for private paths and license problems before the tag is pushed.
 scope: universal
 applies_to: []
-tags:
-- release
-- privacy
-- licenses
+tags: [release, privacy, licenses]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/nothing-private-in-the-repo
+related: [safety/nothing-private-in-the-repo]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 5, items 1 and 2
-  origin: user
-  backed_by: stated
-  date: '2026-12-01'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 5, items 1 and 2
+    origin: user
+    backed_by: stated
+    date: 2026-12-01
 ---
 
 ## Rule

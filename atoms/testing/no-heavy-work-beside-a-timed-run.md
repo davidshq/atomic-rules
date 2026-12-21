@@ -5,24 +5,21 @@ kind: rule
 summary: While the full suite runs, keep other runs on the same machine small, and hand files over without the quick suite, saying that it has not run.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- timeouts
+tags: [test-runs, timeouts]
+params: {}
 requires: []
 conflicts: []
-related:
-- workflow/keep-working-while-a-run-goes
+related: [workflow/keep-working-while-a-run-goes]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"While just full or just merge runs, runs on the host stay small"'
-  origin: user
-  backed_by: incident
-  date: '2026-12-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"While just full or just merge runs, runs on the host stay small"'
+    origin: user
+    backed_by: incident
+    date: 2026-12-09
 ---
 
 ## Rule

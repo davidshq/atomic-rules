@@ -5,24 +5,22 @@ kind: rule
 summary: Before a release, install and run the candidate on a clean machine, but only when packaging, install or download code changed.
 scope: universal
 applies_to: []
-tags:
-- release
-- packaging
+tags: [release, packaging]
+params:
+  packaging_paths: the files whose change calls for the check
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  packaging_paths: the files whose change calls for the check
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 5, item 3
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 5, item 3
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
 ---
 
 ## Rule

@@ -5,31 +5,28 @@ kind: rule
 summary: Record each of the user's decisions as one dated row in a log, and read the log before changing direction, design or scope.
 scope: universal
 applies_to: []
-tags:
-- decisions
-- records
-requires: []
-conflicts: []
-related:
-- meta/rules-live-in-the-repo-not-agent-memory
-enforced_by: []
+tags: [decisions, records]
 params:
   decision_log: the path of the decision log
+requires: []
+conflicts: []
+related: [meta/rules-live-in-the-repo-not-agent-memory]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: '"Read docs\DECISIONS.md before changing direction…" and "Project decisions"'
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-07'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: AGENTS.md
-  locator: paragraph before Golden rules
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: '"Read docs\DECISIONS.md before changing direction…" and "Project decisions"'
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-07
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: AGENTS.md
+    locator: paragraph before Golden rules
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

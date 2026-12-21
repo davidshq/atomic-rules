@@ -19,7 +19,7 @@ sources:
     locator: jsdom vs Playwright paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-06-07'
+    date: 2026-06-07
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

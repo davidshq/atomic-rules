@@ -164,11 +164,11 @@ be caught, and they stop the next reading from considering the same text again.
 ### 7. Check, then report
 
 ```bash
-python3 <skill>/scripts/check_library.py <library-root>
+python3 <skill>/scripts/check_library.py <library-root> --fix
 ```
 
-Fix every error. Read the warnings: one about a home folder or an e-mail address means private text
-got into an atom.
+`--fix` puts each atom's frontmatter into the library's one style. Fix every other error by hand.
+Read the warnings: one about a home folder or an e-mail address means private text got into an atom.
 
 Then tell the user, briefly:
 

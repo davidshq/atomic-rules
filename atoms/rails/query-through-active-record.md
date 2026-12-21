@@ -16,7 +16,7 @@ sources:
   - repo: o19s/quepid
     commit: 180f2b209fe1
     path: docs/ai_coding_styleguide.md
-    locator: "2. Write queries as Active Record"
+    locator: 2. Write queries as Active Record
     origin: user
     backed_by: stated
 ---

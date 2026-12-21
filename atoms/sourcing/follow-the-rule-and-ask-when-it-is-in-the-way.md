@@ -5,24 +5,21 @@ kind: rule
 summary: When a rule conflicts with what the user now asks or with the better design, keep to it, raise it, and do the work both answers share.
 scope: universal
 applies_to: []
-tags:
-- rules
-- conflicts
+tags: [rules, conflicts]
+params: {}
 requires: []
 conflicts: []
-related:
-- sourcing/agent-text-is-not-a-user-ruling
+related: [sourcing/agent-text-is-not-a-user-ruling]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/sources.md
-  locator: rule 15, last two bullets
-  origin: user
-  backed_by: stated
-  date: '2026-11-13'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/sources.md
+    locator: rule 15, last two bullets
+    origin: user
+    backed_by: stated
+    date: 2026-11-13
 ---
 
 ## Rule

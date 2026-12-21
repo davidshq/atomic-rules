@@ -9,7 +9,10 @@ tags: [documentation, history, cleanup]
 params: {}
 requires: []
 conflicts: []
-related: [docs/todo-files-hold-only-open-work, docs/describe-the-present-not-the-history, testing/record-only-the-coverage-actually-run]
+related:
+  - docs/todo-files-hold-only-open-work
+  - docs/describe-the-present-not-the-history
+  - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-08-13'
+    date: 2026-08-13
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

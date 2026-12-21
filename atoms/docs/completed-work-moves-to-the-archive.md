@@ -5,31 +5,27 @@ kind: rule
 summary: A finished document, or the finished part of one, moves to an archive; only what is open or still in use stays in the live documents.
 scope: universal
 applies_to: []
-tags:
-- archive
-- documents
+tags: [archive, documents]
+params: {}
 requires: []
 conflicts: []
-related:
-- docs/live-text-says-the-answer-before-archiving
-- docs/todo-files-hold-only-open-work
+related: [docs/live-text-says-the-answer-before-archiving, docs/todo-files-hold-only-open-work]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, "What is completed moves to the archive when it is completed"
-  origin: user
-  backed_by: stated
-  date: '2026-11-13'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Documentation, second bullet, "Archive completed plans only after their acceptance criteria pass"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "What is completed moves to the archive when it is completed"
+    origin: user
+    backed_by: stated
+    date: 2026-11-13
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Documentation, second bullet, "Archive completed plans only after their acceptance criteria pass"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

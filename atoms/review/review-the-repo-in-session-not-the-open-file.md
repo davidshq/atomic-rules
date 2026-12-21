@@ -5,23 +5,21 @@ kind: rule
 summary: A review request refers to the repo the conversation has been working in, not the one whose file the editor happens to show; when in doubt, ask.
 scope: universal
 applies_to: []
-tags:
-- review
-- editor-context
+tags: [review, editor-context]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 23
-  origin: user
-  backed_by: incident
-  date: '2026-12-12'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 23
+    origin: user
+    backed_by: incident
+    date: 2026-12-12
 ---
 
 ## Rule

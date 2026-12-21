@@ -9,7 +9,10 @@ tags: [debugging, configuration, root-cause]
 params: {}
 requires: []
 conflicts: []
-related: [code/every-exception-carries-its-reason, workflow/dont-change-dev-tooling-to-fit-agent-mistakes, testing/never-weaken-a-check-to-make-it-pass]
+related:
+  - code/every-exception-carries-its-reason
+  - workflow/dont-change-dev-tooling-to-fit-agent-mistakes
+  - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
 sources:

@@ -5,37 +5,33 @@ kind: rule
 summary: Write a commit message or a review from the diff's content, never from file names, a diffstat or recent commit titles.
 scope: universal
 applies_to: []
-tags:
-- commit-messages
-- review
-requires:
-- git/check-the-index-each-turn
-conflicts: []
-related:
-- writing/commit-messages-say-what-and-why
-enforced_by: []
+tags: [commit-messages, review]
 params: {}
+requires: [git/check-the-index-each-turn]
+conflicts: []
+related: [writing/commit-messages-say-what-and-why]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/git.md
-  locator: rule 13, "--stat is not the change"
-  origin: user
-  backed_by: incident
-  date: '2026-11-09'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'General Configuration / Execution, "Commit messages must describe the staged patch"'
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/commands/ccm.md
-  locator: steps 1 and 2
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/git.md
+    locator: rule 13, "--stat is not the change"
+    origin: user
+    backed_by: incident
+    date: 2026-11-09
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: General Configuration / Execution, "Commit messages must describe the staged patch"
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/commands/ccm.md
+    locator: steps 1 and 2
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

@@ -5,24 +5,21 @@ kind: rule
 summary: Before an answered question or a finished step moves to the archive, write what it decided into the part of the live document it shapes.
 scope: universal
 applies_to: []
-tags:
-- archive
-- documents
-requires:
-- docs/completed-work-moves-to-the-archive
+tags: [archive, documents]
+params: {}
+requires: [docs/completed-work-moves-to-the-archive]
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, "An answer moves only after the live text says it"
-  origin: user
-  backed_by: incident
-  date: '2026-12-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "An answer moves only after the live text says it"
+    origin: user
+    backed_by: incident
+    date: 2026-12-09
 ---
 
 ## Rule

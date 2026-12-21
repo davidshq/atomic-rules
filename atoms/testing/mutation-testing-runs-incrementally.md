@@ -9,7 +9,10 @@ tags: [mutation-testing, machine-time]
 params: {}
 requires: []
 conflicts: []
-related: [testing/machine-time-is-the-users-time, testing/mutation-score-floor-in-ci, testing/prove-a-new-check-can-fail]
+related:
+  - testing/machine-time-is-the-users-time
+  - testing/mutation-score-floor-in-ci
+  - testing/prove-a-new-check-can-fail
 enforced_by: []
 status: draft
 sources:

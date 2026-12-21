@@ -9,7 +9,9 @@ tags: [questions, tools, fallback]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/search-deferred-tools-before-calling-one-missing, workflow/timed-default-instead-of-a-blocking-question]
+related:
+  - tooling/search-deferred-tools-before-calling-one-missing
+  - workflow/timed-default-instead-of-a-blocking-question
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +21,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-07-20'
+    date: 2026-07-20
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

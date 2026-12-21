@@ -5,23 +5,21 @@ kind: rule
 summary: For a routine choice with a safe default, ask in a plain message, name the default and a 60-second wait, then proceed.
 scope: universal
 applies_to: []
-tags:
-- questions
-- autonomy
+tags: [questions, autonomy]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 6, "First ask where the merge runs" and "When GitHub cannot be used"
-  origin: user
-  backed_by: stated
-  date: '2026-12-20'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 6, "First ask where the merge runs" and "When GitHub cannot be used"
+    origin: user
+    backed_by: stated
+    date: 2026-12-20
 ---
 
 ## Rule

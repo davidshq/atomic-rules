@@ -9,7 +9,10 @@ tags: [manual-testing, browser, scope, machine-time]
 params: {}
 requires: []
 conflicts: []
-related: [testing/keep-manual-scenarios-mapped-to-code, testing/large-runs-once-at-the-end-of-a-change, testing/three-tiers-of-checks]
+related:
+  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/large-runs-once-at-the-end-of-a-change
+  - testing/three-tiers-of-checks
 enforced_by: []
 status: draft
 sources:

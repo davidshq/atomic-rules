@@ -5,25 +5,21 @@ kind: rule
 summary: Never merge a pull request or push a tag without the user saying yes for that action; tag only after the full checks have passed.
 scope: universal
 applies_to: []
-tags:
-- release
-- pull-requests
-- tags
+tags: [release, pull-requests, tags]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/a-yes-covers-one-action
+related: [safety/a-yes-covers-one-action]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: end of section 6; section 7 item 1
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: end of section 6; section 7 item 1
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
 ---
 
 ## Rule

@@ -9,7 +9,10 @@ tags: [dependencies, browser, verification]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots, tooling/one-runtime-version-everywhere, testing/reinstall-locked-dependencies-before-reporting-a-blocker]
+related:
+  - testing/prove-ui-changes-with-screenshots
+  - tooling/one-runtime-version-everywhere
+  - testing/reinstall-locked-dependencies-before-reporting-a-blocker
 enforced_by: []
 status: draft
 sources:

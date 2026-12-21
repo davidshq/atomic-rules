@@ -9,7 +9,10 @@ tags: [docker, worktrees, scripts, concurrency]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/run-commands-in-the-existing-dev-container, testing/concurrent-runs-share-no-writable-state, safety/check-other-sessions-before-resetting-shared-state]
+related:
+  - tooling/run-commands-in-the-existing-dev-container
+  - testing/concurrent-runs-share-no-writable-state
+  - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
 sources:

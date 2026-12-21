@@ -19,14 +19,14 @@ sources:
     locator: DRY default sentences
     origin: user
     backed_by: incident
-    date: '2026-12-06'
+    date: 2026-12-06
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: pragmatic-refactoring DRY default entry
     origin: user
     backed_by: incident
-    date: '2026-12-06'
+    date: 2026-12-06
 ---
 
 ## Rule

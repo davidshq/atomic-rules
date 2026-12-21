@@ -5,27 +5,23 @@ kind: rule
 summary: Run a whole suite on a separate machine or runner, not on the machine the user is working at; ask first if it cannot be done there.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- runners
-requires: []
-conflicts: []
-related:
-- safety/no-runs-that-interrupt-the-user
-- testing/machine-time-is-the-users-time
-enforced_by: []
+tags: [test-runs, runners]
 params:
   heavy_run: what counts as a heavy run here
   runner: where heavy runs go, and the command that sends them there
+requires: []
+conflicts: []
+related: [safety/no-runs-that-interrupt-the-user, testing/machine-time-is-the-users-time]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"Large runs go in the suites VM, not on the host"'
-  origin: user
-  backed_by: stated
-  date: '2026-11-05'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"Large runs go in the suites VM, not on the host"'
+    origin: user
+    backed_by: stated
+    date: 2026-11-05
 ---
 
 ## Rule

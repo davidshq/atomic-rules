@@ -9,7 +9,10 @@ tags: [mutation-testing, ci]
 params: {}
 requires: []
 conflicts: []
-related: [testing/mutation-testing-runs-incrementally, testing/new-logic-ships-with-its-test, testing/unit-tests-run-with-the-network-off]
+related:
+  - testing/mutation-testing-runs-incrementally
+  - testing/new-logic-ships-with-its-test
+  - testing/unit-tests-run-with-the-network-off
 enforced_by: []
 status: draft
 sources:

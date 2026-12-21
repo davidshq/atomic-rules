@@ -5,34 +5,29 @@ kind: guard
 summary: A test that opens a port, uses the clipboard or similar carries a marker; the runner skips it on the user's machine unless an opt-in variable is set.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- desktop
-- clipboard
-- network
-requires: []
-conflicts: []
-related:
-- safety/no-runs-that-interrupt-the-user
-enforced_by: []
+tags: [test-runs, desktop, clipboard, network]
 params:
   markers: the kinds of disturbance marked, and how
+requires: []
+conflicts: []
+related: [safety/no-runs-that-interrupt-the-user]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/legacy_tests/run_legacy_tests.py
-  locator: host_skip
-  origin: unknown
-  backed_by: stated
-  date: '2026-11-05'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"These are the programs whose .external sidecar starts with network:"'
-  origin: user
-  backed_by: stated
-  date: '2026-11-25'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/legacy_tests/run_legacy_tests.py
+    locator: host_skip
+    origin: unknown
+    backed_by: stated
+    date: 2026-11-05
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"These are the programs whose .external sidecar starts with network:"'
+    origin: user
+    backed_by: stated
+    date: 2026-11-25
 ---
 
 ## Check

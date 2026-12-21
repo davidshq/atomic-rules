@@ -5,37 +5,33 @@ kind: rule
 summary: Fix what is wrong or missing and leave correct text and surrounding code as they are, even where they could be better worded.
 scope: universal
 applies_to: []
-tags:
-- diffs
-- editing
+tags: [diffs, editing]
+params: {}
 requires: []
 conflicts: []
-related:
-- workflow/ask-before-structural-churn
-- code/match-the-style-config-of-the-file
+related: [workflow/ask-before-structural-churn, code/match-the-style-config-of-the-file]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/writing.md
-  locator: rule 14
-  origin: user
-  backed_by: stated
-  date: '2026-11-09'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Scope and change control, "Preserve existing and imported documentation wording and structure"'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Code Style, Agent checklist, opening paragraph'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/writing.md
+    locator: rule 14
+    origin: user
+    backed_by: stated
+    date: 2026-11-09
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Scope and change control, "Preserve existing and imported documentation wording and structure"
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Code Style, Agent checklist, opening paragraph
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

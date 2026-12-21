@@ -5,30 +5,28 @@ kind: rule
 summary: When a check fails for a known fault of the environment, report it as not tested, never as a fault of the program, and do not troubleshoot the environment.
 scope: universal
 applies_to: []
-tags:
-- environment
-- reporting
+tags: [environment, reporting]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"Downloads inside a Hyper-V VM or WSL on this machine can arrive corrupted"'
-  origin: user
-  backed_by: incident
-  date: '2026-12-01'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/project-overview.mdc
-  locator: Playwright MCP bullet
-  origin: unknown
-  backed_by: incident
-  date: '2026-09-16'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"Downloads inside a Hyper-V VM or WSL on this machine can arrive corrupted"'
+    origin: user
+    backed_by: incident
+    date: 2026-12-01
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/project-overview.mdc
+    locator: Playwright MCP bullet
+    origin: unknown
+    backed_by: incident
+    date: 2026-09-16
 ---
 
 ## Rule

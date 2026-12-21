@@ -11,7 +11,10 @@ params:
   max_age: how long a scenario stays fresh
 requires: []
 conflicts: []
-related: [testing/record-only-the-coverage-actually-run, testing/sample-browser-checks-per-batch, docs/code-change-updates-its-docs-in-the-same-change]
+related:
+  - testing/record-only-the-coverage-actually-run
+  - testing/sample-browser-checks-per-batch
+  - docs/code-change-updates-its-docs-in-the-same-change
 enforced_by: []
 status: draft
 sources:
@@ -39,14 +42,14 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-07-09'
+    date: 2026-07-09
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/manual-testing-timestamps.mdc
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-08-30'
+    date: 2026-08-30
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

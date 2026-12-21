@@ -9,7 +9,10 @@ tags: [formatting, diffs, churn]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, git/bulk-reformat-in-its-own-commit, tooling/one-definition-of-what-gets-checked]
+related:
+  - writing/smallest-diff-no-churn
+  - git/bulk-reformat-in-its-own-commit
+  - tooling/one-definition-of-what-gets-checked
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: second paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-08-25'
+    date: 2026-08-25
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/project-overview.mdc

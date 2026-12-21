@@ -4,41 +4,36 @@ title: The linter enforces docstrings
 kind: guard
 summary: Turn on the linter's missing-docstring checks in the project's config, and turn off the duplicate checks of any second linter.
 scope: stack
-applies_to:
-- python
-tags:
-- docstrings
-- lint
-- ruff
+applies_to: [python]
+tags: [docstrings, lint, ruff]
+params: {}
 requires: []
 conflicts: []
-related:
-- python/docstrings-on-everything
+related: [python/docstrings-on-everything]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: ruff.toml
-  locator: '[lint] extend-select D100 to D107'
-  origin: user
-  backed_by: stated
-  date: '2026-12-09'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .pylintrc.toml
-  locator: disabled C0114, C0115, C0116
-  origin: user
-  backed_by: stated
-  date: '2026-12-09'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/DECISIONS.md
-  locator: row of 2026-12-09, "Python code gets docstrings (user)"; added with the config in commit 5f3529ba
-  origin: user
-  backed_by: stated
-  date: '2026-12-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: ruff.toml
+    locator: '[lint] extend-select D100 to D107'
+    origin: user
+    backed_by: stated
+    date: 2026-12-09
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .pylintrc.toml
+    locator: disabled C0114, C0115, C0116
+    origin: user
+    backed_by: stated
+    date: 2026-12-09
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/DECISIONS.md
+    locator: row of 2026-12-09, "Python code gets docstrings (user)"; added with the config in commit 5f3529ba
+    origin: user
+    backed_by: stated
+    date: 2026-12-09
 ---
 
 ## Check

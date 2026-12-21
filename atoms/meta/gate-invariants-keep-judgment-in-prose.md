@@ -9,7 +9,11 @@ tags: [rules, enforcement, gates]
 params: {}
 requires: []
 conflicts: []
-related: [meta/enforce-a-rule-that-text-did-not-hold, testing/prove-a-new-check-can-fail, meta/place-each-convention-by-when-it-must-fire, tooling/gate-on-an-allowlist-of-expected-findings]
+related:
+  - meta/enforce-a-rule-that-text-did-not-hold
+  - testing/prove-a-new-check-can-fail
+  - meta/place-each-convention-by-when-it-must-fire
+  - tooling/gate-on-an-allowlist-of-expected-findings
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +23,7 @@ sources:
     locator: Decision, when it should be a gate, a rule, or neither; Consequences
     origin: unknown
     backed_by: stated
-    date: '2026-08-15'
+    date: 2026-08-15
 ---
 
 ## Rule

@@ -19,14 +19,14 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: stated
-    date: '2026-06-27'
+    date: 2026-06-27
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/react-19-event-types.mdc
     locator: whole rule
     origin: unknown
     backed_by: stated
-    date: '2026-08-13'
+    date: 2026-08-13
 ---
 
 ## Rule

@@ -33,7 +33,7 @@ sources:
     locator: Before changing UI paragraph
     origin: unknown
     backed_by: stated
-    date: '2026-06-23'
+    date: 2026-06-23
 ---
 
 ## Rule

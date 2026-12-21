@@ -5,25 +5,21 @@ kind: rule
 summary: Counts and other figures that a tool computes are written by that tool, at the moment it runs, never edited by hand or narrated in prose.
 scope: universal
 applies_to: []
-tags:
-- documents
-- generated
-- counts
+tags: [documents, generated, counts]
+params: {}
 requires: []
 conflicts: []
-related:
-- docs/describe-the-present-not-the-history
+related: [docs/describe-the-present-not-the-history]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: openspec/config.yaml
-  locator: rules.tasks, second entry
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-16'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: openspec/config.yaml
+    locator: rules.tasks, second entry
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-16
 ---
 
 ## Rule

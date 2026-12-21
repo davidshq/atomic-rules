@@ -9,7 +9,11 @@ tags: [migrations, schema, history]
 params: {}
 requires: []
 conflicts: []
-related: [database/migration-comments-state-the-decision, workflow/fix-forward-ask-before-rollback, database/commit-a-stamped-schema-snapshot, tooling/forward-only-gate-from-a-watermark]
+related:
+  - database/migration-comments-state-the-decision
+  - workflow/fix-forward-ask-before-rollback
+  - database/commit-a-stamped-schema-snapshot
+  - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
 sources:
@@ -25,7 +29,7 @@ sources:
     locator: supabase-migration immutability scope entry
     origin: unknown
     backed_by: incident
-    date: '2026-09-02'
+    date: 2026-09-02
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/adr/0044-immutable-migrations-fix-forward.md

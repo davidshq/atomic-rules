@@ -5,24 +5,22 @@ kind: rule
 summary: At the start of a merge into the main branch, ask which version it brings, then set that version everywhere at once.
 scope: universal
 applies_to: []
-tags:
-- release
-- versioning
+tags: [release, versioning]
+params:
+  version_files: every file that states the version
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  version_files: every file that states the version
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 1
-  origin: user
-  backed_by: incident
-  date: '2026-11-30'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 1
+    origin: user
+    backed_by: incident
+    date: 2026-11-30
 ---
 
 ## Rule

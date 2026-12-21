@@ -4,33 +4,28 @@ title: Refuse shell commands that pass backslash text to a writer
 kind: guard
 summary: A pre-tool hook on Bash that refuses a backslash in a heredoc body or in a command that runs an inline script or writes with sed or awk.
 scope: stack
-applies_to:
-- claude-code
-- bash
-tags:
-- hooks
-- escaping
+applies_to: [claude-code, bash]
+tags: [hooks, escaping]
+params: {}
 requires: []
 conflicts: []
-related:
-- tooling/no-backslash-text-through-the-shell
+related: [tooling/no-backslash-text-through-the-shell]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/guard_tool.py
-  locator: HEREDOC, INLINE_TEXT, EDITOR, WRITES, segments, check_backslashes
-  origin: unknown
-  backed_by: stated
-  date: '2026-11-09'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/README.md
-  locator: '"Known limits"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/guard_tool.py
+    locator: HEREDOC, INLINE_TEXT, EDITOR, WRITES, segments, check_backslashes
+    origin: unknown
+    backed_by: stated
+    date: 2026-11-09
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/README.md
+    locator: '"Known limits"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

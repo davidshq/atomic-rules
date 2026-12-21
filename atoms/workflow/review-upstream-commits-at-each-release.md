@@ -5,31 +5,29 @@ kind: rule
 summary: At each merge into the main branch, read every upstream commit since the last review and give each one a recorded result.
 scope: universal
 applies_to: []
-tags:
-- upstream
-- release
+tags: [upstream, release]
+params:
+  upstream: the project being followed, and where its clone is
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  upstream: the project being followed, and where its clone is
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, last bullet
-  origin: user
-  backed_by: stated
-  date: '2026-11-12'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 2
-  origin: user
-  backed_by: stated
-  date: '2026-11-12'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, last bullet
+    origin: user
+    backed_by: stated
+    date: 2026-11-12
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 2
+    origin: user
+    backed_by: stated
+    date: 2026-11-12
 ---
 
 ## Rule

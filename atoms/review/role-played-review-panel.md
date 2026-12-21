@@ -5,31 +5,28 @@ kind: rule
 summary: Define "the panel" as a fixed set of reviewer roles the agent plays itself, and give its view and recommendation with every decision put to the user.
 scope: personal
 applies_to: []
-tags:
-- review
-- decisions
-requires: []
-conflicts: []
-related:
-- review/findings-first-by-severity
-enforced_by: []
+tags: [review, decisions]
 params:
   roles: the fixed roles of the panel
+requires: []
+conflicts: []
+related: [review/findings-first-by-severity, review/ask-for-premises-before-judging]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/panel.md
-  locator: rule 4, first bullet
-  origin: user
-  backed_by: stated
-  date: '2026-10-26'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Code reviews, "Review from these perspectives"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/panel.md
+    locator: rule 4, first bullet
+    origin: user
+    backed_by: stated
+    date: 2026-10-26
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Code reviews, "Review from these perspectives"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

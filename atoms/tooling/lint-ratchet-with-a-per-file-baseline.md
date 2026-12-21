@@ -10,7 +10,10 @@ params:
   baseline_file: the checked-in file that records each file's allowed count
 requires: []
 conflicts: []
-related: [tooling/encode-a-house-convention-as-a-lint-rule, code/every-exception-carries-its-reason, testing/never-weaken-a-check-to-make-it-pass]
+related:
+  - tooling/encode-a-house-convention-as-a-lint-rule
+  - code/every-exception-carries-its-reason
+  - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
 sources:

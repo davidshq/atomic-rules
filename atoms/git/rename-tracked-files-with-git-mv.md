@@ -5,23 +5,20 @@ kind: rule
 summary: Move or rename a tracked file with `git mv`, never a plain `mv`, so that its history follows it.
 scope: universal
 applies_to: []
-tags:
-- renames
-- history
+tags: [renames, history]
+params: {}
 requires: []
 conflicts: []
 related: []
-enforced_by:
-- git/refuse-plain-move-or-delete-of-tracked-files
-params: {}
+enforced_by: [git/refuse-plain-move-or-delete-of-tracked-files]
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: Explicit Human Rules, rule 1, "One exception"
-  origin: user
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: Explicit Human Rules, rule 1, "One exception"
+    origin: user
+    backed_by: stated
 ---
 
 ## Rule

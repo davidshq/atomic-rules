@@ -5,42 +5,39 @@ kind: rule
 summary: Do the work inline and in order; spawn a helper agent only when the user has allowed it for that task, and tell it not to spawn helpers of its own.
 scope: personal
 applies_to: []
-tags:
-- subagents
-- delegation
+tags: [subagents, delegation]
+params: {}
 requires: []
 conflicts: []
-related:
-- safety/a-yes-covers-one-action
+related: [safety/a-yes-covers-one-action]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 1
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'General Configuration / Execution, last bullet'
-  origin: unknown
-  backed_by: stated
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Code reviews, first paragraph'
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/ask-before-subagents.mdc
-  locator: whole rule
-  origin: unknown
-  backed_by: stated
-  date: '2026-08-20'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 1
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: General Configuration / Execution, last bullet
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Code reviews, first paragraph
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/ask-before-subagents.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: 2026-08-20
 ---
 
 ## Rule

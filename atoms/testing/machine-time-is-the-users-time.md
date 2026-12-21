@@ -5,24 +5,21 @@ kind: rule
 summary: Never call a run cheap because only a machine runs it; size each run to what the change can touch, and announce the duration of long ones.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- cost
+tags: [test-runs, cost]
+params: {}
 requires: []
 conflicts: []
-related:
-- workflow/count-effort-in-agent-time
+related: [workflow/count-effort-in-agent-time]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/panel.md
-  locator: rule 4, "A run's machine time is the user's time"
-  origin: user
-  backed_by: stated
-  date: '2026-11-18'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/panel.md
+    locator: rule 4, "A run's machine time is the user's time"
+    origin: user
+    backed_by: stated
+    date: 2026-11-18
 ---
 
 ## Rule

@@ -5,25 +5,22 @@ kind: rule
 summary: Wait for the pull request's review and commit its fixes before starting the long pre-merge run, so that the run tests the final code once.
 scope: universal
 applies_to: []
-tags:
-- release
-- code-review
-- test-runs
+tags: [release, code-review, test-runs]
+params:
+  review_wait: how long to wait for a review before asking
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  review_wait: how long to wait for a review before asking
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: section 4, item 3
-  origin: user
-  backed_by: incident
-  date: '2026-12-16'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: section 4, item 3
+    origin: user
+    backed_by: incident
+    date: 2026-12-16
 ---
 
 ## Rule

@@ -19,7 +19,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-07-11'
+    date: 2026-07-11
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/ui-removal-consent-details.mdc

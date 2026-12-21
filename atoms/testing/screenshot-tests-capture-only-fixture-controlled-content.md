@@ -9,7 +9,10 @@ tags: [visual-regression, fixtures, screenshots]
 params: {}
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass, testing/look-at-every-screenshot-you-cite, testing/unit-tests-run-with-the-network-off]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/look-at-every-screenshot-you-cite
+  - testing/unit-tests-run-with-the-network-off
 enforced_by: []
 status: draft
 sources:

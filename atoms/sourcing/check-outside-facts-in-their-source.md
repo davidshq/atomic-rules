@@ -5,30 +5,28 @@ kind: rule
 summary: A claim about another language, library, tool or standard that is given as a reason is checked in its documentation or source, with the source named.
 scope: universal
 applies_to: []
-tags:
-- verification
-- citations
+tags: [verification, citations]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/sources.md
-  locator: rule 17
-  origin: user
-  backed_by: incident
-  date: '2026-11-16'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/design-system.mdc
-  locator: reference app sentence
-  origin: user
-  backed_by: incident
-  date: '2026-11-02'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/sources.md
+    locator: rule 17
+    origin: user
+    backed_by: incident
+    date: 2026-11-16
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/design-system.mdc
+    locator: reference app sentence
+    origin: user
+    backed_by: incident
+    date: 2026-11-02
 ---
 
 ## Rule

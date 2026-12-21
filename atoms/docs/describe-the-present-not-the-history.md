@@ -5,25 +5,21 @@ kind: rule
 summary: When a fact changes, rewrite the sentence that states it; do not leave the old text and append "since then" or "as of" notes.
 scope: universal
 applies_to: []
-tags:
-- documents
-- updates
+tags: [documents, updates]
+params: {}
 requires: []
 conflicts: []
-related:
-- writing/smallest-diff-no-churn
-- docs/completed-work-moves-to-the-archive
+related: [writing/smallest-diff-no-churn, docs/completed-work-moves-to-the-archive]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, "A document describes things as they are now; updates are worked in, not appended"
-  origin: user
-  backed_by: incident
-  date: '2026-12-09'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "A document describes things as they are now; updates are worked in, not appended"
+    origin: user
+    backed_by: incident
+    date: 2026-12-09
 ---
 
 ## Rule

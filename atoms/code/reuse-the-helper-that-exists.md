@@ -17,7 +17,7 @@ sources:
   - repo: o19s/quepid
     commit: 180f2b209fe1
     path: docs/ai_coding_styleguide.md
-    locator: "1. Reuse the helper that already exists"
+    locator: 1. Reuse the helper that already exists
     origin: user
     backed_by: stated
   - repo: o19s/quepid

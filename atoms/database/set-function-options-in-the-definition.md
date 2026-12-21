@@ -19,7 +19,7 @@ sources:
     locator: SQL paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-09-01'
+    date: 2026-09-01
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

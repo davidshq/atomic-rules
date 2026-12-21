@@ -9,7 +9,11 @@ tags: [e2e, flaky-tests, diagnosis]
 params: {}
 requires: []
 conflicts: []
-related: [testing/pass-on-rerun-is-reported-in-one-line, testing/compare-with-the-old-version-before-calling-it-a-regression, testing/never-weaken-a-check-to-make-it-pass, testing/concurrent-runs-share-no-writable-state]
+related:
+  - testing/pass-on-rerun-is-reported-in-one-line
+  - testing/compare-with-the-old-version-before-calling-it-a-regression
+  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +23,7 @@ sources:
     locator: second paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-08-24'
+    date: 2026-08-24
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

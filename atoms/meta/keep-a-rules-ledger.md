@@ -9,7 +9,10 @@ tags: [rules, provenance, context-budget]
 params: {}
 requires: []
 conflicts: [meta/a-rule-carries-its-incident]
-related: [meta/state-the-rule-not-the-incident, meta/every-rule-records-who-and-when, meta/place-each-convention-by-when-it-must-fire]
+related:
+  - meta/state-the-rule-not-the-incident
+  - meta/every-rule-records-who-and-when
+  - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: stated
-    date: '2026-08-20'
+    date: 2026-08-20
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

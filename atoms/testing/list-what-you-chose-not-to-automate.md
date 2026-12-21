@@ -9,7 +9,10 @@ tags: [testing, automation, decisions]
 params: {}
 requires: []
 conflicts: []
-related: [docs/keep-a-not-doing-list, testing/keep-manual-scenarios-mapped-to-code, testing/screenshot-tests-capture-only-fixture-controlled-content]
+related:
+  - docs/keep-a-not-doing-list
+  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
 sources:

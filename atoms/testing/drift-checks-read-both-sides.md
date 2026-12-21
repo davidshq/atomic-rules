@@ -9,7 +9,10 @@ tags: [drift, contracts, ci]
 params: {}
 requires: []
 conflicts: []
-related: [code/one-constant-for-values-two-layers-share, testing/shared-fixture-for-cross-language-contracts, database/commit-a-stamped-schema-snapshot]
+related:
+  - code/one-constant-for-values-two-layers-share
+  - testing/shared-fixture-for-cross-language-contracts
+  - database/commit-a-stamped-schema-snapshot
 enforced_by: []
 status: draft
 sources:

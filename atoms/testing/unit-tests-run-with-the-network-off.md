@@ -9,7 +9,9 @@ tags: [ci, unit-tests, isolation]
 params: {}
 requires: []
 conflicts: []
-related: [testing/mark-and-skip-tests-that-disturb-the-user, testing/screenshot-tests-capture-only-fixture-controlled-content]
+related:
+  - testing/mark-and-skip-tests-that-disturb-the-user
+  - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
 sources:

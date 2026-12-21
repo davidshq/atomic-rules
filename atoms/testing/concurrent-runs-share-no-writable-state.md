@@ -31,7 +31,7 @@ sources:
     locator: first paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-08-24'
+    date: 2026-08-24
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/testing-patterns.mdc

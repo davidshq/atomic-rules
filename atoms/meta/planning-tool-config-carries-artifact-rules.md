@@ -4,48 +4,44 @@ title: The planning tool's config carries the rules for its artifacts
 kind: pattern
 summary: Put rules for proposals, designs and task lists in the planning tool's own config, so they apply when those artifacts are generated.
 scope: stack
-applies_to:
-- openspec
-tags:
-- planning
-- structure
-requires:
-- workflow/use-openspec-for-significant-work
+applies_to: [openspec]
+tags: [planning, structure]
+params: {}
+requires: [workflow/use-openspec-for-significant-work]
 conflicts: []
 related:
-- meta/plans-name-standing-rules-once
-- meta/state-each-rule-once
-- meta/generate-tool-copies-from-one-canonical-tree
+  - meta/plans-name-standing-rules-once
+  - meta/state-each-rule-once
+  - meta/generate-tool-copies-from-one-canonical-tree
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: openspec/config.yaml
-  locator: rules
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-16'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: openspec/config.yaml
-  locator: 'context and rules'
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: openspec/config.yaml
-  locator: rules and operations
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/openspec-generated-files.mdc
-  locator: whole rule
-  origin: unknown
-  backed_by: stated
-  date: '2026-08-06'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: openspec/config.yaml
+    locator: rules
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-16
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: openspec/config.yaml
+    locator: context and rules
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: openspec/config.yaml
+    locator: rules and operations
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/openspec-generated-files.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: 2026-08-06
 ---
 
 ## Rule

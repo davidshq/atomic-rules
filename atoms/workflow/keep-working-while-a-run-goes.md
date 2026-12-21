@@ -5,24 +5,21 @@ kind: rule
 summary: While a run goes on, keep working on what does not depend on it; wait only for what reads its result and for the files it still reads or writes.
 scope: universal
 applies_to: []
-tags:
-- test-runs
-- parallel-work
+tags: [test-runs, parallel-work]
+params: {}
 requires: []
 conflicts: []
-related:
-- testing/no-heavy-work-beside-a-timed-run
+related: [testing/no-heavy-work-beside-a-timed-run]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"A run does not stop the work beside it"'
-  origin: user
-  backed_by: incident
-  date: '2026-12-10'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"A run does not stop the work beside it"'
+    origin: user
+    backed_by: incident
+    date: 2026-12-10
 ---
 
 ## Rule

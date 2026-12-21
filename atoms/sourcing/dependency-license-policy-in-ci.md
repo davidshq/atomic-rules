@@ -5,25 +5,21 @@ kind: guard
 summary: A dependency checker in CI refuses a dependency whose license the project's policy excludes.
 scope: universal
 applies_to: []
-tags:
-- licenses
-- dependencies
-- ci
-requires: []
-conflicts: []
-related:
-- sourcing/classify-outside-code-by-what-may-be-taken
-enforced_by: []
+tags: [licenses, dependencies, ci]
 params:
   checker: the tool and where it runs
+requires: []
+conflicts: []
+related: [sourcing/classify-outside-code-by-what-may-be-taken]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: deny.toml
-  locator: header and license policy
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: deny.toml
+    locator: header and license policy
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

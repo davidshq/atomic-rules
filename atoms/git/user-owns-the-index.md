@@ -5,39 +5,36 @@ kind: rule
 summary: The agent never stages, unstages or stashes; it leaves changes in the working tree and says which files to stage.
 scope: personal
 applies_to: []
-tags:
-- staging
-- commits
+tags: [staging, commits]
+params: {}
 requires: []
 conflicts: []
 related:
-- safety/a-yes-covers-one-action
-- git/rename-tracked-files-with-git-mv
-- testing/compare-versions-side-by-side-not-in-place
-enforced_by:
-- git/ask-before-index-commands
-params: {}
+  - safety/a-yes-covers-one-action
+  - git/rename-tracked-files-with-git-mv
+  - testing/compare-versions-side-by-side-not-in-place
+enforced_by: [git/ask-before-index-commands]
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: Explicit Human Rules, rule 1
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'General Configuration / Execution, "Do not stage or unstage changes; ask before cherry-picking or merging"'
-  origin: unknown
-  backed_by: incident
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: openspec/config.yaml
-  locator: 'rules.tasks, last rule'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: Explicit Human Rules, rule 1
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: General Configuration / Execution, "Do not stage or unstage changes; ask before cherry-picking or merging"
+    origin: unknown
+    backed_by: incident
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: openspec/config.yaml
+    locator: rules.tasks, last rule
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

@@ -5,24 +5,21 @@ kind: rule
 summary: A clone kept beside the project as a reference or a fixed comparison target is never modified; notes about it go in this project.
 scope: universal
 applies_to: []
-tags:
-- reference
-- upstream
+tags: [reference, upstream]
+params:
+  reference_clones: the folders that are reference clones, and what each is pinned to
 requires: []
 conflicts: []
 related: []
-enforced_by:
-- safety/refuse-writes-to-read-only-paths
-params:
-  reference_clones: the folders that are reference clones, and what each is pinned to
+enforced_by: [safety/refuse-writes-to-read-only-paths]
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 2, the reference clone bullets
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 2, the reference clone bullets
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

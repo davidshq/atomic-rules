@@ -19,14 +19,14 @@ sources:
     locator: second paragraph
     origin: user
     backed_by: incident
-    date: '2026-09-08'
+    date: 2026-09-08
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: us-english-spelling entry, plain ASCII punctuation and math-as-prose
     origin: user
     backed_by: incident
-    date: '2026-09-09'
+    date: 2026-09-09
 ---
 
 ## Rule

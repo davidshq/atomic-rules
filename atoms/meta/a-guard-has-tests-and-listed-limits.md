@@ -5,36 +5,32 @@ kind: pattern
 summary: Keep unit tests beside a hook and a README that states what it asks, what it refuses, its known gaps and how the user can turn it off.
 scope: universal
 applies_to: []
-tags:
-- hooks
-- enforcement
+tags: [hooks, enforcement]
+params: {}
 requires: []
 conflicts: []
-related:
-- meta/enforce-a-rule-that-text-did-not-hold
-- tooling/start-a-new-check-report-only
+related: [meta/enforce-a-rule-that-text-did-not-hold, tooling/start-a-new-check-report-only]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/README.md
-  locator: table, "Tests", "Known limits", last paragraph
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: scripts/check-task-visibility.mjs
-  locator: header, known gap, accepted
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: scripts/verify-manual-coverage-docs.mjs
-  locator: selftest flag
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/README.md
+    locator: table, "Tests", "Known limits", last paragraph
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: scripts/check-task-visibility.mjs
+    locator: header, known gap, accepted
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: scripts/verify-manual-coverage-docs.mjs
+    locator: selftest flag
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

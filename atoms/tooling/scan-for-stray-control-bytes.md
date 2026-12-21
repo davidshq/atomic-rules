@@ -5,24 +5,20 @@ kind: guard
 summary: A script that flags bytes 0x00 to 0x1F other than tab, LF and the CR of CRLF in tracked text files, skipping byte-exact fixtures.
 scope: universal
 applies_to: []
-tags:
-- escaping
-- ci
-- encoding
+tags: [escaping, ci, encoding]
+params: {}
 requires: []
 conflicts: []
-related:
-- tooling/no-backslash-text-through-the-shell
+related: [tooling/no-backslash-text-through-the-shell]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/repo_check/check_repo.py
-  locator: module docstring, "Rule 7"
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/repo_check/check_repo.py
+    locator: module docstring, "Rule 7"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Check

@@ -25,7 +25,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: stated
-    date: '2026-08-02'
+    date: 2026-08-02
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

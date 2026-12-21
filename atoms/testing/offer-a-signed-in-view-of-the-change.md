@@ -19,14 +19,14 @@ sources:
     locator: whole rule
     origin: user
     backed_by: incident
-    date: '2026-11-01'
+    date: 2026-11-01
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: offer-browser-review entry
     origin: user
     backed_by: incident
-    date: '2026-11-01'
+    date: 2026-11-01
 ---
 
 ## Rule

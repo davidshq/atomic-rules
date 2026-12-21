@@ -5,31 +5,27 @@ kind: pattern
 summary: A hook's refusal names the hook, the rule it enforces and the action to take instead; it asks the user only for what is the user's to allow.
 scope: universal
 applies_to: []
-tags:
-- hooks
-- enforcement
+tags: [hooks, enforcement]
+params: {}
 requires: []
 conflicts: []
-related:
-- meta/enforce-a-rule-that-text-did-not-hold
-- safety/a-hook-refusal-is-not-an-error-to-work-around
+related: [meta/enforce-a-rule-that-text-did-not-hold, safety/a-hook-refusal-is-not-an-error-to-work-around]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/guard_tool.py
-  locator: the refusal strings in check_command, check_backslashes, check_path
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: tools/hooks/README.md
-  locator: 'first paragraph: refuse versus ask'
-  origin: unknown
-  backed_by: stated
-  date: '2026-12-06'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/guard_tool.py
+    locator: the refusal strings in check_command, check_backslashes, check_path
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: tools/hooks/README.md
+    locator: 'first paragraph: refuse versus ask'
+    origin: unknown
+    backed_by: stated
+    date: 2026-12-06
 ---
 
 ## Rule

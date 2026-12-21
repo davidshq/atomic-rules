@@ -4,31 +4,28 @@ title: A procedure for one occasion lives in a skill
 kind: pattern
 summary: Put a recurring occasion's ordered steps in a skill, with one line in the root rules saying when to use it.
 scope: stack
-applies_to:
-- claude-code
-tags:
-- skills
-- structure
+applies_to: [claude-code]
+tags: [skills, structure]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: 'working rule 7: "When a merge into main starts, use the skill release"'
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: opening paragraphs
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: 'working rule 7: "When a merge into main starts, use the skill release"'
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: opening paragraphs
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

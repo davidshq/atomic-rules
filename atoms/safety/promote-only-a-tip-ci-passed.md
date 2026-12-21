@@ -9,7 +9,9 @@ tags: [ci, production, deploy]
 params: {}
 requires: []
 conflicts: []
-related: [database/classify-each-migration-before-promoting, safety/verify-the-backup-on-disk-before-a-production-change]
+related:
+  - database/classify-each-migration-before-promoting
+  - safety/verify-the-backup-on-disk-before-a-production-change
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +21,7 @@ sources:
     locator: Hard gates, CI clause
     origin: unknown
     backed_by: stated
-    date: '2026-09-14'
+    date: 2026-09-14
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/skills/production-cloud-promotion/SKILL.md

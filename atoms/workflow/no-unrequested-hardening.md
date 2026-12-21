@@ -9,7 +9,10 @@ tags: [scope, hardening, discipline]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/check-the-existing-tool-before-building-a-new-check, workflow/preserve-behavior-unless-authorized, workflow/ask-before-structural-churn]
+related:
+  - workflow/check-the-existing-tool-before-building-a-new-check
+  - workflow/preserve-behavior-unless-authorized
+  - workflow/ask-before-structural-churn
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: third paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-09-01'
+    date: 2026-09-01
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

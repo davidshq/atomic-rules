@@ -25,7 +25,7 @@ sources:
     locator: last sentence
     origin: unknown
     backed_by: stated
-    date: '2026-08-10'
+    date: 2026-08-10
 ---
 
 ## Rule

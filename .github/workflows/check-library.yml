@@ -1,0 +1,30 @@
+name: Check library
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+      - run: pip install "pyyaml==6.0.*"   # its output defines the canonical style
+
+      # Fails on any atom error, including frontmatter not in the canonical style.
+      - name: Check atoms
+        run: python3 .agents/skills/extract-atomic-rules/scripts/check_library.py .
+
+      - name: INDEX.md is up to date
+        run: |
+          if ! git diff --exit-code -- INDEX.md; then
+            echo "::error file=INDEX.md::INDEX.md is out of date. Run check_library.py . --fix and commit INDEX.md."
+            exit 1
+          fi

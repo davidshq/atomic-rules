@@ -9,7 +9,10 @@ tags: [tooling, gates, verification]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/no-unrequested-hardening, sourcing/reproduce-a-mechanism-before-asserting-it, meta/gate-invariants-keep-judgment-in-prose]
+related:
+  - workflow/no-unrequested-hardening
+  - sourcing/reproduce-a-mechanism-before-asserting-it
+  - meta/gate-invariants-keep-judgment-in-prose
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: first and last paragraphs
     origin: unknown
     backed_by: incident
-    date: '2026-09-01'
+    date: 2026-09-01
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

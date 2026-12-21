@@ -9,7 +9,10 @@ tags: [git, hooks, enforcement]
 params: {}
 requires: []
 conflicts: []
-related: [safety/one-writable-checkout-per-branch, safety/refuse-writes-to-read-only-paths, meta/guard-messages-say-what-to-do-instead]
+related:
+  - safety/one-writable-checkout-per-branch
+  - safety/refuse-writes-to-read-only-paths
+  - meta/guard-messages-say-what-to-do-instead
 enforced_by: []
 status: draft
 sources:

@@ -5,26 +5,22 @@ kind: rule
 summary: List each outside codebase the project touches with a tier (reference only, small pieces, or a fork contributed back) and the license reason for it.
 scope: universal
 applies_to: []
-tags:
-- licenses
-- third-party
-requires: []
-conflicts: []
-related:
-- git/fork-work-on-a-branch-push-only-when-asked
-- sourcing/dependency-license-policy-in-ci
-enforced_by: []
+tags: [licenses, third-party]
 params:
   tiers: each outside project, its tier and the reason
+requires: []
+conflicts: []
+related: [git/fork-work-on-a-branch-push-only-when-asked, sourcing/dependency-license-policy-in-ci]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/other-projects.md
-  locator: rule 3
-  origin: user
-  backed_by: stated
-  date: '2026-10-03'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/other-projects.md
+    locator: rule 3
+    origin: user
+    backed_by: stated
+    date: 2026-10-03
 ---
 
 ## Rule

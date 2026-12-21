@@ -4,26 +4,23 @@ title: A program left running comes from a build folder of its own
 kind: rule
 summary: A session that leaves a build of the project running in the background builds it into a separate folder, never the shared debug or release folder.
 scope: stack
-applies_to:
-- windows
-tags:
-- build-folder
-- background-processes
+applies_to: [windows]
+tags: [build-folder, background-processes]
+params:
+  own_build_dir: how to build into a separate folder
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params:
-  own_build_dir: how to build into a separate folder
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"A program left running comes from a build folder of its own"'
-  origin: user
-  backed_by: incident
-  date: '2026-11-29'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"A program left running comes from a build folder of its own"'
+    origin: user
+    backed_by: incident
+    date: 2026-11-29
 ---
 
 ## Rule

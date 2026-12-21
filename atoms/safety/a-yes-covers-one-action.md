@@ -5,42 +5,41 @@ kind: rule
 summary: Permission given for one command or one task does not carry over to the next one of the same kind.
 scope: universal
 applies_to: []
-tags:
-- permissions
+tags: [permissions]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: 'Explicit Human Rules, rule 1: "A yes covers that one command, not the next one"'
-  origin: user
-  backed_by: stated
-  date: '2026-12-06'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: 'working rule 1: "Permission for one task does not carry over to the next"'
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/no-vm-mutation-without-permission.mdc
-  locator: third paragraph
-  origin: unknown
-  backed_by: incident
-  date: '2026-08-23'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: .cursor/rules/no-auto-commit.mdc
-  locator: prior approval sentence
-  origin: unknown
-  backed_by: incident
-  date: '2026-07-04'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: 'Explicit Human Rules, rule 1: "A yes covers that one command, not the next one"'
+    origin: user
+    backed_by: stated
+    date: 2026-12-06
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: 'working rule 1: "Permission for one task does not carry over to the next"'
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/no-vm-mutation-without-permission.mdc
+    locator: third paragraph
+    origin: unknown
+    backed_by: incident
+    date: 2026-08-23
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/no-auto-commit.mdc
+    locator: prior approval sentence
+    origin: unknown
+    backed_by: incident
+    date: 2026-07-04
 ---
 
 ## Rule

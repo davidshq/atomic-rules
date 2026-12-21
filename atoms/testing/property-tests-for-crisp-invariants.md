@@ -9,7 +9,10 @@ tags: [property-based-testing, tests]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-a-new-check-can-fail, testing/never-weaken-a-check-to-make-it-pass, testing/shared-fixture-for-cross-language-contracts]
+related:
+  - testing/prove-a-new-check-can-fail
+  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/shared-fixture-for-cross-language-contracts
 enforced_by: []
 status: draft
 sources:

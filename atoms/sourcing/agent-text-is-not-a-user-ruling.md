@@ -5,25 +5,21 @@ kind: rule
 summary: Before citing a record as a reason, check who decided it and that it is current; the agent's own earlier recommendation is never "what was decided".
 scope: universal
 applies_to: []
-tags:
-- provenance
-- decisions
+tags: [provenance, decisions]
+params: {}
 requires: []
 conflicts: []
-related:
-- meta/every-rule-records-who-and-when
-- sourcing/follow-the-rule-and-ask-when-it-is-in-the-way
+related: [meta/every-rule-records-who-and-when, sourcing/follow-the-rule-and-ask-when-it-is-in-the-way]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/sources.md
-  locator: rule 15, first two bullets
-  origin: user
-  backed_by: incident
-  date: '2026-11-13'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/sources.md
+    locator: rule 15, first two bullets
+    origin: user
+    backed_by: incident
+    date: 2026-11-13
 ---
 
 ## Rule

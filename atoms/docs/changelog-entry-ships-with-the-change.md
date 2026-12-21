@@ -9,7 +9,10 @@ tags: [changelog, documentation, release]
 params: {}
 requires: []
 conflicts: []
-related: [docs/dev-log-only-what-changes-a-later-decision, docs/code-change-updates-its-docs-in-the-same-change, docs/one-home-per-kind-of-information]
+related:
+  - docs/dev-log-only-what-changes-a-later-decision
+  - docs/code-change-updates-its-docs-in-the-same-change
+  - docs/one-home-per-kind-of-information
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +22,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: stated
-    date: '2026-08-10'
+    date: 2026-08-10
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/changelog/README.md

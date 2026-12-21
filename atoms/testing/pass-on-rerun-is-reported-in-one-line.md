@@ -5,29 +5,27 @@ kind: rule
 summary: A test that failed in the suite, passes alone and did not crash is reported in one line; do not list it as flaky or propose troubleshooting it.
 scope: universal
 applies_to: []
-tags:
-- flaky-tests
-- reporting
+tags: [flaky-tests, reporting]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: '"A failure that passes when run again alone, and did not crash, needs nothing"'
-  origin: user
-  backed_by: stated
-  date: '2026-12-08'
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: .claude/skills/release/SKILL.md
-  locator: 'section 6: "a failure is run again alone before it is treated as real"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"A failure that passes when run again alone, and did not crash, needs nothing"'
+    origin: user
+    backed_by: stated
+    date: 2026-12-08
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: 'section 6: "a failure is run again alone before it is treated as real"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

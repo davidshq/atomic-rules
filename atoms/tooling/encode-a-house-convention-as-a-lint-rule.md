@@ -9,7 +9,10 @@ tags: [lint, conventions, enforcement]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/lint-ratchet-with-a-per-file-baseline, code/reuse-the-helper-that-exists, meta/human-guides-own-shared-conventions]
+related:
+  - tooling/lint-ratchet-with-a-per-file-baseline
+  - code/reuse-the-helper-that-exists
+  - meta/human-guides-own-shared-conventions
 enforced_by: []
 status: draft
 sources:

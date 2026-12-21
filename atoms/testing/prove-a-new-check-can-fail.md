@@ -9,7 +9,10 @@ tags: [tests, mutation, verification]
 params: {}
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass, testing/property-tests-for-crisp-invariants, testing/mutation-testing-runs-incrementally]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/property-tests-for-crisp-invariants
+  - testing/mutation-testing-runs-incrementally
 enforced_by: []
 status: draft
 sources:

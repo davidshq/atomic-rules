@@ -5,23 +5,21 @@ kind: rule
 summary: Once the user has said a consideration does not apply to some kind of work, never count it as a cost or a reason there again.
 scope: universal
 applies_to: []
-tags:
-- recommendations
-- scope
+tags: [recommendations, scope]
+params: {}
 requires: []
 conflicts: []
 related: []
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: working rule 20
-  origin: user
-  backed_by: incident
-  date: '2026-12-08'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: working rule 20
+    origin: user
+    backed_by: incident
+    date: 2026-12-08
 ---
 
 ## Rule

@@ -9,7 +9,10 @@ tags: [lint, css, allowlists]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/gate-on-an-allowlist-of-expected-findings, meta/gate-invariants-keep-judgment-in-prose, tooling/encode-a-house-convention-as-a-lint-rule]
+related:
+  - tooling/gate-on-an-allowlist-of-expected-findings
+  - meta/gate-invariants-keep-judgment-in-prose
+  - tooling/encode-a-house-convention-as-a-lint-rule
 enforced_by: []
 status: draft
 sources:

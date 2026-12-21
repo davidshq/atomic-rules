@@ -32,7 +32,7 @@ sources:
     locator: whole rule
     origin: unknown
     backed_by: incident
-    date: '2026-07-25'
+    date: 2026-07-25
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md

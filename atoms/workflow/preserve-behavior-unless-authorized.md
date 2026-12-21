@@ -9,7 +9,11 @@ tags: [refactoring, scope, behavior]
 params: {}
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass, workflow/fix-forward-ask-before-rollback, workflow/ask-before-structural-churn, workflow/dont-unify-deliberate-differences]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
+  - workflow/fix-forward-ask-before-rollback
+  - workflow/ask-before-structural-churn
+  - workflow/dont-unify-deliberate-differences
 enforced_by: []
 status: draft
 sources:

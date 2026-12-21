@@ -5,31 +5,26 @@ kind: pattern
 summary: Follow each rule with a short "Why" that names the specific failure it answers, with the date and what went wrong.
 scope: universal
 applies_to: []
-tags:
-- provenance
-- rationale
-requires: []
-conflicts:
-- meta/state-the-rule-not-the-incident
-- meta/keep-a-rules-ledger
-related:
-- meta/every-rule-records-who-and-when
-enforced_by: []
+tags: [provenance, rationale]
 params: {}
+requires: []
+conflicts: [meta/state-the-rule-not-the-incident, meta/keep-a-rules-ledger]
+related: [meta/every-rule-records-who-and-when]
+enforced_by: []
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: the "*Why:*" paragraphs, e.g. working rules 20, 21, 23
-  origin: unknown
-  backed_by: stated
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/testing.md
-  locator: the "*Why:*" paragraphs
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: the "*Why:*" paragraphs, e.g. working rules 20, 21, 23
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: the "*Why:*" paragraphs
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

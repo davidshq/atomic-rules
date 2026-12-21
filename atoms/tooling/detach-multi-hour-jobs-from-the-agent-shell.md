@@ -19,14 +19,14 @@ sources:
     locator: table, last row
     origin: unknown
     backed_by: incident
-    date: '2026-09-08'
+    date: 2026-09-08
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
     locator: terminal-output-preference entry, material change
     origin: unknown
     backed_by: incident
-    date: '2026-09-08'
+    date: 2026-09-08
 ---
 
 ## Rule

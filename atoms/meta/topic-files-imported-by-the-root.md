@@ -5,23 +5,20 @@ kind: pattern
 summary: Move a long topic out of the root rules file into its own file, leaving a one-line pointer and an import; tell tools that cannot import to read each file.
 scope: universal
 applies_to: []
-tags:
-- structure
-- imports
+tags: [structure, imports]
+params: {}
 requires: []
 conflicts: []
-related:
-- meta/one-rules-file-imported-per-tool
+related: [meta/one-rules-file-imported-per-tool]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: opening paragraphs and the @docs/rules imports
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: opening paragraphs and the @docs/rules imports
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

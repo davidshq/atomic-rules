@@ -9,7 +9,11 @@ tags: [tests, regressions, honesty]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/preserve-behavior-unless-authorized, testing/prove-a-new-check-can-fail, workflow/finish-the-batch-not-a-slice, testing/confirm-a-red-before-blaming-the-code]
+related:
+  - workflow/preserve-behavior-unless-authorized
+  - testing/prove-a-new-check-can-fail
+  - workflow/finish-the-batch-not-a-slice
+  - testing/confirm-a-red-before-blaming-the-code
 enforced_by: []
 status: draft
 sources:
@@ -37,7 +41,7 @@ sources:
     locator: third paragraph
     origin: unknown
     backed_by: incident
-    date: '2026-08-24'
+    date: 2026-08-24
 ---
 
 ## Rule

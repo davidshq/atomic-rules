@@ -16,7 +16,7 @@ sources:
   - repo: o19s/quepid
     commit: 180f2b209fe1
     path: docs/ai_coding_styleguide.md
-    locator: "6. Name things the way the rest of the app does"
+    locator: 6. Name things the way the rest of the app does
     origin: user
     backed_by: stated
 ---

@@ -5,24 +5,21 @@ kind: rule
 summary: Archived documents are not read to get oriented and are never edited; open one only when a live document points there or the user asks.
 scope: universal
 applies_to: []
-tags:
-- archive
-- context
+tags: [archive, context]
+params: {}
 requires: []
 conflicts: []
-related:
-- docs/completed-work-moves-to-the-archive
+related: [docs/completed-work-moves-to-the-archive]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: docs/rules/documents.md
-  locator: rule 7, first bullet
-  origin: user
-  backed_by: incident
-  date: '2026-10-18'
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, first bullet
+    origin: user
+    backed_by: incident
+    date: 2026-10-18
 ---
 
 ## Rule

@@ -9,7 +9,12 @@ tags: [screenshots, ui, verification]
 params: {}
 requires: []
 conflicts: []
-related: [testing/look-at-every-screenshot-you-cite, review/pr-screenshots-for-visible-changes, web/check-rendered-visibility-not-presence, web/ui-mockups-as-dated-html-files, testing/offer-a-signed-in-view-of-the-change]
+related:
+  - testing/look-at-every-screenshot-you-cite
+  - review/pr-screenshots-for-visible-changes
+  - web/check-rendered-visibility-not-presence
+  - web/ui-mockups-as-dated-html-files
+  - testing/offer-a-signed-in-view-of-the-change
 enforced_by: []
 status: draft
 sources:
@@ -32,7 +37,7 @@ sources:
     locator: After a visible UI change paragraph
     origin: user
     backed_by: incident
-    date: '2026-11-02'
+    date: 2026-11-02
 ---
 
 ## Rule

@@ -9,7 +9,11 @@ tags: [lint, ci, hooks]
 params: {}
 requires: []
 conflicts: []
-related: [meta/state-each-rule-once, tooling/versioned-pre-commit-hook-installed-by-setup, testing/run-the-commit-hook-checks-before-handing-over, tooling/format-only-the-paths-you-edited]
+related:
+  - meta/state-each-rule-once
+  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - testing/run-the-commit-hook-checks-before-handing-over
+  - tooling/format-only-the-paths-you-edited
 enforced_by: []
 status: draft
 sources:
@@ -37,7 +41,7 @@ sources:
     locator: markdown-tables entry, hook gap trigger
     origin: unknown
     backed_by: incident
-    date: '2026-10-04'
+    date: 2026-10-04
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: app/.husky/pre-commit

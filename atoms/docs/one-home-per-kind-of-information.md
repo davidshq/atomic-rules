@@ -5,33 +5,30 @@ kind: pattern
 summary: Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there.
 scope: universal
 applies_to: []
-tags:
-- documents
-- structure
-- duplication
+tags: [documents, structure, duplication]
+params: {}
 requires: []
 conflicts: []
 related:
-- docs/keep-a-dated-decision-log
-- meta/plans-name-standing-rules-once
-- docs/changelog-entry-ships-with-the-change
+  - docs/keep-a-dated-decision-log
+  - meta/plans-name-standing-rules-once
+  - docs/changelog-entry-ships-with-the-change
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: openspec/config.yaml
-  locator: rules.tasks and rules.design
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-16'
-- repo: davidshq/tasks-api
-  commit: e0bd83ff0bc8
-  path: docs/changelog/README.md
-  locator: Related histories
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: openspec/config.yaml
+    locator: rules.tasks and rules.design
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-16
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/changelog/README.md
+    locator: Related histories
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

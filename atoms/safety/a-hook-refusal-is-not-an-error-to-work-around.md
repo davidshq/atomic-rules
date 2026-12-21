@@ -5,30 +5,27 @@ kind: rule
 summary: When a hook or a permission refuses an action, do what its message says; do not look for another route to the same end.
 scope: universal
 applies_to: []
-tags:
-- hooks
-- permissions
+tags: [hooks, permissions]
+params: {}
 requires: []
 conflicts: []
-related:
-- meta/guard-messages-say-what-to-do-instead
+related: [meta/guard-messages-say-what-to-do-instead]
 enforced_by: []
-params: {}
 status: draft
 sources:
-- repo: davidshq/qb64rust
-  commit: 4511b75e40a1
-  path: AGENTS.md
-  locator: Explicit Human Rules, rule 1, last bullet
-  origin: unknown
-  backed_by: stated
-  date: '2026-10-31'
-- repo: o19s/quepid
-  commit: 180f2b209fe1
-  path: AGENTS.md
-  locator: 'Docker, "If Docker reports permission denied…"'
-  origin: unknown
-  backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: AGENTS.md
+    locator: Explicit Human Rules, rule 1, last bullet
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-31
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Docker, "If Docker reports permission denied…"
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule

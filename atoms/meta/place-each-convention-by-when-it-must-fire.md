@@ -9,7 +9,11 @@ tags: [rules, context-budget, organization]
 params: {}
 requires: []
 conflicts: []
-related: [meta/occasion-procedures-live-in-a-skill, meta/topic-files-imported-by-the-root, meta/keep-a-rules-ledger, meta/gate-invariants-keep-judgment-in-prose]
+related:
+  - meta/occasion-procedures-live-in-a-skill
+  - meta/topic-files-imported-by-the-root
+  - meta/keep-a-rules-ledger
+  - meta/gate-invariants-keep-judgment-in-prose
 enforced_by: []
 status: draft
 sources:
@@ -19,7 +23,7 @@ sources:
     locator: Decision, where a convention lives
     origin: unknown
     backed_by: stated
-    date: '2026-08-15'
+    date: 2026-08-15
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: docs/agent-rules-ledger.md
