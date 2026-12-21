@@ -9,7 +9,9 @@ tags:
 - provenance
 - rationale
 requires: []
-conflicts: []
+conflicts:
+- meta/state-the-rule-not-the-incident
+- meta/keep-a-rules-ledger
 related:
 - meta/every-rule-records-who-and-when
 enforced_by: []

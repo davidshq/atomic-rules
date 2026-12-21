@@ -1,0 +1,48 @@
+---
+id: testing/mutation-testing-runs-incrementally
+title: Mutation testing runs incrementally
+kind: rule
+summary: Run mutation testing only on what changed, against the remote main branch, keeping the incremental cache; a full run only for a first baseline, and say so.
+scope: universal
+applies_to: []
+tags: [mutation-testing, machine-time]
+params: {}
+requires: []
+conflicts: []
+related: [testing/machine-time-is-the-users-time, testing/mutation-score-floor-in-ci, testing/prove-a-new-check-can-fail]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Tests, JavaScript, "Mutation testing is always incremental"; Tests, Rails, Ruby mutation testing
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: docs/js_tooling.md
+    locator: StrykerJS mutation testing
+    origin: unknown
+    backed_by: stated
+---
+
+## Rule
+
+- Keep the mutation tool's incremental mode on, and keep its cache. Do not delete the cache or force a
+  full run unless the user asks, apart from the documented re-check of a single file.
+- Where the tool selects subjects by a diff, compare against the remote main branch
+  (`origin/main`), never a local `main`, which may be stale.
+- After a test-only edit, re-run just the subjects that had survivors, not whole subjects again.
+- A full run is for a first baseline of code that has none, and you say that it is one.
+- Triage survivors file by file, as missing tests or dead code; do not chase a 100% score.
+
+## Why
+
+Mutation testing reruns the tests once per mutant, so a full run takes hours and can crash partway,
+losing its results. Incremental runs keep the cost in proportion to the change.
+
+## Variants
+
+The source uses StrykerJS (`incremental: true`, cache file under `tmp/`) and Mutant
+(`--since origin/main`, which has no cross-run cache, hence the re-run-survivors rule).

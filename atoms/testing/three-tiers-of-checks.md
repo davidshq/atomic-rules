@@ -26,6 +26,12 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-12-06'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/testing/TESTING.md
+  locator: Gate layers (do not conflate); Integration-gate subset
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -36,6 +42,12 @@ sources:
   it will take before starting it.
 
 With each handover, say what ran, what was left standing from an earlier run, and why that is enough.
+
+Write down, in one table, exactly what each layer runs: the push hook, the pull-request wrapper, CI. In a
+second source each runs a different subset, and treating any one as full coverage led either to
+under-testing (assuming CI ran every browser spec) or to over-testing. List the exact specs a gate runs
+rather than describing them, and keep that list in one place: the source's documents give three
+different counts for the same gate.
 
 ## Why
 

@@ -13,6 +13,8 @@ requires: []
 conflicts: []
 related:
 - meta/topic-files-imported-by-the-root
+- meta/one-skills-folder-for-every-tool
+- meta/human-guides-own-shared-conventions
 enforced_by: []
 params: {}
 status: draft
@@ -21,6 +23,18 @@ sources:
   commit: 4511b75e40a1
   path: CLAUDE.md
   locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: CLAUDE.md
+  locator: 'whole file'
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .claude/commands/review-chat.md
+  locator: 'whole file'
   origin: unknown
   backed_by: stated
 ---
@@ -43,3 +57,9 @@ Put no rule in the tool's own file.
 
 With two files that each hold rules, the copies drift, and an agent follows whichever one its tool
 loaded. One file with imports has one place to edit and one place to review.
+
+## Variants
+
+A second source's `CLAUDE.md` holds one line pointing at `AGENTS.md` as canonical, without an
+import. Its one slash command is also only a pointer: "Follow the shared code-review instructions in
+`AGENTS.md`", so the review rules have one home and every tool reaches them.

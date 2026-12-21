@@ -1,0 +1,34 @@
+---
+id: rails/permitted-params-live-in-controllers
+title: Permitted parameters belong to controllers
+kind: rule
+summary: Keep the list of permitted attributes in the controller with params.expect; share it between controllers through a controller concern, not a model constant.
+scope: stack
+applies_to: [rails]
+tags: [controllers, strong-parameters]
+params: {}
+requires: []
+conflicts: []
+related: [rails/record-rules-are-model-validations]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: docs/ai_coding_styleguide.md
+    locator: "4. Permitted params belong to controllers"
+    origin: user
+    backed_by: stated
+---
+
+## Rule
+
+Keep the list of permitted attributes in the controller, written with `params.expect`. When several
+controllers accept the same record, share the list through a controller concern (for example
+`Things::ParameterFiltering#permitted_thing_params`), not a `PERMITTED_PARAMS` constant on the model.
+
+## Why
+
+What a request may set is a question about the request, which is the controller's concern. A constant
+on the model mixes request handling into the data layer, and invites every controller to accept the
+same fields whether or not it should.

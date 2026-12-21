@@ -1,0 +1,44 @@
+---
+id: tooling/never-leave-the-shell-in-another-directory
+title: Never leave the shell parked in another directory
+kind: rule
+summary: Work in other trees with git -C, absolute paths or a subshell; a stray cd retargets every later relative command, the user's own included.
+scope: universal
+applies_to: []
+tags: [shell, working-directory, repos]
+params: {}
+requires: []
+conflicts: []
+related: [review/review-the-repo-in-session-not-the-open-file, docs/records-live-in-the-repo-they-describe]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/stay-in-the-primary-working-directory.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: incident
+    date: '2026-09-19'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: stay-in-the-primary-working-directory entry
+    origin: unknown
+    backed_by: incident
+---
+
+## Rule
+
+- The agent shell's working directory persists between calls, and in some tools it is shared with the
+  commands the user runs from the chat. Do not leave it anywhere but the directory the session opened in.
+- Work in another tree without moving: `git -C <path> …`, absolute paths, or a subshell
+  `( cd <path> && … )`, which returns whether it succeeds or fails. If you must `cd`, `cd` back in the
+  same call.
+- Before reporting on "the repo", or on output of a command the user ran, confirm which tree you are in.
+
+## Why
+
+A deploy ended with a `cd` into a neighboring repo to append a log entry. The user's next `git pull`
+answered "Already up to date" from that neighbor, and the agent reported the app repo unchanged on the
+strength of it. Output from the wrong tree looks perfectly normal.

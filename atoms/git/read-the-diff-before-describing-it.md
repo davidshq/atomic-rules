@@ -24,6 +24,18 @@ sources:
   origin: user
   backed_by: incident
   date: '2026-11-09'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'General Configuration / Execution, "Commit messages must describe the staged patch"'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/commands/ccm.md
+  locator: steps 1 and 2
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -31,6 +43,12 @@ sources:
 Before writing a commit message or reviewing staged changes, read the diff itself: `git diff --cached`,
 in pieces if it is long. A diffstat lists files and line counts only. If the diff is too long to read
 in full, say which parts you read and which you did not.
+
+Include staged renames and deletions. Do not infer what the commit holds from the task you just
+finished or from changes that are not staged: the staged patch is what gets committed.
+
+A commit message describes the staged changes only. If nothing is staged, say so instead of inventing
+a message.
 
 ## Why
 

@@ -12,6 +12,7 @@ requires: []
 conflicts: []
 related:
 - writing/smallest-diff-no-churn
+- writing/plain-ascii-punctuation
 enforced_by: []
 params:
   variety: the spelling variety, with a few examples
@@ -24,6 +25,13 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-10-28'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/us-english-spelling.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+  date: '2026-06-22'
 ---
 
 ## Rule
@@ -32,6 +40,9 @@ Use {{variety}} in new text. This covers new prose, comments, identifiers, messa
 and any line already being edited for another reason. Do not sweep existing text to change its
 spelling. Text copied from elsewhere (third-party files, licenses, recorded outputs) keeps its own
 spelling.
+
+Stored identifiers are where a wrong spelling costs most, because fixing one takes a migration. Applied
+migrations keep their spelling; fix forward.
 
 ## Why
 

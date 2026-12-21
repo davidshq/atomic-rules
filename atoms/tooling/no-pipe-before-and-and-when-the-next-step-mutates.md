@@ -1,0 +1,47 @@
+---
+id: tooling/no-pipe-before-and-and-when-the-next-step-mutates
+title: No pipe on the left of && when the right side changes something
+kind: rule
+summary: In `a | tail && b`, && sees tail's exit status, so b runs even when a failed; never chain a mutating step after a pipeline that way.
+scope: universal
+applies_to: []
+tags: [shell, git, safety]
+params: {}
+requires: []
+conflicts: []
+related: [safety/check-other-sessions-before-resetting-shared-state]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/no-vm-mutation-without-permission.mdc
+    locator: last paragraph
+    origin: unknown
+    backed_by: incident
+    date: '2026-08-23'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: no-vm-mutation-without-permission entry
+    origin: unknown
+    backed_by: incident
+---
+
+## Rule
+
+Never put a pipeline on the left of `&&` when the command on the right changes state. A pipeline's exit
+status is its last command's, so in `git checkout X 2>&1 | tail -1 && git reset --hard Y` the reset
+runs even when the checkout fails, because `tail` succeeded.
+
+When a step must only run after a pipeline succeeds, do one of these:
+
+- run the first command without the pipe and check it first;
+- set `set -o pipefail` in the same shell;
+- split the steps into separate calls and read each result.
+
+## Why
+
+An agent "tidying up" after a merge ran exactly that line in a shared environment. The checkout aborted,
+the reset ran anyway, and it moved another session's branch. Nothing was lost only because that session
+had already pushed. Trimming output with `| tail` is a habit agents have, which makes the trap common.

@@ -24,6 +24,12 @@ sources:
   origin: unknown
   backed_by: stated
   date: '2026-10-07'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: AGENTS.md
+  locator: paragraph before Golden rules
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -31,6 +37,9 @@ sources:
 The decision log is `{{decision_log}}`: one dated row per decision, oldest first. When the user
 decides something, add a row there and put the details in the document the row names. Read the log
 before changing direction, design or scope.
+
+Before reopening a settled architectural question, read the index of decision records: the decision,
+the rejected alternatives and the recorded costs are usually already written down.
 
 ## Why
 

@@ -22,6 +22,13 @@ sources:
   origin: user
   backed_by: incident
   date: '2026-11-16'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: reference app sentence
+  origin: user
+  backed_by: incident
+  date: '2026-11-02'
 ---
 
 ## Rule
@@ -36,6 +43,10 @@ Check outside facts that a recommendation rests on; do not rely on memory alone.
 - Not every passing remark needs a source. A well-known basic fact that no recommendation depends on
   may stand. When in doubt, check.
 - A claim that could not be checked is marked as unchecked, and the reply says why.
+
+This covers other products' interfaces too. When the user names a reference app, open its screenshot
+and measure it (tones, separators, spacing); never describe it from memory. In the second source, a
+claim about how a chat app separates its panels was wrong, with the screenshot already on the page.
 
 ## Why
 

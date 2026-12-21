@@ -22,6 +22,13 @@ sources:
   origin: user
   backed_by: incident
   date: '2026-12-01'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/project-overview.mdc
+  locator: Playwright MCP bullet
+  origin: unknown
+  backed_by: incident
+  date: '2026-09-16'
 ---
 
 ## Rule
@@ -32,6 +39,10 @@ that works instead. When a check fails in one of those ways:
 - report it as **not tested**, never as a fault of the program;
 - take the known route, or stop and say so, and try once more later;
 - do not troubleshoot the environment or change its settings.
+
+Write known environment faults down where the agent will see them. In a second source, the
+browser-automation server dying at launch for a missing sandbox flag was diagnosed from scratch on every
+walk, until one line in the session hazards said it is never a product or suite fault.
 
 ## Why
 

@@ -1,0 +1,43 @@
+---
+id: meta/one-skills-folder-for-every-tool
+title: One skills folder, shared by every tool
+kind: pattern
+summary: Keep project skills in one tool-neutral folder in the portable skill format, and point each tool's own skills path at it with a symlink.
+scope: universal
+applies_to: []
+tags: [skills, structure, multi-tool]
+params:
+  skills_dir: the shared skills folder
+requires: []
+conflicts: []
+related: [meta/one-rules-file-imported-per-tool, meta/occasion-procedures-live-in-a-skill]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Shared agent skills
+    origin: unknown
+    backed_by: stated
+---
+
+## Rule
+
+Keep the project's skills in `{{skills_dir}}`, one folder per skill holding a `SKILL.md` with YAML
+front matter. That folder is the source of truth. A tool that looks for skills elsewhere gets a
+symlink to it (for example `.claude/skills -> ../{{skills_dir}}`), never a copy.
+
+When adding or changing a skill, edit it in the shared folder, and keep its instructions free of any
+one tool's names unless a tool-specific step is essential.
+
+## Why
+
+Several agent tools read the same skill format from different paths. Copies per tool drift; a symlink
+gives every tool the same text, and a team whose members use different tools keeps one set of skills.
+
+## Variants
+
+The source uses `.agents/skills/`, read by Codex, Cursor and Gemini, with `.claude/skills` as the
+symlink. Tools that copy the project tree may trip on the symlink: the source's mutation-testing
+config excludes both folders for that reason.

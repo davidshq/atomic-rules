@@ -14,6 +14,7 @@ conflicts: []
 related:
 - docs/keep-a-dated-decision-log
 - meta/plans-name-standing-rules-once
+- docs/changelog-entry-ships-with-the-change
 enforced_by: []
 params: {}
 status: draft
@@ -25,6 +26,12 @@ sources:
   origin: unknown
   backed_by: stated
   date: '2026-10-16'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/changelog/README.md
+  locator: Related histories
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -40,6 +47,9 @@ Give each kind of information one home, and write it only there. For example:
 
 Then a README or overview describes only what is its own (a map, build commands) and does not
 catalogue features.
+
+A table of which document answers which question (what shipped, what to know before touching the code,
+what to retest, why it was built this way, what is true now) lets each history stay single-purpose.
 
 ## Why
 

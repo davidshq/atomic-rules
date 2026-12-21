@@ -10,7 +10,8 @@ tags:
 - decisions
 requires: []
 conflicts: []
-related: []
+related:
+- review/findings-first-by-severity
 enforced_by: []
 params:
   roles: the fixed roles of the panel
@@ -23,6 +24,12 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-10-26'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'Code reviews, "Review from these perspectives"'
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -41,3 +48,6 @@ a bare choice.
 
 The source's roles: a pragmatic engineer, an engineer of the system being replaced, a compiler and
 languages engineer, an engineer of the implementation language, and a test engineer.
+
+A second source asks every code review to take three perspectives, inline and without subagents: an
+expert in the project's framework, a pragmatic engineer, and QA and regression risk.

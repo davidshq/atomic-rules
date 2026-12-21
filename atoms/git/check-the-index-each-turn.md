@@ -23,6 +23,12 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-11-09'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'General Configuration / Execution, "Commit messages must describe the staged patch"'
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule

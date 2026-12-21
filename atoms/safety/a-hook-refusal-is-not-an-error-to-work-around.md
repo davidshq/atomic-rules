@@ -23,6 +23,12 @@ sources:
   origin: unknown
   backed_by: stated
   date: '2026-10-31'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'Docker, "If Docker reports permission denied…"'
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule
@@ -35,3 +41,10 @@ same thing. If the message does not fit the case, stop and tell the user.
 
 A refusal looks like any failed command, and an agent's habit with a failed command is to find another
 way. Here the other way is the breach the hook exists to stop.
+
+## Variants
+
+A second source allows one sanctioned retry for a sandbox refusal: when connecting to the Docker socket
+is denied, rerun the same command once with the execution tool's elevated permission. Do not reach for
+another container or route. If that also fails, report the blocker and continue only with checks that
+do not need it.

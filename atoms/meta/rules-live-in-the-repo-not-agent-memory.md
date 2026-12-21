@@ -22,6 +22,31 @@ sources:
   locator: opening paragraph
   origin: unknown
   backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'Scope and change control, "Rules go in this repo, never only in agent memory"'
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'General Configuration / Execution, "When a correction or lesson applies…"'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/guidance-in-repo-not-memory.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0052-agent-rules-as-versioned-code.md
+  locator: Incidents become rules, closing paragraph
+  origin: unknown
+  backed_by: stated
+  date: '2026-06-14'
 ---
 
 ## Rule
@@ -29,6 +54,13 @@ sources:
 Never save a rule, a decision or a fact worth keeping to your private memory only. Write it into the
 repo: the rules file, the decision log, or the document it belongs to. Memory may hold a pointer or a
 copy in addition.
+
+When the user corrects how you work in this repo, or a lesson turns up, fix it in the project file
+it belongs to: the rules file, the skill's own file, the guide. A note in memory does not count as
+the fix.
+
+Session-only state, such as where a walk-through left off, may stay in memory alone. When something any
+agent should follow is saved to memory, the memory entry is a pointer to the copy in the repo.
 
 ## Why
 

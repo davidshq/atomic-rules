@@ -1,0 +1,50 @@
+---
+id: testing/property-tests-for-crisp-invariants
+title: Property-based tests for pure code with a crisp invariant
+kind: rule
+summary: A pure function with a clear invariant (round trip, aggregation, ordering) gets a property test; each shrunk failure is pinned as an example.
+scope: universal
+applies_to: []
+tags: [property-based-testing, tests]
+params: {}
+requires: []
+conflicts: []
+related: [testing/prove-a-new-check-can-fail, testing/never-weaken-a-check-to-make-it-pass, testing/shared-fixture-for-cross-language-contracts]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Tests, JavaScript, "Property-based tests (fast-check)"
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: docs/js_tooling.md
+    locator: Property-based tests (fast-check)
+    origin: unknown
+    backed_by: stated
+---
+
+## Rule
+
+When you add or materially change a pure function whose behavior can be stated as "for all inputs, X
+holds", add or extend a property test for it beside its example tests.
+
+- **Good fits:** round trips (`parse(serialize(x))` equals `x`), aggregations (bounds, order
+  independence), payload builders (one output per input, order kept, input not mutated), ordering and
+  concurrency helpers.
+- **Poor fits:** UI controllers, DOM rendering, anything that needs heavy mocking, and code whose only
+  oracle would be a reimplementation of itself. Use examples there.
+- Generators describe the real input domain. For text that crosses a file or network boundary,
+  include hostile values: delimiters, quotes, line breaks, formula prefixes, unicode. Do not narrow a
+  generator to make a property pass.
+- When a property fails, reproduce it from the printed seed, fix the code, and add the shrunk
+  counterexample as a plain example test so that it stays pinned.
+- Keep the default number of runs, so the suite stays fast enough for mutation testing to rerun it.
+
+## Why
+
+Example tests check the cases someone thought of. A property checks the invariant against inputs
+nobody thought of, and the shrunk counterexample hands over the smallest failing case.

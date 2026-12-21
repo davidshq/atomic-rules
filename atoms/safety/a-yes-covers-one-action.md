@@ -27,6 +27,20 @@ sources:
   locator: 'working rule 1: "Permission for one task does not carry over to the next"'
   origin: unknown
   backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-vm-mutation-without-permission.mdc
+  locator: third paragraph
+  origin: unknown
+  backed_by: incident
+  date: '2026-08-23'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-auto-commit.mdc
+  locator: prior approval sentence
+  origin: unknown
+  backed_by: incident
+  date: '2026-07-04'
 ---
 
 ## Rule
@@ -34,6 +48,9 @@ sources:
 When the user allows something that the rules otherwise forbid (staging a file, spawning a helper,
 pushing), the yes covers that one command or that one task. Ask again the next time. Do not read a
 past yes as a standing permission unless the user said it was one.
+
+Approval of a plan covers that plan's steps only. A later "cleanup" that seemed implied by it is not
+covered, and an earlier approval of a commit covered that commit.
 
 ## Why
 

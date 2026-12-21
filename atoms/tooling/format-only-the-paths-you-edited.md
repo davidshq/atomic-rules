@@ -1,0 +1,49 @@
+---
+id: tooling/format-only-the-paths-you-edited
+title: Format only the paths you edited
+kind: rule
+summary: Run the formatter on the files you changed, never the whole repo unless asked; a whole-tree format rewrites unrelated files and buries the change.
+scope: universal
+applies_to: []
+tags: [formatting, diffs, churn]
+params: {}
+requires: []
+conflicts: []
+related: [writing/smallest-diff-no-churn, git/bulk-reformat-in-its-own-commit, tooling/one-definition-of-what-gets-checked]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/markdown-tables.mdc
+    locator: second paragraph
+    origin: unknown
+    backed_by: incident
+    date: '2026-08-25'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/project-overview.mdc
+    locator: Prettier bullet
+    origin: unknown
+    backed_by: incident
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: markdown-tables entry, whole-repo format trigger
+    origin: unknown
+    backed_by: incident
+---
+
+## Rule
+
+- Format only the paths you edited in this turn, with a command that takes paths (`prettier --write
+  <paths>`, or the project's scoped script).
+- Do not run the whole-tree format command unless the user asked for a whole-repo format.
+- Check that a script really scopes before trusting it: some "format" scripts run on `.` first and then on
+  the paths you pass.
+
+## Why
+
+Agents in the source repeatedly ran the whole-repo format after small documentation edits, rewriting
+unrelated markdown tables into churn. The trap was worse because `format -- <paths>` looked scoped and
+still formatted everything.

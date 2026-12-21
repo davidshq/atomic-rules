@@ -13,6 +13,7 @@ requires: []
 conflicts: []
 related:
 - safety/reference-clones-are-read-only
+- git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 params: {}
 status: draft
@@ -23,6 +24,12 @@ sources:
   locator: check_path, the reference clone branch
   origin: unknown
   backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: agent-vm/host-claude-settings.json
+  locator: whole file
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Check
@@ -30,6 +37,10 @@ sources:
 A `PreToolUse` hook on `Write|Edit` resolves `tool_input.file_path` (relative paths against the
 project root, symlinks followed). If a declared read-only folder is among its parents, the hook exits
 2 with: "`<folder>` is the read-only reference clone."
+
+Without a hook, the agent tool's permission settings can deny edits under a path, plus `sed -i`, as
+the second source does for a read-only clone. Shell redirects and `tee` are matched by command, not by
+path, so they slip through; the source writes that gap down and keeps a git hook as the backstop.
 
 ## Why
 

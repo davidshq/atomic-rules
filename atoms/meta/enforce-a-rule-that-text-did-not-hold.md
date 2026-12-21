@@ -13,6 +13,8 @@ conflicts: []
 related:
 - meta/guard-messages-say-what-to-do-instead
 - meta/a-guard-has-tests-and-listed-limits
+- meta/gate-invariants-keep-judgment-in-prose
+- git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 params: {}
 status: draft
@@ -30,6 +32,13 @@ sources:
   origin: unknown
   backed_by: stated
   date: '2026-10-31'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: edit-in-the-vm-not-the-host entry, why three layers
+  origin: unknown
+  backed_by: incident
+  date: '2026-09-02'
 ---
 
 ## Rule
@@ -38,6 +47,11 @@ When the agent has broken a written rule more than once, stop rewording the rule
 check that refuses the action or asks the user: a pre-tool hook, a permission, a CI step. Then add a
 line to the rule: "**Enforced by a hook** (`<path>`, <date>)", with what the hook does. Keep the hook
 for rules whose breach is costly and whose trigger a program can recognize; leave judgment to text.
+
+Layers can stack, each covering the last one's hole: a rule targets judgment, a permission deny targets
+the tool call, and a git hook targets history. In the second source, a rule in context all session did
+not stop fifteen edits on the wrong machine; a deny on the edit tools blocks the edit but not a shell
+redirect; the commit hook catches what slips through.
 
 ## Why
 

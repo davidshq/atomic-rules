@@ -1,0 +1,53 @@
+---
+id: safety/scan-the-diff-for-secrets-before-committing
+title: Scan the diff and the staged paths for secrets before finishing
+kind: procedure
+summary: Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all.
+scope: universal
+applies_to: []
+tags: [secrets, git, security]
+params:
+  secret_pattern: the regex of key prefixes and assignments the project scans for
+requires: []
+conflicts: []
+related: [safety/nothing-private-in-the-repo, git/commit-only-on-an-explicit-request]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/no-secrets-in-git.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: '2026-06-28'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: no-secrets-in-git entry
+    origin: unknown
+    backed_by: stated
+---
+
+## Steps
+
+1. Before finishing a change, scan the working diff (`git diff -U0`) with {{secret_pattern}}, for
+   example service keys, private key headers, live API key prefixes and `password=` assignments. Match
+   on prefixes; length assertions make the regex slow and add little.
+2. On a commit or pull request request, review the **staged** paths as well, not only the diff you
+   wrote: what is about to land includes other sessions' staged work. Refuse `.env` and other local
+   config files.
+3. Do not stage a secret even when asked to commit everything. Warn, and offer to add the file to
+   `.gitignore`.
+4. If something is found, stop, tell the user and redact it. If it was already pushed, say that it must
+   be rotated.
+
+## Why
+
+Scanning the history (`git log -p --all`) walks every ref and is not a check on what is about to be
+committed. The working diff and the staged paths are where a new secret actually is.
+
+## Notes
+
+The source allows the local development anon key, localhost URLs, environment variable names,
+placeholders and documented seed users, and lists them so the scan does not cry wolf.

@@ -1,0 +1,53 @@
+---
+id: testing/prove-a-new-check-can-fail
+title: Prove a new check can fail
+kind: rule
+summary: After writing a property, a visual comparison or another check, temporarily break the code it guards and confirm it fails, then restore the code.
+scope: universal
+applies_to: []
+tags: [tests, mutation, verification]
+params: {}
+requires: []
+conflicts: []
+related: [testing/never-weaken-a-check-to-make-it-pass, testing/property-tests-for-crisp-invariants, testing/mutation-testing-runs-incrementally]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: Tests, JavaScript, "Property-based tests"
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: docs/js_tooling.md
+    locator: Property-based tests, "Prove the property can fail"; StrykerJS, upgrade bullets
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: DEVELOPER_GUIDE.md
+    locator: Routine visual regression checks, last paragraph
+    origin: unknown
+    backed_by: stated
+---
+
+## Rule
+
+A check that has never failed has not been shown to check anything. Before finishing a new property,
+assertion suite or visual comparison:
+
+- temporarily break the code it guards (flip a condition, change a constant, add a visible CSS
+  regression) and confirm the check fails;
+- restore the code, rebuild if needed, and confirm it passes again;
+- for a suite that compares against baselines, also run it twice unchanged to confirm it is stable.
+
+After upgrading a test runner or a mutation-testing tool, confirm that it still detects a known
+failure, not merely that a dry run passes.
+
+## Why
+
+A check can pass for the wrong reason: it asserts "one of the errors" instead of "the first error", its
+selector matches nothing, its tolerance swallows the change. Breaking the code once is the cheapest way
+to find out.

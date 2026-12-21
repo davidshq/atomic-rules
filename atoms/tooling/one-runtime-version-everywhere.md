@@ -1,0 +1,57 @@
+---
+id: tooling/one-runtime-version-everywhere
+title: One runtime version everywhere
+kind: rule
+summary: Use the one supported version of the language runtime, and change every place that selects it together - version files, images, CI and type definitions.
+scope: universal
+applies_to: []
+tags: [versions, ci, dependencies]
+params:
+  runtime: the runtime and its supported version
+requires: []
+conflicts: []
+related: []
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: AGENTS.md
+    locator: JavaScript, first bullet
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: DEVELOPER_GUIDE.md
+    locator: How to update Quepid's dependencies, step 1 (the files that pin the Ruby version)
+    origin: unknown
+    backed_by: stated
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: supabase-cli-2116-upgrade entry
+    origin: unknown
+    backed_by: incident
+    date: '2026-09-01'
+---
+
+## Rule
+
+Use {{runtime}} everywhere. When that version changes, change every place that selects or assumes it
+in the same change: version-manager files, container images, CI configuration, package engine fields
+and the runtime's type definitions. Search for the old version number before calling it done.
+
+The same goes for a pinned command-line tool: a second source pins its database CLI on the host, in the
+agent VM and in CI separately, and upgrades all three together, because a version split between them was
+one of the two failures its last upgrade caused.
+
+## Why
+
+When the version selectors disagree, code passes on one machine and fails on another, and nobody can
+say which result is the real one. A partial upgrade is the usual cause.
+
+## Variants
+
+The source pins Node.js 26.x and lists version selectors, Docker images, CI and Node type definitions.
+Its dependency-update checklist does the same for Ruby: the version file, the Gemfile, both CI
+configurations and the development and production Dockerfiles, changed together.

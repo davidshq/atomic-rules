@@ -1,0 +1,45 @@
+---
+id: testing/mocks-return-a-fresh-object-per-call
+title: Mocks return a fresh object per call
+kind: rule
+summary: A mocked fetch returns a new object on every call, never one shared reference, so a test cannot pass because the code mutated what it read.
+scope: universal
+applies_to: []
+tags: [testing, mocking, state]
+params: {}
+requires: []
+conflicts: []
+related: [code/no-test-hooks-in-production-code, testing/test-at-the-layer-that-can-see-the-behavior]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/testing-patterns.mdc
+    locator: harness paragraph
+    origin: unknown
+    backed_by: incident
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: testing-patterns entry
+    origin: unknown
+    backed_by: incident
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/adr/0049-colocated-api-contract-tests.md
+    locator: Decision
+    origin: unknown
+    backed_by: incident
+---
+
+## Rule
+
+A mock of a data-fetching function returns a freshly built object on each call: a factory, not a
+constant. Mock the project's API layer, not a component's internal state.
+
+## Why
+
+When every call returns the same object, code that edits the object in place and then refetches sees its
+own edits come back, so refresh and discard tests pass whether or not the code is right. In the source,
+same-reference mocks hid a bug that discarded a settings form's input, for months.

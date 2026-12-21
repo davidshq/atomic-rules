@@ -10,7 +10,8 @@ tags:
 - reference
 requires: []
 conflicts: []
-related: []
+related:
+- testing/keep-manual-scenarios-mapped-to-code
 enforced_by: []
 params: {}
 status: draft
@@ -22,6 +23,38 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-11-14'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'Manual testing tracker, "Feature parity, not just staleness"'
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: 'rules.tasks, second and third rules'
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Modifying the database
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/stable-api-surface-inventory.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: '2026-08-25'
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/manual-testing-docs.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+  date: '2026-07-09'
 ---
 
 ## Rule
@@ -34,6 +67,16 @@ a planned change and a bug fix alike.
 - The check finds stale generated blocks and missing sources. It does not find prose that the change
   made wrong. So read the page of each thing the change touches.
 - A planned change's task list names the pages it edits.
+- This covers more than reference pages. When a change adds, removes or alters something users can do,
+  update the manual test scenarios too: add one for a new feature, remove or mark obsolete the one for a
+  removed feature, revise steps and expected results for changed behavior. When configuration changes,
+  update the example configuration file.
+- Derived artifacts follow the same rule. A schema change regenerates the schema annotations in the
+  models and any diagram drawn from the schema, in the same change.
+
+- A change to a public table, view or endpoint also updates the integrator inventory, the document
+  that says which tier of promise each object carries. A schema index says what exists; the
+  inventory says what is promised.
 
 ## Why
 

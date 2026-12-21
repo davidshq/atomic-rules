@@ -1,0 +1,43 @@
+---
+id: code/no-new-uses-of-deprecated-apis
+title: No new uses of deprecated APIs
+kind: rule
+summary: Never introduce or extend an API marked deprecated; use the documented replacement, and swap an old use in a file you edit when the swap is local.
+scope: universal
+applies_to: []
+tags: [apis, deprecation, maintenance]
+params: {}
+requires: []
+conflicts: []
+related: [code/follow-an-existing-pattern-and-name-it, code/no-drip-conversions]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/no-deprecated-apis.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: '2026-06-27'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/react-19-event-types.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: '2026-08-13'
+---
+
+## Rule
+
+- Do not introduce or extend an API that the types or the documentation mark deprecated. Use the
+  documented replacement, and match code in the same package that has already migrated.
+- When a file you are editing still uses one and the swap is local, swap it in the same change.
+- Do not revive functions or endpoints the project has removed.
+
+## Why
+
+Deprecated APIs often still compile and run, so nothing fails and the old form spreads by copying. The
+source's example: legacy form-event types in its UI framework still typecheck after their replacement
+arrived, so only a rule catches them.

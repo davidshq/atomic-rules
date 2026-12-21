@@ -1,0 +1,64 @@
+---
+id: tooling/versioned-pre-commit-hook-installed-by-setup
+title: A versioned pre-commit hook, installed by the setup script
+kind: guard
+summary: Keep the pre-commit hook in the repo, have it lint only staged files by type, and have the setup scripts install it so every checkout runs it.
+scope: stack
+applies_to: [git]
+tags: [lint, hooks, pre-commit]
+params: {}
+requires: []
+conflicts: []
+related: [testing/run-the-commit-hook-checks-before-handing-over, code/match-the-style-config-of-the-file]
+enforced_by: []
+status: draft
+sources:
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: .githooks/pre-commit
+    locator: whole file
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: .pre-commit-config.yaml
+    locator: whole file
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: DEVELOPER_GUIDE.md
+    locator: Pre-commit hooks
+    origin: unknown
+    backed_by: stated
+  - repo: o19s/quepid
+    commit: 180f2b209fe1
+    path: bin/install-git-hooks
+    locator: whole file
+    origin: unknown
+    backed_by: stated
+---
+
+## Check
+
+A git pre-commit hook, kept in the repo (for example `.githooks/pre-commit`), lists the staged files
+(`git diff --cached --name-only --diff-filter=ACM`), sorts them by type, and runs each type's linter
+and formatter check only on those files. A failure blocks the commit.
+
+- The project's setup scripts install the hook (point `core.hooksPath` at the folder), so a fresh
+  checkout gets it without a separate step.
+- Each linter runs where the project's tools are: the hook prefers the running dev container when
+  there is one.
+- The same checks can be offered through the `pre-commit` framework for those who use it, calling the
+  same scripts.
+
+## Why
+
+A hook in `.git/hooks` is not versioned, so each developer's differs and new ones have none. Linting
+only staged files keeps the hook fast enough that nobody turns it off.
+
+## Notes
+
+The source's hook runs RuboCop on Ruby, ESLint and Prettier on JavaScript and TypeScript, and Stylelint
+on CSS. A hook does not stop an agent that never commits; the companion rule has the agent run the same
+checks before handing over.

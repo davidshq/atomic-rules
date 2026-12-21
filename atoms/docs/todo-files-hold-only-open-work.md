@@ -12,6 +12,8 @@ requires: []
 conflicts: []
 related:
 - docs/completed-work-moves-to-the-archive
+- docs/keep-a-not-doing-list
+- docs/append-only-histories-are-never-rewritten
 enforced_by: []
 params: {}
 status: draft
@@ -23,6 +25,12 @@ sources:
   origin: user
   backed_by: stated
   date: '2026-12-18'
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: 'Documentation, second bullet, "Remove an entry when it is done"'
+  origin: unknown
+  backed_by: stated
 ---
 
 ## Rule

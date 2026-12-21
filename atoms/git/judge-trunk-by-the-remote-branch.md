@@ -1,0 +1,41 @@
+---
+id: git/judge-trunk-by-the-remote-branch
+title: Judge the trunk by the remote branch, not local main
+kind: rule
+summary: To say how far a branch is from trunk or what to rebase onto, fetch and use origin/main; local main lags because fetch never updates it.
+scope: stack
+applies_to: [git]
+tags: [git, diagnosis]
+params: {}
+requires: []
+conflicts: []
+related: [testing/mutation-testing-runs-incrementally]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/trunk-is-origin-main.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: incident
+    date: '2026-09-14'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: trunk-is-origin-main entry
+    origin: unknown
+    backed_by: incident
+---
+
+## Rule
+
+When reporting how far a branch is from trunk, whether trunk is moving, or what to rebase or merge onto:
+run `git fetch` if you can, then compare against `origin/main` only (in `merge-base`, `rev-list` and
+baselines). Do not draw conclusions from `git branch` or local `main`.
+
+## Why
+
+A plain fetch and editor auto-fetch update `origin/main`, not the local `main` branch, so local `main`
+can be weeks behind without anyone noticing. A review once reported trunk as frozen since July and
+overstated the branch's debt, from a stale local `main`; `origin/main` was current.

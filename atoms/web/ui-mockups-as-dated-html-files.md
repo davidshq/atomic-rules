@@ -1,0 +1,58 @@
+---
+id: web/ui-mockups-as-dated-html-files
+title: UI mockups are dated HTML files opened for the user
+kind: procedure
+summary: Make UI mockups as date-prefixed HTML files, open them in the user's browser, screenshot the full page, critique and fix before presenting.
+scope: universal
+applies_to: []
+tags: [mockups, design, ui]
+params: {}
+requires: []
+conflicts: []
+related: [testing/prove-ui-changes-with-screenshots, web/design-tokens-not-literals, testing/offer-a-signed-in-view-of-the-change]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/skills/scratchpad-mockups/SKILL.md
+    locator: whole skill
+    origin: unknown
+    backed_by: incident
+    date: '2026-11-02'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/openspec-ui-scratchpad-mockups.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: '2026-07-28'
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/agent-rules-ledger.md
+    locator: scratchpad-mockups critique pass entry
+    origin: user
+    backed_by: incident
+    date: '2026-11-02'
+---
+
+## Steps
+
+1. Write the mockup as an HTML file in the scratch folder, named with a leading `YYYY-MM-DD-HHMM-` from
+   the system clock. A real revision gets a new name, not an in-file "updated" stamp.
+2. Take colors from the app's design tokens by name, not from the previous mockup's hex values.
+3. Keep the app frame to what a user would see. Notes about the design go outside it, marked
+   "Mockup note:". Show current and proposed states side by side, old on the left.
+4. Open it in the user's own browser through a local HTTP URL (not `file://`, which fails on a remote
+   session), and take a full-page screenshot.
+5. Run a design critique on the screenshot and report its findings in chat: what you fixed and what you
+   left, and why. Fix obvious layout bugs in the same turn.
+6. Before planning UI work, list existing mockups for that surface and read them. Cite them or say there
+   were none. Where a mockup and the spec disagree, the spec wins.
+
+## Why
+
+Mockups delivered as a path in chat go unopened, and palettes copied mockup to mockup drift away from the
+app. In the source, five mockups each passed a layout check and were all rejected by the maintainer as
+cluttered, because nothing in the procedure asked whether they looked right. The critique step was added
+after that session.
