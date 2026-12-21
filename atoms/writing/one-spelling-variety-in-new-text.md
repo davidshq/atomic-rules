@@ -1,0 +1,43 @@
+---
+id: writing/one-spelling-variety-in-new-text
+title: One spelling variety in new text
+kind: rule
+summary: New prose, comments, identifiers and file names use one spelling variety; existing text is not swept, and copied text keeps its own.
+scope: personal
+applies_to: []
+tags:
+- spelling
+- style
+requires: []
+conflicts: []
+related:
+- writing/smallest-diff-no-churn
+enforced_by: []
+params:
+  variety: the spelling variety, with a few examples
+status: draft
+sources:
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/writing.md
+  locator: rule 9
+  origin: user
+  backed_by: stated
+  date: '2026-10-28'
+---
+
+## Rule
+
+Use {{variety}} in new text. This covers new prose, comments, identifiers, messages and file names,
+and any line already being edited for another reason. Do not sweep existing text to change its
+spelling. Text copied from elsewhere (third-party files, licenses, recorded outputs) keeps its own
+spelling.
+
+## Why
+
+Mixed spelling in identifiers makes them hard to search for and to type. The limits matter as much as
+the choice: a sweep creates a large diff for no gain, and respelling copied text falsifies it.
+
+## Variants
+
+The source: American English ("license", "behavior", "color", "-ize").

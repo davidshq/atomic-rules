@@ -1,0 +1,37 @@
+---
+id: safety/a-hook-refusal-is-not-an-error-to-work-around
+title: A hook's refusal is not an error to work around
+kind: rule
+summary: When a hook or a permission refuses an action, do what its message says; do not look for another route to the same end.
+scope: universal
+applies_to: []
+tags:
+- hooks
+- permissions
+requires: []
+conflicts: []
+related:
+- meta/guard-messages-say-what-to-do-instead
+enforced_by: []
+params: {}
+status: draft
+sources:
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 1, last bullet
+  origin: unknown
+  backed_by: stated
+  date: '2026-10-31'
+---
+
+## Rule
+
+When a hook or a permission check refuses an action, treat the refusal as the rule speaking. Read its
+message and do what it says. Do not retry with other flags, another tool or a script that does the
+same thing. If the message does not fit the case, stop and tell the user.
+
+## Why
+
+A refusal looks like any failed command, and an agent's habit with a failed command is to find another
+way. Here the other way is the breach the hook exists to stop.

@@ -1,0 +1,125 @@
+# The atom format
+
+An atom is one markdown file: `atoms/<domain>/<slug>.md`. Its `id` is `<domain>/<slug>`.
+`scripts/check_library.py` checks everything on this page and writes `INDEX.md`.
+
+## Template
+
+```markdown
+---
+id: git/read-the-diff-before-describing-it
+title: Read the diff before describing it
+kind: rule
+summary: Write a commit message or review from the diff's content, never from file names or a diffstat.
+scope: universal
+applies_to: []
+tags: [commit-messages, review]
+params: {}
+requires: [git/check-the-index-each-turn]
+conflicts: []
+related: []
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/git.md
+    locator: rule 13, fourth bullet
+    origin: user
+    backed_by: incident
+    date: 2026-11-09
+---
+
+## Rule
+
+Before writing a commit message or reviewing staged changes, read the diff itself
+(`git diff --cached`, in pieces if it is long). A diffstat lists files and line
+counts only. If the diff is too long to read in full, say which parts were read.
+
+## Why
+
+A message written from file names says "update specs". The diff says which
+behaviors changed, and that is what the reader of the log needs.
+
+## Seen in practice
+
+A message for 8 staged spec files was written from the diffstat alone and came
+out vague. The diff held a list of specific measured behaviors.
+```
+
+## Frontmatter
+
+| field | required | meaning |
+|---|---|---|
+| `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. |
+| `title` | yes | The rule as a short imperative phrase. |
+| `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
+| `summary` | yes | One sentence, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
+| `scope` | yes | `universal`, `stack` or `personal` (below). |
+| `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool. Examples: `[rust]`, `[windows]`, `[claude-code]`. |
+| `tags` | no | Free words for searching. |
+| `params` | no | A mapping of placeholder name to what it stands for. Every `{{name}}` in the body is listed here. |
+| `requires` | no | Atoms this one makes no sense without. |
+| `conflicts` | no | Atoms that cannot be adopted together with this one. |
+| `related` | no | Atoms a reader of this one may also want. |
+| `enforced_by` | no | `guard` atoms that enforce this rule. |
+| `status` | yes | `draft` until the library's owner has read it, then `reviewed`. Extraction always writes `draft`. |
+| `sources` | yes | One entry per place the rule was found. |
+
+### `kind`
+
+| kind | what it is | payload section |
+|---|---|---|
+| `rule` | Guidance an agent keeps in mind all the time. It belongs in an instructions file. | `## Rule` |
+| `guard` | A mechanical check: a hook, a permission, a CI step. It refuses or asks; it does not persuade. | `## Check` |
+| `procedure` | Ordered steps for one occasion. It belongs in a skill or a command. | `## Steps` |
+| `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
+
+Every atom also has `## Why`. `## Seen in practice`, `## Variants` and `## Notes` are optional.
+
+### `scope`
+
+- `universal`: holds for any project and any stack.
+- `stack`: holds only with a certain language, OS or tool. Name it in `applies_to`.
+- `personal`: a matter of taste that another careful person could decide the other way (a spelling
+  convention, a tone). It is kept so that a profile can pick it, never so that it is pressed on anyone.
+
+### A `sources` entry
+
+| field | required | meaning |
+|---|---|---|
+| `repo` | yes | `owner/name`. |
+| `commit` | yes | The commit that was read, 12 characters or more. |
+| `path` | yes | The file, relative to the repo's root. |
+| `locator` | no | Where in the file: a rule number, a heading, a line range. |
+| `origin` | yes | Who made the rule: `user` (a person ruled it), `agent` (an agent wrote it and nobody is recorded as approving it), `vendored` (it came with a tool), `unknown`. |
+| `backed_by` | yes | `incident` when the source names a failure the rule answers, `stated` otherwise. |
+| `date` | no | The date the source gives for the rule. |
+
+A second repo that holds the same rule adds an entry here. It does not make a second atom. The number of
+distinct repos is how well attested the atom is, and the index shows it.
+
+## The payload
+
+Write the payload so that it can be pasted into another project's instructions file and make sense
+there with nothing else. That means:
+
+- no rule numbers, study numbers or names from the source repo;
+- no "as above" and no pointing at another atom from inside the payload (use `requires`);
+- imperative, specific, and with the trigger stated: *when* does this apply;
+- a `{{placeholder}}` wherever an adopter must fill in their own value, each one listed in `params`.
+
+`## Why` holds the general reason. `## Seen in practice` holds the incident that prompted the rule,
+retold without names, quotes or project nouns unless they are needed to understand it.
+
+## A guard that carries code
+
+A guard's `## Check` says what is refused or asked about, when, and by which mechanism. When the
+source's code is worth keeping, put it beside the atom in `atoms/<domain>/<slug>.files/`, cut down to the
+one check, and name those files in `## Notes`. Copy code only from a repo whose license allows it.
+
+## Domains
+
+Start with these, and add one only when several atoms need it: `git`, `testing`, `writing`, `docs`,
+`review`, `safety`, `workflow`, `sourcing` (where a claim comes from), `meta` (how rules are kept), and a
+domain per stack (`rust`, `python`, `windows`). A topic narrower than a domain is a tag.

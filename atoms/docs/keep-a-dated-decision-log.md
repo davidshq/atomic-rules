@@ -1,0 +1,43 @@
+---
+id: docs/keep-a-dated-decision-log
+title: Keep a dated decision log, and read it before changing direction
+kind: rule
+summary: Record each of the user's decisions as one dated row in a log, and read the log before changing direction, design or scope.
+scope: universal
+applies_to: []
+tags:
+- decisions
+- records
+requires: []
+conflicts: []
+related:
+- meta/rules-live-in-the-repo-not-agent-memory
+enforced_by: []
+params:
+  decision_log: the path of the decision log
+status: draft
+sources:
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: '"Read docs\DECISIONS.md before changing direction…" and "Project decisions"'
+  origin: unknown
+  backed_by: stated
+  date: '2026-10-07'
+---
+
+## Rule
+
+The decision log is `{{decision_log}}`: one dated row per decision, oldest first. When the user
+decides something, add a row there and put the details in the document the row names. Read the log
+before changing direction, design or scope.
+
+## Why
+
+Decisions made in conversation are gone when the session ends, and the next session reopens them. The
+log is short enough to scan and says where the reasoning is.
+
+## Variants
+
+The source keeps a second log for minor rows (how documents are arranged, a one-time exception) so
+that the main log stays readable.
