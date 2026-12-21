@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-75 atoms.
+86 atoms.
 
 
 ## docs
@@ -11,9 +11,11 @@ Written by `check_library.py`. Do not edit by hand.
 - [A code change updates the reference documentation in the same change](atoms/docs/code-change-updates-its-docs-in-the-same-change.md): A change that alters what the reference says edits the hand-written page in the same change; a staleness check cannot find wrong prose. (rule, universal, 1 repo, draft)
 - [What is completed moves to the archive when it is completed](atoms/docs/completed-work-moves-to-the-archive.md): A finished document, or the finished part of one, moves to an archive; only what is open or still in use stays in the live documents. (rule, universal, 1 repo, draft)
 - [A document describes things as they are now](atoms/docs/describe-the-present-not-the-history.md): When a fact changes, rewrite the sentence that states it; do not leave the old text and append "since then" or "as of" notes. (rule, universal, 1 repo, draft)
+- [Generated numbers are never written by hand](atoms/docs/generated-numbers-never-by-hand.md): Counts and other figures that a tool computes are written by that tool, at the moment it runs, never edited by hand or narrated in prose. (rule, universal, 1 repo, draft)
 - [Keep a dated decision log, and read it before changing direction](atoms/docs/keep-a-dated-decision-log.md): Record each of the user's decisions as one dated row in a log, and read the log before changing direction, design or scope. (rule, universal, 1 repo, draft)
 - [Keep a map of where things are](atoms/docs/keep-a-layout-map.md): Maintain one document with a row per file or folder; read it when looking for something and update its row when something is added, moved or repurposed. (rule, universal, 1 repo, draft)
 - [The live text says the answer before the question is archived](atoms/docs/live-text-says-the-answer-before-archiving.md): Before an answered question or a finished step moves to the archive, write what it decided into the part of the live document it shapes. (rule, universal, 1 repo, draft)
+- [One home per kind of information](atoms/docs/one-home-per-kind-of-information.md): Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there. (pattern, universal, 1 repo, draft)
 - [Records live in the repo they describe](atoms/docs/records-live-in-the-repo-they-describe.md): When work spans several repos, a piece of work's plan, decisions, status and to-dos go in the repo it changes; only findings about another repo go there. (rule, universal, 1 repo, draft)
 - [To-do files hold what is still to do](atoms/docs/todo-files-hold-only-open-work.md): A done to-do item is removed, not ticked or archived; what is worth keeping about it goes into the permanent document it belongs to. (rule, universal, 1 repo, draft)
 
@@ -40,6 +42,8 @@ Written by `check_library.py`. Do not edit by hand.
 - [A guard's message says what to do instead](atoms/meta/guard-messages-say-what-to-do-instead.md): A hook's refusal names the hook, the rule it enforces and the action to take instead; it asks the user only for what is the user's to allow. (pattern, universal, 1 repo, draft)
 - [A procedure for one occasion lives in a skill](atoms/meta/occasion-procedures-live-in-a-skill.md): Put a recurring occasion's ordered steps in a skill, with one line in the root rules saying when to use it. (pattern, stack, claude-code, 1 repo, draft)
 - [One rules file, imported by each tool's own file](atoms/meta/one-rules-file-imported-per-tool.md): Keep the project's rules in one tool-neutral file and make each tool's instructions file a short import of it. (pattern, universal, 1 repo, draft)
+- [The planning tool's config carries the rules for its artifacts](atoms/meta/planning-tool-config-carries-artifact-rules.md): Put rules for proposals, designs and task lists in the planning tool's own config, so they apply when those artifacts are generated. (pattern, stack, openspec, 1 repo, draft)
+- [A plan names the standing rules once, and states only what differs](atoms/meta/plans-name-standing-rules-once.md): A plan or task list does not restate the project's standing rules; it says "Standing rules: <file>" in one line and names only what this change does differently. (rule, universal, 1 repo, draft)
 - [Rules live in the repo, not in the agent's memory](atoms/meta/rules-live-in-the-repo-not-agent-memory.md): Any rule, decision or fact worth keeping is written into the repo; the agent's private memory may hold a copy, never the only copy. (rule, universal, 1 repo, draft)
 - [State how rules limit each other](atoms/meta/state-how-rules-limit-each-other.md): Where two rules pull against each other, say in the rule's text which one yields and how far. (pattern, universal, 1 repo, draft)
 - [Topic files imported by the root rules file](atoms/meta/topic-files-imported-by-the-root.md): Move a long topic out of the root rules file into its own file, leaving a one-line pointer and an import; tell tools that cannot import to read each file. (pattern, universal, 1 repo, draft)
@@ -47,6 +51,7 @@ Written by `check_library.py`. Do not edit by hand.
 ## python
 
 - [Every Python definition gets a docstring](atoms/python/docstrings-on-everything.md): Each module, class, function and method the agent writes or edits gets a docstring, including tests, nested helpers and private names. (rule, stack, python, 1 repo, draft)
+- [The linter enforces docstrings](atoms/python/lint-enforces-docstrings.md): Turn on the linter's missing-docstring checks in the project's config, and turn off the duplicate checks of any second linter. (guard, stack, python, 1 repo, draft)
 
 ## review
 
@@ -58,17 +63,21 @@ Written by `check_library.py`. Do not edit by hand.
 - [A hook's refusal is not an error to work around](atoms/safety/a-hook-refusal-is-not-an-error-to-work-around.md): When a hook or a permission refuses an action, do what its message says; do not look for another route to the same end. (rule, universal, 1 repo, draft)
 - [A yes covers one action](atoms/safety/a-yes-covers-one-action.md): Permission given for one command or one task does not carry over to the next one of the same kind. (rule, universal, 1 repo, draft)
 - [A helper script is tried alone first and never retries without a limit](atoms/safety/helper-scripts-bounded-retries.md): A script the agent writes to run beside a check is first run by itself, and it caps its retries, above all its logins. (rule, universal, 1 repo, draft)
+- [Mask local paths at the moment output is recorded](atoms/safety/mask-local-paths-when-recording-output.md): The tools that record expected output replace the machine's local folder with a placeholder before writing, so no path reaches a fixture. (guard, universal, 1 repo, draft)
 - [No run on the user's machine that can interrupt the user](atoms/safety/no-runs-that-interrupt-the-user.md): Do not start a run on the user's machine that can raise a system dialog, open a window or take focus; try one case first. (rule, universal, 1 repo, draft)
 - [Nothing private, personal or secret goes into the repo](atoms/safety/nothing-private-in-the-repo.md): No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders. (rule, universal, 1 repo, draft)
 - [A reference clone is read-only](atoms/safety/reference-clones-are-read-only.md): A clone kept beside the project as a reference or a fixed comparison target is never modified; notes about it go in this project. (rule, universal, 1 repo, draft)
 - [Refuse writes into a read-only folder](atoms/safety/refuse-writes-to-read-only-paths.md): A pre-tool hook on Write and Edit that refuses any file whose resolved path lies under a folder declared read-only. (guard, stack, claude-code, 1 repo, draft)
+- [Scan files from CI before they enter the repo](atoms/safety/scan-ci-output-before-it-enters-the-repo.md): Before applying files a CI run produced, refuse any that hold the runner's paths, host name or account; apply without staging. (guard, universal, 1 repo, draft)
 - [Scan release artifacts before publishing them](atoms/safety/scan-release-artifacts-before-publishing.md): Build the release files as a candidate that publishes nothing, then scan each for private paths and license problems before the tag is pushed. (rule, universal, 1 repo, draft)
+- [Scan tracked files for private paths](atoms/safety/scan-tracked-files-for-private-paths.md): A script that flags local paths, home folders, temp folders and network shares in tracked files; run it on every change. (guard, universal, 1 repo, draft)
 
 ## sourcing
 
 - [What the agent wrote is not the user's ruling](atoms/sourcing/agent-text-is-not-a-user-ruling.md): Before citing a record as a reason, check who decided it and that it is current; the agent's own earlier recommendation is never "what was decided". (rule, universal, 1 repo, draft)
 - [Check outside facts that a recommendation rests on](atoms/sourcing/check-outside-facts-in-their-source.md): A claim about another language, library, tool or standard that is given as a reason is checked in its documentation or source, with the source named. (rule, universal, 1 repo, draft)
 - [Say for each outside project what may be taken from it](atoms/sourcing/classify-outside-code-by-what-may-be-taken.md): List each outside codebase the project touches with a tier (reference only, small pieces, or a fork contributed back) and the license reason for it. (rule, universal, 1 repo, draft)
+- [Check dependency licenses in CI](atoms/sourcing/dependency-license-policy-in-ci.md): A dependency checker in CI refuses a dependency whose license the project's policy excludes. (guard, universal, 1 repo, draft)
 - [When a rule stands in the way, follow it and ask](atoms/sourcing/follow-the-rule-and-ask-when-it-is-in-the-way.md): When a rule conflicts with what the user now asks or with the better design, keep to it, raise it, and do the work both answers share. (rule, universal, 1 repo, draft)
 
 ## testing
@@ -78,6 +87,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Heavy runs go off the workstation](atoms/testing/heavy-runs-off-the-workstation.md): Run a whole suite on a separate machine or runner, not on the machine the user is working at; ask first if it cannot be done there. (rule, universal, 1 repo, draft)
 - [Large runs go once, at the end of a change](atoms/testing/large-runs-once-at-the-end-of-a-change.md): Within one change, check each step with fast targeted tests and run the large suite once, in the last step, unless one of three conditions holds. (rule, universal, 1 repo, draft)
 - [A run's machine time is the user's time](atoms/testing/machine-time-is-the-users-time.md): Never call a run cheap because only a machine runs it; size each run to what the change can touch, and announce the duration of long ones. (rule, universal, 1 repo, draft)
+- [Mark tests that disturb the user, and skip them on the workstation](atoms/testing/mark-and-skip-tests-that-disturb-the-user.md): A test that opens a port, uses the clipboard or similar carries a marker; the runner skips it on the user's machine unless an opt-in variable is set. (guard, universal, 1 repo, draft)
 - [No heavy work beside a run that has timeouts](atoms/testing/no-heavy-work-beside-a-timed-run.md): While the full suite runs, keep other runs on the same machine small, and hand files over without the quick suite, saying that it has not run. (rule, universal, 1 repo, draft)
 - [No large run that the next one would cover anyway](atoms/testing/no-redundant-large-runs.md): Before proposing a large run, look at what ran last; an unmerged branch gets no full run, and the agent's own task list is not a reason. (rule, universal, 1 repo, draft)
 - [A failure that passes when run again alone is reported in one line](atoms/testing/pass-on-rerun-is-reported-in-one-line.md): A test that failed in the suite, passes alone and did not crash is reported in one line; do not list it as flaky or propose troubleshooting it. (rule, universal, 1 repo, draft)
@@ -89,6 +99,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [A program left running comes from a build folder of its own](atoms/tooling/long-running-builds-get-their-own-build-folder.md): A session that leaves a build of the project running in the background builds it into a separate folder, never the shared debug or release folder. (rule, stack, windows, 1 repo, draft)
 - [Text with backslashes does not go through the shell](atoms/tooling/no-backslash-text-through-the-shell.md): Write text that contains a backslash with the file tools or a script file, never in a heredoc, an inline script, sed or printf in the shell tool. (rule, stack, claude-code+bash, 1 repo, draft)
 - [Refuse shell commands that pass backslash text to a writer](atoms/tooling/refuse-backslash-text-in-shell-commands.md): A pre-tool hook on Bash that refuses a backslash in a heredoc body or in a command that runs an inline script or writes with sed or awk. (guard, stack, claude-code+bash, 1 repo, draft)
+- [Scan tracked files for stray control bytes](atoms/tooling/scan-for-stray-control-bytes.md): A script that flags bytes 0x00 to 0x1F other than tab, LF and the CR of CRLF in tracked text files, skipping byte-exact fixtures. (guard, universal, 1 repo, draft)
 - [Scratch files go only under the scratch folder](atoms/tooling/scratch-files-only-under-the-scratch-folder.md): A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or the checks' own folder. (guard, stack, claude-code, 1 repo, draft)
 
 ## workflow

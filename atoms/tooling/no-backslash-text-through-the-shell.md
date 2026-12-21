@@ -15,6 +15,7 @@ conflicts: []
 related: []
 enforced_by:
 - tooling/refuse-backslash-text-in-shell-commands
+- tooling/scan-for-stray-control-bytes
 params: {}
 status: draft
 sources:

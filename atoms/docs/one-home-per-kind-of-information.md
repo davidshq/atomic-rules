@@ -1,0 +1,47 @@
+---
+id: docs/one-home-per-kind-of-information
+title: One home per kind of information
+kind: pattern
+summary: Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there.
+scope: universal
+applies_to: []
+tags:
+- documents
+- structure
+- duplication
+requires: []
+conflicts: []
+related:
+- docs/keep-a-dated-decision-log
+- meta/plans-name-standing-rules-once
+enforced_by: []
+params: {}
+status: draft
+sources:
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: openspec/config.yaml
+  locator: rules.tasks and rules.design
+  origin: unknown
+  backed_by: stated
+  date: '2026-10-16'
+---
+
+## Rule
+
+Give each kind of information one home, and write it only there. For example:
+
+- a decision: a row in the decision log, in the task where it is made;
+- a measured fact: the test's recorded output, with one line saying what it shows;
+- where the code of a design decision lives (package, module, function): the change's design document,
+  and nowhere else;
+- what may be used: the spec; how it is built: the design and the tasks;
+- the next steps: the status file, updated in the change's closing task.
+
+Then a README or overview describes only what is its own (a map, build commands) and does not
+catalogue features.
+
+## Why
+
+A fact written in two places is soon true in only one, and the reader cannot tell which. One home also
+tells an agent where to look and where to write, so a fact is not added a third time.

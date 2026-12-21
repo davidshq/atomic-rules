@@ -53,6 +53,10 @@ The inventory lists three tiers, and the second is where most rules usually are:
 
 - **surface**: files a tool reads by convention;
 - **referenced**: files those import with `@path`, and scripts that hook commands run;
+- **citing**: code and config that name a rules file (`# … (AGENTS.md rule 21)`). These are where
+  rules are *enforced*: lint settings, CI steps, checks a test runner applies. Each one is usually a
+  `guard` atom, and the rule it cites gains an `enforced_by` link. Read the citing lines first, and
+  read further only where a line shows a mechanism, not just a reference back to the rule;
 - **mentioned**: documents named in passing. Skim their headings; read one only if it holds rules
   (a decision log is a record of rulings, and is usually too project-bound to mine).
 
@@ -72,7 +76,11 @@ of one file and rule 14 of another are halves of one idea, or that one incident 
 Record for each candidate what the source says about it, because it is lost otherwise:
 
 - who made it (`user`, `agent`, `vendored`, `unknown`). Sources often say: "(user, 2026-11-09)",
-  "written by Claude after…". With no sign either way, `unknown`.
+  "written by Claude after…". A file that only *cites* a user's rule (a lint config, a hook) does
+  not inherit the rule's origin. Look for its own evidence: a decision-log row that names the file,
+  or the commit that added it (`git log --follow -- <file>`, its message, and what else it added).
+  The commit's author alone proves nothing where the user commits everything an agent writes. With
+  no sign either way, `unknown`.
 - whether a failure is named as its reason (`incident`) or it is only asserted (`stated`);
 - whether something enforces it (a hook, a permission, CI).
 

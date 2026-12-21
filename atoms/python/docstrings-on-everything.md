@@ -12,7 +12,8 @@ tags:
 requires: []
 conflicts: []
 related: []
-enforced_by: []
+enforced_by:
+- python/lint-enforces-docstrings
 params: {}
 status: draft
 sources:

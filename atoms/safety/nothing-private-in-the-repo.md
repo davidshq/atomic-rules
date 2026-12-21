@@ -13,7 +13,10 @@ requires: []
 conflicts: []
 related:
 - safety/scan-release-artifacts-before-publishing
-enforced_by: []
+enforced_by:
+- safety/scan-tracked-files-for-private-paths
+- safety/mask-local-paths-when-recording-output
+- safety/scan-ci-output-before-it-enters-the-repo
 params:
   allowed_identity: what is public anyway and may appear
 status: draft

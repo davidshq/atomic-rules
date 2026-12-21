@@ -12,7 +12,8 @@ requires: []
 conflicts: []
 related:
 - testing/heavy-runs-off-the-workstation
-enforced_by: []
+enforced_by:
+- testing/mark-and-skip-tests-that-disturb-the-user
 params:
   isolated_runner: where such programs run instead
 status: draft
@@ -36,16 +37,19 @@ sources:
 ## Rule
 
 Never run on the user's machine a program that can make the operating system ask the user something,
-open a window on their desktop, or take keyboard focus. Run such programs on {{isolated_runner}}.
+open a window on their desktop, take keyboard focus, or overwrite their clipboard. Run such programs
+on {{isolated_runner}}.
 
 Before a long run on the user's machine, check with one case that reaches the risky path: a program
-that starts a child process, opens a port, or shows a window. Hiding the parent does not hide its
-children.
+that starts a child process, opens a port, shows a window, or writes the clipboard. Hiding the parent
+does not hide its children.
 
 ## Why
 
 The user is working at that machine. A dialog that waits for an answer stalls the run and interrupts
-them, and a window that flashes for every test case does so for as long as the run lasts.
+them, and a window that flashes for every test case does so for as long as the run lasts. A test that
+writes the clipboard overwrites what they copied, and the system's clipboard history can make the
+test itself fail now and then.
 
 ## Seen in practice
 

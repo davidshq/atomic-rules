@@ -4,7 +4,9 @@
 - commit read: `4511b75e40a17590fa4f3a7e626b7093cbcd1509` (2026-12-21)
 - license: MIT
 - extracted: 2026-12-21
-- result: 75 new atoms, 0 merged (the library was empty), 19 candidates skipped, 12 vendored files not mined
+- result: 86 new atoms, 0 merged (the library was empty), 21 candidates skipped, 12 vendored files not mined
+- second pass (same day, same commit): 11 atoms from files the first inventory missed (the planning
+  tool's config, and code and config that cite `AGENTS.md`). The inventory script now finds both.
 
 ## Files read
 
@@ -25,6 +27,15 @@
 | tools/hooks/common.py | 46 | the hook's helpers |
 | tools/hooks/README.md | 28 | what the hook does and misses |
 | .claude/skills/release/SKILL.md | 176 | the owner's skill |
+| openspec/config.yaml | 57 | second pass: the owner's rules for planning artifacts |
+| tools/repo_check/check_repo.py, test_check_repo.py | 180 | second pass: guard |
+| .github/workflows/repo-check.yml | 20 | second pass: runs check_repo.py |
+| tools/legacy_tests/mask.py | 42 | second pass: guard |
+| tools/check/fetch_merge.py | 175 | second pass: docstring and apply_patch only |
+| tools/legacy_tests/run_legacy_tests.py | 5046 | second pass: host_skip only |
+| ruff.toml, .pylintrc.toml, deny.toml | 97 | second pass: lint and license guards |
+| .github/workflows/macos-suites.yml | 260 | second pass: header comment only |
+| other files citing AGENTS.md (check.py, steps.py, clean.py, tools/linux/*.sh, extract_qb64fresh_snippets.py, suites.ps1) | | second pass: the citing lines only. Each points back at a rule already extracted. |
 
 ## Files not read, and why
 
@@ -188,6 +199,30 @@ Dispositions: `new` (an atom was written), `split` (several atoms from one rule)
 | section 6, the rest | skipped | | project procedure and tooling |
 | section 6 end; section 7 item 1 | new | git/merge-and-tag-only-on-the-users-word | |
 | section 7, items 2 to 4 | skipped | | project procedure |
+
+### Second pass: openspec/config.yaml
+
+| source | disposition | atom | note |
+|---|---|---|---|
+| rules.tasks, entry 1: do not restate the standing rules | new | meta/plans-name-standing-rules-once | |
+| rules.tasks, entries 2 and 3; rules.design | new | docs/one-home-per-kind-of-information | pattern, several entries |
+| rules.tasks, entry 2: counts written by a tool, never by hand | new | docs/generated-numbers-never-by-hand | |
+| rules.tasks, entry 4: name the reference pages | merged | docs/code-change-updates-its-docs-in-the-same-change | same rule as working rule 16; no source entry added, same repo |
+| the file as a whole | new | meta/planning-tool-config-carries-artifact-rules | pattern |
+
+### Second pass: enforcement found by citation
+
+| source | disposition | atom | note |
+|---|---|---|---|
+| tools/repo_check/check_repo.py, private paths | new | safety/scan-tracked-files-for-private-paths | guard; linked from safety/nothing-private-in-the-repo |
+| tools/repo_check/check_repo.py, control bytes | new | tooling/scan-for-stray-control-bytes | guard; linked from tooling/no-backslash-text-through-the-shell |
+| tools/legacy_tests/mask.py | new | safety/mask-local-paths-when-recording-output | guard |
+| tools/check/fetch_merge.py; macos-suites.yml header | new | safety/scan-ci-output-before-it-enters-the-repo | guard |
+| run_legacy_tests.py host_skip (network, clipboard) | new | testing/mark-and-skip-tests-that-disturb-the-user | guard; the clipboard case also added to safety/no-runs-that-interrupt-the-user |
+| ruff.toml, .pylintrc.toml | new | python/lint-enforces-docstrings | guard |
+| deny.toml | new | sourcing/dependency-license-policy-in-ci | guard |
+| tools/linux/build_qb64pe.sh: reference clone cloned with --no-checkout | skipped | | a technique for one script, covered by safety/reference-clones-are-read-only |
+| tools/winvm/suites.ps1: refuses without the SDK folder | skipped | | project tooling |
 
 ### Across files
 
