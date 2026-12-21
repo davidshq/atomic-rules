@@ -9,7 +9,8 @@ applies_to:
 tags:
 - planning
 - structure
-requires: []
+requires:
+- workflow/use-openspec-for-significant-work
 conflicts: []
 related:
 - meta/plans-name-standing-rules-once

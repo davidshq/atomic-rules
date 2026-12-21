@@ -185,6 +185,7 @@ translation files, while `.rubocop.yml` turns off the cop that checks this ("we 
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |
 | styleguide preamble; openspec rules.design | new | code/follow-an-existing-pattern-and-name-it | |
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |
+| openspec/config.yaml, as evidence of adoption | merged | workflow/use-openspec-for-significant-work | added 2026-12-21 |
 | DG, perf benchmark | new | testing/benchmark-with-interleaved-runs | |
 | js_tooling, clear lint caches after plugin changes | skipped | | tool detail |
 | docs/todo/NOT-DOING.md | skipped | | decision log; used only as the example for docs/keep-a-not-doing-list |

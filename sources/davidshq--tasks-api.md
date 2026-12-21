@@ -54,6 +54,7 @@ correction or request:
 | app/eslint.config.js, app/eslint-semantic-classes.mjs | | second pass: restricted imports and syntax; generated allowlist |
 | docs/adr/0013, 0037, 0044, 0049, 0053, 0063 | 395 | second pass: Decision sections |
 | docs/testing/TESTING.md | 587 | second pass: Philosophy, Gate layers, Integration-gate subset, Flakiness, Do not automate |
+| docs/adr/0006-openspec-spec-driven-development.md | 61 | later: read whole, for workflow/use-openspec-for-significant-work |
 
 ## Candidates
 
@@ -130,7 +131,7 @@ correction or request:
 | R ui-removal-consent (+ details) | new | workflow/removing-a-user-facing-control-needs-a-yes | narrower than workflow/preserve-behavior-unless-authorized |
 | R us-english-spelling, spelling | merged | writing/one-spelling-variety-in-new-text | |
 | R us-english-spelling, ASCII punctuation | new | writing/plain-ascii-punctuation | `personal` |
-| R use-openspec-for-significant-work (+ details) | merged | workflow/design-docs-only-for-open-questions | |
+| R use-openspec-for-significant-work (+ details) | split | workflow/design-docs-only-for-open-questions, workflow/use-openspec-for-significant-work | threshold merged into the first; the tool choice, setup check, scaffolding by CLI and propose-only went to the second (added later, see below) |
 | R use-system-date | new | writing/use-todays-date-from-the-system | |
 | R verify-before-building | split | workflow/check-the-existing-tool-before-building-a-new-check, sourcing/reproduce-a-mechanism-before-asserting-it, workflow/no-unrequested-hardening | three imperatives, three decisions |
 | ccm command | merged | git/read-the-diff-before-describing-it | |
@@ -160,3 +161,14 @@ correction or request:
 | TESTING.md, Flakiness, first bullet | merged | testing/tests-on-shared-data-clean-up-after-themselves | |
 | verify-prod-advisors.sh header | merged | tooling/gate-on-an-allowlist-of-expected-findings | |
 | manual-test-status.mjs header | merged | testing/keep-manual-scenarios-mapped-to-code | mtime caveat |
+
+### Later: adopting OpenSpec
+
+Added 2026-12-21 at the same commit. Nothing in the library said to adopt OpenSpec, though three atoms
+assumed it, so the tool choice got its own `personal` atom, separate from the universal threshold.
+
+| source | disposition | atom | note |
+|---|---|---|---|
+| R use-openspec-for-significant-work (+ details), tool choice and flow | new | workflow/use-openspec-for-significant-work | `personal`; requires workflow/design-docs-only-for-open-questions |
+| ADR-0006, Decision and Consequences | merged | workflow/use-openspec-for-significant-work | specs committed with the code; workflow is advisory |
+| agent-vm/lima.yaml, OpenSpec CLI step | merged | workflow/use-openspec-for-significant-work | the real package is `@fission-ai/openspec`; the bare name is a placeholder |

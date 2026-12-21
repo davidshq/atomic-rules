@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-220 atoms.
+221 atoms.
 
 
 ## code
@@ -258,6 +258,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Settle the version before the merge starts](atoms/workflow/settle-the-version-before-the-merge.md): At the start of a merge into the main branch, ask which version it brings, then set that version everywhere at once. (rule, universal, 1 repo, draft)
 - [Start each session from the status file](atoms/workflow/start-each-session-from-the-status-file.md): Keep one status file with the current phase and next steps, and read it at the start of every session. (rule, universal, 1 repo, draft)
 - [A timed default instead of a question that blocks](atoms/workflow/timed-default-instead-of-a-blocking-question.md): For a routine choice with a safe default, ask in a plain message, name the default and a 60-second wait, then proceed. (rule, universal, 1 repo, draft)
+- [Use OpenSpec for work that needs a design](atoms/workflow/use-openspec-for-significant-work.md): Plan work that needs a design as an OpenSpec change; if the CLI or openspec/ folder is missing, ask before installing it, then follow what init generates. (rule, personal, 3 repos, draft)
 - [Weigh build, refuse, wait and reuse as equal options](atoms/workflow/weigh-build-refuse-wait-and-reuse-equally.md): When asked whether to add a capability, treat building, refusing, waiting and composing existing features as equal options; pick one and say why. (rule, universal, 1 repo, draft)
 
 ## writing

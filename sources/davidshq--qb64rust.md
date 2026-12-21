@@ -111,6 +111,7 @@ Dispositions: `new` (an atom was written), `split` (several atoms from one rule)
 | source | disposition | atom | note |
 |---|---|---|---|
 | rule 11 | new | workflow/design-docs-only-for-open-questions | OpenSpec's name removed |
+| rule 11, OpenSpec as the tool | merged | workflow/use-openspec-for-significant-work | added 2026-12-21: the tool choice, kept out of the universal atom |
 
 ### docs/rules/other-projects.md
 
