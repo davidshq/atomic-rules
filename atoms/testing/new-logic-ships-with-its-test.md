@@ -5,7 +5,7 @@ kind: rule
 summary: New or materially changed logic in the strict areas gets a unit test in the same pull request; elsewhere, add tests for real behavior changes only.
 scope: universal
 applies_to: []
-tags: [tests, pull-requests, coverage]
+tags: [pull-requests, coverage]
 params:
   strict_areas: the parts of the code where every logic change needs a test
 requires: []

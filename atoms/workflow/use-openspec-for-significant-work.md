@@ -58,7 +58,7 @@ sources:
 ## Rule
 
 - When a change needs a design (an open question, wide reach or a new mechanism), plan it as an OpenSpec
-  change in the repository: propose, then apply, then archive. Specs and changes live under `openspec/`
+  change in the repo: propose, then apply, then archive. Specs and changes live under `openspec/`
   and are committed with the code.
 - Before proposing, check that the project is set up: an `openspec/` folder exists and `openspec --version`
   runs. If either is missing, say so and ask before installing anything. The CLI is the npm package
@@ -85,6 +85,6 @@ reason.
 
 ## Notes
 
-This atom picks a tool. It is not the rule about which work needs a design: that threshold is a separate
-atom, required here. The workflow is advisory. Nothing stops a feature from shipping without a change
-folder unless a check is added.
+This atom picks a tool. It is not the rule about which work needs a design: that threshold is
+`workflow/design-docs-only-for-open-questions`, required here. The workflow is advisory.
+Nothing stops a feature from shipping without a change folder unless a check is added.

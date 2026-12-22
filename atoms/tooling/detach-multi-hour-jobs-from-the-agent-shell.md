@@ -5,7 +5,7 @@ kind: rule
 summary: Start a job that runs for hours fully detached (nohup or setsid) with a log the user can tail; never as the agent shell's background child.
 scope: universal
 applies_to: []
-tags: [shell, long-runs, background]
+tags: [shell, long-runs, background-processes]
 params: {}
 requires: []
 conflicts: []
@@ -31,9 +31,9 @@ sources:
 
 ## Rule
 
-- A job that runs for hours (mutation testing, a full data migration) is started detached from the agent:
-  `nohup … >> <log> 2>&1 </dev/null &`, or `setsid`, with the log in a place the user can `tail -f`.
-- Do not start it as the agent shell's own background job.
+- A job that runs for hours (mutation testing, a full data migration) is started detached from your shell:
+  `nohup ... >> <log> 2>&1 </dev/null &`, or `setsid`, with the log in a place the user can `tail -f`.
+- Do not start it as your shell's own background job.
 - Afterwards, do not kill, wait on or re-parent that process unless the user asks.
 
 ## Why

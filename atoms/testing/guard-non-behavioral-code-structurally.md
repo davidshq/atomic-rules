@@ -5,7 +5,7 @@ kind: rule
 summary: Code that exists for speed or safety but changes no output, such as an index-reaching predicate, needs a check that it is present and a comment why.
 scope: universal
 applies_to: []
-tags: [testing, performance, regressions]
+tags: [performance, regressions]
 params: {}
 requires: []
 conflicts: []

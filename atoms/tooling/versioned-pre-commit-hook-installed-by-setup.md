@@ -3,8 +3,8 @@ id: tooling/versioned-pre-commit-hook-installed-by-setup
 title: A versioned pre-commit hook, installed by the setup script
 kind: guard
 summary: Keep the pre-commit hook in the repo, have it lint only staged files by type, and have the setup scripts install it so every checkout runs it.
-scope: stack
-applies_to: [git]
+scope: universal
+applies_to: []
 tags: [lint, hooks, pre-commit]
 params: {}
 requires: []
@@ -60,5 +60,5 @@ only staged files keeps the hook fast enough that nobody turns it off.
 ## Notes
 
 The source's hook runs RuboCop on Ruby, ESLint and Prettier on JavaScript and TypeScript, and Stylelint
-on CSS. A hook does not stop an agent that never commits; the companion rule has the agent run the same
-checks before handing over.
+on CSS. A hook does not stop an agent that never commits;
+`testing/run-the-commit-hook-checks-before-handing-over` has the agent run the same checks itself.

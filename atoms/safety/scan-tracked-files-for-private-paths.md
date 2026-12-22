@@ -32,7 +32,7 @@ sources:
 A script walks every tracked file (and, with a flag, new untracked files that git does not ignore) and
 reports each line that holds:
 
-- a drive path (`C:\Users\…`, `D:\work\…`) or its POSIX form (`/c/Users/…`);
+- a drive path (`C:\Users\...`, `D:\work\...`) or its POSIX form (`/c/Users/...`);
 - a home folder (`/home/<name>/`, `/Users/<name>/`);
 - a temp folder (`AppData\Local\Temp`);
 - a network share (`\\host\share`).

@@ -16,6 +16,10 @@ would pass 120 characters, then as an indented block, `params` and `sources` as 
 blocks, and strings quoted only where YAML needs it. An atom in any other style is an
 error; --fix rewrites it, and never touches the body.
 
+The body is checked against the part of the "House style" in atom-format.md that a program
+can check: section order, ASCII punctuation, line length (errors) and word choice (warnings).
+Those are fixed by hand.
+
 Exit code 1 when an atom has an error. Warnings do not fail the run. Under GitHub
 Actions, errors and warnings are also printed as annotations on the files.
 
@@ -56,6 +60,21 @@ FIELD_ORDER = (
     "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
     "requires", "conflicts", "related", "enforced_by", "status", "sources",
 )
+SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes")
+MAX_BODY_LINE = 110  # outside code blocks and tables
+
+# The house style's one word per concept: (pattern, what to write instead).
+WORDS = [
+    (re.compile(r"\brepositor(?:y|ies)\b", re.I), "repo"),
+    (re.compile(r"\bPRs?\b"), "pull request"),
+    (re.compile(r"\bhelper agents?\b", re.I), "subagent"),
+    (re.compile(r"\b(?:front|back)-end\b", re.I), "frontend or backend"),
+    (re.compile(r"\bfront matter\b", re.I), "frontmatter"),
+    (re.compile(r"\b(?:allow|deny)-list", re.I), "allowlist or denylist"),
+    (re.compile(r"\b(?:\w+n't|(?:it|that|there)'s|(?:you|they|we)'(?:re|ll|ve))\b", re.I),
+     "the words in full"),
+    (re.compile(r"\b(?:e\.g|i\.e)\.", re.I), "for example, or that is"),
+]
 YAML_SERIES = "6.0."  # the PyYAML series whose output defines the canonical style
 MAX_LINE = 120  # a list whose one-line form is longer goes in block style
 SOURCE_ORDER = ("repo", "commit", "path", "locator", "origin", "backed_by", "date")
@@ -149,6 +168,65 @@ def canonical_text(meta: dict, body: str) -> str:
     return "---\n" + canonical_frontmatter(meta) + "---" + body
 
 
+def prose_lines(body: str) -> list[str]:
+    """Return the body's lines without its fenced code blocks."""
+    lines: list[str] = []
+    fenced = False
+    for line in body.split("\n"):
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        elif not fenced:
+            lines.append(line)
+    return lines
+
+
+def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
+    """Check the mechanical part of the house style in atom-format.md."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    prose = prose_lines(body)
+
+    headings = [line.rstrip() for line in prose if re.match(r"#{1,6} ", line)]
+    allowed = (KINDS.get(meta.get("kind")), *SECTIONS_AFTER_PAYLOAD)
+    for heading in headings:
+        if heading not in allowed:
+            errors.append(f"`{heading}` is not a section of this kind of atom")
+    known = [heading for heading in headings if heading in allowed]
+    if known != [heading for heading in allowed if heading in known]:
+        errors.append("each section appears once, in the order " + ", ".join(filter(None, allowed)))
+
+    for line in prose:
+        if len(line) > MAX_BODY_LINE and not line.lstrip().startswith("|"):
+            errors.append(f"a line is {len(line)} characters, over {MAX_BODY_LINE}: {line[:40]!r}...")
+
+    title, summary = str(meta.get("title") or ""), str(meta.get("summary") or "")
+    params = meta.get("params") if isinstance(meta.get("params"), dict) else {}
+    if title.endswith("."):
+        errors.append("`title` ends with a period")
+    if summary and not summary.endswith("."):
+        errors.append("`summary` does not end with a period")
+    for name, text in params.items():
+        text = str(text or "")
+        if text.endswith(".") or re.match(r"[A-Z][a-z]", text):
+            errors.append(f"param `{name}`: describe it with no capital and no final period")
+    if str(meta.get("id")).split("/")[0] in (meta.get("tags") or []):
+        errors.append("a tag repeats the atom's domain")
+
+    # A symbol shown as itself, alone in backticks, may be non-ASCII.
+    text = "\n".join([title, summary, *map(str, params.values()), body])
+    odd = sorted(set(re.findall(r"[^\x00-\x7F]", re.sub(r"`[^\x00-\x7F]`", "", text))))
+    if odd:
+        errors.append(f"non-ASCII characters: {' '.join(odd)}")
+
+    # Quoted words and code are left alone.
+    words = "\n".join([title, summary, *map(str, params.values()), *prose])
+    words = re.sub(r"`[^`]*`|\"[^\"]*\"", "", words)
+    for pattern, instead in WORDS:
+        for found in sorted(set(pattern.findall(words))):
+            warnings.append(f"house style: {found!r}; write {instead}")
+    return errors, warnings
+
+
 def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     """Return the errors and the warnings of one atom."""
     errors: list[str] = []
@@ -176,6 +254,8 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
         errors.append(f"`scope` must be one of {sorted(SCOPES)}")
     if meta.get("scope") == "stack" and not meta.get("applies_to"):
         errors.append("`scope: stack` needs `applies_to`")
+    if "git" in (meta.get("applies_to") or []):
+        errors.append("`applies_to` lists git, which every adopter is assumed to use")
     if meta.get("status") not in STATUSES:
         errors.append(f"`status` must be one of {sorted(STATUSES)}")
 
@@ -211,7 +291,8 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
             warnings.append(f"the frontmatter holds {what}")
         if pattern.search(body):
             warnings.append(f"the body holds {what}")
-    return errors, warnings
+    style_errors, style_warnings = check_style(meta, body)
+    return errors + style_errors, warnings + style_warnings
 
 
 def render_index(atoms: dict[str, dict]) -> str:

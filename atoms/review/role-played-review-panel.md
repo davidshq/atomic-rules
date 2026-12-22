@@ -5,7 +5,7 @@ kind: rule
 summary: Define "the panel" as a fixed set of reviewer roles the agent plays itself, and give its view and recommendation with every decision put to the user.
 scope: personal
 applies_to: []
-tags: [review, decisions]
+tags: [decisions]
 params:
   roles: the fixed roles of the panel
 requires: []
@@ -32,7 +32,7 @@ sources:
 ## Rule
 
 "The panel" means a review by these roles: {{roles}}, and any other role that fits the topic (name the
-extra roles and say why). Play the panel yourself, inline; it is not a set of helper agents. When a
+extra roles and say why). Play the panel yourself, inline; it is not a set of subagents. When a
 decision is put to the user, the panel's view comes with it, unasked, with its recommendation.
 
 ## Why

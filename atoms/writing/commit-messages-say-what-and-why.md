@@ -2,7 +2,7 @@
 id: writing/commit-messages-say-what-and-why
 title: A commit message says what changed and why
 kind: rule
-summary: A subject of about 50 characters that completes "If applied, this commit will…", and a body wrapped at 72 that names the specific behaviors, files or fixes.
+summary: A subject of about 50 characters that completes "If applied, this commit will ...", and a body wrapped at 72 that names the specific behaviors, files or fixes.
 scope: universal
 applies_to: []
 tags: [commit-messages]
@@ -32,7 +32,7 @@ sources:
 ## Rule
 
 A commit message has a subject of about 50 characters that completes the sentence "If applied, this
-commit will …", and a body wrapped at 72 characters that says what changed and why. The body names the
+commit will ...", and a body wrapped at 72 characters that says what changed and why. The body names the
 specific behaviors, files or fixes that changed. It does not say "match the code" or "update specs".
 
 ## Why

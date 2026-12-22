@@ -5,7 +5,7 @@ kind: rule
 summary: Behavior a simulated DOM cannot run (layout, scrolling, observers, focus traps) needs a real-browser test; a cosmetic style tweak needs no new one.
 scope: universal
 applies_to: []
-tags: [testing, e2e, layers]
+tags: [e2e, layers]
 params: {}
 requires: []
 conflicts: []
@@ -39,6 +39,14 @@ sources:
 
 ## Why
 
-A unit test that stubs the very thing under test passes whatever the code does. The counterweight is
-there because "prefer browser tests" alone pushed agents to ask for an end-to-end test for every cosmetic
-tweak.
+A unit test that stubs the very thing under test passes whatever the code does. A browser test for every
+change is the opposite failure: it is slow, and a cosmetic tweak gives it nothing to check.
+
+## Seen in practice
+
+"Prefer browser tests" alone pushed agents to ask for an end-to-end test for every cosmetic tweak, so
+the counterweight was added.
+
+## Notes
+
+Added in review (2026-12-22), not in the source: the second sentence of the Why.

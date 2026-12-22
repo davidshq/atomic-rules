@@ -47,16 +47,16 @@ A rule that fails on every old occurrence either never gets turned on or gets a 
 then it stops new code from doing nothing. A count per file lets the rule go on today: the old code
 stays as it is, nothing new is added, and the count can only fall.
 
+## Seen in practice
+
+The source counts two patterns in its frontend controllers, direct listeners on `document` and
+assignments to `innerHTML`, and records the allowance in a JSON file keyed by controller path. The
+rule's message names the replacement to use: framework-managed actions, or server-rendered markup with
+targets.
+
 ## Notes
 
 Be plain about what a count cannot see. It stops growth, but it does not notice an old occurrence
 replaced by a different one in the same file, and a pattern match misses aliases and computed names.
 The source writes these limits down beside the rule, so nobody takes a green lint run for more than it
 proves.
-
-## Seen in practice
-
-The source counts two patterns in its front-end controllers, direct listeners on `document` and
-assignments to `innerHTML`, and records the allowance in a JSON file keyed by controller path. The
-rule's message names the replacement to use: framework-managed actions, or server-rendered markup with
-targets.

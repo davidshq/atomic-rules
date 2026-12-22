@@ -36,12 +36,12 @@ This usually happens when the dependency folder was installed on the host and is
 container, or the reverse. Reinstalling from the lockfile is a known, safe fix; reporting it as a
 blocker hands the user a one-command job.
 
-## Notes
-
-This is a narrow, named remedy. A project that also lists known environment faults to report as "not
-tested" can hold both: this repair is tried first, and only then does the failure count as the
-environment's.
-
 ## Variants
 
 The source uses `yarn install --frozen-lockfile --check-files` inside the running dev container.
+
+## Notes
+
+This is a narrow, named remedy. A project that also adopts
+`testing/environment-failure-is-not-a-product-failure` can hold both: this repair is
+tried first, and only then does the failure count as the environment's.

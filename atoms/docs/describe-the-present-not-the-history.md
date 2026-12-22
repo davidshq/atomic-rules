@@ -5,9 +5,9 @@ kind: rule
 summary: When a fact changes, rewrite the sentence that states it; do not leave the old text and append "since then" or "as of" notes.
 scope: universal
 applies_to: []
-tags: [documents, updates]
+tags: [documentation, updates]
 params:
-  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
+  archive: 'where completed and superseded documents go: a folder, or a single file with a section per document'
 requires: []
 conflicts: []
 related:

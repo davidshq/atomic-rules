@@ -5,7 +5,7 @@ kind: guard
 summary: Lint fails on a test focus marker left in the code (such as `.only` or `fit`), so a debugging run cannot silently shrink the suite to a few tests.
 scope: universal
 applies_to: []
-tags: [lint, tests, ci]
+tags: [lint, ci]
 params:
   focus_markers: the framework's markers that run only some tests, such as `it.only` or `fdescribe`
 requires: []

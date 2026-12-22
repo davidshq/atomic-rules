@@ -1,7 +1,8 @@
 # The atom format
 
 An atom is one markdown file: `atoms/<domain>/<slug>.md`. Its `id` is `<domain>/<slug>`.
-`scripts/check_library.py` checks everything on this page and writes `INDEX.md`.
+`scripts/check_library.py` checks the format, and the part of the house style that a program can
+check, and writes `INDEX.md`. The rest of the house style is for whoever writes or reviews an atom.
 
 ## Template
 
@@ -59,13 +60,13 @@ like, then run `--fix`.
 | field | required | meaning |
 |---|---|---|
 | `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. |
-| `title` | yes | The rule as a short imperative phrase. |
+| `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. |
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
-| `summary` | yes | One sentence, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
+| `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
 | `scope` | yes | `universal`, `stack` or `personal` (below). |
 | `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool. Examples: `[rust]`, `[windows]`, `[claude-code]`. |
-| `tags` | no | Free words for searching. |
-| `params` | no | A mapping of placeholder name to what it stands for. Every `{{name}}` in the body is listed here. |
+| `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. |
+| `params` | no | A mapping of placeholder name to what it stands for, as a phrase with no capital and no final period ("the path of the decision log"). Every `{{name}}` in the body is listed here. |
 | `requires` | no | Atoms this one makes no sense without. |
 | `conflicts` | no | Atoms that cannot be adopted together with this one. |
 | `related` | no | Atoms a reader of this one may also want. |
@@ -82,11 +83,13 @@ like, then run `--fix`.
 | `procedure` | Ordered steps for one occasion. It belongs in a skill or a command. | `## Steps` |
 | `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
 
-Every atom also has `## Why`. `## Seen in practice`, `## Variants` and `## Notes` are optional.
+Every atom also has `## Why`. `## Seen in practice`, `## Variants` and `## Notes` are optional. The
+sections come in that order, after the payload, and there are no others.
 
 ### `scope`
 
-- `universal`: holds for any project and any stack.
+- `universal`: holds for any project and any stack. Git is assumed: an atom that needs only git is
+  `universal`, and `git` is never listed in `applies_to`.
 - `stack`: holds only with a certain language, OS or tool. Name it in `applies_to`.
 - `personal`: a matter of taste that another careful person could decide the other way (a spelling
   convention, a tone). It is kept so that a profile can pick it, never so that it is pressed on anyone.
@@ -116,8 +119,56 @@ there with nothing else. That means:
 - imperative, specific, and with the trigger stated: *when* does this apply;
 - a `{{placeholder}}` wherever an adopter must fill in their own value, each one listed in `params`.
 
-`## Why` holds the general reason. `## Seen in practice` holds the incident that prompted the rule,
-retold without names, quotes or project nouns unless they are needed to understand it.
+The other sections each hold one thing:
+
+- `## Why`: the general reason, true for any adopter. The adopt-atoms skill renders it into other
+  repos together with the payload, so what happened in the source does not belong here.
+- `## Seen in practice`: the incident that prompted the rule, or how the source applies it, retold
+  without names, quotes or project nouns unless they are needed to understand it.
+- `## Variants`: the source's value for a placeholder, or another source's different form of the rule.
+- `## Notes`: limits, relations to other atoms, why an atom is `personal`, and what a review changed.
+
+## House style
+
+These are the library's standards for wording and layout. To change one, change it here first, then in
+the checker if it checks it, then in every atom, all in one change.
+
+**The checker reports these:**
+
+- Punctuation is plain ASCII: straight quotes, `-`, `...`, `->`. Two exceptions: a symbol shown as
+  itself, alone in backticks, and `sources`, where a locator quotes its file exactly.
+- Lines are at most 110 characters; wrap prose at about 100. Code blocks and tables are exempt.
+- One word per concept, and no contractions or Latin abbreviations:
+
+  | write | not |
+  |---|---|
+  | repo | repository |
+  | pull request | PR |
+  | subagent | helper agent |
+  | frontend, backend | front-end, back-end |
+  | frontmatter | front matter |
+  | allowlist, denylist | allow-list, deny-list |
+  | do not, cannot | don't, can't |
+  | for example, that is | e.g., i.e. |
+
+  A word that is quoted or in backticks is left alone. The checker only warns about these, because a
+  match can be right in its context.
+
+**A person or an agent checks these:**
+
+- The payload of a `rule` or a `procedure` speaks to the agent as "you", mostly in the imperative. A
+  `guard` or a `pattern` describes a setup, and may say "the agent".
+- The person the agent works for is "the user". The branch work is merged into is "the main branch".
+- The repo a rule came from is "the source", and a second one "a second source". Neither appears in the
+  payload or in `## Why`.
+- List items that finish the sentence above them start in lowercase and end with `;`, the last with
+  `.`. Items that are sentences start with a capital and end with `.`.
+- `{{name}}` is a value the adopter fills in once. `<name>` is a value that differs at each use.
+- In `## Notes`, another atom is named by its id in backticks, not as "the companion rule".
+- What a review changed is recorded at the end of `## Notes`: "Added in review (<date>), not in the
+  source: ...". A correction starts with "Corrected in review (<date>)".
+
+Ids and param names are not restyled once published, because adopters' manifests name them.
 
 ## A guard that carries code
 

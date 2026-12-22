@@ -5,7 +5,7 @@ kind: rule
 summary: When code in two languages must agree on a format, check in one fixture that both test suites read; changing either side then fails one of them.
 scope: universal
 applies_to: []
-tags: [contracts, fixtures, tests]
+tags: [contracts, fixtures]
 params: {}
 requires: []
 conflicts: []

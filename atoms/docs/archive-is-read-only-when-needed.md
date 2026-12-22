@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [archive, context]
 params:
-  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
+  archive: 'where completed and superseded documents go: a folder, or a single file with a section per document'
 requires: []
 conflicts: []
 related: [docs/completed-work-moves-to-the-archive]

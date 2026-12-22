@@ -5,7 +5,7 @@ kind: rule
 summary: Before proposing a gate, script or check, read what the neighboring gate actually runs and confirm the tool does not already do it.
 scope: universal
 applies_to: []
-tags: [tooling, gates, verification]
+tags: [tools, gates, verification]
 params: {}
 requires: []
 conflicts: []

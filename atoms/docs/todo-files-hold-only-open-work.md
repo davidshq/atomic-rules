@@ -5,7 +5,7 @@ kind: rule
 summary: A done to-do item is removed, not ticked or archived; what is worth keeping about it goes into the permanent document it belongs to.
 scope: universal
 applies_to: []
-tags: [todo, documents]
+tags: [todo, documentation]
 params: {}
 requires: []
 conflicts: []

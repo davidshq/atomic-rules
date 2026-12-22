@@ -7,7 +7,7 @@ scope: stack
 applies_to: [postgres]
 tags: [migrations, locks, postgres]
 params:
-  lock_timeout: How long an alter may wait for its lock before failing, such as 5s.
+  lock_timeout: how long an alter may wait for its lock before failing, such as 5s
 requires: []
 conflicts: []
 related: [database/migrations-harden-when-another-database-runs-them]
@@ -32,8 +32,8 @@ sources:
 ## Rule
 
 - A file that runs `ALTER TABLE`, `ALTER TYPE`, `CREATE INDEX` on an existing table, or similar starts
-  with `SET lock_timeout = '{{lock_timeout}}'` and contains that one alter and nothing else: no index, no backfill, no
-  function rewrite.
+  with `SET lock_timeout = '{{lock_timeout}}'` and contains that one alter and nothing else: no index,
+  no backfill, no function rewrite.
 - Each of these gets its own later file, after the alter has committed: a data backfill, `SET NOT NULL`,
   a column comment, an index, `VALIDATE CONSTRAINT`. A backfill that disables a trigger is three files:
   disable, update, enable.

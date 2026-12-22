@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [mutation-testing, machine-time]
 params:
-  trunk: The remote-tracking trunk branch, such as origin/main.
+  trunk: the remote-tracking trunk branch, such as origin/main
 requires: []
 conflicts: []
 related:

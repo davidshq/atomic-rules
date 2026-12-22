@@ -3,11 +3,11 @@ id: git/judge-trunk-by-the-remote-branch
 title: Judge the trunk by the remote branch, not local main
 kind: rule
 summary: To say how far a branch is from trunk or what to rebase onto, fetch and use origin/main; local main lags because fetch never updates it.
-scope: stack
-applies_to: [git]
-tags: [git, diagnosis]
+scope: universal
+applies_to: []
+tags: [diagnosis]
 params:
-  trunk: The remote-tracking trunk branch, such as origin/main.
+  trunk: the remote-tracking trunk branch, such as origin/main
 requires: []
 conflicts: []
 related: [testing/mutation-testing-runs-incrementally]

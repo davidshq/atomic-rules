@@ -5,7 +5,7 @@ kind: rule
 summary: Never stage, commit, push or open a pull request unless the user asked for that in this turn; a request for a commit message gets text only.
 scope: universal
 applies_to: []
-tags: [git, consent, commits]
+tags: [consent, commits]
 params: {}
 requires: []
 conflicts: []

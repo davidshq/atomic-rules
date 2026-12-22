@@ -30,8 +30,8 @@ sources:
 
 ## Rule
 
-Write `SET search_path = …` and any other per-function setting in the function's own definition. Do not
-apply it afterwards with `ALTER FUNCTION … SET`. This holds for every function, not only
+Write `SET search_path = ...` and any other per-function setting in the function's own definition. Do not
+apply it afterwards with `ALTER FUNCTION ... SET`. This holds for every function, not only
 `SECURITY DEFINER` ones.
 
 ## Why

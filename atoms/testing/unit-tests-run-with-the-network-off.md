@@ -46,7 +46,7 @@ the job says what it expects to need and what it does not.
 
 ## Seen in practice
 
-The source runs its front-end tests and lint, and its scheduled mutation run, with no network. A comment
+The source runs its frontend tests and lint, and its scheduled mutation run, with no network. A comment
 records that no database, identity provider, search endpoint or model service is needed. The two
 backend tests that call a real model skip elsewhere, and run only in the one job that starts a small
 local model server.

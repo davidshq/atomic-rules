@@ -5,7 +5,7 @@ kind: rule
 summary: Reviews, status rewrites and questions about kept behaviors are done once per merge; open questions wait on a silent list.
 scope: universal
 applies_to: []
-tags: [documents, cadence]
+tags: [documentation, cadence]
 params: {}
 requires: []
 conflicts: []

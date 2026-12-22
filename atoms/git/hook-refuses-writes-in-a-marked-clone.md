@@ -3,9 +3,9 @@ id: git/hook-refuses-writes-in-a-marked-clone
 title: A tracked hook refuses commits in a clone marked read-only
 kind: guard
 summary: Tracked pre-commit and pre-push hooks refuse when a per-clone git config flag marks it read-only; unmarked clones pass, and the machine is never guessed.
-scope: stack
-applies_to: [git]
-tags: [git, hooks, enforcement]
+scope: universal
+applies_to: []
+tags: [hooks, enforcement]
 params: {}
 requires: []
 conflicts: []
@@ -48,7 +48,7 @@ sources:
 
 ## Why
 
-A written rule did not stop writes in the wrong clone, even with the rule in context; a hook that refuses
+A written rule can be in context and still not stop a write in the wrong clone. A hook that refuses
 does.
 
 ## Seen in practice

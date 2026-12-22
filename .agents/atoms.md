@@ -2,22 +2,24 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit 8d8bce7a4a4ef9155ef8c872b32e191359b8f172, rendered 2026-12-21.
+From https://github.com/davidshq/atomic-rules at commit 15c90f701c1cf22c19143a3ec659e16c90ca09eb, rendered 2026-12-22.
+`writing/ascii-only` was rendered from uncommitted changes on top of that commit.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
 
 ## The user owns the index
-<!-- atom: git/user-owns-the-index · draft -->
+<!-- atom: git/user-owns-the-index - draft -->
 
 Never stage or unstage files, and never stash or unstash. That covers `git add`, `git rm --cached`,
 `git reset`, `git restore --staged`, `git stash`, and `git commit -a` or `git commit <paths>`, which
-stage implicitly. Never change what the user has staged. Leave your changes in the working tree and
-say which files to stage.
+stage implicitly. The one exception: move or rename a tracked file with `git mv`, which stages only that
+move. Never change what the user has staged. Leave your changes in the working tree and say which files
+to stage.
 
-Files may show up staged without your doing anything, because the editor or the user staged them.
-Leave them alone. To remove a file, delete it with a plain `rm`. To test old code, copy files to a
-scratch folder and back instead of stashing.
+Files may show up staged without your doing anything, because the editor or the user staged them. Leave
+them alone. To remove a file you created, delete it with a plain `rm`; deleting a tracked file is the
+user's call. To test old code, copy files to a scratch folder and back instead of stashing.
 
 `git cherry-pick` and `git merge` change the index too: run one only after asking for and getting
 approval for that specific pick or merge. Once a merge is approved, resolving its conflicts may stage
@@ -31,10 +33,25 @@ mixes its changes with what the user had already chosen, and the user can no lon
 approved.
 
 ## Move tracked files with git mv
-<!-- atom: git/rename-tracked-files-with-git-mv · draft -->
+<!-- atom: git/rename-tracked-files-with-git-mv - draft -->
 
 Move or rename a file that git tracks with `git mv`, never with a plain `mv` or by writing a new file
 and deleting the old one. Deleting a tracked file is the user's call: say which file and why.
 
 **Why:** `git mv` records the change as a rename, so `git log --follow` and blame keep working. A plain move
 shows as a deletion and an unrelated new file, and a reviewer cannot see what changed inside it.
+
+## Use only ASCII characters
+<!-- atom: writing/ascii-only - draft -->
+
+Use only ASCII characters in what you write: prose, chat, and source files, including identifiers,
+comments and log messages. For example, write straight quotes, `-`, `...`, `->` and `<=`, and "in"
+rather than `∈`.
+
+Keep non-ASCII characters where the content needs them: people's names, quoted text, text in a
+language that uses them, interface text where the project already uses them, and code or tests that
+process such characters.
+
+**Why:** Non-ASCII characters are often hard to type, search for and diff, and some tools mangle them. Some are
+invisible or look the same as an ASCII character, so a stray one in source can break code in a way that
+is hard to see.

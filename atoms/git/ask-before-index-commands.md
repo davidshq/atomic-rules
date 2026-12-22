@@ -43,11 +43,17 @@ Claude Code then shows the user its permission prompt for that one call.
 
 ## Why
 
-The written rule was broken, so the decision was moved to the user. Asking, not refusing, keeps the
-cases where the user does want the agent to stage.
+A written rule holds only when the agent recalls it. Asking, not refusing, moves the decision to the
+user and keeps the cases where the user does want the agent to stage.
+
+## Seen in practice
+
+The written rule alone was broken, so the decision was moved to the user.
 
 ## Notes
 
 Known limits: the hook reads the command's text, so a command that only mentions a staging command
 (a `grep "git add"`, an `echo`) is asked about too; and `git commit <path>`, which stages the path, is
 not caught.
+
+Added in review (2026-12-22), not in the source: the first sentence of the Why.

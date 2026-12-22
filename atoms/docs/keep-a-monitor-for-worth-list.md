@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [decisions, deferral, planning]
 params:
-  monitor_list: The file that lists deliberately deferred options.
+  monitor_list: the file that lists deliberately deferred options
 requires: []
 conflicts: []
 related: [docs/keep-a-not-doing-list, docs/keep-a-dated-decision-log]

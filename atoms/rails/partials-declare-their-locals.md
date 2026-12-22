@@ -5,7 +5,7 @@ kind: rule
 summary: New or substantially changed view partials declare strict locals and get every input from the caller; a partial touched for another task is converted too.
 scope: stack
 applies_to: [rails]
-tags: [views, partials, rails]
+tags: [views, partials]
 params: {}
 requires: []
 conflicts: [code/no-drip-conversions]

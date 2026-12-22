@@ -5,7 +5,7 @@ kind: rule
 summary: A mocked fetch returns a new object on every call, never one shared reference, so a test cannot pass because the code mutated what it read.
 scope: universal
 applies_to: []
-tags: [testing, mocking, state]
+tags: [mocking, state]
 params: {}
 requires: []
 conflicts: []

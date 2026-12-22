@@ -57,5 +57,5 @@ flags each one in the quick checks.
 
 ## Notes
 
-Ruff's D1xx checks cover public names only. The rule also asks for docstrings on private names and
-nested helpers, which stays a written rule.
+Ruff's D1xx checks cover public names only. `python/docstrings-on-everything` also asks for them on private
+names and nested helpers, which stays a written rule.

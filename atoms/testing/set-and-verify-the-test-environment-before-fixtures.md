@@ -35,5 +35,5 @@ environment, so a script that forgets to switch wipes the development database t
 
 ## Variants
 
-In the source: Rails, `RAILS_ENV=test`, run inside a server container that inherits
+The source uses Rails with `RAILS_ENV=test`, run inside a server container that inherits
 `RAILS_ENV=development`.

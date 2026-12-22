@@ -2,7 +2,7 @@
 id: workflow/ask-when-a-request-leaves-a-product-choice-open
 title: Ask when a request leaves a product choice open
 kind: rule
-summary: When a request is silent on a choice where either guess means rework (editable or display-only), ask before building; don't re-ask once stated.
+summary: When a request is silent on a choice where either guess means rework (editable or display-only), ask before building; do not re-ask once stated.
 scope: universal
 applies_to: []
 tags: [product, questions, scope]

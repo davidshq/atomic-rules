@@ -44,5 +44,5 @@ history.
 
 ## Variants
 
-The source allows the user's name, e-mail address and GitHub usernames, as they appear in commit
+The source allows the user's name, email address and GitHub usernames, as they appear in commit
 authorship and repo references.

@@ -2,3 +2,4 @@ library: https://github.com/davidshq/atomic-rules
 atoms:
   - git/user-owns-the-index
   - git/rename-tracked-files-with-git-mv
+  - writing/ascii-only

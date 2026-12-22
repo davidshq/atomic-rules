@@ -31,7 +31,7 @@ sources:
 ## Rule
 
 For "last updated" fields, examples, fixtures and the year range of a web search, use today's date from
-the environment the agent is given, or from `date +%Y-%m-%d`. Write the full four-digit year. Historical
+the environment you are given, or from `date +%Y-%m-%d`. Write the full four-digit year. Historical
 documents keep the date they actually describe.
 
 ## Why

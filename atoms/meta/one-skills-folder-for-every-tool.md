@@ -25,7 +25,7 @@ sources:
 ## Rule
 
 Keep the project's skills in `{{skills_dir}}`, one folder per skill holding a `SKILL.md` with YAML
-front matter. That folder is the source of truth. A tool that looks for skills elsewhere gets a
+frontmatter. That folder is the source of truth. A tool that looks for skills elsewhere gets a
 symlink to it (for example `.claude/skills -> ../{{skills_dir}}`), never a copy.
 
 When adding or changing a skill, edit it in the shared folder, and keep its instructions free of any

@@ -5,7 +5,7 @@ kind: rule
 summary: Report actionable findings first, ordered by severity, with file and line; if there are none, say so and describe what was checked.
 scope: universal
 applies_to: []
-tags: [review, reporting]
+tags: [reporting]
 params: {}
 requires: []
 conflicts: []

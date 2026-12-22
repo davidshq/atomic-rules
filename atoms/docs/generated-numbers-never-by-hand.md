@@ -5,7 +5,7 @@ kind: rule
 summary: Counts and other figures that a tool computes are written by that tool, at the moment it runs, never edited by hand or narrated in prose.
 scope: universal
 applies_to: []
-tags: [documents, generated, counts]
+tags: [documentation, generated, counts]
 params: {}
 requires: []
 conflicts: []

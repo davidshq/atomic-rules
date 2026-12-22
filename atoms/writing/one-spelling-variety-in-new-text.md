@@ -10,7 +10,7 @@ params:
   variety: the spelling variety, with a few examples
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, writing/plain-ascii-punctuation]
+related: [writing/smallest-diff-no-churn, writing/ascii-only]
 enforced_by: []
 status: draft
 sources:
@@ -47,4 +47,4 @@ the choice: a sweep creates a large diff for no gain, and respelling copied text
 
 ## Variants
 
-The source: American English ("license", "behavior", "color", "-ize").
+The source uses American English ("license", "behavior", "color", "-ize").

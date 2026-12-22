@@ -5,7 +5,7 @@ kind: rule
 summary: Manual checklist rows are never retired; when an automated test covers one, record that on the row instead of deleting it.
 scope: universal
 applies_to: []
-tags: [manual-testing, regression, coverage]
+tags: [manual-testing, regressions, coverage]
 params: {}
 requires: []
 conflicts: []

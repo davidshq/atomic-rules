@@ -5,7 +5,7 @@ kind: rule
 summary: Push to production only from the exact commit a CI run passed, with no commits since; a green run on an older commit does not count.
 scope: universal
 applies_to: []
-tags: [ci, production, deploy]
+tags: [ci, production, deployment]
 params: {}
 requires: []
 conflicts: []

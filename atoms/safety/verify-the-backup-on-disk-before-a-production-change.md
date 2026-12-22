@@ -35,7 +35,7 @@ sources:
 
 ## Steps
 
-1. Run the backup script yourself when it can run unattended. Do not hand it to the operator.
+1. Run the backup script yourself when it can run unattended. Do not hand it to the user.
 2. Check the result on disk, not only the exit code: the run folder exists, each dump file is present and
    non-empty, each export file has the expected shape and record count. An empty export after a zero
    exit is a failed backup.

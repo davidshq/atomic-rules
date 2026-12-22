@@ -40,4 +40,7 @@ sources:
 ## Why
 
 Where branch pushes do not run CI, the first integration signal would otherwise be a red pull request.
-The precedence clause exists because a user-level rule kept overriding the project's.
+
+## Seen in practice
+
+A user-level rule kept overriding the project's, so the last bullet was added to say which one wins.

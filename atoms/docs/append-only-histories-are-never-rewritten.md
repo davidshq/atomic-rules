@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [documentation, history, cleanup]
 params:
-  history_files: The append-only history files, such as an audit of what each commit changed, a brainstorm log, a log of full test runs.
+  history_files: the append-only history files, such as an audit of what each commit changed, a brainstorm log, a log of full test runs
 requires: []
 conflicts: []
 related:

@@ -5,9 +5,9 @@ kind: rule
 summary: A finished document, or the finished part of one, moves to an archive; only what is open or still in use stays in the live documents.
 scope: universal
 applies_to: []
-tags: [archive, documents]
+tags: [archive, documentation]
 params:
-  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
+  archive: 'where completed and superseded documents go: a folder, or a single file with a section per document'
 requires: []
 conflicts: []
 related: [docs/live-text-says-the-answer-before-archiving, docs/todo-files-hold-only-open-work]

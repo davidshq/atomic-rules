@@ -5,7 +5,7 @@ kind: rule
 summary: Before a review or design verdict, list the facts it depends on (who uses it, scale, lifetime); ask about each one not stated instead of assuming it.
 scope: universal
 applies_to: []
-tags: [review, design, assumptions, panel]
+tags: [design, assumptions, panel]
 params: {}
 requires: []
 conflicts: []

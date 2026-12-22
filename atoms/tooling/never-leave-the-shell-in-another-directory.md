@@ -30,10 +30,10 @@ sources:
 
 ## Rule
 
-- The agent shell's working directory persists between calls, and in some tools it is shared with the
+- Your shell's working directory persists between calls, and in some tools it is shared with the
   commands the user runs from the chat. Do not leave it anywhere but the directory the session opened in.
-- Work in another tree without moving: `git -C <path> …`, absolute paths, or a subshell
-  `( cd <path> && … )`, which returns whether it succeeds or fails. If you must `cd`, `cd` back in the
+- Work in another tree without moving: `git -C <path> ...`, absolute paths, or a subshell
+  `( cd <path> && ... )`, which returns whether it succeeds or fails. If you must `cd`, `cd` back in the
   same call.
 - Before reporting on "the repo", or on output of a command the user ran, confirm which tree you are in.
 

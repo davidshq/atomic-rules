@@ -26,8 +26,9 @@ Follow the rules in `.agents/atoms.md` as well as this file.
 - **Adopting atoms into a repo, or updating them**, follows `.agents/skills/adopt-atoms/SKILL.md`.
   It applies to this repo as well: change `.agents/atoms.yaml` and render again, never write a rule
   straight into this file or into `.agents/atoms.md`.
-- **The atom format** is in `.agents/skills/extract-atomic-rules/references/atom-format.md`. New
-  atoms start as `status: draft`; only the library's owner marks one `reviewed`.
+- **The atom format and the house style** (wording, layout, terms) are in
+  `.agents/skills/extract-atomic-rules/references/atom-format.md`. It is the one home for the library's
+  standards: when the owner settles a new one, write it there. New atoms start as `status: draft`; only the library's owner marks one `reviewed`.
 - **After any change under `atoms/` or `sources/`**, run the checker and fix every error:
 
   ```bash
@@ -50,7 +51,7 @@ are not affected.
 
 Before cloning:
 
-1. Turn on Developer Mode (Settings → System → For developers), or run Git as an administrator.
+1. Turn on Developer Mode (Settings -> System -> For developers), or run Git as an administrator.
 2. Run `git config --global core.symlinks true`.
 
 To repair a clone made without that setting: run step 2, delete the `.claude/skills` file, then run

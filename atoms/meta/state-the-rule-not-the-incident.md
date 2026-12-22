@@ -25,7 +25,7 @@ sources:
 
 When you add a rule to a document because something went wrong, write the rule and, if it is not
 obvious, why it holds. Do not write an account of the occurrence: its date, how many records it
-affected, "this bit us on…".
+affected, "this bit us on...".
 
 Keep a detail of the instance only when it carries weight: when it teaches an edge case that the rule
 alone would not convey.
@@ -37,6 +37,6 @@ changes. A later reader cannot check them, and they read as clutter around the r
 
 ## Notes
 
-This is `personal`: it conflicts with keeping each rule's incident beside it, which another careful
+This is `personal`: it conflicts with `meta/a-rule-carries-its-incident`, which another careful
 maintainer chooses so that the rule's purpose and edges stay visible. The two agree that a non-obvious
 reason belongs with the rule; they differ on whether the story of what happened does.

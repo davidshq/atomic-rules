@@ -7,8 +7,8 @@ scope: universal
 applies_to: []
 tags: [migrations, comments, documentation]
 params:
-  dev_log: Where maintainers record how things were found and measured.
-  decision_records: Where standing decisions are recorded, such as ADRs or a decision log.
+  dev_log: where maintainers record how things were found and measured
+  decision_records: where standing decisions are recorded, such as ADRs or a decision log
 requires: []
 conflicts: []
 related:

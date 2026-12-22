@@ -24,7 +24,7 @@ correction or request:
 - `code/extract-on-the-second-copy` (the maintainer's DRY ruling, 2026-12-06);
 - `workflow/weigh-build-refuse-wait-and-reuse-equally` (two corrections, 2026-10-03);
 - `testing/offer-a-signed-in-view-of-the-change` (the user asked for it, 2026-11-01);
-- `writing/plain-ascii-punctuation` (the user caught curly quotes and a math symbol, 2026-09-08/09);
+- `writing/ascii-only` (the user caught curly quotes and a math symbol, 2026-09-08/09);
 - `web/critique-the-design-of-a-visible-change` (split in review from `testing/prove-ui-changes-with-screenshots`),
   `sourcing/check-outside-facts-in-their-source` and `web/ui-mockups-as-dated-html-files` (2026-11-02);
 - the "small tweaks need no plan" addition to `workflow/design-docs-only-for-open-questions` (2026-11-02).
@@ -131,7 +131,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R testing-patterns, parallel e2e | merged | testing/concurrent-runs-share-no-writable-state | |
 | R ui-removal-consent (+ details) | new | workflow/removing-a-user-facing-control-needs-a-yes | narrower than workflow/preserve-behavior-unless-authorized |
 | R us-english-spelling, spelling | merged | writing/one-spelling-variety-in-new-text | |
-| R us-english-spelling, ASCII punctuation | new | writing/plain-ascii-punctuation | `personal` |
+| R us-english-spelling, ASCII punctuation | new | writing/ascii-only | `personal` |
 | R use-openspec-for-significant-work (+ details) | split | workflow/design-docs-only-for-open-questions, workflow/use-openspec-for-significant-work | threshold merged into the first; the tool choice, setup check, scaffolding by CLI and propose-only went to the second (added later, see below) |
 | R use-system-date | new | writing/use-todays-date-from-the-system | |
 | R verify-before-building | split | workflow/check-the-existing-tool-before-building-a-new-check, sourcing/reproduce-a-mechanism-before-asserting-it, workflow/no-unrequested-hardening | three imperatives, three decisions |

@@ -34,8 +34,9 @@ sources:
 
 Before introducing a structure, find where the project already solves a similar problem, and follow
 that shape. If it solves it in more than one way, follow the newest or the one its docs recommend, not
-one marked deprecated or being migrated away from; if you cannot tell, ask. In a design or a summary of the change, name the file or class you followed. Introduce a
-new pattern only when none fits, and say why.
+one marked deprecated or being migrated away from; if you cannot tell, ask. In a design or a summary
+of the change, name the file or class you followed. Introduce a new pattern only when none fits, and
+say why.
 
 ## Why
 

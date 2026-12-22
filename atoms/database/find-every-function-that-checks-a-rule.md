@@ -37,8 +37,8 @@ sources:
    function, policy, view or trigger, find every one of them that reads the same table. Ask the
    database's catalog, which holds what is installed now (in Postgres, `pg_proc` for function bodies
    and `pg_policies` for row-level security), or a committed schema snapshot whose stamp shows it is
-   current. Don't search the migration files: they hold every old copy of each function, and you can't
-   tell which one is current.
+   current. Do not search the migration files: they hold every old copy of each function, and you
+   cannot tell which one is current.
 2. In the change, list each object you found and say what happened to it: updated to the new rule,
    or left as it was on purpose, with the reason.
 3. Add a test for each object the new rule applies to, so one that was missed makes a test fail.
@@ -50,8 +50,9 @@ rule, and nothing fails until a user meets the difference. The catalog lists the
 
 ## Seen in practice
 
-A sharing change updated two of the four functions that handle pinned items and missed the other two. Both were found by accident, months apart. One catalog query over the twelve functions
-touching that table would have shown all of them at once.
+A sharing change updated two of the four functions that handle pinned items and missed the other two.
+Both were found by accident, months apart. One catalog query over the twelve functions touching that
+table would have shown all of them at once.
 
 ## Notes
 

@@ -37,6 +37,6 @@ After bumping dependencies, and before committing:
 ## Why
 
 A green test suite after an upgrade proves less than it seems to. Unit tests usually stub the very
-packages that changed, and front-end packages often fail only at runtime in a real browser: a renamed
+packages that changed, and frontend packages often fail only at runtime in a real browser: a renamed
 export loaded by an import map, a stylesheet that moved. A few minutes in the running app catch what
 the suite cannot see.

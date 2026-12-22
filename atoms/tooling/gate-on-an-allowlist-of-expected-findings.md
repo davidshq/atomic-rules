@@ -43,7 +43,7 @@ sources:
   expected shapes and exits non-zero on anything outside it.
 - The step that needs the scan (a production push, CI) requires that script to exit 0; reading its
   output is not enough.
-- Assert an allowlist of what may exist, not a deny-list of what may not. A deny-list catches only what
+- Assert an allowlist of what may exist, not a denylist of what may not. A denylist catches only what
   someone thought to name.
 
 ## Why
@@ -56,7 +56,7 @@ allowlist, not more diligence.
 
 The platform's security advisor returned about 153 warnings, about 143 of them the project's documented
 design. Ten real ones, functions callable without signing in, sat inside that wall unnoticed. Separately,
-a deny-list of table privileges missed one privilege on 54 tables and write access for anonymous users on
+a denylist of table privileges missed one privilege on 54 tables and write access for anonymous users on
 about 60 production tables, because nobody had named those.
 
 ## Notes

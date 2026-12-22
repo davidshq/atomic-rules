@@ -34,7 +34,7 @@ sources:
 ## Rule
 
 - Keep rules, skills and commands short: enough to prevent the failure, not exhaustive. An always-on
-  rule is a few sentences, not a Do / Don't / Why essay.
+  rule is a few sentences, not a "Do / Don't / Why" essay.
 - Keep one ledger document with an entry per rule file. When a rule is added or materially changed (a
   new prohibition, a removed clause, a changed scope), write its entry: what it prevents, what
   triggered it, and where the long-form detail lives. Wording fixes need no entry.
@@ -55,5 +55,6 @@ there.
 
 ## Notes
 
-This conflicts with keeping the incident in the rule's own body. The source is not fully consistent
-itself: two of its newest rules still end with a dated **Why** paragraph.
+This conflicts with `meta/a-rule-carries-its-incident`, which keeps the incident in the rule's own
+body. The source is not fully consistent itself: two of its newest rules still end with a dated
+**Why** paragraph.

@@ -5,7 +5,7 @@ kind: rule
 summary: Wait for the pull request's review and commit its fixes before starting the long pre-merge run, so that the run tests the final code once.
 scope: universal
 applies_to: []
-tags: [release, code-review, test-runs]
+tags: [release, review, test-runs]
 params:
   review_wait: how long to wait for a review before asking
 requires: []

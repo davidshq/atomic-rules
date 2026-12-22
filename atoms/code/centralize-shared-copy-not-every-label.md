@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [copy, ui, consistency]
 params:
-  user_guide: Where long, explanatory help text lives, such as the user guide or help center.
+  user_guide: where long, explanatory help text lives, such as the user guide or help center
 requires: []
 conflicts: []
 related:

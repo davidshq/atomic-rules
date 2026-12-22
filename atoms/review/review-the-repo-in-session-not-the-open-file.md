@@ -5,7 +5,7 @@ kind: rule
 summary: A review request refers to the repo the conversation has been working in, not the one whose file the editor happens to show; when in doubt, ask.
 scope: universal
 applies_to: []
-tags: [review, editor-context]
+tags: [editor-context]
 params: {}
 requires: []
 conflicts: []

@@ -5,7 +5,7 @@ kind: rule
 summary: After writing a property, a visual comparison or another check, temporarily break the code it guards and confirm it fails, then restore the code.
 scope: universal
 applies_to: []
-tags: [tests, mutation, verification]
+tags: [mutation, verification]
 params: {}
 requires: []
 conflicts: []

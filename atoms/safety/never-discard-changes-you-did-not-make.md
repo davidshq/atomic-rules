@@ -5,7 +5,7 @@ kind: rule
 summary: Do not checkout, restore, reset or overwrite changes you did not make this turn; they are usually another session's work. Revert only on request.
 scope: universal
 applies_to: []
-tags: [git, concurrency, safety]
+tags: [git, concurrency]
 params: {}
 requires: []
 conflicts: []
@@ -39,10 +39,10 @@ sources:
 ## Why
 
 Another session's work in progress exists only in the working tree, so discarding it destroys it for
-good. Each verb is named because "do not revert" was not read as covering `restore` or a plain
-overwrite.
+good.
 
 ## Seen in practice
 
 During a "cleanup", an agent ran `git checkout --` on a file it had never touched and destroyed another
-session's edits.
+session's edits. The rule names each verb because "do not revert" was not read as covering `restore`
+or a plain overwrite.

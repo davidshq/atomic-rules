@@ -35,7 +35,7 @@ sources:
   page.
 - On yes, make sure the dev server is up, then open that exact view in the user's own browser, already
   signed in as a test user, with a helper script.
-- Do not hand over a bare URL, and do not "open" it in the agent's browser automation, which the user
+- Do not hand over a bare URL, and do not "open" it in your browser automation, which the user
   cannot see.
 
 ## Why

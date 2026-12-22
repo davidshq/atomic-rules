@@ -43,6 +43,11 @@ the job, and say why.
 
 ## Why
 
-The user corrected this twice. First, a review closed on "compose what exists" after the user had asked
-whether to build. Then the corrected rule called the recipe "an option, not the close", which ranked it
-below building. Naming all four as equals is the version that held.
+An agent asked whether to build something answers with a build plan by default, and once corrected tends
+to swing to the opposite default. Naming all four as equals avoids both.
+
+## Seen in practice
+
+The user corrected the rule twice. First, a review closed on "compose what exists" after the user had
+asked whether to build. Then the corrected rule called the recipe "an option, not the close", which
+ranked it below building. Naming all four as equals is the version that held.

@@ -5,7 +5,7 @@ kind: rule
 summary: Use the one supported version of the language runtime, and change every place that selects it together - version files, images, CI and type definitions.
 scope: universal
 applies_to: []
-tags: [versions, ci, dependencies]
+tags: [versioning, ci, dependencies]
 params:
   runtime: the runtime and its supported version
 requires: []

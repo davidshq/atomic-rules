@@ -32,7 +32,7 @@ sources:
 
 ## Rule
 
-- Use the structured question tool only when it is in this agent's tool list.
+- Use the structured question tool only when it is in your tool list.
 - When it is missing or fails, ask in chat: a short question, or numbered options.
 - Never drive a browser or another tool to put a workflow question to the user, and do not retry the
   question tool in a loop once it is clearly unavailable.
@@ -40,4 +40,8 @@ sources:
 ## Why
 
 Skills and commands tell the agent to use the question tool, which not every agent has. Without a stated
-fallback, agents improvised badly, including opening a browser page to ask.
+fallback, the agent has to improvise one.
+
+## Seen in practice
+
+Agents without the tool improvised badly, including opening a browser page to ask.

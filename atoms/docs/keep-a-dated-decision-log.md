@@ -8,7 +8,7 @@ applies_to: []
 tags: [decisions, records]
 params:
   decision_log: the path of the decision log
-  decision_records: Where standing decisions are recorded, such as ADRs or a decision log.
+  decision_records: where standing decisions are recorded, such as ADRs or a decision log
 requires: []
 conflicts: []
 related: [meta/rules-live-in-the-repo-not-agent-memory]

@@ -92,7 +92,7 @@ These rules come from the atomic-rules library and are licensed CC BY 4.0
 manifest; the text is otherwise unchanged.
 
 ## <atom title>
-<!-- atom: <id> · <status> -->
+<!-- atom: <id> - <status> -->
 
 <the atom's payload section: ## Rule, or ## Steps for a procedure, without its heading>
 

@@ -7,7 +7,7 @@ scope: universal
 applies_to: []
 tags: [documentation, maintainers, lessons]
 params:
-  dev_log: Where maintainers record how things were found and measured.
+  dev_log: where maintainers record how things were found and measured
 requires: []
 conflicts: []
 related: [docs/changelog-entry-ships-with-the-change, database/migration-comments-state-the-decision]

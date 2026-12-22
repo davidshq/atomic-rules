@@ -23,7 +23,7 @@ sources:
 
 ## Rule
 
-- Wait for the state an assertion needs (`waitFor`, `findBy…`, polling assertions), never a fixed sleep.
+- Wait for the state an assertion needs (`waitFor`, `findBy...`, polling assertions), never a fixed sleep.
   Debounced saves and toasts that clear themselves are the usual traps.
 - When the app restores a setting from the server after first paint, wait until it has settled before
   acting on it, or a click mid-restore is undone.

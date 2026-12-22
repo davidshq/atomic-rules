@@ -5,7 +5,7 @@ kind: rule
 summary: A pure function with a clear invariant (round trip, aggregation, ordering) gets a property test; each shrunk failure is pinned as an example.
 scope: universal
 applies_to: []
-tags: [property-based-testing, tests]
+tags: [property-based-testing]
 params: {}
 requires: []
 conflicts: []

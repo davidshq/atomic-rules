@@ -24,7 +24,7 @@ sources:
 ## Rule
 
 To compare performance before and after a change, run both on the same machine, alternating them
-(before, after, before, after…), and compare the medians. Do not compare timings from different
+(before, after, before, after...), and compare the medians. Do not compare timings from different
 machines, or a batch of "before" runs with a later batch of "after" runs. Record each run's numbers with
 the commit they came from. Treat performance budgets as soft assertions.
 

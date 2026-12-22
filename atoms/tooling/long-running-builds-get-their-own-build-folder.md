@@ -36,7 +36,7 @@ the project's checks, then fail with "Access is denied" on that file.
 
 ## Seen in practice
 
-A development server left running from the shared debug folder made two runs of the project's quick
+A dev server left running from the shared debug folder made two runs of the project's quick
 checks fail.
 
 ## Variants

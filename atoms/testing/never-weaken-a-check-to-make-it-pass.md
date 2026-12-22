@@ -5,7 +5,7 @@ kind: rule
 summary: When a test, property, scenario or visual comparison fails, fix the code or report the gap; never edit, loosen or mask the check so the new behavior passes.
 scope: universal
 applies_to: []
-tags: [tests, regressions, honesty]
+tags: [regressions, honesty]
 params: {}
 requires: []
 conflicts: []

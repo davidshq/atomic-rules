@@ -5,7 +5,7 @@ kind: rule
 summary: Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there.
 scope: universal
 applies_to: []
-tags: [documents, structure, duplication]
+tags: [documentation, structure, duplication]
 params: {}
 requires: []
 conflicts: []

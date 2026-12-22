@@ -44,7 +44,7 @@ sources:
 
 ## Rule
 
-When the user allows something that the rules otherwise forbid (staging a file, spawning a helper,
+When the user allows something that the rules otherwise forbid (staging a file, spawning a subagent,
 pushing), the yes covers that one command or that one task. Ask again the next time. Do not read a
 past yes as a standing permission unless the user said it was one.
 

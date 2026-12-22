@@ -3,8 +3,8 @@ id: web/undefined-css-variables-fail-the-check
 title: Undefined CSS variables fail the check
 kind: guard
 summary: A script fails when code writes var(--name) for a custom property no stylesheet defines; the browser drops such a declaration without any error.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [css, tokens, silent-failures]
 params: {}
 requires: []

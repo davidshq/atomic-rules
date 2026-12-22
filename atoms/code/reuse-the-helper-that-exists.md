@@ -42,7 +42,7 @@ which is one of the most common review comments.
 
 ## Variants
 
-In the source: controller concerns, model concerns and view helpers; boolean request parameters always
+The source uses controller concerns, model concerns and view helpers; boolean request parameters always
 go through one named helper instead of string comparison.
 
 ## Notes

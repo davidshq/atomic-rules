@@ -5,9 +5,9 @@ kind: rule
 summary: Before an answered question or a finished step moves to the archive, write what it decided into the part of the live document it shapes.
 scope: universal
 applies_to: []
-tags: [archive, documents]
+tags: [archive, documentation]
 params:
-  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
+  archive: 'where completed and superseded documents go: a folder, or a single file with a section per document'
 requires: [docs/completed-work-moves-to-the-archive]
 conflicts: []
 related: []

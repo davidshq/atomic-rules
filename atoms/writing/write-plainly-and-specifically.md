@@ -5,7 +5,7 @@ kind: rule
 summary: 'Short sentences with one idea each, the point first and references after it, and the specifics kept: names, counts, exact messages.'
 scope: universal
 applies_to: []
-tags: [style, documents, replies]
+tags: [style, documentation, replies]
 params: {}
 requires: []
 conflicts: []

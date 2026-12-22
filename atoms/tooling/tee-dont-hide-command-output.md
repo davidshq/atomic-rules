@@ -31,8 +31,8 @@ sources:
 ## Rule
 
 - Run commands so their output reaches a terminal the user can watch.
-- To keep a log, use `tee`, so the same stream stays visible. Do not redirect output to a file only the
-  agent reads.
+- To keep a log, use `tee`, so the same stream stays visible. Do not redirect output to a file only you
+  read.
 - In chat, give the conclusion and the lines that matter, not a pasted log.
 
 ## Why

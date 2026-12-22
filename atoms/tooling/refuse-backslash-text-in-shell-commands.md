@@ -44,10 +44,17 @@ file."
 
 ## Why
 
-The written rule was not enough to stop corrupted files.
+A written rule holds only when the agent recalls it, and the damage is invisible when it happens. A
+refusal at the tool call stops the command before it writes.
+
+## Seen in practice
+
+The written rule alone was not enough to stop corrupted files.
 
 ## Notes
 
-Known limits: each piece of a pipeline is judged alone, so `grep "a\|b" … | sed -n 1,40p` passes, as it
+Known limits: each piece of a pipeline is judged alone, so `grep "a\|b" ... | sed -n 1,40p` passes, as it
 should. A backslash that reaches an interpreter by another route (an `echo` piped into `python -`) is
 not caught, nor is a `sed` script that writes with its own `w` command.
+
+Added in review (2026-12-22), not in the source: the general reason in the Why.

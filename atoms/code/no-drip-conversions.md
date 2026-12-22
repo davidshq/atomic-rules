@@ -5,7 +5,7 @@ kind: rule
 summary: Do not migrate an old pattern file by file as files are touched; convert it in one named change, or leave it.
 scope: universal
 applies_to: []
-tags: [refactoring, migration, scope]
+tags: [refactoring, scope]
 params: {}
 requires: []
 conflicts: [rails/partials-declare-their-locals]
