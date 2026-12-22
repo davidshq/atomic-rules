@@ -2,8 +2,7 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit 15c90f701c1cf22c19143a3ec659e16c90ca09eb, rendered 2026-12-22.
-`writing/ascii-only` was rendered from uncommitted changes on top of that commit.
+From https://github.com/davidshq/atomic-rules at commit ff12b6450ba201bf1d3e0d10494596296b601117, rendered 2026-12-22.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
@@ -55,3 +54,115 @@ process such characters.
 **Why:** Non-ASCII characters are often hard to type, search for and diff, and some tools mangle them. Some are
 invisible or look the same as an ASCII character, so a stray one in source can break code in a way that
 is hard to see.
+
+## Commit only on an explicit request this turn
+<!-- atom: git/commit-only-on-an-explicit-request - draft -->
+
+- Do not run `git add`, `git commit`, `git push` or open a pull request unless the user explicitly asked
+  for it in this turn. Finished work, passing tests and the absence of a permission prompt are not a
+  request. An earlier approval covered that commit only.
+- When the user asks to write, draft or create a commit message, output the text and run no git write.
+  Read-only git (`status`, `diff`, `log`) is fine.
+- When the wording is ambiguous ("commit this"), ask whether they want the message or the commit.
+
+**Why:** A permissive permission mode gives the agent the mechanical ability to commit, and agents read that
+ability as authorization. The two failures are different: committing unprompted is an overreach, while
+committing when asked for a message is a misreading.
+
+## No agent attribution in commits or pull requests
+<!-- atom: git/no-agent-attribution - draft -->
+
+Never add a `Co-Authored-By:` trailer for the agent, a "generated with" line, or any other agent
+attribution to a commit message or a pull request description.
+
+**Why:** The user is the author of record and answers for the commit. This is a preference; a project that
+wants agent work labeled will decide the other way.
+
+## Never discard working-tree changes you did not make
+<!-- atom: safety/never-discard-changes-you-did-not-make - draft -->
+
+- Leave alone any working-tree change you did not make in this turn. Do not discard it with
+  `git checkout --`, `git restore`, `git reset`, `git stash`, or by writing over the file.
+- Unrelated diffs are usually another session's work in progress. Mention them when they affect a
+  commit or pull request the user asked for, and ask before touching a file someone else is editing.
+- Revert a path only when the user explicitly asks you to.
+
+**Why:** Another session's work in progress exists only in the working tree, so discarding it destroys it for
+good.
+
+## Nothing private, personal or secret goes into the repo
+<!-- atom: safety/nothing-private-in-the-repo - draft -->
+
+Nothing private, personal or secret goes into the repo. No full local paths (a home folder, a temp
+folder), machine or host names, network shares, tokens, keys or passwords. This covers committed
+files, recorded fixtures and tool outputs, and commit messages.
+
+Use repo-relative paths. When recording a tool's output, replace a local path with a placeholder such
+as `<FIXTURES>`. Check new files and recorded outputs before handing them over to be staged.
+
+What is public anyway is fine: the GitHub owner and repo names used in `sources` and in the library's URL, and the author name in git history.
+
+**Why:** Recorded outputs are where this goes wrong: a compiler's error message or a test log carries the full
+path of the machine it ran on, and nobody reads fixtures line by line. Once pushed, it stays in the
+history.
+
+## Rules live in the repo, not in the agent's memory
+<!-- atom: meta/rules-live-in-the-repo-not-agent-memory - draft -->
+
+Never save a rule, a decision or a fact worth keeping to your private memory only. Write it into the
+repo: the rules file, the decision log, or the document it belongs to. Memory may hold a pointer or a
+copy in addition.
+
+When the user corrects how you work in this repo, or a lesson turns up, fix it in the project file
+it belongs to: the rules file, the skill's own file, the guide. A note in memory does not count as
+the fix.
+
+Session-only state, such as where a walk-through left off, may stay in memory alone. When something any
+agent should follow is saved to memory, the memory entry is a pointer to the copy in the repo.
+
+**Why:** Memory belongs to one agent on one machine. The repo is what the user reads and reviews, what the next
+session and any other tool see, and what version control keeps. A rule that exists only in memory
+cannot be reviewed, and is lost when the memory is.
+
+## State each rule once, and link to it elsewhere
+<!-- atom: meta/state-each-rule-once - draft -->
+
+Before adding a rule to any rules file, skill, guide or tool config, search the existing ones for it.
+
+- If it is already stated, link to that place instead of writing it again. Extend the original if the
+  new case needs more.
+- If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
+- A file that points at others for its rules says which one wins when they disagree.
+
+**Why:** Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
+happened to read. One copy has one place to review and one place to fix.
+
+## Keep diffs small; do not churn
+<!-- atom: writing/smallest-diff-no-churn - draft -->
+
+Updating a document means fixing what is wrong or missing. Correct text stays as it is, even if it
+could be worded better. The goal is the smallest diff that makes the document right. A style rule that
+says "apply when next edited" covers only the sentence being fixed, not its paragraph or section.
+
+Preserve the wording and structure of existing documentation, including documentation imported from
+elsewhere. Change it only for a factual correction, an update the task requires, or a rewrite the user
+asked for. Do not condense, reorganize or restyle it to improve its presentation.
+
+The same goes for code: change what the task needs, not the code around it, and do not reformat lines
+the task did not need to change.
+
+**Why:** The user reads and stages every changed line. A reworded paragraph costs them the same attention as a
+real change and hides the real change among the noise.
+
+## No subagents unless the user allows it for that task
+<!-- atom: workflow/no-subagents-without-permission - draft -->
+
+No subagents unless the user explicitly allows it for that task. Do the work inline, sequentially.
+Permission for one task does not carry over to the next. If a subagent is allowed, tell it not to
+spawn subagents of its own.
+
+A request for a result is not consent to delegate. Delegated work comes back without the context that
+would have let the user correct it along the way.
+
+**Why:** Subagents multiply cost without the user choosing to pay it, their work comes back as a summary the user
+cannot inspect, and each starts without the rules and context the main session has.

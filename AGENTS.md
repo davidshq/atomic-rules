@@ -28,7 +28,8 @@ Follow the rules in `.agents/atoms.md` as well as this file.
   straight into this file or into `.agents/atoms.md`.
 - **The atom format and the house style** (wording, layout, terms) are in
   `.agents/skills/extract-atomic-rules/references/atom-format.md`. It is the one home for the library's
-  standards: when the owner settles a new one, write it there. New atoms start as `status: draft`; only the library's owner marks one `reviewed`.
+  standards: when the owner settles a new one, write it there. New atoms start as `status: draft`;
+  only the library's owner marks one `reviewed`.
 - **After any change under `atoms/` or `sources/`**, run the checker and fix every error:
 
   ```bash

@@ -148,8 +148,9 @@ but if you would change its payload, say so in your report and leave the payload
 
 ### 6. Write the atoms and the source report
 
-Write each atom as `references/atom-format.md` describes, its house style included, with `status: draft`. Hold the payload to
-this bar: a stranger pastes it into their instructions file, and it makes sense with nothing else.
+Write each atom as `references/atom-format.md` describes, its house style included, with
+`status: draft`. Hold the payload to this bar: a stranger pastes it into their instructions file, and
+it makes sense with nothing else.
 
 Write `sources/<owner>--<repo>.md`:
 

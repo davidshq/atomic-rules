@@ -5,7 +5,8 @@ reason, or a fix to a wrong rule are all welcome.
 
 ## What makes a good atom
 
-The format and the house style are in [atom-format.md](.agents/skills/extract-atomic-rules/references/atom-format.md).
+The format and the house style are in
+[atom-format.md](.agents/skills/extract-atomic-rules/references/atom-format.md).
 In short:
 
 - **One decision per atom.** If a project could adopt one part and decline another, they are two

@@ -167,6 +167,8 @@ the checker if it checks it, then in every atom, all in one change.
 - In `## Notes`, another atom is named by its id in backticks, not as "the companion rule".
 - What a review changed is recorded at the end of `## Notes`: "Added in review (<date>), not in the
   source: ...". A correction starts with "Corrected in review (<date>)".
+- When a review finds an incident in `## Why`, move it to `## Seen in practice` without asking the user
+  first, and show the before and after in the reply. Ask only about real judgment calls.
 
 Ids and param names are not restyled once published, because adopters' manifests name them.
 

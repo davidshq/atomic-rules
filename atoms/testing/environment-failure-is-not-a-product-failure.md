@@ -38,7 +38,7 @@ that works instead. When a check fails in one of those ways:
 - take the known route, or stop and say so, and try once more later;
 - do not troubleshoot the environment or change its settings.
 
-Write known environment faults down where the agent will see them.
+Write known environment faults down where you will see them.
 
 ## Why
 

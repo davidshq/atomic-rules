@@ -3,3 +3,15 @@ atoms:
   - git/user-owns-the-index
   - git/rename-tracked-files-with-git-mv
   - writing/ascii-only
+  - git/commit-only-on-an-explicit-request
+  - git/no-agent-attribution
+  - safety/never-discard-changes-you-did-not-make
+  - id: safety/nothing-private-in-the-repo
+    params:
+      allowed_identity: >-
+        the GitHub owner and repo names used in `sources` and in the library's URL, and the author
+        name in git history
+  - meta/rules-live-in-the-repo-not-agent-memory
+  - meta/state-each-rule-once
+  - writing/smallest-diff-no-churn
+  - workflow/no-subagents-without-permission
