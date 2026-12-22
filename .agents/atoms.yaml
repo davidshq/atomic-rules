@@ -27,3 +27,4 @@ atoms:
       skills_dir: .agents/skills
   - docs/never-hand-edit-generated-files
   - meta/check-that-the-rules-load
+  - tooling/put-content-inside-the-question-dialog

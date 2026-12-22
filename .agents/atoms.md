@@ -2,9 +2,7 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit 5eb606a7e1cf3298dd19888e92f7ba077c4ff590, rendered 2026-12-22.
-`docs/never-hand-edit-generated-files` was rendered from uncommitted changes on top of that commit.
-`meta/check-that-the-rules-load` was rendered from uncommitted changes on top of that commit.
+From https://github.com/davidshq/atomic-rules at commit b104212e94517f385289ff066684e8571e3cb347, rendered 2026-12-22.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
@@ -29,6 +27,7 @@ does not follow `@` imports, open and read each file before you start; the paths
 - One skills folder, shared by every tool: @atoms/meta/one-skills-folder-for-every-tool.md - Keep project skills in one tool-neutral folder in the portable skill format, and point each tool's own skills path at it with a symlink.
 - Change the source of a generated file, never the file: @atoms/docs/never-hand-edit-generated-files.md - Never edit a generated file by hand; change what it is generated from, run the generator, and have the file's header name both.
 - Check that the rules still load after changing them: @atoms/meta/check-that-the-rules-load.md - After changing rules files, their imports or skill links, check that the agent tool really loads each one; a broken import fails without an error.
+- Put the content to decide on inside the question dialog: @atoms/tooling/put-content-inside-the-question-dialog.md - When asking for a decision with the question tool, show the content, such as before and after, inside the dialog, never only in chat text before it.
 
 ## Procedures
 
