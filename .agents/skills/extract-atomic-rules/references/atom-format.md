@@ -115,7 +115,9 @@ Write the payload so that it can be pasted into another project's instructions f
 there with nothing else. That means:
 
 - no rule numbers, study numbers or names from the source repo;
-- no "as above" and no pointing at another atom from inside the payload (use `requires`);
+- no "as above" and no pointing at another atom from inside the payload (use `requires`). One exception:
+  a rule that says when to run a `procedure` names its skill, which is the last part of the procedure's id,
+  and lists the procedure in `requires`;
 - imperative, specific, and with the trigger stated: *when* does this apply;
 - a `{{placeholder}}` wherever an adopter must fill in their own value, each one listed in `params`.
 

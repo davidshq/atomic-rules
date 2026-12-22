@@ -65,12 +65,13 @@ The full format is in
    > and follow it to adopt the atoms in `.agents/atoms.yaml`.
 
 The agent checks the list (missing atoms, unfilled placeholders, required or conflicting atoms) and
-writes the rules into `.agents/atoms.md`. It then points your `AGENTS.md` at that file, with an
-`@` import for Claude Code and a sentence for every other agent. It leaves
-the changes unstaged for you to review.
+writes the rules into `.agents/atoms.md`. Each `procedure` becomes a skill of its own in
+`.agents/skills/`, so that its steps load only when they are needed. The agent
+then points your `AGENTS.md` at `.agents/atoms.md`, with an `@` import for Claude Code and a sentence
+for every other agent. It leaves the changes unstaged for you to review.
 
 To update, edit the manifest or wait for the library to change, and ask again. Each render records
-the library commit it came from, so the diff of `.agents/atoms.md` shows exactly which rules changed.
+the library commit it came from, so the diff of `.agents/` shows exactly which rules changed.
 Guards are listed for you to install by hand. The skill does not install hooks.
 
 ## Adding atoms to the library
@@ -108,7 +109,7 @@ On Windows, enable Git symlinks before cloning; see the Windows setup in [AGENTS
 - **Everything else** is licensed under [CC BY 4.0](LICENSE): the atoms, source reports, skills'
   instructions and documentation, including code examples inside them. You may copy and adapt it,
   including into your own rules files, with attribution. A rendered `.agents/atoms.md` carries that
-  attribution in its header.
+  attribution in its header, and a rendered skill at its end.
 
 Atoms drawn from other people's repositories restate their practices in this library's own words.
 Each source report records the license of the repository it read.

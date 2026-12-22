@@ -67,7 +67,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R no-revert-unrelated-work | new | safety/never-discard-changes-you-did-not-make | |
 | R no-vm-mutation-without-permission, pipe trap | new | tooling/no-pipe-before-and-and-when-the-next-step-mutates | |
 | R no-vm-mutation-without-permission, rest | merged | safety/check-other-sessions-before-resetting-shared-state, safety/a-yes-covers-one-action | |
-| R no-secrets-in-git | new | safety/scan-the-diff-for-secrets-before-committing | procedure |
+| R no-secrets-in-git | split | safety/no-secrets-get-committed, safety/scan-the-diff-for-secrets-before-committing | rule and procedure; the rule split out in review |
 | R edit-in-the-vm-not-the-host | split | safety/one-writable-checkout-per-branch, git/hook-refuses-writes-in-a-marked-clone | rule and guard |
 | Ledger, three layers | merged | meta/enforce-a-rule-that-text-did-not-hold | |
 | agent-vm/host-claude-settings.json | merged | safety/refuse-writes-to-read-only-paths | variant without a hook |

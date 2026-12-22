@@ -15,3 +15,9 @@ atoms:
   - meta/state-each-rule-once
   - writing/smallest-diff-no-churn
   - workflow/no-subagents-without-permission
+  - safety/no-secrets-get-committed
+  - id: safety/scan-the-diff-for-secrets-before-committing
+    params:
+      secret_pattern: >-
+        `-----BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]|gh[pousr]_[A-Za-z0-9]|github_pat_[A-Za-z0-9]|sk-(ant|proj)-[A-Za-z0-9]|sk_live_[A-Za-z0-9]|AIza[A-Za-z0-9]|xox[abeprs]-[A-Za-z0-9]|(password|passwd|secret|token|api_?key)[^A-Za-z0-9 ]?(=| *[:=] *[^A-Za-z0-9 <{$(])[A-Za-z0-9]`
+        (`grep -nEi -e`, with the pattern in single quotes)

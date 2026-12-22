@@ -10,7 +10,7 @@ params:
   secret_pattern: the regex of key prefixes and assignments the project scans for
 requires: []
 conflicts: []
-related: [safety/nothing-private-in-the-repo, git/commit-only-on-an-explicit-request]
+related: [safety/no-secrets-get-committed, safety/nothing-private-in-the-repo, git/commit-only-on-an-explicit-request]
 enforced_by: []
 status: draft
 sources:
@@ -31,7 +31,9 @@ sources:
 
 ## Steps
 
-1. Before finishing a change, scan the working diff (`git diff -U0`) with {{secret_pattern}}, for
+1. Before finishing a change, scan everything that is not committed yet: staged and unstaged edits
+   (`git diff HEAD -U0`), and the whole of each new file (`git ls-files --others --exclude-standard`
+   lists them). Scan with {{secret_pattern}}, for
    example service keys, private key headers, live API key prefixes and `password=` assignments. Match
    on prefixes; length assertions make the regex slow and add little.
 2. On a commit or pull request request, review the **staged** paths as well, not only the diff you
@@ -51,3 +53,6 @@ committed. The working diff and the staged paths are where a new secret actually
 
 The source allows the local development anon key, localhost URLs, environment variable names,
 placeholders and documented seed users, and lists them so the scan does not cry wolf.
+
+Corrected in review (2026-12-22): the source scans `git diff -U0`, which leaves out staged edits and new
+files.

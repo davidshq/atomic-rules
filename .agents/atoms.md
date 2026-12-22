@@ -2,7 +2,9 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit ff12b6450ba201bf1d3e0d10494596296b601117, rendered 2026-12-22.
+From https://github.com/davidshq/atomic-rules at commit 7634320e5f1396e2c0eb697bdc94ba655d55d56b, rendered 2026-12-22.
+`safety/no-secrets-get-committed` was rendered from uncommitted changes on top of that commit.
+`safety/scan-the-diff-for-secrets-before-committing` was rendered from uncommitted changes on top of that commit.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
@@ -166,3 +168,19 @@ would have let the user correct it along the way.
 
 **Why:** Subagents multiply cost without the user choosing to pay it, their work comes back as a summary the user
 cannot inspect, and each starts without the rules and context the main session has.
+
+## Scan for secrets before finishing or committing
+<!-- atom: safety/no-secrets-get-committed - draft -->
+
+Never stage or commit a secret, even when asked to commit everything. Before you finish a change, and
+again when the user asks for a commit or a pull request, use the skill
+`scan-the-diff-for-secrets-before-committing`.
+
+**Why:** Once a secret is pushed it stays in the history, and the only repair is to rotate it. A scan takes
+seconds, but only helps if it runs before the commit.
+
+## Procedures
+
+Each of these is a skill. When its occasion comes up, read the file and follow it.
+
+- `.agents/skills/scan-the-diff-for-secrets-before-committing/SKILL.md`: Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all.

@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-226 atoms.
+227 atoms.
 
 
 ## code
@@ -129,6 +129,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Mask local paths at the moment output is recorded](atoms/safety/mask-local-paths-when-recording-output.md): The tools that record expected output replace the machine's local folder with a placeholder before writing, so no path reaches a fixture. (guard, universal, 1 repo, draft)
 - [Never discard working-tree changes you did not make](atoms/safety/never-discard-changes-you-did-not-make.md): Do not checkout, restore, reset or overwrite changes you did not make this turn; they are usually another session's work. Revert only on request. (rule, universal, 1 repo, draft)
 - [No run on the user's machine that can interrupt the user](atoms/safety/no-runs-that-interrupt-the-user.md): Do not start a run on the user's machine that can raise a system dialog, open a window or take focus; try one case first. (rule, universal, 1 repo, draft)
+- [Scan for secrets before finishing or committing](atoms/safety/no-secrets-get-committed.md): Before finishing a change, and again before a commit or pull request, run the secret-scan skill; never stage or commit a secret, even when told to commit all. (rule, universal, 1 repo, draft)
 - [Nothing private, personal or secret goes into the repo](atoms/safety/nothing-private-in-the-repo.md): No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders. (rule, universal, 1 repo, draft)
 - [One writable checkout per branch](atoms/safety/one-writable-checkout-per-branch.md): When a repo is cloned on two machines, edit and commit in one; the other only reports findings, so two writers cannot silently diverge. (rule, universal, 1 repo, draft)
 - [Promote only a commit that CI passed](atoms/safety/promote-only-a-tip-ci-passed.md): Push to production only from the exact commit a CI run passed, with no commits since; a green run on an older commit does not count. (rule, universal, 1 repo, draft)
