@@ -50,13 +50,16 @@ sources:
 - Run the unit tests before merging a change that adds or updates them.
 
 The commit or push hook is a backstop, not the step where coverage happens: by the time it runs, the
-context is gone. In the second source, a renamed function and a drifted allowlist each failed at push
-time after the agent had moved on. Update assertions on renamed APIs in the same change.
+context is gone. Update assertions on renamed APIs in the same change.
 
 ## Why
 
 A test written later is not written. Naming the strict areas, typically pure logic that is cheap to
 test, makes the rule checkable without demanding tests for code that only a browser can exercise.
+
+## Seen in practice
+
+A renamed function and a drifted allowlist each failed at push time, after the agent had moved on.
 
 ## Variants
 

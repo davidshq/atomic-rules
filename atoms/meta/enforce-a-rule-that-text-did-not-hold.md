@@ -47,9 +47,8 @@ line to the rule: "**Enforced by a hook** (`<path>`, <date>)", with what the hoo
 for rules whose breach is costly and whose trigger a program can recognize; leave judgment to text.
 
 Layers can stack, each covering the last one's hole: a rule targets judgment, a permission deny targets
-the tool call, and a git hook targets history. In the second source, a rule in context all session did
-not stop fifteen edits on the wrong machine; a deny on the edit tools blocks the edit but not a shell
-redirect; the commit hook catches what slips through.
+the tool call, and a git hook targets history. A deny on the edit tools blocks an edit but not a shell
+redirect; a commit hook catches what slips through.
 
 ## Why
 
@@ -58,6 +57,9 @@ are the ones where attention is elsewhere. A check does not forget. The note in 
 agent that a refusal it meets is the rule at work, not a fault.
 
 ## Seen in practice
+
+A rule in context all session did not stop fifteen edits on the wrong machine, so a deny on the edit tools
+and a commit hook were layered under it.
 
 A project's hook was added after the agent staged files against the rule and deleted tracked files
 where a rename was asked for.

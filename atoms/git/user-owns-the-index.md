@@ -41,12 +41,13 @@ sources:
 
 Never stage or unstage files, and never stash or unstash. That covers `git add`, `git rm --cached`,
 `git reset`, `git restore --staged`, `git stash`, and `git commit -a` or `git commit <paths>`, which
-stage implicitly. Never change what the user has staged. Leave your changes in the working tree and
-say which files to stage.
+stage implicitly. The one exception: move or rename a tracked file with `git mv`, which stages only that
+move. Never change what the user has staged. Leave your changes in the working tree and say which files
+to stage.
 
-Files may show up staged without your doing anything, because the editor or the user staged them.
-Leave them alone. To remove a file, delete it with a plain `rm`. To test old code, copy files to a
-scratch folder and back instead of stashing.
+Files may show up staged without your doing anything, because the editor or the user staged them. Leave
+them alone. To remove a file you created, delete it with a plain `rm`; deleting a tracked file is the
+user's call. To test old code, copy files to a scratch folder and back instead of stashing.
 
 `git cherry-pick` and `git merge` change the index too: run one only after asking for and getting
 approval for that specific pick or merge. Once a merge is approved, resolving its conflicts may stage
@@ -74,3 +75,7 @@ the agent commit its own work.
 
 A plan or task list generated for the user leaves out staging, committing and merging; a second
 source's planning config says so in its rules for task lists.
+
+Restored in review (2026-12-21) from the source: the `git mv` exception, which extraction had moved to
+`git/rename-tracked-files-with-git-mv`. Added in review, not in the source: that deleting a tracked
+file is the user's call.

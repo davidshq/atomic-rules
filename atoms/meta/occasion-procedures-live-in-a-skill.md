@@ -3,8 +3,8 @@ id: meta/occasion-procedures-live-in-a-skill
 title: A procedure for one occasion lives in a skill
 kind: pattern
 summary: Put a recurring occasion's ordered steps in a skill, with one line in the root rules saying when to use it.
-scope: stack
-applies_to: [claude-code]
+scope: universal
+applies_to: []
 tags: [skills, structure]
 params: {}
 requires: []
@@ -40,3 +40,7 @@ of them still hold, and which of them matter most here, by name.
 The steps of a release are long and are needed a few times a month; in the root file they cost every
 session. In a skill they load when the occasion comes. The opening reminder is there because an agent
 deep in a procedure forgets the rules that were stated elsewhere.
+
+## Notes
+
+In a tool without skills, a command or a document the root file points to does the same job.

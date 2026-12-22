@@ -39,6 +39,11 @@ sources:
 
 ## Why
 
+A moved working directory silently retargets every later relative command, the user's own included.
+Output from the wrong tree looks perfectly normal.
+
+## Seen in practice
+
 A deploy ended with a `cd` into a neighboring repo to append a log entry. The user's next `git pull`
 answered "Already up to date" from that neighbor, and the agent reported the app repo unchanged on the
-strength of it. Output from the wrong tree looks perfectly normal.
+strength of it.

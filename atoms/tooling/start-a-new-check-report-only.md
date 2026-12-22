@@ -34,7 +34,10 @@ sources:
 
 ## Why
 
-A check that cries wolf gets disabled, and then a green run asserts something nobody verifies. The
-source's coverage check was written naively twice in one day and was wrong both times: scraping the whole
-package file reported seven mismatches where there was one, and a filesystem walk counted 3,496 test files
-where there were 656, because a mutation-testing sandbox held six copies of the source tree.
+A check that cries wolf gets disabled, and then a green run asserts something nobody verifies.
+
+## Seen in practice
+
+A coverage check was written naively twice in one day and was wrong both times: scraping the whole
+package file reported seven mismatches where there was one, and a filesystem walk counted 3,496 test
+files where there were 656, because a mutation-testing sandbox held six copies of the source tree.

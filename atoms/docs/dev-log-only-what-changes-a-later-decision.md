@@ -2,11 +2,12 @@
 id: docs/dev-log-only-what-changes-a-later-decision
 title: A dev log holds only what would change a later decision
 kind: rule
-summary: Maintainer notes are selective; write one only when someone months later would decide worse without it, such as a hazard or a costly mistake.
+summary: The dev log is selective; write an entry only when someone months later would decide worse without it, such as a hazard or a costly mistake.
 scope: universal
 applies_to: []
 tags: [documentation, maintainers, lessons]
-params: {}
+params:
+  dev_log: Where maintainers record how things were found and measured.
 requires: []
 conflicts: []
 related: [docs/changelog-entry-ships-with-the-change, database/migration-comments-state-the-decision]
@@ -30,10 +31,10 @@ sources:
 
 ## Rule
 
-Keep a maintainers' log beside the changelogs, and keep it selective. Write an entry only when a
-maintainer six months from now would make a worse decision without it: a hazard others will hit, a
-pattern they must follow, a retrofit, or rework that cost real time ("this took eleven follow-up
-migrations"). A routine feature gets changelog entries and no dev log note at all.
+Keep the dev log, {{dev_log}}, selective. Write an entry only when a maintainer six months from now would
+make a worse decision without it: a hazard others will hit, a pattern they must follow, a retrofit, or
+rework that cost real time ("this took eleven follow-up migrations"). A routine feature gets changelog
+entries and no dev log note at all.
 
 Standing invariants live in a table at the top of the log and are updated when they really change;
 dated notes below it are not rewritten.

@@ -26,7 +26,9 @@ sources:
 
 A comment that explains the pull request to its reviewer (what the code did before, why it changed)
 starts with `{{marker}}`, as in `# {{marker}}` or `// {{marker}}`. Remove every such comment before the
-pull request merges. A comment without the marker is permanent, and describes the code as it is.
+pull request merges: before you say a pull request is ready to merge, search its diff for `{{marker}}`
+and report or remove what you find. A comment without the marker is permanent, and describes the code
+as it is.
 
 ## Why
 
@@ -37,3 +39,8 @@ delete; a search for the marker before merge is enough.
 ## Variants
 
 The source uses `PR:`.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the search of the diff for the marker before saying a
+pull request is ready.

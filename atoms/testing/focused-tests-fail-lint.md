@@ -2,7 +2,7 @@
 id: testing/focused-tests-fail-lint
 title: Focused tests fail lint
 kind: guard
-summary: Lint fails on a test focus marker left in the code ({{focus_markers}}), so a debugging run cannot silently shrink the suite to a few tests.
+summary: Lint fails on a test focus marker left in the code (such as `.only` or `fit`), so a debugging run cannot silently shrink the suite to a few tests.
 scope: universal
 applies_to: []
 tags: [lint, tests, ci]

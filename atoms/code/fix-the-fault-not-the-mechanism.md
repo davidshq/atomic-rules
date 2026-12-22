@@ -21,7 +21,7 @@ sources:
     path: DEVELOPER_GUIDE.md
     locator: Turbo navigation, first two paragraphs
     origin: unknown
-    backed_by: stated
+    backed_by: incident
 ---
 
 ## Rule
@@ -43,7 +43,7 @@ remove later, because nobody knows which of the cases still needs them.
 
 ## Seen in practice
 
-The source enables client-side form submission on its management pages. A form that posted to a
+A project enabled client-side form submission on its management pages. A form that posted to a
 plain-HTTP action from an HTTPS page failed, and an earlier fix opted every form out. The guide now
 says to build form actions with the framework's path helpers, and to make the reverse proxy forward
 the original protocol. It forbids bringing back the blanket opt-out to cover a wrong action URL or

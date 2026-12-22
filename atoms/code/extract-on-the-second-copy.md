@@ -9,7 +9,11 @@ tags: [dry, refactoring, design]
 params: {}
 requires: []
 conflicts: []
-related: [code/reuse-the-helper-that-exists, code/extract-when-responsibilities-pile-up, code/no-drip-conversions]
+related:
+  - code/reuse-the-helper-that-exists
+  - code/extract-when-responsibilities-pile-up
+  - code/no-drip-conversions
+  - workflow/dont-unify-deliberate-differences
 enforced_by: []
 status: draft
 sources:
@@ -39,7 +43,13 @@ sources:
 
 ## Why
 
-Copies drift: a review found an Escape-key fix in one tooltip component that its near-twin never got,
-and no commit had ever touched both. The maintainer settled the default as favoring shared code unless
-sharing itself becomes the problem. "Wait for the rule of three" and "duplication is cheaper than the
-wrong abstraction" were being used to leave known copies in place when a clean seam existed.
+Copies drift. A fix lands in the copy someone is looking at, and the other copy keeps the bug. Nothing
+reminds anyone that the twin exists. "Wait for the rule of three" and "duplication is cheaper than the
+wrong abstraction" are sound against forced sharing, but they also serve as excuses to leave known
+copies in place when a clean seam exists.
+
+## Seen in practice
+
+A review found an Escape-key fix in one tooltip component that its near-twin never got; no commit had
+ever touched both. The maintainer then set the default to favor shared code unless sharing itself
+becomes the problem.

@@ -42,9 +42,8 @@ Check outside facts that a recommendation rests on; do not rely on memory alone.
   may stand. When in doubt, check.
 - A claim that could not be checked is marked as unchecked, and the reply says why.
 
-This covers other products' interfaces too. When the user names a reference app, open its screenshot
-and measure it (tones, separators, spacing); never describe it from memory. In the second source, a
-claim about how a chat app separates its panels was wrong, with the screenshot already on the page.
+This covers other products' interfaces too. When the user names a reference app, open its screenshot and
+measure it (tones, separators, spacing); never describe it from memory.
 
 ## Why
 
@@ -55,3 +54,6 @@ but not adopted. A design choice built on one inherits the error.
 
 A comparison of two languages' reflection and macro facilities named libraries, attributes and a
 standards vote from memory, with only a note that they were unchecked.
+
+A claim about how a chat app separates its panels was wrong, with the app's screenshot already on the
+page.

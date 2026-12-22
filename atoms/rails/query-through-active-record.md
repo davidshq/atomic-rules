@@ -26,7 +26,7 @@ sources:
 - Query through associations: `where(owner: user).or(where(instance_wide: true))`, not hand-built SQL
   or Ruby filtering.
 - Fetch related rows in one query with a subquery, not one query per record:
-  `Case.where(embedder_id: embedders.select(:id))`.
+  `Comment.where(post_id: posts.select(:id))`.
 - Use the model's existing scopes instead of loading records and filtering them with `select` or
   `partition`.
 - Add `.includes(...)` for every association the view renders.

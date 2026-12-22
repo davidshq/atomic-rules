@@ -2,7 +2,7 @@
 id: testing/large-runs-once-at-the-end-of-a-change
 title: Large runs go once, at the end of a change
 kind: rule
-summary: Within one change, check each step with fast targeted tests and run the large suite once, in the last step, unless one of three conditions holds.
+summary: Within one change, check each step with fast targeted tests and run the large suite once, at the end, unless one of three conditions holds.
 scope: universal
 applies_to: []
 tags: [test-runs, planning]
@@ -24,9 +24,9 @@ sources:
 
 ## Rule
 
-Within one change, or one branch's series of commits, a large run (a whole suite, a run on the test
-machine) happens once, in the last step. Each earlier step is checked with fast checks aimed at what
-it changed.
+Within one change, or one branch's series of commits, check each step with fast checks aimed at what
+it changed. A large run (a whole suite, a run on the test machine) happens once, at the end, not at
+each step. For the pre-merge suite, the end is the merge into the main branch.
 
 A large run comes earlier only when one of these holds:
 

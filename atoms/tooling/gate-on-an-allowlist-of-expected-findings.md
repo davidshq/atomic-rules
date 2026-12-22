@@ -46,16 +46,18 @@ sources:
 - Assert an allowlist of what may exist, not a deny-list of what may not. A deny-list catches only what
   someone thought to name.
 
-The script's own header names the cause: someone reviewing 153 warnings correctly recognizes the
-dominant pattern and stops reading. That is a signal-to-noise failure, not a discipline failure, so the
-fix is an allowlist, not more diligence.
-
 ## Why
 
-In the source, the platform's security advisor returned about 153 warnings, about 143 of them the
-project's documented design. Ten real ones, functions callable without signing in, sat inside that wall
-unnoticed. Separately, a deny-list of table privileges missed one privilege on 54 tables and write
-access for anonymous users on about 60 production tables, because nobody had named those.
+Someone reviewing a long list in which most findings are intended correctly recognizes the dominant
+pattern and stops reading. That is a signal-to-noise failure, not a discipline failure, so the fix is an
+allowlist, not more diligence.
+
+## Seen in practice
+
+The platform's security advisor returned about 153 warnings, about 143 of them the project's documented
+design. Ten real ones, functions callable without signing in, sat inside that wall unnoticed. Separately,
+a deny-list of table privileges missed one privilege on 54 tables and write access for anonymous users on
+about 60 production tables, because nobody had named those.
 
 ## Notes
 

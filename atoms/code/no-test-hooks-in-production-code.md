@@ -4,7 +4,7 @@ title: No test-only hooks in production code
 kind: rule
 summary: Production modules import their dependencies directly; tests replace them with module mocks or stubbed globals kept in the spec, not injection points.
 scope: stack
-applies_to: [javascript]
+applies_to: [javascript, typescript, python, ruby]
 tags: [testing, mocking, design]
 params: {}
 requires: []
@@ -46,3 +46,6 @@ runner can replace a module, it can test the code as it is written.
 This fits languages whose test runners can replace modules or globals, as JavaScript's can. Where
 replacing a module is not possible, passing dependencies in is the normal design, and this atom does
 not apply.
+
+Added in review (2026-12-21), not in the source: TypeScript, Python and Ruby in `applies_to`; the source
+is JavaScript.

@@ -30,6 +30,10 @@ a remote branch of its own name on the first push (`git push -u origin <name>`).
 
 ## Why
 
-The source gives no reason. The likely one: a branch that tracks the main branch pushes to it with a
-bare `git push` under some configurations, and `git status` then compares the branch with the wrong
-thing.
+Branching from `origin/main` makes it the new branch's upstream. Then `git status` reports the branch
+against main instead of its own remote copy, and with `push.default=upstream` a bare `git push` pushes the
+work straight to main.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the Why; the source gives no reason.

@@ -39,6 +39,9 @@ observed and say that the cause is unsettled. Do not name a cause you have not s
 
 ## Why
 
-A plausible explanation, once written, gets cited. In the source, one paragraph of a decision record
-explaining a database setting was rewritten three times in one day as each confident explanation turned
-out wrong.
+A plausible explanation, once written, gets cited.
+
+## Seen in practice
+
+One paragraph of a decision record explaining a database setting was rewritten three times in one day,
+as each confident explanation turned out wrong.

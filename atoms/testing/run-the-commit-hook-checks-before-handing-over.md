@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - tooling/versioned-pre-commit-hook-installed-by-setup
-  - code/match-the-style-config-of-the-file
+  - code/style-from-config-then-guidelines-then-code
   - testing/three-tiers-of-checks
   - tooling/one-definition-of-what-gets-checked
 enforced_by: [tooling/versioned-pre-commit-hook-installed-by-setup]
@@ -34,8 +34,8 @@ sources:
 
 ## Rule
 
-Before finishing a change, run the checks the pre-commit hook runs, on the files you changed or across
-the tree: {{lint_commands}}. Fix what they report.
+Before finishing a change, run the checks the pre-commit hook runs, across the tree: {{lint_commands}}.
+Fix what they report.
 
 The hook sees only staged files, and a change can leave files it did not touch failing: an export
 removed while another file still imports it, a change to what the linter covers. So run the full

@@ -6,7 +6,8 @@ summary: To say how far a branch is from trunk or what to rebase onto, fetch and
 scope: stack
 applies_to: [git]
 tags: [git, diagnosis]
-params: {}
+params:
+  trunk: The remote-tracking trunk branch, such as origin/main.
 requires: []
 conflicts: []
 related: [testing/mutation-testing-runs-incrementally]
@@ -31,11 +32,15 @@ sources:
 ## Rule
 
 When reporting how far a branch is from trunk, whether trunk is moving, or what to rebase or merge onto:
-run `git fetch` if you can, then compare against `origin/main` only (in `merge-base`, `rev-list` and
-baselines). Do not draw conclusions from `git branch` or local `main`.
+run `git fetch` if you can, then compare against `{{trunk}}` only (in `merge-base`, `rev-list` and
+baselines). Do not draw conclusions from `git branch` or the local trunk branch.
 
 ## Why
 
 A plain fetch and editor auto-fetch update `origin/main`, not the local `main` branch, so local `main`
-can be weeks behind without anyone noticing. A review once reported trunk as frozen since July and
-overstated the branch's debt, from a stale local `main`; `origin/main` was current.
+can be weeks behind without anyone noticing.
+
+## Seen in practice
+
+A review once reported trunk as frozen since July and overstated the branch's debt, from a stale local
+`main`; `origin/main` was current.

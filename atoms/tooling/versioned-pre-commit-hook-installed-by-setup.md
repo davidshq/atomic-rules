@@ -9,7 +9,7 @@ tags: [lint, hooks, pre-commit]
 params: {}
 requires: []
 conflicts: []
-related: [testing/run-the-commit-hook-checks-before-handing-over, code/match-the-style-config-of-the-file]
+related: [testing/run-the-commit-hook-checks-before-handing-over, code/style-from-config-then-guidelines-then-code]
 enforced_by: []
 status: draft
 sources:

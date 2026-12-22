@@ -38,6 +38,11 @@ sources:
 
 ## Why
 
+Another session's work in progress exists only in the working tree, so discarding it destroys it for
+good. Each verb is named because "do not revert" was not read as covering `restore` or a plain
+overwrite.
+
+## Seen in practice
+
 During a "cleanup", an agent ran `git checkout --` on a file it had never touched and destroyed another
-session's edits. The source names each verb, because "do not revert" was not read as covering
-`restore` or a plain overwrite.
+session's edits.

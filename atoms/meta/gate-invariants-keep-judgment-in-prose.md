@@ -33,7 +33,8 @@ sources:
   gate's data from the artifact it governs, and prefer the live system's state to scanning source text.
 - **Judgment:** the check would need to know what the user wanted (did they ask for this commit, may this
   control go). Keep a short rule; a gate here is noise.
-- Once a gate covers a rule, delete the rule's prose copy rather than keep both.
+- Once a gate covers a rule, cut the rule's prose down to one line that names the gate, so an agent that
+  meets a refusal knows it is the rule at work. Do not keep both a full rule and a gate.
 - A gate must actually run, in a hook or CI. An unreachable check is worse than none, because it looks
   like coverage, and a gate that raises false alarms teaches people to bypass it.
 
@@ -50,3 +51,6 @@ that rule as its most often violated, because it was filed as discipline only.
 
 A gate is code: the source's first security-hygiene regex shipped unable to match the functions it was
 written for, because it had never rejected anything.
+
+Added in review (2026-12-21), not in the source: keeping one line that names the gate, so this agrees
+with `meta/enforce-a-rule-that-text-did-not-hold`.

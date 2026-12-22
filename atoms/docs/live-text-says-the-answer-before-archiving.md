@@ -6,7 +6,8 @@ summary: Before an answered question or a finished step moves to the archive, wr
 scope: universal
 applies_to: []
 tags: [archive, documents]
-params: {}
+params:
+  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
 requires: [docs/completed-work-moves-to-the-archive]
 conflicts: []
 related: []
@@ -24,8 +25,8 @@ sources:
 
 ## Rule
 
-Before an answered question or a finished step goes to the archive, write what it decided into the
-part of the document it shapes: the design, the plan, the order of steps. The archive keeps the
+Before an answered question or a finished step goes to the archive ({{archive}}), write what it decided
+into the part of the document it shapes: the design, the plan, the order of steps. The archive keeps the
 question and its history; the live document must still say what a reader needs. A line that only says
 "answered, moved to the archive" is not enough.
 

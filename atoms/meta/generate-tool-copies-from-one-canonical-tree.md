@@ -2,17 +2,14 @@
 id: meta/generate-tool-copies-from-one-canonical-tree
 title: Generate each tool's copy from one canonical tree
 kind: pattern
-summary: Author rules, skills and commands in one tool's folder; a script generates the other tool's folder, and CI fails when the generated copy is stale.
+summary: 'Only when rules need per-tool features an import cannot carry: author in one tool''s folder, generate the other''s, and fail CI on a stale copy.'
 scope: universal
 applies_to: []
 tags: [rules, multi-tool, ci]
 params: {}
 requires: []
-conflicts: []
-related:
-  - meta/one-rules-file-imported-per-tool
-  - meta/one-skills-folder-for-every-tool
-  - meta/planning-tool-config-carries-artifact-rules
+conflicts: [meta/one-skills-folder-for-every-tool, meta/one-rules-file-imported-per-tool]
+related: [meta/planning-tool-config-carries-artifact-rules]
 enforced_by: []
 status: draft
 sources:
@@ -39,6 +36,10 @@ sources:
 
 ## Rule
 
+Use this only when the rules depend on a tool's own features, such as rules loaded only for certain
+paths, that importing one shared file cannot carry. Otherwise import one rules file and symlink one
+skills folder.
+
 - Write rules, skills and commands in one tool's folder only. A script generates the other tool's
   folder from it, translating frontmatter and command names.
 - Never edit the generated folder by hand; the next run overwrites it. There are no copies that exist
@@ -48,8 +49,12 @@ sources:
 ## Why
 
 Two hand-kept copies of the same conventions drift, and then one repo behaves differently depending on
-which tool opened it. One canonical tree means a change lands in both at once: the source removed one
-client and deleted its rules, skills and commands from both trees in one commit.
+which tool opened it. One canonical tree means a change lands in both at once.
+
+## Seen in practice
+
+When the source dropped one client, it deleted that client's rules, skills and commands from both trees in
+one commit.
 
 ## Notes
 
@@ -60,3 +65,6 @@ decides what the other can express.
 This is the third arrangement in the library, after importing one tool-neutral file and symlinking one
 skills folder. It suits rule sets that use each tool's own features, such as path scoping, which a
 plain import cannot carry.
+
+Added in review (2026-12-21), not in the source: the condition for using this instead of an import and a
+symlink, and the conflicts with those atoms.

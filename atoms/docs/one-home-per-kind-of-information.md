@@ -1,7 +1,7 @@
 ---
 id: docs/one-home-per-kind-of-information
 title: One home per kind of information
-kind: pattern
+kind: rule
 summary: Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there.
 scope: universal
 applies_to: []

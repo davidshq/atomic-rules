@@ -2,7 +2,7 @@
 id: meta/plans-name-standing-rules-once
 title: A plan names the standing rules once, and states only what differs
 kind: rule
-summary: 'A plan or task list does not restate the project''s standing rules; it says "Standing rules: <file>" in one line and names only what this change does differently.'
+summary: A plan does not restate the project's standing rules; it names the rules file in one line and says only what this change does differently.
 scope: universal
 applies_to: []
 tags: [planning, tasks, context]

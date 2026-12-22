@@ -32,6 +32,15 @@ If a shell edit with backslashes happened anyway, scan the touched files for con
 
 ## Why
 
-The shell tool collapses `\\` to `\`. Python then reads `\1`, `\v` or `\r` in what is left as control
-characters, and writes them into the file. The damage is invisible in most editors and shows up later
-as a file that will not parse.
+Bash collapses `\\` to `\` in an unquoted heredoc and inside double quotes, and quoting is easy to get
+wrong across nested layers. Python then reads `\1`, `\v` or `\r` in what is left as control characters,
+and writes them into the file. The damage is invisible in most editors and shows up later as a file
+that will not parse.
+
+## Notes
+
+A quoted heredoc (`<<'EOF'`) passes backslashes through unchanged; this was tested in review on
+2026-12-22. The rule stays strict because one missing quote is enough to do the damage.
+
+Corrected in review (2026-12-22): the source blamed the shell tool for the collapse; it is bash's own
+quoting.

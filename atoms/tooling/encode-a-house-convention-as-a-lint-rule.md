@@ -1,7 +1,7 @@
 ---
 id: tooling/encode-a-house-convention-as-a-lint-rule
 title: Encode a house convention as a lint rule
-kind: pattern
+kind: rule
 summary: A convention checkable from the syntax tree becomes a small custom lint rule whose message names the right way; the docs say which ones are enforced.
 scope: universal
 applies_to: []
@@ -60,12 +60,6 @@ linter's own rules:
 - In the document that states the conventions, say which of them a linter enforces, so a reader knows
   which ones still depend on review.
 
-A second source keeps all database calls in one API folder by banning the client import elsewhere with
-the linter's restricted-imports rule.
-
-It also bans an inline error-message idiom with the linter's restricted-syntax rule and an AST
-selector, and the message names the helper that maps database and network errors to user-facing text.
-
 ## Why
 
 A convention that lives only in a document is broken by every contributor who has not read it, and
@@ -78,3 +72,11 @@ The source routes all HTTP through a small set of JSON helpers, one per verb. On
 a `method` option passed to a verb helper. The linter's built-in banned-globals rule stops a call to
 the raw `fetch` outside the API folder, with a message naming the helpers. The developer guide's
 section says that the linter enforces its first two bullets.
+
+## Variants
+
+One project keeps all database calls in one API folder by banning the client import elsewhere with the
+linter's restricted-imports rule.
+
+The same project bans an inline error-message idiom with the linter's restricted-syntax rule and an AST
+selector, and the message names the helper that maps database and network errors to user-facing text.

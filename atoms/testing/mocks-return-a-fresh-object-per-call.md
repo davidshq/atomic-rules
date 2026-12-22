@@ -41,5 +41,8 @@ constant. Mock the project's API layer, not a component's internal state.
 ## Why
 
 When every call returns the same object, code that edits the object in place and then refetches sees its
-own edits come back, so refresh and discard tests pass whether or not the code is right. In the source,
-same-reference mocks hid a bug that discarded a settings form's input, for months.
+own edits come back, so refresh and discard tests pass whether or not the code is right.
+
+## Seen in practice
+
+Same-reference mocks hid a bug that discarded a settings form's input, for months.

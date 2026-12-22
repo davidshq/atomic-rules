@@ -1,12 +1,13 @@
 ---
 id: docs/keep-a-monitor-for-worth-list
 title: Keep deferred bets with their flip criteria
-kind: pattern
+kind: rule
 summary: Record each deliberately deferred option with its baseline and when to revisit it; agents refresh the metrics and raise it in chat, never adopt it.
 scope: universal
 applies_to: []
 tags: [decisions, deferral, planning]
-params: {}
+params:
+  monitor_list: The file that lists deliberately deferred options.
 requires: []
 conflicts: []
 related: [docs/keep-a-not-doing-list, docs/keep-a-dated-decision-log]
@@ -36,8 +37,7 @@ sources:
 
 ## Rule
 
-Beside the list of things the project will never do, keep a list of things it has chosen not to do
-*yet*. Each entry holds:
+Keep a list of things the project has chosen not to do *yet*, in {{monitor_list}}. Each entry holds:
 
 - the stance (not now, hybrid only, ...) and the baseline: what was true when the choice was made;
 - why not now, in short;

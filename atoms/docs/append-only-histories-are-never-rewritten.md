@@ -6,7 +6,8 @@ summary: Name the files that are append-only histories; never delete, truncate o
 scope: universal
 applies_to: []
 tags: [documentation, history, cleanup]
-params: {}
+params:
+  history_files: The append-only history files, such as an audit of what each commit changed, a brainstorm log, a log of full test runs.
 requires: []
 conflicts: []
 related:
@@ -33,17 +34,23 @@ sources:
 
 ## Rule
 
-- List, in the rule, the files that are living histories (an audit of what each commit changed, a
-  brainstorm log, a log of full test runs). Do not delete, truncate, reword or prune them.
+- These files are living histories: {{history_files}}. Do not delete, truncate, reword or prune them.
 - A documentation scrub, a to-do cleanup or an old date is not consent. Mark a done item in place
   instead of removing it, and add new entries the way the file's own instructions say.
-- Append to the test-run log after a full run you worked through, not for a single spec or a hook run.
 
 ## Why
 
+To an agent tidying up, a history reads as clutter, and it is often a record that nothing else holds.
+
+## Seen in practice
+
 Agents deleted the commit audit during a cleanup of the to-do folder, and later scrubs removed ticked
-rows from the brainstorm log. Both read as clutter to an agent tidying up, and both were records nothing
-else held.
+rows from the brainstorm log.
+
+## Variants
+
+The source's test-run log says when to add to it: after a full run you worked through, not for a single
+spec or a hook run.
 
 ## Notes
 

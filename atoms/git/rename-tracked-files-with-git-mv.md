@@ -9,7 +9,7 @@ tags: [renames, history]
 params: {}
 requires: []
 conflicts: []
-related: []
+related: [git/user-owns-the-index]
 enforced_by: [git/refuse-plain-move-or-delete-of-tracked-files]
 status: draft
 sources:

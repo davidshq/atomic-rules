@@ -44,7 +44,7 @@ sources:
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/manual-testing-docs.mdc
-    locator: third paragraph
+    locator: third and fourth paragraphs
     origin: unknown
     backed_by: incident
     date: 2026-08-30
@@ -74,6 +74,8 @@ When recording the result of a check:
   do not claim that what it skipped, such as saving, was tested.
 - Never invent history to fill a gap. Report incomplete coverage and concrete blockers without
   claiming a full pass.
+- A check that cannot be finished leads its result with the cause in bold (**Blocked:** ...,
+  **Partial:** ...), so an unfinished entry is not read as "not reached".
 
 - In a run log, an empty "excluded" list is a claim that nothing was excluded.
 - A passing automated test does not tick a manual checklist row. Compare what the test asserts with

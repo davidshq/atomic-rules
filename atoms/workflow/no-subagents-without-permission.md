@@ -51,13 +51,14 @@ would have let the user correct it along the way.
 
 ## Why
 
-The source gives no reason. Likely ones: helpers multiply cost without the user choosing to pay it,
-their work comes back as a summary the user cannot inspect, and each starts without the rules and
-context the main session has.
+Helpers multiply cost without the user choosing to pay it, their work comes back as a summary the user
+cannot inspect, and each starts without the rules and context the main session has.
 
 ## Notes
 
 `personal`: many setups rely on subagents for parallel work.
+
+Added in review (2026-12-22), not in the source: the Why; the source gives no reason.
 
 ## Variants
 

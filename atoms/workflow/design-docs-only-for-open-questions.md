@@ -47,10 +47,13 @@ that it never says the opposite of the code; the reference documentation; and it
 
 Thinking and spikes need no plan; the plan starts once a direction is chosen. A tweak to how an existing
 control behaves, with no new surface or data change, is built directly, and noted in an open plan for
-that surface if there is one: in the second source the user objected to an agent proposing a new plan
-for every small interaction change. Proposing is planning only; do not implement until asked to apply.
+that surface if there is one. Proposing is planning only; do not implement until asked to apply.
 
 ## Why
 
 A proposal, a design and a task list cost the user reading time. For a small change, the decision-log
 row and the spec edit carry the same facts.
+
+## Seen in practice
+
+The user objected to an agent proposing a new plan for every small interaction change.

@@ -6,7 +6,8 @@ summary: Run mutation testing only on what changed, against the remote main bran
 scope: universal
 applies_to: []
 tags: [mutation-testing, machine-time]
-params: {}
+params:
+  trunk: The remote-tracking trunk branch, such as origin/main.
 requires: []
 conflicts: []
 related:
@@ -34,8 +35,8 @@ sources:
 
 - Keep the mutation tool's incremental mode on, and keep its cache. Do not delete the cache or force a
   full run unless the user asks, apart from the documented re-check of a single file.
-- Where the tool selects subjects by a diff, compare against the remote main branch
-  (`origin/main`), never a local `main`, which may be stale.
+- Where the tool selects subjects by a diff, compare against the remote trunk branch, `{{trunk}}`, never
+  the local trunk branch, which may be stale.
 - After a test-only edit, re-run just the subjects that had survivors, not whole subjects again.
 - A full run is for a first baseline of code that has none, and you say that it is one.
 - Triage survivors file by file, as missing tests or dead code; do not chase a 100% score.

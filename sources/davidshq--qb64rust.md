@@ -143,8 +143,8 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | rule 6, opening paragraph | split | testing/three-tiers-of-checks, testing/read-the-log-never-rerun-to-read | |
 | opening: the pass cache and when an uncached run is due | skipped | | project test tooling |
 | large runs go once, at the end | new | testing/large-runs-once-at-the-end-of-a-change | |
-| no extra `just merge` or `just full` | new | testing/no-redundant-large-runs | |
-| a failure that passes alone needs nothing | new | testing/pass-on-rerun-is-reported-in-one-line | |
+| no extra `just merge` or `just full` | split | testing/no-redundant-large-runs, testing/three-tiers-of-checks | first bullet (full run only at a merge) moved to three-tiers-of-checks 2026-12-21 |
+| a failure that passes alone needs nothing | merged | testing/confirm-a-red-before-blaming-the-code | first an atom of its own, pass-on-rerun-is-reported-in-one-line; merged 2026-12-21 |
 | a merge can run on GitHub's runners | skipped | | project tooling; the asking part is in the release skill |
 | while a full run goes, host runs stay small | new | testing/no-heavy-work-beside-a-timed-run | |
 | a run does not stop the work beside it | new | workflow/keep-working-while-a-run-goes | |
@@ -196,7 +196,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | section 5, items 1 and 2 | new | safety/scan-release-artifacts-before-publishing | |
 | section 5, item 3 | new | testing/clean-machine-check-when-packaging-changed | |
 | section 6, where the merge runs | new | workflow/timed-default-instead-of-a-blocking-question | |
-| section 6, a failure is run again alone | new | testing/pass-on-rerun-is-reported-in-one-line | second source passage |
+| section 6, a failure is run again alone | merged | testing/confirm-a-red-before-blaming-the-code | second source passage |
 | section 6, the rest | skipped | | project procedure and tooling |
 | section 6 end; section 7 item 1 | new | git/merge-and-tag-only-on-the-users-word | |
 | section 7, items 2 to 4 | skipped | | project procedure |

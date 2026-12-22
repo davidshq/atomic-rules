@@ -149,7 +149,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Code Style, relative URLs | new | web/relative-urls-for-subpath-mounting | |
 | A, Code Style, BS5 spacing; styleguide §10 colors | new | web/design-tokens-not-literals | |
 | styleguide §10, accessibility | new | web/new-ui-meets-wcag-aa | |
-| A, Code Style, Agent checklist | new | code/match-the-style-config-of-the-file | |
+| A, Code Style, Agent checklist | new | code/style-from-config-then-guidelines-then-code | |
 | A, Code Style, run lint yourself before finishing | new | testing/run-the-commit-hook-checks-before-handing-over | |
 | .githooks/pre-commit, .pre-commit-config.yaml, DG Pre-commit hooks | new | tooling/versioned-pre-commit-hook-installed-by-setup | guard |
 | A, Code Style, importmap paths, Vitest stubs, RuboCop options | skipped | | project tooling |
@@ -183,7 +183,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | styleguide §8 | skipped | | taste, linter territory |
 | styleguide §9, bullets 1-2 | new | code/written-to-be-read-once | |
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |
-| styleguide preamble; openspec rules.design | new | code/follow-an-existing-pattern-and-name-it | |
+| styleguide preamble; openspec rules.design | split | code/follow-an-existing-pattern-and-name-it, meta/each-style-rule-names-an-example | split in review |
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |
 | openspec/config.yaml, as evidence of adoption | merged | workflow/use-openspec-for-significant-work | added 2026-12-21 |
 | DG, perf benchmark | new | testing/benchmark-with-interleaved-runs | |

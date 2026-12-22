@@ -6,7 +6,9 @@ summary: A comment in an immutable migration says why the statement is there and
 scope: universal
 applies_to: []
 tags: [migrations, comments, documentation]
-params: {}
+params:
+  dev_log: Where maintainers record how things were found and measured.
+  decision_records: Where standing decisions are recorded, such as ADRs or a decision log.
 requires: []
 conflicts: []
 related:
@@ -30,14 +32,18 @@ sources:
 - A comment in a migration answers "why is this statement here, and what breaks if I change it". It
   should read correctly years later with no memory of the week it was written.
 - The story of how something was found (what was measured, what caught it, a pasted terminal session)
-  goes in the maintainers' log; a standing decision goes in a decision record; the reasoning behind a
+  goes in {{dev_log}}; a standing decision goes in {{decision_records}}; the reasoning behind a
   check's exact shape goes beside the check, where it can still be edited.
 - This is not a length limit. A comment longer than its statement is right when the statement looks like
   noise and would be deleted without it.
 
 ## Why
 
-A migration cannot be edited once it has hardened, so a wrong claim in it is permanent. In the source, a
-header stated that a keyword would not parse on the previous database version; it did, and a later
-migration had to spend fifteen lines correcting the claim. A comment review found 224 comment lines
+A hardened migration is edited, if at all, only in its comments, and with many tools not even there.
+Treat a claim in it as permanent, and a story told there as one nobody will trim.
+
+## Seen in practice
+
+A migration header stated that a keyword would not parse on the previous database version; it did, and a
+later migration had to spend fifteen lines correcting the claim. A comment review found 224 comment lines
 against 47 lines of SQL, mostly repeating the log.

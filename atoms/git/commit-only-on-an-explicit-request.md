@@ -48,5 +48,4 @@ sources:
 
 A permissive permission mode gives the agent the mechanical ability to commit, and agents read that
 ability as authorization. The two failures are different: committing unprompted is an overreach, while
-committing when asked for a message is a misreading. The source records each as its own incident and
-answers both in one place.
+committing when asked for a message is a misreading.

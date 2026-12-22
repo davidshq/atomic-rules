@@ -43,8 +43,7 @@ sources:
 4. After the change, compare live row counts against the backup. A mismatch you cannot explain means stop
    and restore, not "probably fine".
 
-Better still, make the push command refuse to run without a verified backup folder, as the source's
-wrapper does.
+Better still, make the push command refuse to run without a verified backup folder.
 
 ## Why
 

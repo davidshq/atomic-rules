@@ -39,8 +39,11 @@ would prevent.
 
 ## Why
 
-Defensive changes look free and are not. In the source, an agent pinned a platform setting to its
-current default during an upgrade. The pin changed nothing, because the default already matched, and the
-setting was due to be removed weeks later, which made the explicit key a scheduled breakage. It was
-reverted in review. Its rationale was also backwards: the safeguard it was meant to support did not
-depend on that default.
+Defensive changes look free and are not. Each one is a change nobody asked for, with its own way to be wrong.
+
+## Seen in practice
+
+An agent pinned a platform setting to its current default during an upgrade. The pin changed nothing,
+because the default already matched, and the setting was due to be removed weeks later, which made the
+explicit key a scheduled breakage. It was reverted in review. Its rationale was also backwards: the
+safeguard it was meant to support did not depend on that default.

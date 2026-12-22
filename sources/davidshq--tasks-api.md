@@ -25,7 +25,7 @@ correction or request:
 - `workflow/weigh-build-refuse-wait-and-reuse-equally` (two corrections, 2026-10-03);
 - `testing/offer-a-signed-in-view-of-the-change` (the user asked for it, 2026-11-01);
 - `writing/plain-ascii-punctuation` (the user caught curly quotes and a math symbol, 2026-09-08/09);
-- the critique-pass additions to `testing/prove-ui-changes-with-screenshots`,
+- `web/critique-the-design-of-a-visible-change` (split in review from `testing/prove-ui-changes-with-screenshots`),
   `sourcing/check-outside-facts-in-their-source` and `web/ui-mockups-as-dated-html-files` (2026-11-02);
 - the "small tweaks need no plan" addition to `workflow/design-docs-only-for-open-questions` (2026-11-02).
 
@@ -82,20 +82,20 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R not-doing | merged | docs/keep-a-not-doing-list | near-miss clause |
 | R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/todo-files-hold-only-open-work |
 | R living-histories, Ran / Excluded | merged | testing/record-only-the-coverage-actually-run | |
-| R changelogs; changelog README | split | docs/changelog-entry-ships-with-the-change, docs/dev-log-only-what-changes-a-later-decision | |
+| R changelogs; changelog README | split | docs/changelog-entry-ships-with-the-change, docs/dev-log-only-what-changes-a-later-decision, docs/one-changelog-per-audience | the last split out in review |
 | changelog README, related histories | merged | docs/one-home-per-kind-of-information | |
 | R chat-prompts-when-ask-unavailable | new | tooling/ask-in-chat-when-the-question-tool-is-missing | |
 | R code-review; review-code command | merged | review/findings-first-by-severity | |
-| R copy-centralization | new | code/centralize-shared-copy-not-every-label | |
+| R copy-centralization | split | code/centralize-shared-copy-not-every-label, code/no-translation-catalog-before-a-second-language | split in review |
 | R design-system, before changing UI | merged | web/design-tokens-not-literals | |
-| R design-system, after a visible change | merged | testing/prove-ui-changes-with-screenshots | critique pass |
+| R design-system, after a visible change | split | testing/prove-ui-changes-with-screenshots, web/critique-the-design-of-a-visible-change | critique pass split out in review |
 | R design-system, reference app | merged | sourcing/check-outside-facts-in-their-source | |
 | R e2e-sweep-discipline, one at a time | merged | testing/concurrent-runs-share-no-writable-state | |
 | R e2e-sweep-discipline, confirm a red | new | testing/confirm-a-red-before-blaming-the-code | |
 | R e2e-sweep-discipline, no timeout or retry | merged | testing/never-weaken-a-check-to-make-it-pass | |
 | R e2e-sweep-discipline, owned fixtures | merged | testing/tests-on-shared-data-clean-up-after-themselves | |
 | R list-column-editability | new | workflow/ask-when-a-request-leaves-a-product-choice-open | level 3 |
-| R manual-testing-docs; R manual-testing-timestamps | merged | testing/keep-manual-scenarios-mapped-to-code, docs/code-change-updates-its-docs-in-the-same-change, testing/record-only-the-coverage-actually-run | |
+| R manual-testing-docs; R manual-testing-timestamps | merged | testing/keep-manual-scenarios-mapped-to-code, docs/code-change-updates-its-docs-in-the-same-change, testing/record-only-the-coverage-actually-run, testing/manual-checklists-are-a-regression-suite | the last split out in review |
 | R markdown-tables, format only edited paths; R project-overview, Prettier | new | tooling/format-only-the-paths-you-edited | |
 | Ledger, markdown hook gap | merged | tooling/one-definition-of-what-gets-checked | |
 | R methodology-agnostic-product, four contenders | new | workflow/weigh-build-refuse-wait-and-reuse-equally | |
@@ -105,6 +105,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | web/ui-mockups-as-dated-html-files | procedure |
 | R pragmatic-refactoring, DRY default | new | code/extract-on-the-second-copy | |
 | R pragmatic-refactoring, drip conversions | new | code/no-drip-conversions | conflicts with rails/partials-declare-their-locals |
+| R pragmatic-refactoring, refactor-only changes | new | code/refactors-ship-as-their-own-changes | split from code/no-drip-conversions in review |
 | R pragmatic-refactoring, first paragraphs | new | code/extract-when-responsibilities-pile-up | qualifies writing/smallest-diff-no-churn |
 | R pr-creation-gate | new | tooling/open-pull-requests-through-the-gate-script | |
 | R production-cloud-promotion; production skill, phase 2 | new | database/classify-each-migration-before-promoting | |
@@ -113,7 +114,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | production skill, advisors; Ledger, public-table-grant-shapes | new | tooling/gate-on-an-allowlist-of-expected-findings | guard |
 | R project-overview, Playwright MCP sandbox | merged | testing/environment-failure-is-not-a-product-failure | |
 | Ledger, CLI upgrade version split | merged | tooling/one-runtime-version-everywhere | |
-| R sql-expert-review, predicate drift | new | code/account-for-every-live-sibling-when-changing-a-rule | |
+| R sql-expert-review, predicate drift | new | database/find-every-function-that-checks-a-rule | |
 | R sql-expert-review, planner-only predicates | new | testing/guard-non-behavioral-code-structurally | |
 | R sql-expert-review, DDL | new | database/one-lock-target-per-migration-file | `stack: postgres` |
 | R supabase-patterns, search_path | new | database/set-function-options-in-the-definition | `stack: postgres` |
@@ -148,12 +149,12 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | verify-css-custom-properties | new | web/undefined-css-variables-fail-the-check | guard |
 | verify-manual-coverage-docs | new | tooling/start-a-new-check-report-only | |
 | dump-current-schema.sh; supabase-patterns, copy live bodies | new | database/commit-a-stamped-schema-snapshot | pattern |
-| TESTING.md, Explicitly do NOT automate | new | testing/list-what-you-chose-not-to-automate | pattern; refuses pixel diffing, unlike visual-regression projects |
+| TESTING.md, Explicitly do NOT automate | merged | docs/keep-a-not-doing-list | a Variant; first an atom of its own, list-what-you-chose-not-to-automate, merged 2026-12-21; refuses pixel diffing, unlike visual-regression projects |
 | TESTING.md, Flakiness guardrails, bullets 2-4 | new | testing/wait-on-state-and-freeze-the-clock | |
 | escape annotations in the gate scripts | merged | code/every-exception-carries-its-reason | |
 | check-task-visibility known gap; selftest modes | merged | meta/a-guard-has-tests-and-listed-limits | |
 | eslint.config.js, no-restricted-syntax | merged | tooling/encode-a-house-convention-as-a-lint-rule | |
-| ADR-0053 | merged | code/no-drip-conversions | small extractions ride along |
+| ADR-0053 | merged | code/refactors-ship-as-their-own-changes | small extractions ride along; moved here when split in review |
 | ADR-0063 | merged | workflow/removing-a-user-facing-control-needs-a-yes, workflow/ask-when-a-request-leaves-a-product-choice-open | source only |
 | ADR-0044 | merged | database/migrations-harden-when-another-database-runs-them | source only |
 | ADR-0049 | merged | testing/mocks-return-a-fresh-object-per-call | source only |

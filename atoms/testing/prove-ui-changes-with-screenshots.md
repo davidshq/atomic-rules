@@ -14,6 +14,7 @@ related:
   - review/pr-screenshots-for-visible-changes
   - web/check-rendered-visibility-not-presence
   - web/ui-mockups-as-dated-html-files
+  - web/critique-the-design-of-a-visible-change
   - testing/offer-a-signed-in-view-of-the-change
 enforced_by: []
 status: draft
@@ -34,7 +35,7 @@ sources:
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/design-system.mdc
-    locator: After a visible UI change paragraph
+    locator: After a visible UI change paragraph, screenshot sentence
     origin: user
     backed_by: incident
     date: 2026-11-02
@@ -48,9 +49,6 @@ state that matters: dialog open and closed, section expanded, success and error.
 or a recollection of how the page looked, is not proof.
 
 Snapshots of the page's structure are for driving clicks; the screenshot is the evidence.
-
-Then run a design critique on the screenshot and report its findings (what you fixed, what you left and
-why) before calling the work done. A screenshot checked only for breakage is not a review.
 
 ## Why
 

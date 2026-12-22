@@ -9,7 +9,7 @@ tags: [postgres, functions, security]
 params: {}
 requires: []
 conflicts: []
-related: [code/account-for-every-live-sibling-when-changing-a-rule, tooling/forward-only-gate-from-a-watermark]
+related: [database/find-every-function-that-checks-a-rule, tooling/forward-only-gate-from-a-watermark]
 enforced_by: []
 status: draft
 sources:
@@ -36,8 +36,13 @@ apply it afterwards with `ALTER FUNCTION … SET`. This holds for every function
 
 ## Why
 
-`CREATE OR REPLACE FUNCTION` replaces the whole definition, SET clauses included. In the source, one
-migration pinned the search path of 26 validator functions by ALTER; a later migration added one key to
-one of them with a full-body replace and silently removed its pin. Nobody noticed for four weeks, because
-the catalog check only looked at DEFINER functions. The check was widened to all functions in the same
-change; the rule exists because the check fires at verify time and the rule at writing time.
+`CREATE OR REPLACE FUNCTION` replaces the whole definition, SET clauses included, so an option applied by
+ALTER lasts only until the next replace. A catalog check catches the loss at verify time; the rule
+prevents it at writing time.
+
+## Seen in practice
+
+One migration pinned the search path of 26 validator functions by ALTER; a later migration added one key
+to one of them with a full-body replace and silently removed its pin. Nobody noticed for four weeks,
+because the catalog check only looked at DEFINER functions. The check was widened to all functions in the
+same change.

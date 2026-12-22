@@ -6,7 +6,8 @@ summary: A migration that alters an existing table holds only a lock timeout and
 scope: stack
 applies_to: [postgres]
 tags: [migrations, locks, postgres]
-params: {}
+params:
+  lock_timeout: How long an alter may wait for its lock before failing, such as 5s.
 requires: []
 conflicts: []
 related: [database/migrations-harden-when-another-database-runs-them]
@@ -31,7 +32,7 @@ sources:
 ## Rule
 
 - A file that runs `ALTER TABLE`, `ALTER TYPE`, `CREATE INDEX` on an existing table, or similar starts
-  with `SET lock_timeout = '5s'` and contains that one alter and nothing else: no index, no backfill, no
+  with `SET lock_timeout = '{{lock_timeout}}'` and contains that one alter and nothing else: no index, no backfill, no
   function rewrite.
 - Each of these gets its own later file, after the alter has committed: a data backfill, `SET NOT NULL`,
   a column comment, an index, `VALIDATE CONSTRAINT`. A backfill that disables a trigger is three files:
@@ -44,7 +45,14 @@ sources:
 ## Why
 
 A migration runs in one transaction, so every statement after an `ACCESS EXCLUSIVE` lock runs while
-holding it, and a backfill or index build there blocks all traffic to the table. Two incidents in the
-source came from the same gap: the rule named `ALTER TABLE` only, so a file paired `ALTER TYPE` with
-function rewrites, and another combined a trigger-disabled backfill with `SET NOT NULL`. Older migrations
-modeled the bad pattern, which agents copied.
+holding it, and a backfill or index build there blocks all traffic to the table.
+
+## Seen in practice
+
+Two incidents came from the same gap: the rule named `ALTER TABLE` only, so a file paired `ALTER TYPE`
+with function rewrites, and another combined a trigger-disabled backfill with `SET NOT NULL`. Older
+migrations modeled the bad pattern, which agents copied.
+
+## Variants
+
+The source uses a lock timeout of 5s.

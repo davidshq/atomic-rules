@@ -3,7 +3,7 @@ id: python/docstrings-on-everything
 title: Every Python definition gets a docstring
 kind: rule
 summary: Each module, class, function and method the agent writes or edits gets a docstring, including tests, nested helpers and private names.
-scope: stack
+scope: personal
 applies_to: [python]
 tags: [docstrings, lint]
 params: {}
@@ -36,3 +36,8 @@ test and helper.
 
 The editor's linter kept flagging missing module, class and function docstrings in newly written test
 code.
+
+## Notes
+
+This is `personal`: many teams leave tests and obvious private helpers without docstrings on purpose,
+and turn the linter's checks off for them.

@@ -2,7 +2,7 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit a7da38320ab6463acf84a422f5c2a57ab20c77c5, rendered 2026-12-21.
+From https://github.com/davidshq/atomic-rules at commit 8d8bce7a4a4ef9155ef8c872b32e191359b8f172, rendered 2026-12-21.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
@@ -29,3 +29,12 @@ allows it. A yes covers that one command, not the next.
 **Why:** The index is where the user reviews work and decides what goes into a commit. An agent that stages
 mixes its changes with what the user had already chosen, and the user can no longer tell what they
 approved.
+
+## Move tracked files with git mv
+<!-- atom: git/rename-tracked-files-with-git-mv · draft -->
+
+Move or rename a file that git tracks with `git mv`, never with a plain `mv` or by writing a new file
+and deleting the old one. Deleting a tracked file is the user's call: say which file and why.
+
+**Why:** `git mv` records the change as a rename, so `git log --follow` and blame keep working. A plain move
+shows as a deletion and an unrelated new file, and a reviewer cannot see what changed inside it.

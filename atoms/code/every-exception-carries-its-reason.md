@@ -60,10 +60,9 @@ sources:
   the change, where the reviewer sees it.
 - If you disagree with a rule itself, propose changing the config for everyone. Do not disable it
   again and again, one place at a time.
-
-A second source builds the reason into its checks: each exception is an annotation a few lines above
-the statement, in a fixed form such as `-- <check>: skip <reason>`, so the reason sits where the
-reviewer reads the exception.
+- When you write a custom check that allows exceptions, take each exception as an annotation beside
+  the code it excuses, in a fixed form that requires a reason (for example
+  `-- <check>: skip <reason>`). Do not take a list of exceptions in a separate file, far from the code.
 
 ## Why
 
@@ -71,3 +70,8 @@ A suppression without a reason cannot be reviewed, and later nobody can tell whe
 needed, so it is never removed. A stated reason lets a reviewer accept or refuse it, and lets someone
 remove it once the case is gone. A coding agent asked to make a check pass will reach for a
 suppression unless it has to justify one.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the last sentence of the last bullet, against a
+separate list of exceptions.

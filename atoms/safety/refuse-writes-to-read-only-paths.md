@@ -33,9 +33,9 @@ A `PreToolUse` hook on `Write|Edit` resolves `tool_input.file_path` (relative pa
 project root, symlinks followed). If a declared read-only folder is among its parents, the hook exits
 2 with: "`<folder>` is the read-only reference clone."
 
-Without a hook, the agent tool's permission settings can deny edits under a path, plus `sed -i`, as
-the second source does for a read-only clone. Shell redirects and `tee` are matched by command, not by
-path, so they slip through; the source writes that gap down and keeps a git hook as the backstop.
+Without a hook, the agent tool's permission settings can deny edits under the path, and `sed -i` on it.
+Shell redirects and `tee` are matched by command, not by path, so they slip through: write that gap
+down, and keep a git hook as the backstop.
 
 ## Why
 

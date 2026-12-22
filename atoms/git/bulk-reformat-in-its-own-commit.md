@@ -9,7 +9,7 @@ tags: [git, formatting, blame]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, code/match-the-style-config-of-the-file]
+related: [writing/smallest-diff-no-churn, code/style-from-config-then-guidelines-then-code]
 enforced_by: []
 status: draft
 sources:

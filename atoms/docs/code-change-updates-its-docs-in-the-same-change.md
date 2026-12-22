@@ -70,7 +70,6 @@ a planned change and a bug fix alike.
   update the example configuration file.
 - Derived artifacts follow the same rule. A schema change regenerates the schema annotations in the
   models and any diagram drawn from the schema, in the same change.
-
 - A change to a public table, view or endpoint also updates the integrator inventory, the document
   that says which tier of promise each object carries. A schema index says what exists; the
   inventory says what is promised.

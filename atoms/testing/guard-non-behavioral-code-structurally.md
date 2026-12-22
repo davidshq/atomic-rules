@@ -9,7 +9,7 @@ tags: [testing, performance, regressions]
 params: {}
 requires: []
 conflicts: []
-related: [code/account-for-every-live-sibling-when-changing-a-rule, testing/prove-a-new-check-can-fail]
+related: [database/find-every-function-that-checks-a-rule, testing/prove-a-new-check-can-fail]
 enforced_by: []
 status: draft
 sources:
@@ -39,7 +39,12 @@ sources:
 
 ## Why
 
-A rewrite of the source's full-text search function dropped the predicate that reached its index. Result
-counts, permission scenarios and contract tests all still passed, and only the query plan changed.
-Nothing noticed for six weeks. Asserting on the query plan is a weak substitute on small test data,
-where the planner may choose any index.
+Behavioral tests see results, not how they were produced, so they pass when such code is removed.
+Asserting on the query plan is a weak substitute on small test data, where the planner may choose any
+index.
+
+## Seen in practice
+
+A rewrite of a full-text search function dropped the predicate that reached its index. Result counts,
+permission scenarios and contract tests all still passed, and only the query plan changed. Nothing
+noticed for six weeks.

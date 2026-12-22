@@ -38,9 +38,7 @@ that works instead. When a check fails in one of those ways:
 - take the known route, or stop and say so, and try once more later;
 - do not troubleshoot the environment or change its settings.
 
-Write known environment faults down where the agent will see them. In a second source, the
-browser-automation server dying at launch for a missing sandbox flag was diagnosed from scratch on every
-walk, until one line in the session hazards said it is never a product or suite fault.
+Write known environment faults down where the agent will see them.
 
 ## Why
 
@@ -52,3 +50,6 @@ for a check that never ran hides that the program is untested there.
 
 Downloads inside one kind of local VM always arrived corrupted: 17 tries over a month, with network
 offloads turned off as well. The fix that held was to download on the host and copy the file in.
+
+A browser-automation server that died at launch for a missing sandbox flag was diagnosed from scratch on
+every walk, until one line in the session hazards said it is never a product or suite fault.

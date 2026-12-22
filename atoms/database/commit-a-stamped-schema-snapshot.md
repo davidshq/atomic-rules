@@ -1,7 +1,7 @@
 ---
 id: database/commit-a-stamped-schema-snapshot
 title: Commit a stamped snapshot of the effective schema
-kind: pattern
+kind: rule
 summary: Commit a generated dump of the current schema, stamped with the migrations it was built from, so agents read what is live and staleness is cheap to detect.
 scope: universal
 applies_to: []
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - database/migrations-harden-when-another-database-runs-them
-  - code/account-for-every-live-sibling-when-changing-a-rule
+  - database/find-every-function-that-checks-a-rule
   - testing/drift-checks-read-both-sides
   - docs/generated-numbers-never-by-hand
 enforced_by: []

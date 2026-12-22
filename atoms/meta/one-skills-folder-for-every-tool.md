@@ -9,7 +9,7 @@ tags: [skills, structure, multi-tool]
 params:
   skills_dir: the shared skills folder
 requires: []
-conflicts: []
+conflicts: [meta/generate-tool-copies-from-one-canonical-tree]
 related: [meta/one-rules-file-imported-per-tool, meta/occasion-procedures-live-in-a-skill]
 enforced_by: []
 status: draft

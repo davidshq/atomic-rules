@@ -2,15 +2,14 @@
 id: testing/confirm-a-red-before-blaming-the-code
 title: Confirm a red before blaming the code
 kind: rule
-summary: Before attributing a browser-test failure to the product, rerun the spec alone on fresh data, then with company; passing alone means load or order.
+summary: Before blaming the code for a test failure, rerun it alone, then with its neighbors; one that passes alone and did not crash gets a one-line report.
 scope: universal
 applies_to: []
-tags: [e2e, flaky-tests, diagnosis]
+tags: [e2e, flaky-tests, diagnosis, reporting]
 params: {}
 requires: []
 conflicts: []
 related:
-  - testing/pass-on-rerun-is-reported-in-one-line
   - testing/compare-with-the-old-version-before-calling-it-a-regression
   - testing/never-weaken-a-check-to-make-it-pass
   - testing/concurrent-runs-share-no-writable-state
@@ -30,23 +29,51 @@ sources:
     locator: e2e-sweep-discipline entry
     origin: unknown
     backed_by: incident
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"A failure that passes when run again alone, and did not crash, needs nothing"'
+    origin: user
+    backed_by: stated
+    date: 2026-12-08
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: .claude/skills/release/SKILL.md
+    locator: 'section 6: "a failure is run again alone before it is treated as real"'
+    origin: unknown
+    backed_by: stated
 ---
 
 ## Rule
 
-In a browser suite where nearly every assertion is a wait with a timeout, a slow run and a broken run look
-the same. Before attributing a failure to product code, get a second data point:
+Before treating a test failure as a fault in the code, get a second data point:
 
-1. Rerun the spec alone, on freshly reset data.
-2. Then run it again among the specs it failed with.
+1. Rerun the failing test alone, on freshly reset data.
+2. If it passes alone, run it again among the tests it failed with.
 
-If it passes alone, the cause is order or load, not a product bug. Report it that way, and do not write up
-a mechanism you have not reproduced.
+A failure that passes alone and did not crash points to load or test order, not a product bug. Report
+it in one line with the run's result. Do not write up a mechanism you have not reproduced, list it as
+flaky, propose troubleshooting it, or add it to a known-failures list.
+
+What still needs attention: a failure that also fails alone, a crash (even one that passes alone), and
+a failure that makes the run as a whole fail.
 
 ## Why
+
+In a suite where most assertions are waits with a timeout, browser suites above all, a slow run and a
+broken run look the same. A diagnosis made from one red run is often wrong, and where the runner
+already retries and forgives such a failure, writing it up costs the user reading time and changes
+nothing.
+
+## Seen in practice
 
 In one session the same 33-spec batch produced 8, then 11, then 0 failures as its runtime moved between
 about 9 and under 3 minutes: the extra failures tracked slowness. In the same session an expired-token
 error was named as the cause of a frozen page; the page had loaded fine, the error could not be
 reproduced in 158 attempts, and the real bug was a missing space in an accessible name. Three more
 first-pass diagnoses were retracted for the same reason.
+
+## Notes
+
+The one-line report fits a suite whose runner retries, on a machine where timing varies. A project that
+treats every intermittent failure as a bug to hunt will decide the other way.

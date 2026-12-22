@@ -30,6 +30,10 @@ declared. CI runs it.
 ## Why
 
 An undefined custom property does not fail loudly: the declaration becomes invalid when computed, the
-browser drops it, and the element quietly falls back. In the source, two styles still used names from
-before a token rename; one left a filled shape fully transparent and the other drew labels black on
-black in the dark theme. Nothing threw, logged or failed a test. Only reading the computed style showed it.
+browser drops it, and the element quietly falls back.
+
+## Seen in practice
+
+Two styles still used names from before a token rename; one left a filled shape fully transparent and the
+other drew labels black on black in the dark theme. Nothing threw, logged or failed a test. Only reading
+the computed style showed it.

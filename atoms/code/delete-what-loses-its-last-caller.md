@@ -27,7 +27,17 @@ When a change removes the last caller of a module, service or event, delete it i
 the module itself, its tests, and any emitter with no listener or listener with no emitter that is
 left behind. Do not leave unreachable code for later.
 
+Before deciding that nothing calls it, also search for references by name: in strings, configuration,
+templates, routes and dependency-injection registrations. Code that callers outside the repo may use,
+such as a published package's exports or a public endpoint, is not dead just because the repo stops
+calling it. Deprecate it instead, or ask.
+
 ## Why
 
 Unreachable code keeps its tests passing and its name turning up in searches, so it looks alive. The
 moment its last caller goes is the only moment someone knows for sure that it is dead.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the search for references by name, and the exception
+for code that callers outside the repo may use.

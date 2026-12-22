@@ -24,13 +24,20 @@ sources:
 ## Rule
 
 - A rule about what a record may hold is a model validation, so that every path that saves the record
-  obeys it: controllers, jobs, the console, imports.
+  through the model obeys it: controllers, jobs, the console, imports.
 - A rule shared by several models goes in a model concern.
 - A fixed set of states is an `enum`.
 - Prefer a design in which the invalid state cannot be saved to a controller check that guards
   against it.
+- Back a rule that must never break (uniqueness, presence of a required reference) with a database
+  constraint too: `update_columns`, `insert_all`, `update_all` and raw SQL skip validations, and a
+  uniqueness validation races between two requests.
 
 ## Why
 
 A check in one controller protects one route. The next route, the background job or the import that
 saves the same record skips it, and the bad data gets in anyway.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the database constraint as a backstop.

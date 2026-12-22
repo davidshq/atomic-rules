@@ -9,7 +9,7 @@ tags: [diffs, editing]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/ask-before-structural-churn, code/match-the-style-config-of-the-file]
+related: [workflow/ask-before-structural-churn, code/style-from-config-then-guidelines-then-code]
 enforced_by: []
 status: draft
 sources:
@@ -44,8 +44,8 @@ Preserve the wording and structure of existing documentation, including document
 elsewhere. Change it only for a factual correction, an update the task requires, or a rewrite the user
 asked for. Do not condense, reorganize or restyle it to improve its presentation.
 
-The same goes for code: change what the task needs, not the code around it. Where older code follows
-an older style, write your new lines to the current one, and do not reformat the old lines to match.
+The same goes for code: change what the task needs, not the code around it, and do not reformat lines
+the task did not need to change.
 
 ## Why
 

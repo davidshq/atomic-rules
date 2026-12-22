@@ -48,5 +48,9 @@ sources:
 
 ## Why
 
-The source's hand-kept list had 133 entries, 56 of them wildcard families like `app-.*`. A typo inside a
+A hand-kept list cannot tell a name that exists from one that used to, or from a typo inside a wildcard.
+
+## Seen in practice
+
+A hand-kept list had 133 entries, 56 of them wildcard families like `app-.*`. A typo inside a
 family, or a class whose CSS had been deleted, passed lint.

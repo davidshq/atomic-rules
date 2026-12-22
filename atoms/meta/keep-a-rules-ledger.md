@@ -45,9 +45,13 @@ sources:
 ## Why
 
 An always-on rule costs tokens and attention on every turn, forever, so its length is a standing cost.
-"Keep rules short" only works if the reasoning has somewhere else to go. The ledger is also what stops
-a slimming pass from cutting a clause whose reason nobody remembers: the source restored several
-clauses after one such pass, using the ledger to see why they had been there.
+"Keep rules short" only works if the reasoning has somewhere else to go. The ledger is also what stops a
+slimming pass from cutting a clause whose reason nobody remembers.
+
+## Seen in practice
+
+After one slimming pass, the source restored several clauses, using the ledger to see why they had been
+there.
 
 ## Notes
 

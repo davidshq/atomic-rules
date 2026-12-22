@@ -45,6 +45,9 @@ sources:
 
 ## Why
 
-Guessing either way creates rework. In the source, a new list column shipped display-only and then
-needed an editable follow-up. The two answers differ in cost: display-only ships fast, editable needs
-pickers, permissions and a mutation path.
+Guessing either way creates rework. The two answers differ in cost: display-only ships fast, editable
+needs pickers, permissions and a mutation path.
+
+## Seen in practice
+
+A new list column shipped display-only and then needed an editable follow-up.

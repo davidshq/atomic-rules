@@ -40,8 +40,9 @@ sources:
 
 A CI workflow runs a full, non-incremental mutation-testing pass over the default scope, on manual
 trigger or a schedule, and fails when the overall mutation score is below the configured `break`
-threshold. Set the threshold a little under the current score, so it catches a real drop in how well the tests
-assert without failing on run-to-run noise, and raise it as the score improves. Local runs over a few files are not held to it.
+threshold. Set the threshold a little under the current score, so it catches a real drop in how well the
+tests assert without failing on run-to-run noise, and raise it as the score improves. Local runs over a
+few files are not held to it.
 
 ## Why
 

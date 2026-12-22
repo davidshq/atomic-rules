@@ -26,11 +26,11 @@ sources:
 ## Rule
 
 Before a release, check whether packaging, installing or downloading changed since the last one:
-`git diff --stat <last-tag> HEAD -- {{packaging_paths}}`. If it did, install the release candidate on
-a clean machine for each platform, with none of the project's tools present, and build, run and debug
-a program there.
+`git diff --stat <last-tag> HEAD -- {{packaging_paths}}`. If it did, install the release candidate on a
+clean machine for each platform, with none of the project's tools present, and use it there the way a new
+user would, through its main tasks.
 
-Do all of it yourself, the editor part too, by scripted install and the integration tests. Ask the
+Do all of it yourself, the interactive parts too, by scripted install and the integration tests. Ask the
 user only for what no test can show, and say what that is. When a platform's check is skipped, the
 release notes say so.
 
@@ -38,3 +38,8 @@ release notes say so.
 
 A developer's machine has everything installed, so it cannot show that an installer forgot a file.
 The check is slow, which is why it is tied to the files that can break it.
+
+## Variants
+
+For a compiler with an editor, the source builds, runs and debugs a program on the clean machine, the
+editor part included.

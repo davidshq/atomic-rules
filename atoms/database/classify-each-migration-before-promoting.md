@@ -2,7 +2,7 @@
 id: database/classify-each-migration-before-promoting
 title: Classify each migration before promoting it
 kind: procedure
-summary: Before a production push, label every pending migration expand-only, data-transform or destructive in chat, with remote row counts and sign-off.
+summary: Before a production push, label each pending migration expand-only, data-transform, can-fail or destructive in chat, with production row counts.
 scope: universal
 applies_to: []
 tags: [migrations, production, data-loss]
@@ -37,6 +37,8 @@ sources:
    - **Data-transform:** an apply-time `UPDATE`, `DELETE` or backfill. Count the affected rows **on the
      production database** with the same predicate and say the number. Local or seed counts do not
      transfer.
+   - **Can fail on existing rows:** a new NOT NULL, UNIQUE, CHECK or foreign-key constraint. Count the
+     production rows that violate it and say the number; a non-zero count needs a data-transform first.
    - **Destructive:** dropped table or column, truncate, dropped constraint, narrowed type. Needs the
      user's explicit sign-off, naming what is lost.
 3. Only after that, push.
@@ -51,3 +53,6 @@ Reading what each statement does to existing rows is the separate check.
 Only statements at the top level run at apply time. An `UPDATE` inside a function body is stored text
 until the function is called. Search for apply-time statements anchored to the start of the line, or
 every function body will look destructive.
+
+Added in review (2026-12-21), not in the source: the "can fail on existing rows" class; the source has
+three classes.

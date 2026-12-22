@@ -53,7 +53,11 @@ sources:
 
 ## Why
 
+A removal mentioned where nobody reads it is a removal nobody approved. The list of control kinds is
+spelled out because "control" otherwise reads as "button".
+
+## Seen in practice
+
 An agent removed a control the user still wanted. The first fix, asking before removing, then failed
 silently: removals were mentioned only in docs or at the end of a summary, where nobody read them, so the
-callout half was added. The list of control kinds is spelled out because "control" otherwise reads as
-"button".
+callout half was added.

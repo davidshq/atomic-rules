@@ -2,7 +2,7 @@
 id: code/no-new-uses-of-deprecated-apis
 title: No new uses of deprecated APIs
 kind: rule
-summary: Never introduce or extend an API marked deprecated; use the documented replacement, and swap an old use in a file you edit when the swap is local.
+summary: Never introduce or extend an API marked deprecated; use the documented replacement.
 scope: universal
 applies_to: []
 tags: [apis, deprecation, maintenance]
@@ -33,11 +33,19 @@ sources:
 
 - Do not introduce or extend an API that the types or the documentation mark deprecated. Use the
   documented replacement, and match code in the same package that has already migrated.
-- When a file you are editing still uses one and the swap is local, swap it in the same change.
 - Do not revive functions or endpoints the project has removed.
+- Leave existing uses alone unless the line is one you are changing anyway; migrating the rest is its
+  own change.
 
 ## Why
 
-Deprecated APIs often still compile and run, so nothing fails and the old form spreads by copying. The
-source's example: legacy form-event types in its UI framework still typecheck after their replacement
-arrived, so only a rule catches them.
+Deprecated APIs often still compile and run, so nothing fails and the old form spreads by copying.
+
+## Seen in practice
+
+Legacy form-event types in a UI framework still typechecked after their replacement arrived, so only a
+rule caught new uses of them.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the last bullet, which leaves existing uses alone.

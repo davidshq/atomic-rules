@@ -1,0 +1,40 @@
+---
+id: code/no-translation-catalog-before-a-second-language
+title: No translation catalog before a second language ships
+kind: rule
+summary: Keep user-facing strings as plain code until a second language actually ships; do not build a translation catalog in advance.
+scope: universal
+applies_to: []
+tags: [copy, ui, i18n]
+params: {}
+requires: []
+conflicts: []
+related: [code/centralize-shared-copy-not-every-label]
+enforced_by: []
+status: draft
+sources:
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: .cursor/rules/copy-centralization.mdc
+    locator: whole rule
+    origin: unknown
+    backed_by: stated
+    date: 2026-08-26
+---
+
+## Rule
+
+Do not introduce a translation catalog, message keys or an i18n library until a second language is
+actually going to ship. Until then, write user-facing strings as ordinary code, inline or in a shared
+copy module where they must match across surfaces.
+
+## Why
+
+A catalog for one language adds a lookup between every string and the code that shows it, and buys
+nothing. It also guesses at needs, such as plural rules and string formatting, that are better
+decided when a real second language shows what they are.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the source has one bullet; the Rule's detail and the
+Why were written in review.

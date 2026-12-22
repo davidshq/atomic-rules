@@ -13,6 +13,7 @@ related:
   - testing/prove-ui-changes-with-screenshots
   - web/design-tokens-not-literals
   - testing/offer-a-signed-in-view-of-the-change
+  - web/critique-the-design-of-a-visible-change
 enforced_by: []
 status: draft
 sources:
@@ -56,6 +57,9 @@ sources:
 ## Why
 
 Mockups delivered as a path in chat go unopened, and palettes copied mockup to mockup drift away from the
-app. In the source, five mockups each passed a layout check and were all rejected by the maintainer as
-cluttered, because nothing in the procedure asked whether they looked right. The critique step was added
-after that session.
+app.
+
+## Seen in practice
+
+Five mockups each passed a layout check and were all rejected by the maintainer as cluttered, because
+nothing in the procedure asked whether they looked right. The critique step was added after that session.

@@ -23,12 +23,17 @@ sources:
 
 ## Rule
 
-Keep the list of permitted attributes in the controller, written with `params.expect`. When several
-controllers accept the same record, share the list through a controller concern (for example
-`Things::ParameterFiltering#permitted_thing_params`), not a `PERMITTED_PARAMS` constant on the model.
+Keep the list of permitted attributes in the controller, written with `params.expect` (Rails 8 and later;
+before that, `params.require(...).permit(...)`). When several controllers accept the same record, share
+the list through a controller concern (for example `Things::ParameterFiltering#permitted_thing_params`),
+not a `PERMITTED_PARAMS` constant on the model.
 
 ## Why
 
 What a request may set is a question about the request, which is the controller's concern. A constant
 on the model mixes request handling into the data layer, and invites every controller to accept the
 same fields whether or not it should.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: the fallback for Rails before 8.

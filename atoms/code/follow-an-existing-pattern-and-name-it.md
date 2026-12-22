@@ -9,7 +9,10 @@ tags: [consistency, design, style]
 params: {}
 requires: []
 conflicts: []
-related: [code/reuse-the-helper-that-exists]
+related:
+  - code/reuse-the-helper-that-exists
+  - meta/each-style-rule-names-an-example
+  - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
 sources:
@@ -30,13 +33,16 @@ sources:
 ## Rule
 
 Before introducing a structure, find where the project already solves a similar problem, and follow
-that shape. In a design or a summary of the change, name the file or class you followed. Introduce a
+that shape. If it solves it in more than one way, follow the newest or the one its docs recommend, not
+one marked deprecated or being migrated away from; if you cannot tell, ask. In a design or a summary of the change, name the file or class you followed. Introduce a
 new pattern only when none fits, and say why.
-
-A project's style rules can do the same: each rule names a place in the code that already follows it,
-so the reader has a model to copy.
 
 ## Why
 
 Naming the model makes the choice checkable: the reviewer can open it and see whether the new code
 really matches. A codebase where each change brings its own pattern ends up with one of everything.
+
+## Notes
+
+Added in review (2026-12-21), not in the source: which pattern to follow when the project has more than
+one.

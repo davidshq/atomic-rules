@@ -39,6 +39,9 @@ sources:
 ## Why
 
 A background job of the agent's shell is still the harness's child, and it is killed when the session
-moves on. In the source, mutation runs were aborted that way at about five minutes and again at 14
-percent, even after crash recovery was wired in, and each restart looked to the user as if the agent had
-ended it.
+moves on.
+
+## Seen in practice
+
+Mutation runs were aborted that way at about five minutes and again at 14 percent, even after crash
+recovery was wired in, and each restart looked to the user as if the agent had ended it.

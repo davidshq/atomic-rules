@@ -48,8 +48,12 @@ sources:
 
 ## Why
 
-A rule alone did not hold: in the session that produced this guard the rule was in context throughout,
-and fifteen edits landed on the wrong machine anyway.
+A written rule did not stop writes in the wrong clone, even with the rule in context; a hook that refuses
+does.
+
+## Seen in practice
+
+The rule was in context throughout one session, and fifteen edits still landed on the wrong machine.
 
 ## Notes
 

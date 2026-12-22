@@ -31,6 +31,11 @@ why." Untracked files pass.
 
 ## Why
 
+A plain move loses the file's history, and a plain delete takes a decision that belongs to the user. The
+written rule alone was not followed; a refusal at the tool call is.
+
+## Seen in practice
+
 The agent deleted and re-created files where a rename was asked for, against the written rule.
 
 ## Notes

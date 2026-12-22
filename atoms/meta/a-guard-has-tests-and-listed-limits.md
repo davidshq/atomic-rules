@@ -42,10 +42,10 @@ Beside a hook, keep:
 - a **known limits** paragraph: what it flags by mistake (a `grep "git add"` reads as staging) and what
   it does not catch (`git commit <path>`);
 - how the user turns it off for a session, and that the agent has no flag for that.
-
-A second source puts this in each gate script's header: what it checks, what it deliberately does not
-see ("known gap, accepted", with what covers it instead), the escape annotation, and a `--selftest`
-mode where there is no test suite for repo tooling.
+- For a gate script with no README of its own, put the same in its header: what it checks, what it
+  deliberately does not see ("known gap, accepted", with what covers it instead), and how to mark an
+  exception.
+- Where the repo has no test suite for its tooling, give the script a `--selftest` mode.
 
 ## Why
 

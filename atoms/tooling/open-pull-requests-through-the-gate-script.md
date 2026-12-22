@@ -2,7 +2,7 @@
 id: tooling/open-pull-requests-through-the-gate-script
 title: Open pull requests through the gate script
 kind: rule
-summary: Open pull requests with the project's wrapper ({{pr_command}}), which runs the local integration gate first; never the bare create command.
+summary: Open pull requests with the project's wrapper, which runs the local integration gate first; never the bare create command.
 scope: universal
 applies_to: []
 tags: [pull-requests, ci, gates]

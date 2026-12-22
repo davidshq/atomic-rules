@@ -12,6 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
+  - testing/manual-checklists-are-a-regression-suite
   - testing/record-only-the-coverage-actually-run
   - testing/sample-browser-checks-per-batch
   - docs/code-change-updates-its-docs-in-the-same-change
@@ -39,14 +40,14 @@ sources:
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/manual-testing-docs.mdc
-    locator: whole rule
+    locator: first paragraph, new component files
     origin: unknown
     backed_by: incident
     date: 2026-07-09
   - repo: davidshq/tasks-api
     commit: e0bd83ff0bc8
     path: .cursor/rules/manual-testing-timestamps.mdc
-    locator: whole rule
+    locator: source files opened during a walk
     origin: unknown
     backed_by: incident
     date: 2026-08-30
@@ -77,20 +78,9 @@ scenario: the source paths it exercises, when it was last driven end to end, the
   same session and update the tracker.
 - When a scenario's code moves or a new one is added, update its paths. The tracker is only as useful
   as its mappings.
-
-- The checklists are a regression suite: rows are never retired. When an automated test starts to cover
-  a row, record that on the row; it changes who runs the step, not whether it is in the suite.
-- Finishing a walk stamps only the rows actually driven, in UTC, with a result (pass, pass with fixes,
-  fail, blocked, exercised but not completed). Rows not driven keep their old stamp.
 - A source file you had to open to explain a row goes on that row's path list. A new top-level
   component file or folder is assigned to an area in the same change; one that no row lists never
   marks anything due.
-- A row that cannot be finished leads its result with the cause in bold, so an unticked box is not read
-  as "not reached".
-
-Uncommitted files are compared by modification time, and a checkout, stash or rebase rewrites that
-time with no content change, so a branch switch can mark a walked row due again. The second source's
-status script says so in its header; it was modeled on the first source's.
 
 ## Why
 
@@ -100,5 +90,6 @@ having the agent act on what is due keeps the list from becoming a report nobody
 
 ## Notes
 
-The source compares by file timestamps, and says so: fresh clones and rebases can report scenarios due
-that are not, and tools that preserve timestamps can hide changes.
+The sources compare uncommitted files by modification time, and say so: a checkout, stash, rebase or
+fresh clone rewrites that time with no content change, so a walked scenario can show as due again, and
+tools that preserve timestamps can hide changes.

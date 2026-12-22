@@ -8,6 +8,7 @@ applies_to: []
 tags: [decisions, records]
 params:
   decision_log: the path of the decision log
+  decision_records: Where standing decisions are recorded, such as ADRs or a decision log.
 requires: []
 conflicts: []
 related: [meta/rules-live-in-the-repo-not-agent-memory]
@@ -35,8 +36,8 @@ The decision log is `{{decision_log}}`: one dated row per decision, oldest first
 decides something, add a row there and put the details in the document the row names. Read the log
 before changing direction, design or scope.
 
-Before reopening a settled architectural question, read the index of decision records: the decision,
-the rejected alternatives and the recorded costs are usually already written down.
+Before reopening a settled architectural question, read the decision records, {{decision_records}}: the
+decision, the rejected alternatives and the recorded costs are usually already written down.
 
 ## Why
 

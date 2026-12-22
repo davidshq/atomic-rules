@@ -41,8 +41,13 @@ Before proposing or writing a new gate, script or check:
 
 ## Why
 
-In one session an agent proposed adding a database advisor to a check that, read for a minute, turned out
-to be text matching and lint with no database. It proposed reconciling migration versions, which two
+The usual failure is one of order: the checking happens, but in review, after the building. A minute of
+reading what exists comes first.
+
+## Seen in practice
+
+In one session, an agent proposed adding a database advisor to a check that, read for a minute, turned
+out to be text matching and lint with no database. It proposed reconciling migration versions, which two
 existing commands already do and a document already gated on. And it shipped a 130-line integrity script
 that would have failed the annotation edits another check requires. All three were findable by reading
-first. The failure was one of order: the checking happened, but in review, after the building.
+first.

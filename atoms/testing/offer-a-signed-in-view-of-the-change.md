@@ -40,8 +40,12 @@ sources:
 
 ## Why
 
-In the source, four attempts to show a change (the agent's headless browser, a bare URL, a sign-in link,
-and opening the URL through the editor) each left the user on the sign-in screen or the organization
-picker, because a forwarded port carried no session. The user then asked to be offered a signed-in
-review after every change. The helper mints a test user's session and puts it in the link, so it works on
-whatever port the tab lands on.
+A link the user opens lands on the sign-in screen when the session does not travel with it. The helper
+mints a test user's session and puts it in the link, so it works on whatever port the tab lands on.
+
+## Seen in practice
+
+Four attempts to show a change (the agent's headless browser, a bare URL, a sign-in link, and opening
+the URL through the editor) each left the user on the sign-in screen or the organization picker,
+because a forwarded port carried no session. The user then asked to be offered a signed-in review after
+every change.

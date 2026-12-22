@@ -6,7 +6,8 @@ summary: A finished document, or the finished part of one, moves to an archive; 
 scope: universal
 applies_to: []
 tags: [archive, documents]
-params: {}
+params:
+  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
 requires: []
 conflicts: []
 related: [docs/live-text-says-the-answer-before-archiving, docs/todo-files-hold-only-open-work]
@@ -30,7 +31,7 @@ sources:
 
 ## Rule
 
-When something is completed, move it to the archive then.
+When something is completed, move it to the archive, {{archive}}, then.
 
 - **What moves:** a step or phase that is done, an answered question, a finished review's findings and
   its record of what was built, a measurement that only served a step now done.

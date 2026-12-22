@@ -37,10 +37,11 @@ render UI, navigation links, flash and validation messages):
    commit; "after" is the branch as it stands, uncommitted changes included. A changed screen gets a
    before/after pair; a new screen gets only an "after", labeled as new.
 2. Open and check every image before using it.
-3. Fill the pull request template's screenshots section. If the tooling cannot upload images, do not
-   commit screenshots to the branch or push them to another branch. Write a placeholder for each image
-   in the body with a one-line caption, and give the user the absolute path of each file under
-   {{capture_dir}} to drag into the description.
+3. Put them in the pull request's screenshots section: the template's, or a "Screenshots" heading you add
+   if there is no template. If the tooling cannot upload images, do not commit screenshots to the branch
+   or push them to another branch. Write a placeholder for each image in the body with a one-line
+   caption, and give the user the absolute path of each file under {{capture_dir}} to drag into the
+   description.
 4. If the diff changes nothing visible, write "No UI changes" in that section rather than leaving it
    empty. Do not force screenshots for a backend-only change.
 

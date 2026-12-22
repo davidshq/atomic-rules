@@ -49,12 +49,16 @@ they cannot share one constant:
 
 ## Why
 
-The source's earlier tripwire was a unit test that asserted the client's array against an expected list
-in the test. Adding an id meant updating both the array and the expected list, so the test passed and the
-change still shipped a runtime "unknown column id" error from the server. A check that restates one side
-cannot see the other.
+A check that restates one side cannot see the other: it passes whenever both edits are made to the same
+side.
 
 ## Seen in practice
+
+An earlier tripwire was a unit test that asserted the client's array against an expected list in the
+test. Adding an id meant updating both the array and the expected list, so the test passed and the change
+still shipped a runtime "unknown column id" error from the server.
+
+## Notes
 
 The source runs three: list columns and sort ids against the server's validator, filter values and a
 recurrence pattern against their parsing functions, and the CSS components against the design-system

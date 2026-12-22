@@ -41,14 +41,18 @@ Use {{runtime}} everywhere. When that version changes, change every place that s
 in the same change: version-manager files, container images, CI configuration, package engine fields
 and the runtime's type definitions. Search for the old version number before calling it done.
 
-The same goes for a pinned command-line tool: a second source pins its database CLI on the host, in the
-agent VM and in CI separately, and upgrades all three together, because a version split between them was
-one of the two failures its last upgrade caused.
+The same goes for a pinned command-line tool: pin it on every machine and in CI, and upgrade all of them
+together.
 
 ## Why
 
 When the version selectors disagree, code passes on one machine and fails on another, and nobody can
 say which result is the real one. A partial upgrade is the usual cause.
+
+## Seen in practice
+
+A project pinned its database CLI on the host, in the agent VM and in CI separately. A version split
+between them was one of the two failures its last upgrade caused, and it now upgrades all three together.
 
 ## Variants
 

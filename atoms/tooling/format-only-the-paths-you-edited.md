@@ -47,6 +47,11 @@ sources:
 
 ## Why
 
-Agents in the source repeatedly ran the whole-repo format after small documentation edits, rewriting
-unrelated markdown tables into churn. The trap was worse because `format -- <paths>` looked scoped and
-still formatted everything.
+A whole-tree format rewrites files the change never touched, and the real change is lost in the churn. A
+script that looks scoped may not be.
+
+## Seen in practice
+
+Agents repeatedly ran the whole-repo format after small documentation edits, rewriting unrelated markdown
+tables into churn. The trap was worse because `format -- <paths>` looked scoped and still formatted
+everything.

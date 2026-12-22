@@ -8,7 +8,7 @@ applies_to: []
 tags: [structure, agents-md, imports]
 params: {}
 requires: []
-conflicts: []
+conflicts: [meta/generate-tool-copies-from-one-canonical-tree]
 related:
   - meta/topic-files-imported-by-the-root
   - meta/one-skills-folder-for-every-tool

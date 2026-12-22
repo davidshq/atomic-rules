@@ -25,7 +25,7 @@ sources:
 
 Before naming a new method, field, screen or concept, check what other parts of the app call the same
 idea, and use that word. Use the same word in the code, the user interface and the documentation.
-Follow the app's naming shapes too: if collections a user can see are called `*_involved_with`, a new
+Follow the app's naming shapes too: if the existing lookups are named `find_<thing>_by_<key>`, a new
 one is as well.
 
 ## Why

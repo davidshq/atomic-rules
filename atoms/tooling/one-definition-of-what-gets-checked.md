@@ -1,7 +1,7 @@
 ---
 id: tooling/one-definition-of-what-gets-checked
 title: One definition of what gets checked
-kind: pattern
+kind: rule
 summary: The linter config, the commit hook, CI and the local check command read one shared definition of which files and steps are checked, instead of copies.
 scope: universal
 applies_to: []
@@ -58,11 +58,6 @@ sources:
   command), have one call the other. If that cannot be done, put a comment in each naming the other, so
   a change to one is seen as owing a change to the other.
 
-In a second source, the commit hook formatted only the app folder while CI checked the whole repo, so
-every hand-written markdown table became a red CI run plus a cleanup diff; nine files blocked a release
-one day. The fix runs the formatter on staged files across the repo, and the push hook checks every
-changed file, as CI does.
-
 ## Why
 
 When the hook, the editor and CI each keep their own list of folders, they drift apart. Then a file
@@ -70,6 +65,11 @@ passes the hook and fails CI, or CI stops checking a folder nobody noticed was m
 means a new folder or exclusion is added once and every entry point agrees.
 
 ## Seen in practice
+
+In one project, the commit hook formatted only the app folder while CI checked the whole repo, so every
+hand-written markdown table became a red CI run plus a cleanup diff; nine files blocked a release one
+day. The fix runs the formatter on staged files across the repo, and the push hook checks every changed
+file, as CI does.
 
 The source keeps its JavaScript lint and format scope in one config module. The ESLint config, the
 pre-commit filter scripts and the format commands import it. Its CI lint job is a copy of the style

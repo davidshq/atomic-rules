@@ -42,6 +42,11 @@ When a step must only run after a pipeline succeeds, do one of these:
 
 ## Why
 
+The trap is invisible in the command line: the step on the left fails and the mutating step runs anyway.
+Trimming output with `| tail` is a habit agents have, which makes the trap common.
+
+## Seen in practice
+
 An agent "tidying up" after a merge ran exactly that line in a shared environment. The checkout aborted,
 the reset ran anyway, and it moved another session's branch. Nothing was lost only because that session
-had already pushed. Trimming output with `| tail` is a habit agents have, which makes the trap common.
+had already pushed.

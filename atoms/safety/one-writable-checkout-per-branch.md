@@ -43,12 +43,15 @@ sources:
 ## Why
 
 Both trees look correct on their own, and `git status` on either shows nothing wrong, so divergence is
-invisible while it happens. In the source, one review session on the second checkout ended with nine
-diverged files, a rule that existed in two drafts, and a database migration whose file sat on one
-machine while its applied-version row sat in the other machine's database. Reconciling cost more than
-the work.
+invisible while it happens.
 
 ## Seen in practice
+
+One review session on the second checkout ended with nine diverged files, a rule that existed in two
+drafts, and a database migration whose file sat on one machine while its applied-version row sat in the
+other machine's database. Reconciling cost more than the work.
+
+## Notes
 
 A second checkout can still be worth keeping, for example to keep some credentials out of the agent's
 sandbox.

@@ -2,14 +2,17 @@
 id: testing/no-redundant-large-runs
 title: No large run that the next one would cover anyway
 kind: rule
-summary: Before proposing a large run, look at what ran last; an unmerged branch gets no full run, and the agent's own task list is not a reason.
+summary: Before proposing a large run, look at what ran last and do not repeat it; the agent's own task list is not a reason to run anything.
 scope: universal
 applies_to: []
 tags: [test-runs]
 params: {}
 requires: []
 conflicts: []
-related: [testing/large-runs-once-at-the-end-of-a-change, sourcing/agent-text-is-not-a-user-ruling]
+related:
+  - testing/large-runs-once-at-the-end-of-a-change
+  - testing/three-tiers-of-checks
+  - sourcing/agent-text-is-not-a-user-ruling
 enforced_by: []
 status: draft
 sources:
@@ -24,8 +27,6 @@ sources:
 
 ## Rule
 
-- The pre-merge suite runs at a merge into the main branch, and only then. A branch that is not being
-  merged gets no full run of its own; its tasks say "at the next merge", never "after the commit".
 - Before proposing any large run, look at what ran last: the run records, and a run in another
   checkout. A run of that size that just ended is not repeated.
 - A task you wrote yourself is not a reason to run something. Check it against these rules first.

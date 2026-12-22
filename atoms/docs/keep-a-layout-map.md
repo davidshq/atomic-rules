@@ -26,7 +26,8 @@ sources:
 
 Where things are: `{{layout_file}}`, one row per file or folder, with what it is for. Read it when
 looking for something. Update its row in the same change when a file or folder is added, moved, or
-changes purpose. It also lists the folders beside this repo that the project uses.
+changes purpose. If the project uses folders outside the repo (a sibling checkout, a shared data
+directory), list them too.
 
 ## Why
 

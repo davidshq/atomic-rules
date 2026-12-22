@@ -6,10 +6,14 @@ summary: When a fact changes, rewrite the sentence that states it; do not leave 
 scope: universal
 applies_to: []
 tags: [documents, updates]
-params: {}
+params:
+  archive: 'Where completed and superseded documents go: a folder, or a single file with a section per document.'
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, docs/completed-work-moves-to-the-archive]
+related:
+  - writing/smallest-diff-no-churn
+  - docs/completed-work-moves-to-the-archive
+  - docs/append-only-histories-are-never-rewritten
 enforced_by: []
 status: draft
 sources:
@@ -24,10 +28,10 @@ sources:
 
 ## Rule
 
-A document describes things as they are now. When a fact changes, rewrite the sentence or row that
-states it so that it says what is true today. Do not leave the old text and add "since then", "as of
-<date>", "built since", "update:" or "done, as of" beside it. What is no longer true or no longer open
-moves to the archive, not into a history paragraph.
+A document describes things as they are now. When a fact changes, rewrite the sentence or row that states
+it so that it says what is true today. Do not leave the old text and add "since then", "as of <date>",
+"built since", "update:" or "done, as of" beside it. What is no longer true or no longer open moves to
+the archive, {{archive}}, not into a history paragraph.
 
 Dates are fine where they help: when something was measured, built or decided. Where the history is
 the subject, give it a table or a section of its own, never prose scattered through the text.

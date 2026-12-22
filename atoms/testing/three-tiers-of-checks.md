@@ -12,7 +12,7 @@ params:
   full: the full suite
 requires: []
 conflicts: []
-related: [testing/large-runs-once-at-the-end-of-a-change]
+related: [testing/large-runs-once-at-the-end-of-a-change, testing/no-redundant-large-runs]
 enforced_by: []
 status: draft
 sources:
@@ -29,25 +29,36 @@ sources:
     locator: Gate layers (do not conflate); Integration-gate subset
     origin: unknown
     backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/testing.md
+    locator: '"No extra just merge or just full…", first bullet'
+    origin: user
+    backed_by: incident
+    date: 2026-12-16
 ---
 
 ## Rule
 
 - While working, run `{{targeted}}` on what you touched.
 - Before handing files over to be staged, run `{{quick}}` in the background.
-- `{{full}}` runs before a merge into the main branch, on the commit that will be merged. Say how long
-  it will take before starting it.
+- `{{full}}` runs before a merge into the main branch, on the commit that will be merged, and only then.
+  Say how long it will take before starting it. A branch that is not being merged gets no full run of
+  its own; its tasks say "at the next merge", never "after the commit".
 
 With each handover, say what ran, what was left standing from an earlier run, and why that is enough.
 
-Write down, in one table, exactly what each layer runs: the push hook, the pull-request wrapper, CI. In a
-second source each runs a different subset, and treating any one as full coverage led either to
-under-testing (assuming CI ran every browser spec) or to over-testing. List the exact specs a gate runs
-rather than describing them, and keep that list in one place: the source's documents give three
-different counts for the same gate.
+Write down, in one table, exactly what each layer runs: the push hook, the pull-request wrapper, CI.
+List the exact specs a gate runs rather than describing them, and keep that list in one place.
 
 ## Why
 
 Each tier answers a different question at a different cost. Running the full suite after every edit
 wastes the user's time; running only targeted tests before a merge misses what the edit broke
 elsewhere. Saying what ran lets the user judge the handover without asking.
+
+## Seen in practice
+
+Where each layer ran a different subset, treating any one as full coverage led either to under-testing
+(assuming CI ran every browser spec) or to over-testing. The same project's documents gave three
+different counts for the same gate.
