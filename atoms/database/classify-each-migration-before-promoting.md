@@ -14,19 +14,6 @@ related:
   - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/skills/production-cloud-promotion/SKILL.md
-    locator: Phase 2, data-loss review
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/production-cloud-promotion.mdc
-    locator: classify sentence
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Steps
@@ -58,3 +45,20 @@ every function body will look destructive.
 
 Added in review (2026-12-21), not in the source: the "can fail on existing rows" class; the source has
 three classes.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/skills/production-cloud-promotion/SKILL.md
+  locator: Phase 2, data-loss review
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/production-cloud-promotion.mdc
+  locator: classify sentence
+  origin: unknown
+  backed_by: stated
+```

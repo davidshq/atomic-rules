@@ -15,21 +15,6 @@ related:
   - writing/ascii-only
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/writing.md
-    locator: rule 9
-    origin: user
-    backed_by: stated
-    date: 2026-10-28
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/us-english-spelling.mdc
-    locator: first paragraph
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-22
 ---
 
 ## Rule
@@ -50,3 +35,22 @@ the choice: a sweep creates a large diff for no gain, and respelling copied text
 ## Variants
 
 The source uses American English ("license", "behavior", "color", "-ize").
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/writing.md
+  locator: rule 9
+  origin: user
+  backed_by: stated
+  date: 2026-10-28
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/us-english-spelling.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-22
+```

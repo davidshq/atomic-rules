@@ -18,27 +18,6 @@ related:
   - testing/offer-a-signed-in-view-of-the-change
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: UI changes — screenshots via Playwright MCP, "For any user-visible change…"
-    origin: user
-    backed_by: stated
-    date: 2026-05-28
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Capture and verification, first bullet
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/design-system.mdc
-    locator: After a visible UI change paragraph, screenshot sentence
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Rule
@@ -59,3 +38,28 @@ A screenshot shows what the browser actually rendered, and lets the user check i
 
 The rule arrived in a maintainer's commit titled as adding browser notes for the agent, which is the
 `user` origin here.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: UI changes — screenshots via Playwright MCP, "For any user-visible change…"
+  origin: user
+  backed_by: stated
+  date: 2026-05-28
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Capture and verification, first bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: After a visible UI change paragraph, screenshot sentence
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

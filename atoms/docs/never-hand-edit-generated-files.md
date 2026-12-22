@@ -14,20 +14,6 @@ related:
   - meta/generate-tool-copies-from-one-canonical-tree
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/atomic-rules
-    commit: 5eb606a7e1cf
-    path: AGENTS.md
-    locator: the layout block and the bullet on adopting atoms
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: openspec/config.yaml
-    locator: rules.tasks, second entry
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-16
 ---
 
 ## Rule
@@ -59,3 +45,21 @@ edit it, and the rendered rules also name the manifest they come from.
 ## Notes
 
 Merged in review (2026-12-22): `docs/generated-numbers-never-by-hand` was folded into this atom.
+
+## Sources
+
+```yaml
+- repo: davidshq/atomic-rules
+  commit: 5eb606a7e1cf
+  path: AGENTS.md
+  locator: the layout block and the bullet on adopting atoms
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: openspec/config.yaml
+  locator: rules.tasks, second entry
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-16
+```

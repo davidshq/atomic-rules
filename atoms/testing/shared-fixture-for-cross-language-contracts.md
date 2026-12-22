@@ -13,19 +13,6 @@ related:
   - testing/property-tests-for-crisp-invariants
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, JavaScript, "Cross-language contracts (Ruby ↔ JS)"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Property-based tests, contracts bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -48,3 +35,20 @@ library to the second language.
 
 In the source, a JSON file of CSV cases is read by the Ruby exporter's tests and the JavaScript
 importer's tests.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, JavaScript, "Cross-language contracts (Ruby ↔ JS)"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Property-based tests, contracts bullet
+  origin: unknown
+  backed_by: stated
+```

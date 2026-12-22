@@ -13,19 +13,6 @@ related:
   - code/written-to-be-read-once
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Stimulus HTTP conventions, "No injected transports"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Controller test fixtures, last paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +37,20 @@ not apply.
 
 Added in review (2026-12-21), not in the source: TypeScript, Python and Ruby in `applies_to`; the source
 is JavaScript.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Stimulus HTTP conventions, "No injected transports"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Controller test fixtures, last paragraph
+  origin: unknown
+  backed_by: stated
+```

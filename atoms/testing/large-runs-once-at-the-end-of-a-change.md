@@ -15,28 +15,6 @@ related:
   - workflow/count-effort-in-agent-time
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"Large runs go once, at the end of a change, not at each step"'
-    origin: user
-    backed_by: incident
-    date: 2026-12-12
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"No extra just merge or just full…"'
-    origin: user
-    backed_by: incident
-    date: 2026-12-16
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/panel.md
-    locator: rule 4, "A run's machine time is the user's time"
-    origin: user
-    backed_by: stated
-    date: 2026-11-18
 ---
 
 ## Rule
@@ -87,3 +65,29 @@ five-program run had been started for something the unit tests already covered.
 
 Merged in review (2026-12-22): `testing/no-redundant-large-runs` and
 `testing/machine-time-is-the-users-time` were folded into this atom.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"Large runs go once, at the end of a change, not at each step"'
+  origin: user
+  backed_by: incident
+  date: 2026-12-12
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"No extra just merge or just full…"'
+  origin: user
+  backed_by: incident
+  date: 2026-12-16
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/panel.md
+  locator: rule 4, "A run's machine time is the user's time"
+  origin: user
+  backed_by: stated
+  date: 2026-11-18
+```

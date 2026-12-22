@@ -13,20 +13,6 @@ related:
   - git/user-owns-the-index
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: STAGING, check_staging
-    origin: unknown
-    backed_by: incident
-    date: 2026-12-06
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/settings.json
-    locator: hooks.PreToolUse
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -58,3 +44,21 @@ Known limits: the hook reads the command's text, so a command that only mentions
 not caught.
 
 Added in review (2026-12-22), not in the source: the first sentence of the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: STAGING, check_staging
+  origin: unknown
+  backed_by: incident
+  date: 2026-12-06
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/settings.json
+  locator: hooks.PreToolUse
+  origin: unknown
+  backed_by: stated
+```

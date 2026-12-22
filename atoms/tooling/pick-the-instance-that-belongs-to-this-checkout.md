@@ -15,19 +15,6 @@ related:
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: bin/pre-commit-rubocop
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Pre-commit hooks, second paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -54,3 +41,20 @@ the app path, and keeps the ones that mount this checkout. It strips the path pr
 Desktop on macOS adds. It runs in a single match, refuses if there are several, and refuses if
 containers are running but none mounts this checkout. Only when no app container is running at all
 does it start a one-off container.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: bin/pre-commit-rubocop
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Pre-commit hooks, second paragraph
+  origin: unknown
+  backed_by: stated
+```

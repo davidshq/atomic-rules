@@ -16,27 +16,6 @@ related:
   - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: rule 6, opening paragraph
-    origin: user
-    backed_by: stated
-    date: 2026-12-06
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/testing/TESTING.md
-    locator: Gate layers (do not conflate); Integration-gate subset
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"No extra just merge or just full…", first bullet'
-    origin: user
-    backed_by: incident
-    date: 2026-12-16
 ---
 
 ## Rule
@@ -63,3 +42,28 @@ elsewhere. Saying what ran lets the user judge the handover without asking.
 Where each layer ran a different subset, treating any one as full coverage led either to under-testing
 (assuming CI ran every browser spec) or to over-testing. The same project's documents gave three
 different counts for the same gate.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: rule 6, opening paragraph
+  origin: user
+  backed_by: stated
+  date: 2026-12-06
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/testing/TESTING.md
+  locator: Gate layers (do not conflate); Integration-gate subset
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"No extra just merge or just full…", first bullet'
+  origin: user
+  backed_by: incident
+  date: 2026-12-16
+```

@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, "The paperwork around a change goes at the merge cadence"
-    origin: user
-    backed_by: incident
-    date: 2026-10-18
 ---
 
 ## Rule
@@ -41,3 +33,15 @@ took. And a findings document that every change appends to grows past the length
 
 Every change ended with a list of rulings to request, and one section of findings had grown to about
 3,000 lines that no session read whole.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, "The paperwork around a change goes at the merge cadence"
+  origin: user
+  backed_by: incident
+  date: 2026-10-18
+```

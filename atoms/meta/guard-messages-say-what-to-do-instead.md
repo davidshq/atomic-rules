@@ -14,20 +14,6 @@ related:
   - safety/a-hook-refusal-is-not-an-error-to-work-around
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: the refusal strings in check_command, check_backslashes, check_path
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/README.md
-    locator: 'first paragraph: refuse versus ask'
-    origin: unknown
-    backed_by: stated
-    date: 2026-12-06
 ---
 
 ## Rule
@@ -45,3 +31,21 @@ enforces, and what to do instead ("Move or rename it with `git mv`", "Scratch fi
 A refusal that only says "blocked" sends the agent looking for another route to the same end. One that
 names the alternative turns the refusal into the next step. Asking instead of refusing keeps a
 legitimate action possible without handing the agent a way around the rule.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: the refusal strings in check_command, check_backslashes, check_path
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/README.md
+  locator: 'first paragraph: refuse versus ask'
+  origin: unknown
+  backed_by: stated
+  date: 2026-12-06
+```

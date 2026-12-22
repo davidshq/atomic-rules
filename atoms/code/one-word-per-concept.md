@@ -13,13 +13,6 @@ related:
   - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: 6. Name things the way the rest of the app does
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -33,3 +26,14 @@ one is as well.
 
 Two words for one thing make readers wonder whether they are two things, and make searching unreliable.
 An agent naming in isolation picks a reasonable word that happens to differ from the one already in use.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: 6. Name things the way the rest of the app does
+  origin: user
+  backed_by: stated
+```

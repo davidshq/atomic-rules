@@ -14,20 +14,6 @@ related:
   - testing/mocks-return-a-fresh-object-per-call
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/testing-patterns.mdc
-    locator: jsdom vs Playwright paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-06-07
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: testing-patterns entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -52,3 +38,21 @@ the counterweight was added.
 ## Notes
 
 Added in review (2026-12-22), not in the source: the second sentence of the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/testing-patterns.mdc
+  locator: jsdom vs Playwright paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-06-07
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: testing-patterns entry
+  origin: unknown
+  backed_by: incident
+```

@@ -16,28 +16,6 @@ related:
   - web/critique-the-design-of-a-visible-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/skills/scratchpad-mockups/SKILL.md
-    locator: whole skill
-    origin: unknown
-    backed_by: incident
-    date: 2026-11-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/openspec-ui-scratchpad-mockups.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-07-28
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: scratchpad-mockups critique pass entry
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Steps
@@ -63,3 +41,29 @@ app.
 
 Five mockups each passed a layout check and were all rejected by the maintainer as cluttered, because
 nothing in the procedure asked whether they looked right. The critique step was added after that session.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/skills/scratchpad-mockups/SKILL.md
+  locator: whole skill
+  origin: unknown
+  backed_by: incident
+  date: 2026-11-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/openspec-ui-scratchpad-mockups.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-07-28
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: scratchpad-mockups critique pass entry
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

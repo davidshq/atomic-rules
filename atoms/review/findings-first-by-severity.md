@@ -13,26 +13,6 @@ related:
   - review/role-played-review-panel
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code reviews, last paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/code-review.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-07-09
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/commands/review-code.md
-    locator: whole command
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +30,27 @@ affected tests, and lists a missing test as a finding.
 
 The reader of a review wants to know what to fix. Findings buried under a summary of the change get
 missed, and a bare "looks good" cannot be told apart from a review that did not look.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code reviews, last paragraph
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/code-review.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-07-09
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/commands/review-code.md
+  locator: whole command
+  origin: unknown
+  backed_by: stated
+```

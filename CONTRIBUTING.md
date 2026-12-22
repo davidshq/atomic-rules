@@ -15,7 +15,7 @@ In short:
 - **It can be broken.** It says when it applies and what to do. A rule no agent could disobey ("test
   appropriately") tells nobody anything.
 - **It carries its reason**, and the failure that prompted it if there was one.
-- **It names its source**: the repository, commit and file it came from, under `sources`. A rule of
+- **It names its source**: the repository, commit and file it came from, under `## Sources`. A rule of
   your own uses `repo: local`, `commit: none`.
 - **New atoms are `status: draft`.** Only the library's owner marks an atom `reviewed`.
 
@@ -36,7 +36,7 @@ pip install "pyyaml==6.0.*"    # once; the checker's style rules match this vers
 python3 .agents/skills/extract-atomic-rules/scripts/check_library.py . --fix
 ```
 
-`--fix` puts each atom's frontmatter into the library's one style. Fix every error it reports, and
+`--fix` puts each atom's frontmatter and sources into the library's one style. Fix every error it reports, and
 commit the regenerated `INDEX.md` with your change. A GitHub check runs the same checker on every
 pull request, and fails if an atom has an error or `INDEX.md` is out of date.
 

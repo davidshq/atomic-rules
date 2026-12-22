@@ -16,26 +16,6 @@ related:
 enforced_by:
   - git/ask-before-index-commands
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: Explicit Human Rules, rule 1
-    origin: user
-    backed_by: stated
-    date: 2026-12-06
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, "Do not stage or unstage changes; ask before cherry-picking or merging"
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.tasks, last rule
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -80,3 +60,27 @@ source's planning config says so in its rules for task lists.
 Restored in review (2026-12-21) from the source: the `git mv` exception, which extraction had moved to
 `git/rename-tracked-files-with-git-mv`. Added in review, not in the source: that deleting a tracked
 file is the user's call.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 1
+  origin: user
+  backed_by: stated
+  date: 2026-12-06
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, "Do not stage or unstage changes; ask before cherry-picking or merging"
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.tasks, last rule
+  origin: unknown
+  backed_by: stated
+```

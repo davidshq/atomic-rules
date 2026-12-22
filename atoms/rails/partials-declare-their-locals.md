@@ -15,13 +15,6 @@ related:
   - rails/permitted-params-live-in-controllers
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: How does the Frontend work?, Partial inputs
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -43,3 +36,14 @@ raises an error, and an unknown one is rejected.
 The second bullet deliberately converts code the task did not need to touch. It is a standing
 exception to `writing/smallest-diff-no-churn` for this one migration. A project that adopts both
 should keep the exception as narrow as this one: one known migration, not general tidying.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: How does the Frontend work?, Partial inputs
+  origin: unknown
+  backed_by: stated
+```

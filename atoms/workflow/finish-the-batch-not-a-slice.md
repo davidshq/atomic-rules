@@ -14,13 +14,6 @@ related:
   - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, "Complete requested batches, not convenient slices"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +35,14 @@ checks.
 An agent that stops after the first piece makes the user drive every step, and one that calls the
 first piece "done" leaves a plan that says a batch is finished when its checks have never run. Either
 way the user ends up checking the state by hand.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, "Complete requested batches, not convenient slices"
+  origin: unknown
+  backed_by: stated
+```

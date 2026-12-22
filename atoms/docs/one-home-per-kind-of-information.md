@@ -15,20 +15,6 @@ related:
   - docs/changelog-entry-ships-with-the-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: openspec/config.yaml
-    locator: rules.tasks and rules.design
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-16
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/changelog/README.md
-    locator: Related histories
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -52,3 +38,21 @@ what to retest, why it was built this way, what is true now) lets each history s
 
 A fact written in two places is soon true in only one, and the reader cannot tell which. One home also
 tells an agent where to look and where to write, so a fact is not added a third time.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: openspec/config.yaml
+  locator: rules.tasks and rules.design
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-16
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/changelog/README.md
+  locator: Related histories
+  origin: unknown
+  backed_by: stated
+```

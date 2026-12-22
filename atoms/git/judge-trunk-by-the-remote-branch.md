@@ -14,20 +14,6 @@ related:
   - testing/mutation-testing-runs-incrementally
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/trunk-is-origin-main.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-14
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: trunk-is-origin-main entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -45,3 +31,21 @@ can be weeks behind without anyone noticing.
 
 A review once reported trunk as frozen since July and overstated the branch's debt, from a stale local
 `main`; `origin/main` was current.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/trunk-is-origin-main.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-14
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: trunk-is-origin-main entry
+  origin: unknown
+  backed_by: incident
+```

@@ -15,26 +15,6 @@ related:
   - meta/planning-tool-config-carries-artifact-rules
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/sync-claude-from-cursor.sh
-    locator: header
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0052-agent-rules-as-versioned-code.md
-    locator: Decision, first paragraph; Consequences
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-14
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/guidance-in-repo-not-memory.mdc
-    locator: second paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -71,3 +51,27 @@ path scoping, which a plain import cannot carry.
 
 Added in review (2026-12-21), not in the source: the condition for using this instead of an import and a
 symlink, and the conflicts with those atoms.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/sync-claude-from-cursor.sh
+  locator: header
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0052-agent-rules-as-versioned-code.md
+  locator: Decision, first paragraph; Consequences
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-14
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/guidance-in-repo-not-memory.mdc
+  locator: second paragraph
+  origin: unknown
+  backed_by: stated
+```

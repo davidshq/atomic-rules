@@ -14,14 +14,6 @@ related:
   - docs/completed-work-moves-to-the-archive
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, first bullet
-    origin: user
-    backed_by: incident
-    date: 2026-10-18
 ---
 
 ## Rule
@@ -46,3 +38,15 @@ decision log.
 Added in review (2026-12-21), not in the source: asking before a change, in place of never editing. The
 source froze only one folder of documents moved there whole; its other archives are files that gain
 sections.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, first bullet
+  origin: user
+  backed_by: incident
+  date: 2026-10-18
+```

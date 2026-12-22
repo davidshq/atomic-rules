@@ -16,37 +16,6 @@ related:
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Formatting conventions, "Spec rule sets" paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Turbo navigation, last bullet; Stimulus conventions, closing paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .github/CONTRIBUTING.md
-    locator: Making Changes, rubocop sub-bullets
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-security-definer-hygiene.mjs
-    locator: escape annotations in header
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-new-table-grants.mjs
-    locator: escape hatch in header
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -75,3 +44,38 @@ suppression unless it has to justify one.
 
 Added in review (2026-12-21), not in the source: the last sentence of the last bullet, against a
 separate list of exceptions.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Formatting conventions, "Spec rule sets" paragraph
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Turbo navigation, last bullet; Stimulus conventions, closing paragraph
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .github/CONTRIBUTING.md
+  locator: Making Changes, rubocop sub-bullets
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-security-definer-hygiene.mjs
+  locator: escape annotations in header
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-new-table-grants.mjs
+  locator: escape hatch in header
+  origin: unknown
+  backed_by: stated
+```

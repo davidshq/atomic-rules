@@ -16,19 +16,6 @@ related:
   - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: scripts/eslint/stimulus_conventions.mjs
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Stimulus conventions, closing paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -60,3 +47,20 @@ Be plain about what a count cannot see. It stops growth, but it does not notice 
 replaced by a different one in the same file, and a pattern match misses aliases and computed names.
 The source writes these limits down beside the rule, so nobody takes a green lint run for more than it
 proves.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: scripts/eslint/stimulus_conventions.mjs
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Stimulus conventions, closing paragraph
+  origin: unknown
+  backed_by: stated
+```

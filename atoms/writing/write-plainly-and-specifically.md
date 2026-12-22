@@ -14,14 +14,6 @@ related:
   - writing/smallest-diff-no-churn
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/writing.md
-    locator: rule 10
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Rule
@@ -43,3 +35,15 @@ This covers new text: documents, comments, commit messages and replies.
 
 Dense documents breed dense documents: each session copies the style it reads. The rule asks for
 specifics so that plain writing does not turn vague; clarity and precision go together.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/writing.md
+  locator: rule 10
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

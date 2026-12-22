@@ -15,20 +15,6 @@ related:
   - review/ask-for-premises-before-judging
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/panel.md
-    locator: rule 4, first bullet
-    origin: user
-    backed_by: stated
-    date: 2026-10-26
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code reviews, "Review from these perspectives"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +36,21 @@ languages engineer, an engineer of the implementation language, and a test engin
 
 A second source asks every code review to take three perspectives, inline and without subagents: an
 expert in the project's framework, a pragmatic engineer, and QA and regression risk.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/panel.md
+  locator: rule 4, first bullet
+  origin: user
+  backed_by: stated
+  date: 2026-10-26
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code reviews, "Review from these perspectives"
+  origin: unknown
+  backed_by: stated
+```

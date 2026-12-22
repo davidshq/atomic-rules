@@ -14,25 +14,6 @@ related:
   - testing/match-state-before-comparing-screenshots
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Capture and verification, "Capturing a screenshot is not verifying it"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Screenshots in pull requests, first bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
-    locator: Verify and deliver
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -51,3 +32,26 @@ Before claiming that two states match or differ, or using an image as evidence, 
 
 A screenshot nobody opened may show a loading spinner, an error page or the wrong screen. Citing it as
 proof turns a check that was never made into one that looks made.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Capture and verification, "Capturing a screenshot is not verifying it"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Screenshots in pull requests, first bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
+  locator: Verify and deliver
+  origin: unknown
+  backed_by: stated
+```

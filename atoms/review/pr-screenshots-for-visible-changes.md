@@ -15,19 +15,6 @@ related:
   - testing/look-at-every-screenshot-you-cite
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Screenshots in pull requests
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Branch comparison workflow
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Steps
@@ -56,3 +43,20 @@ stay in the history for good.
 ## Variants
 
 In the source, `gh` cannot upload images; the captures live in a gitignored `.playwright-mcp/<topic>/`.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Screenshots in pull requests
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Branch comparison workflow
+  origin: unknown
+  backed_by: stated
+```

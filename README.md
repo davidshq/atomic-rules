@@ -22,7 +22,6 @@ kind: rule
 summary: The agent never stages, unstages or stashes; it leaves changes in the working tree and says which files to stage.
 scope: personal
 status: draft
-sources: [ ... the repo, commit and file it came from ... ]
 ---
 
 ## Rule
@@ -30,6 +29,9 @@ Never stage or unstage files, and never stash or unstash. ...
 
 ## Why
 The index is where the user reviews work and decides what goes into a commit. ...
+
+## Sources
+... the repo, commit and file it came from ...
 ```
 
 - **kind**: `rule` (always in mind), `procedure` (steps for one occasion), `pattern` (how rules files

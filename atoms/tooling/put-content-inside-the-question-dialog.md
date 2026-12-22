@@ -8,14 +8,6 @@ tags: [questions, tools]
 related:
   - tooling/ask-in-chat-when-the-question-tool-is-missing
 status: draft
-sources:
-  - repo: local
-    commit: none
-    path: the agent's memory
-    locator: put-content-inside-question-dialogs
-    origin: user
-    backed_by: incident
-    date: 2026-12-21
 ---
 
 ## Rule
@@ -38,3 +30,15 @@ cannot see, and has to guess or close the dialog to look.
 
 An agent showed a diff in chat and then opened a dialog asking whether to apply it. The dialog hid the
 diff, and the user could not see what they were approving.
+
+## Sources
+
+```yaml
+- repo: local
+  commit: none
+  path: the agent's memory
+  locator: put-content-inside-question-dialogs
+  origin: user
+  backed_by: incident
+  date: 2026-12-21
+```

@@ -14,21 +14,6 @@ related:
   - tooling/scan-for-stray-control-bytes
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/us-english-spelling.mdc
-    locator: second paragraph
-    origin: user
-    backed_by: incident
-    date: 2026-09-08
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: us-english-spelling entry, plain ASCII punctuation and math-as-prose
-    origin: user
-    backed_by: incident
-    date: 2026-09-09
 ---
 
 ## Rule
@@ -60,3 +45,22 @@ rule does not cover them; `tooling/scan-for-stray-control-bytes` does.
 Added in review (2026-12-22), not in the source: the ban on every non-ASCII character, source files
 beyond their comments, the exceptions, and the second sentence of the Why. The source covers only
 punctuation and mathematical symbols in prose.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/us-english-spelling.mdc
+  locator: second paragraph
+  origin: user
+  backed_by: incident
+  date: 2026-09-08
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: us-english-spelling entry, plain ASCII punctuation and math-as-prose
+  origin: user
+  backed_by: incident
+  date: 2026-09-09
+```

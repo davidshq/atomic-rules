@@ -14,13 +14,6 @@ related:
   - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/manual-testing/SKILL.md
-    locator: When behavior differs from a scenario
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -41,3 +34,14 @@ say so: reading source is not a replay.
 Without the comparison every difference looks like a regression, and the fix may "restore" behavior
 that never existed or change a defect users have adapted to. The three answers call for different
 actions, and only the old version can tell them apart.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/manual-testing/SKILL.md
+  locator: When behavior differs from a scenario
+  origin: unknown
+  backed_by: stated
+```

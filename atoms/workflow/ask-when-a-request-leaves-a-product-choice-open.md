@@ -14,26 +14,6 @@ related:
   - workflow/design-docs-only-for-open-questions
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/list-column-editability.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-20
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: list-column-editability entry
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0063-surface-changes-are-product-decisions.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -53,3 +33,27 @@ needs pickers, permissions and a mutation path.
 ## Seen in practice
 
 A new list column shipped display-only and then needed an editable follow-up.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/list-column-editability.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-20
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: list-column-editability entry
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0063-surface-changes-are-product-decisions.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

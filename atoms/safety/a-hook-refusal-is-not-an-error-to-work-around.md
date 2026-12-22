@@ -13,20 +13,6 @@ related:
   - meta/guard-messages-say-what-to-do-instead
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: Explicit Human Rules, rule 1, last bullet
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-31
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Docker, "If Docker reports permission denied…"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -46,3 +32,21 @@ A second source allows one sanctioned retry for a sandbox refusal: when connecti
 is denied, rerun the same command once with the execution tool's elevated permission. Do not reach for
 another container or route. If that also fails, report the blocker and continue only with checks that
 do not need it.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 1, last bullet
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-31
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Docker, "If Docker reports permission denied…"
+  origin: unknown
+  backed_by: stated
+```

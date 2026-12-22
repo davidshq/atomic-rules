@@ -14,19 +14,6 @@ related:
   - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: 1. Reuse the helper that already exists
-    origin: user
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code Style, boolean-param helper bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +37,20 @@ go through one named helper instead of string comparison.
 
 The style guide this comes from says it collects the review points that come up most often on pull
 requests, which is the reason for `origin: user`.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: 1. Reuse the helper that already exists
+  origin: user
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code Style, boolean-param helper bullet
+  origin: unknown
+  backed_by: stated
+```

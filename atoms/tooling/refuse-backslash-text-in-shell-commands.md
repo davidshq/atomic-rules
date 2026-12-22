@@ -13,20 +13,6 @@ related:
   - tooling/no-backslash-text-through-the-shell
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: HEREDOC, INLINE_TEXT, EDITOR, WRITES, segments, check_backslashes
-    origin: unknown
-    backed_by: stated
-    date: 2026-11-09
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/README.md
-    locator: '"Known limits"'
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -59,3 +45,21 @@ should. A backslash that reaches an interpreter by another route (an `echo` pipe
 not caught, nor is a `sed` script that writes with its own `w` command.
 
 Added in review (2026-12-22), not in the source: the general reason in the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: HEREDOC, INLINE_TEXT, EDITOR, WRITES, segments, check_backslashes
+  origin: unknown
+  backed_by: stated
+  date: 2026-11-09
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/README.md
+  locator: '"Known limits"'
+  origin: unknown
+  backed_by: stated
+```

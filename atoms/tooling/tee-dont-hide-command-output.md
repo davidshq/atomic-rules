@@ -14,20 +14,6 @@ related:
   - tooling/detach-multi-hour-jobs-from-the-agent-shell
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/terminal-output-preference.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-29
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/terminal-output-preference-details.mdc
-    locator: first paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +28,21 @@ sources:
 Output hidden in an agent-only file leaves the user unable to check what happened, and a log pasted
 into chat buries the answer. With `tee` you get both: a file the agent can read without rerunning, and a
 stream the user can follow.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/terminal-output-preference.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-29
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/terminal-output-preference-details.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+```

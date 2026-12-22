@@ -15,32 +15,6 @@ related:
   - testing/test-at-the-layer-that-can-see-the-behavior
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Vitest, PR policy
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: stryker.config.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/test-behavior-changes.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-25
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: test-behavior-changes entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -67,3 +41,33 @@ A renamed function and a drifted allowlist each failed at push time, after the a
 
 The source's strict areas are its API client and utility modules; UI controllers need tests only for
 behavior changes. Its mutation-testing scope is set to the same areas.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Vitest, PR policy
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: stryker.config.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/test-behavior-changes.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-25
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: test-behavior-changes entry
+  origin: unknown
+  backed_by: incident
+```

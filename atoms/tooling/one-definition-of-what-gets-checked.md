@@ -16,38 +16,6 @@ related:
   - tooling/format-only-the-paths-you-edited
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: config/javascript_lint_scope.mjs
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: ESLint + Prettier, Scope
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .github/workflows/test.yml
-    locator: lint-security job, header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: markdown-tables entry, hook gap trigger
-    origin: unknown
-    backed_by: incident
-    date: 2026-10-04
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: app/.husky/pre-commit
-    locator: comment and lint-staged call
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -74,3 +42,39 @@ file, as CI does.
 The source keeps its JavaScript lint and format scope in one config module. The ESLint config, the
 pre-commit filter scripts and the format commands import it. Its CI lint job is a copy of the style
 and security steps in the Rails local-CI file, and says so in a comment. It is kept in step by hand.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: config/javascript_lint_scope.mjs
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: ESLint + Prettier, Scope
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .github/workflows/test.yml
+  locator: lint-security job, header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: markdown-tables entry, hook gap trigger
+  origin: unknown
+  backed_by: incident
+  date: 2026-10-04
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: app/.husky/pre-commit
+  locator: comment and lint-staged call
+  origin: unknown
+  backed_by: stated
+```

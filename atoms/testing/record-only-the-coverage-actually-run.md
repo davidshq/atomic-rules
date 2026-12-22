@@ -15,45 +15,6 @@ related:
   - testing/never-overwrite-evidence
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/manual-testing/SKILL.md
-    locator: Recording results
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
-    locator: Capture isolated comparisons, fifth bullet; Verify and deliver
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Screen capture history; Completing a screenshot batch
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/living-histories.mdc
-    locator: Ran and Excluded sentences
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-13
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/manual-testing-docs.mdc
-    locator: third and fourth paragraphs
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-30
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: terminal-output-preference entry, foreground for DB work
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -88,3 +49,46 @@ When recording the result of a check:
 A tracker is trusted exactly as far as its entries are true. One entry that says "pass" for a check
 that only opened a dialog, or that carries today's date for last week's run, makes every entry
 suspect.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/manual-testing/SKILL.md
+  locator: Recording results
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
+  locator: Capture isolated comparisons, fifth bullet; Verify and deliver
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Screen capture history; Completing a screenshot batch
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/living-histories.mdc
+  locator: Ran and Excluded sentences
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-13
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/manual-testing-docs.mdc
+  locator: third and fourth paragraphs
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-30
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: terminal-output-preference entry, foreground for DB work
+  origin: unknown
+  backed_by: stated
+```

@@ -16,14 +16,6 @@ related:
   - docs/append-only-histories-are-never-rewritten
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, "A document describes things as they are now; updates are worked in, not appended"
-    origin: user
-    backed_by: incident
-    date: 2026-12-09
 ---
 
 ## Rule
@@ -45,3 +37,15 @@ must replay the whole sequence to learn the present state, and the next agent co
 
 A dozen design studies were brought up to date by adding "since then" and "as of <date>" notes through
 the prose, instead of correcting the prose and archiving what was done.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, "A document describes things as they are now; updates are worked in, not appended"
+  origin: user
+  backed_by: incident
+  date: 2026-12-09
+```

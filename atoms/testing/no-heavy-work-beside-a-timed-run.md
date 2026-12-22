@@ -13,14 +13,6 @@ related:
   - workflow/keep-working-while-a-run-goes
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"While just full or just merge runs, runs on the host stay small"'
-    origin: user
-    backed_by: incident
-    date: 2026-12-09
 ---
 
 ## Rule
@@ -38,3 +30,15 @@ those timeouts, and the run fails for a reason that has nothing to do with the c
 
 Two runs of the quick suite beside a merge run doubled one suite's time, from 1,421 to 2,870 seconds,
 and failed it and another suite on timeouts.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"While just full or just merge runs, runs on the host stay small"'
+  origin: user
+  backed_by: incident
+  date: 2026-12-09
+```

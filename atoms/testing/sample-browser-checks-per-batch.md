@@ -15,25 +15,6 @@ related:
   - testing/three-tiers-of-checks
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/manual-testing/SKILL.md
-    locator: Sampling
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Manual testing tracker, second paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/SKILL.md
-    locator: steps 3 and 4
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -61,3 +42,26 @@ keeps that claim honest.
 
 One filtering step found that of 88 matched scenarios, 42 already had a before/after comparison on
 record against the same base, which saved hours of browser work.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/manual-testing/SKILL.md
+  locator: Sampling
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Manual testing tracker, second paragraph
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/SKILL.md
+  locator: steps 3 and 4
+  origin: unknown
+  backed_by: stated
+```

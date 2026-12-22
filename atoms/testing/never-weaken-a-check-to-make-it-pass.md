@@ -16,32 +16,6 @@ related:
   - testing/confirm-a-red-before-blaming-the-code
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, second bullet's sub-bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Property-based tests, "Never fix a failing property by loosening it"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Routine visual regression checks
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/e2e-sweep-discipline.mdc
-    locator: third paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-24
 ---
 
 ## Rule
@@ -67,3 +41,33 @@ assertion wait for the right thing instead.
 
 A check is the record of what the code is meant to do. Edited to match the code, it records whatever
 the code now does, and the regression it caught is gone without anyone deciding to accept it.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, second bullet's sub-bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Property-based tests, "Never fix a failing property by loosening it"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Routine visual regression checks
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/e2e-sweep-discipline.mdc
+  locator: third paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-24
+```

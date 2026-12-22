@@ -13,13 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: UI changes — screenshots via Playwright MCP, last paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ required check, or hands work back to the user, for no reason.
 
 The source expects `mcp__playwright__*`, and says to start with listing the browser's tabs once the
 tools are loaded.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: UI changes — screenshots via Playwright MCP, last paragraph
+  origin: unknown
+  backed_by: stated
+```

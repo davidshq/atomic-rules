@@ -15,33 +15,6 @@ related:
   - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0052-agent-rules-as-versioned-code.md
-    locator: Decision, where a convention lives
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-15
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: trunk-is-origin-main and stay-in-the-primary-working-directory entries
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: 'working rule 7: "When a merge into main starts, use the skill release"'
-    origin: user
-    backed_by: stated
-    date: 2026-12-06
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: opening paragraphs
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -82,3 +55,34 @@ there.
 In a tool without skills, a command or a document the root file points to does the same job.
 
 Merged in review (2026-12-22): `meta/occasion-procedures-live-in-a-skill` was folded into this atom.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0052-agent-rules-as-versioned-code.md
+  locator: Decision, where a convention lives
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-15
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: trunk-is-origin-main and stay-in-the-primary-working-directory entries
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: 'working rule 7: "When a merge into main starts, use the skill release"'
+  origin: user
+  backed_by: stated
+  date: 2026-12-06
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: opening paragraphs
+  origin: unknown
+  backed_by: stated
+```

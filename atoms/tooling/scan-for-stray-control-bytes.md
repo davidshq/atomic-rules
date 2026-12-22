@@ -13,13 +13,6 @@ related:
   - tooling/no-backslash-text-through-the-shell
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/repo_check/check_repo.py
-    locator: module docstring, "Rule 7"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -33,3 +26,14 @@ outputs) and binary files. It exits 1 on any finding.
 Text passed through a shell can lose a backslash, and an interpreter then writes `\v`, `\r` or `\1`
 into the file as a control byte. Nothing shows it in an editor. A scan catches it before it is
 committed, wherever it came from.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/repo_check/check_repo.py
+  locator: module docstring, "Rule 7"
+  origin: unknown
+  backed_by: stated
+```

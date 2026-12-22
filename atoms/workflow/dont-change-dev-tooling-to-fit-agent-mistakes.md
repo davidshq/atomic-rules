@@ -13,13 +13,6 @@ related:
   - tooling/run-commands-in-the-existing-dev-container
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, startup sub-bullets
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -33,3 +26,14 @@ separate finding.
 
 The scripts are what every developer uses. Bending them to suit one agent's wrong invocation breaks
 the workflow for the people, hides the agent's mistake, and slips an unrequested change into the diff.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, startup sub-bullets
+  origin: unknown
+  backed_by: stated
+```

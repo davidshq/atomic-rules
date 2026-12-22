@@ -14,13 +14,6 @@ related:
   - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: '"Start each session by reading docs\todo\STATUS.md"'
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -33,3 +26,14 @@ is brought up to date at each merge into the main branch.
 
 A session begins with no memory of the last one. One short file that always says where the project
 stands replaces a guess made from recent commits.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: '"Start each session by reading docs\todo\STATUS.md"'
+  origin: unknown
+  backed_by: stated
+```

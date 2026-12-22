@@ -13,28 +13,6 @@ related:
   - python/docstrings-on-everything
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: ruff.toml
-    locator: '[lint] extend-select D100 to D107'
-    origin: user
-    backed_by: stated
-    date: 2026-12-09
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .pylintrc.toml
-    locator: disabled C0114, C0115, C0116
-    origin: user
-    backed_by: stated
-    date: 2026-12-09
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/DECISIONS.md
-    locator: row of 2026-12-09, "Python code gets docstrings (user)"; added with the config in commit 5f3529ba
-    origin: user
-    backed_by: stated
-    date: 2026-12-09
 ---
 
 ## Check
@@ -60,3 +38,29 @@ flags each one in the quick checks.
 
 Ruff's D1xx checks cover public names only. `python/docstrings-on-everything` also asks for them on private
 names and nested helpers, which stays a written rule.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: ruff.toml
+  locator: '[lint] extend-select D100 to D107'
+  origin: user
+  backed_by: stated
+  date: 2026-12-09
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .pylintrc.toml
+  locator: disabled C0114, C0115, C0116
+  origin: user
+  backed_by: stated
+  date: 2026-12-09
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/DECISIONS.md
+  locator: row of 2026-12-09, "Python code gets docstrings (user)"; added with the config in commit 5f3529ba
+  origin: user
+  backed_by: stated
+  date: 2026-12-09
+```

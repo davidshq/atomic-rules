@@ -15,33 +15,6 @@ related:
   - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/e2e-sweep-discipline.mdc
-    locator: second paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-24
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: e2e-sweep-discipline entry
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"A failure that passes when run again alone, and did not crash, needs nothing"'
-    origin: user
-    backed_by: stated
-    date: 2026-12-08
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: 'section 6: "a failure is run again alone before it is treated as real"'
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -77,3 +50,34 @@ first-pass diagnoses were retracted for the same reason.
 
 The one-line report fits a suite whose runner retries, on a machine where timing varies. A project that
 treats every intermittent failure as a bug to hunt will decide the other way.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/e2e-sweep-discipline.mdc
+  locator: second paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-24
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: e2e-sweep-discipline entry
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"A failure that passes when run again alone, and did not crash, needs nothing"'
+  origin: user
+  backed_by: stated
+  date: 2026-12-08
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: 'section 6: "a failure is run again alone before it is treated as real"'
+  origin: unknown
+  backed_by: stated
+```

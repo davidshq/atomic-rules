@@ -14,19 +14,6 @@ related:
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: UI changes — screenshots via Playwright MCP, first three paragraphs
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/SKILL.md
-    locator: Browser concurrency
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -51,3 +38,20 @@ session; closing someone else's destroys their work in progress.
 ## Notes
 
 Isolated sessions start signed out and keep no cookies, so each one signs in afresh.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: UI changes — screenshots via Playwright MCP, first three paragraphs
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/SKILL.md
+  locator: Browser concurrency
+  origin: unknown
+  backed_by: stated
+```

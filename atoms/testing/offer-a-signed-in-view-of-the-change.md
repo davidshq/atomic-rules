@@ -14,21 +14,6 @@ related:
   - workflow/leave-the-dev-server-running
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/offer-browser-review.mdc
-    locator: whole rule
-    origin: user
-    backed_by: incident
-    date: 2026-11-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: offer-browser-review entry
-    origin: user
-    backed_by: incident
-    date: 2026-11-01
 ---
 
 ## Rule
@@ -51,3 +36,22 @@ Four attempts to show a change (the agent's headless browser, a bare URL, a sign
 the URL through the editor) each left the user on the sign-in screen or the organization picker,
 because a forwarded port carried no session. The user then asked to be offered a signed-in review after
 every change.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/offer-browser-review.mdc
+  locator: whole rule
+  origin: user
+  backed_by: incident
+  date: 2026-11-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: offer-browser-review entry
+  origin: user
+  backed_by: incident
+  date: 2026-11-01
+```

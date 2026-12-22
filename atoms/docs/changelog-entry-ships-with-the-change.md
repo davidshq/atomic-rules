@@ -17,26 +17,6 @@ related:
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/changelogs.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-10
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/changelog/README.md
-    locator: file table and where-does-a-change-go table
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: openspec/config.yaml
-    locator: operations.archive.guidance, second item
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -55,3 +35,27 @@ A changelog written later from memory misses things.
 
 Load this rule always, not only for changelog paths: its trigger is an action, not a file. In the source,
 scoped to paths, a code-only commit never loaded it.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/changelogs.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-10
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/changelog/README.md
+  locator: file table and where-does-a-change-go table
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: openspec/config.yaml
+  locator: operations.archive.guidance, second item
+  origin: unknown
+  backed_by: stated
+```

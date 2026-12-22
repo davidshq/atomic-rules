@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 20
-    origin: user
-    backed_by: incident
-    date: 2026-12-08
 ---
 
 ## Rule
@@ -41,3 +33,15 @@ A project had reached parity with the system it replaced, and the user ruled tha
 not stay compatible with it. The agent kept listing "the old system rejects this" as a cost of new
 designs. Later it proposed two language features only to ease moving old programs to a new edition,
 after the user had ruled migration out of that edition's design.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 20
+  origin: user
+  backed_by: incident
+  date: 2026-12-08
+```

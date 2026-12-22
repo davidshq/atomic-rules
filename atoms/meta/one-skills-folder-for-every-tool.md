@@ -16,13 +16,6 @@ related:
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Shared agent skills
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -51,3 +44,14 @@ Added in review (2026-12-22), not in the source: Git for Windows checks a symlin
 unless `core.symlinks` is on and the user may create symlinks (Developer Mode, or Git run as an
 administrator). The tool then finds no skills and reports no error. A project with contributors on Windows
 should document the setting, and how to repair a clone made without it.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Shared agent skills
+  origin: unknown
+  backed_by: stated
+```

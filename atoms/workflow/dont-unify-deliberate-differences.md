@@ -14,19 +14,6 @@ related:
   - workflow/preserve-behavior-unless-authorized
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Frontend, last bullet and its sub-bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: context, "Two UI surfaces deliberately differ"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +37,20 @@ Merging them is a product decision presented as a refactor.
 
 In the source, the surfaces are a single-page workspace and the ordinary server-rendered pages; a
 sharing dialog exists on both, with different behavior.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Frontend, last bullet and its sub-bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: context, "Two UI surfaces deliberately differ"
+  origin: unknown
+  backed_by: stated
+```

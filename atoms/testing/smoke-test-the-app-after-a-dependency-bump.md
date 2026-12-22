@@ -15,13 +15,6 @@ related:
   - testing/reinstall-locked-dependencies-before-reporting-a-blocker
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: How to update Quepid's dependencies, step 5
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -40,3 +33,14 @@ A green test suite after an upgrade proves less than it seems to. Unit tests usu
 packages that changed, and frontend packages often fail only at runtime in a real browser: a renamed
 export loaded by an import map, a stylesheet that moved. A few minutes in the running app catch what
 the suite cannot see.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: How to update Quepid's dependencies, step 5
+  origin: unknown
+  backed_by: stated
+```

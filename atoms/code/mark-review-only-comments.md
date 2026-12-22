@@ -15,13 +15,6 @@ related:
   - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: section 9 (write code and comments a reviewer reads once), third bullet
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -46,3 +39,14 @@ The source uses `PR:`.
 
 Added in review (2026-12-21), not in the source: the search of the diff for the marker before saying a
 pull request is ready.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: section 9 (write code and comments a reviewer reads once), third bullet
+  origin: user
+  backed_by: stated
+```

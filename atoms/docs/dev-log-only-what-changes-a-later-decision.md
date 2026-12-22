@@ -15,20 +15,6 @@ related:
   - database/migration-comments-state-the-decision
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/changelog/README.md
-    locator: the dev log bar
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/changelogs.mdc
-    locator: last sentence
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-10
 ---
 
 ## Rule
@@ -45,3 +31,21 @@ dated notes below it are not rewritten.
 
 A log with one entry per change is a second changelog nobody reads. A bar stated as a question lets an
 agent decide, change by change, without either writing everything or writing nothing.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/changelog/README.md
+  locator: the dev log bar
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/changelogs.mdc
+  locator: last sentence
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-10
+```

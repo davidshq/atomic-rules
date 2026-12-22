@@ -12,13 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: Explicit Human Rules, rule 3
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -30,3 +23,14 @@ attribution to a commit message or a pull request description.
 
 The user is the author of record and answers for the commit. This is a preference; a project that
 wants agent work labeled will decide the other way.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 3
+  origin: user
+  backed_by: stated
+```

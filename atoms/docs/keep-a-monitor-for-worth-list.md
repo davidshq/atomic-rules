@@ -15,26 +15,6 @@ related:
   - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/todo/MONITOR-FOR-WORTH.md
-    locator: preamble, agent duties and entry template
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/monitor-for-worth.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: monitor-for-worth entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -57,3 +37,27 @@ backlog. When declining a related approach, they cite the entry.
 A deferred option sits between a refusal and a backlog item, and without its own list it drifts into one
 or the other: adopted quietly because an agent was nearby, or forgotten until its moment has passed.
 Written criteria turn "maybe later" into something an agent can check.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/todo/MONITOR-FOR-WORTH.md
+  locator: preamble, agent duties and entry template
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/monitor-for-worth.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: monitor-for-worth entry
+  origin: unknown
+  backed_by: stated
+```

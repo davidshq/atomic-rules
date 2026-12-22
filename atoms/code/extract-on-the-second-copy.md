@@ -16,21 +16,6 @@ related:
   - workflow/dont-unify-deliberate-differences
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/pragmatic-refactoring.mdc
-    locator: DRY default sentences
-    origin: user
-    backed_by: incident
-    date: 2026-12-06
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: pragmatic-refactoring DRY default entry
-    origin: user
-    backed_by: incident
-    date: 2026-12-06
 ---
 
 ## Rule
@@ -53,3 +38,22 @@ copies in place when a clean seam exists.
 A review found an Escape-key fix in one tooltip component that its near-twin never got; no commit had
 ever touched both. The maintainer then set the default to favor shared code unless sharing itself
 becomes the problem.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/pragmatic-refactoring.mdc
+  locator: DRY default sentences
+  origin: user
+  backed_by: incident
+  date: 2026-12-06
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: pragmatic-refactoring DRY default entry
+  origin: user
+  backed_by: incident
+  date: 2026-12-06
+```

@@ -14,13 +14,6 @@ enforced_by:
   - tooling/refuse-backslash-text-in-shell-commands
   - tooling/scan-for-stray-control-bytes
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 5
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -46,3 +39,14 @@ A quoted heredoc (`<<'EOF'`) passes backslashes through unchanged; this was test
 
 Corrected in review (2026-12-22): the source blamed the shell tool for the collapse; it is bash's own
 quoting.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 5
+  origin: unknown
+  backed_by: stated
+```

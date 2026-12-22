@@ -13,13 +13,6 @@ related:
   - tooling/run-commands-in-the-existing-dev-container
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Docker, "Keep app immediately after docker compose exec"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -36,3 +29,14 @@ For example, with `docker compose exec app` approved, set environment variables 
 
 A command that does the same thing but does not match the approved pattern raises a permission prompt
 the user has already answered, and interrupts them for nothing.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Docker, "Keep app immediately after docker compose exec"
+  origin: unknown
+  backed_by: stated
+```

@@ -14,25 +14,6 @@ related:
   - testing/tests-on-shared-data-clean-up-after-themselves
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, E2E (Playwright), fourth bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/manual-testing/SKILL.md
-    locator: Driving scenarios
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.tasks, first rule
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -49,3 +30,26 @@ blocked and you can only open the dialog, say so in the record of what was check
 
 Most regressions are in what happens on submit: the request, the save, the refresh. A check that stops
 at the open dialog passes while the feature is broken.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, E2E (Playwright), fourth bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/manual-testing/SKILL.md
+  locator: Driving scenarios
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.tasks, first rule
+  origin: unknown
+  backed_by: stated
+```

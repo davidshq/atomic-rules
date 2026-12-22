@@ -14,13 +14,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: TARGET_ROOT_WRITE, TARGET_ALLOWED, check_path
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -41,3 +34,14 @@ that read the folder, and cannot be cleaned by rule. One dated scratch folder ca
 
 A `tee` into the build folder is not caught. The source uses `target/`, with `target/scratch/` and
 `target/check/` allowed.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: TARGET_ROOT_WRITE, TARGET_ALLOWED, check_path
+  origin: unknown
+  backed_by: stated
+```

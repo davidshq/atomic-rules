@@ -14,13 +14,6 @@ related:
   - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Documentation, "State the rule, not the incident"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +35,14 @@ changes. A later reader cannot check them, and they read as clutter around the r
 This is `personal`: it conflicts with `meta/a-rule-carries-its-incident`, which another careful
 maintainer chooses so that the rule's purpose and edges stay visible. The two agree that a non-obvious
 reason belongs with the rule; they differ on whether the story of what happened does.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Documentation, "State the rule, not the incident"
+  origin: unknown
+  backed_by: stated
+```

@@ -14,32 +14,6 @@ related:
   - workflow/ask-when-a-request-leaves-a-product-choice-open
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/ui-removal-consent.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-11
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/ui-removal-consent-details.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: ui-removal-consent entry
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0063-surface-changes-are-product-decisions.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -63,3 +37,33 @@ spelled out because "control" otherwise reads as "button".
 An agent removed a control the user still wanted. The first fix, asking before removing, then failed
 silently: removals were mentioned only in docs or at the end of a summary, where nobody read them, so the
 callout half was added.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/ui-removal-consent.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-11
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/ui-removal-consent-details.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: ui-removal-consent entry
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0063-surface-changes-are-product-decisions.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

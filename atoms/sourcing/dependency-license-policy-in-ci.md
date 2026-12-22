@@ -14,13 +14,6 @@ related:
   - sourcing/classify-outside-code-by-what-may-be-taken
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: deny.toml
-    locator: header and license policy
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -36,3 +29,14 @@ arrive three levels down.
 ## Variants
 
 The source uses `cargo deny check` in its Rust CI, with no GPL code by way of a crate.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: deny.toml
+  locator: header and license policy
+  origin: unknown
+  backed_by: stated
+```

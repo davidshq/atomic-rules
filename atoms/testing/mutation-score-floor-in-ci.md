@@ -15,25 +15,6 @@ related:
   - testing/unit-tests-run-with-the-network-off
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: StrykerJS mutation testing, nightly workflow bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: test/mutation/nightly.config.mjs
-    locator: header comment and thresholds
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .github/workflows/mutation.yml
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -48,3 +29,26 @@ few files are not held to it.
 
 Coverage only proves a line ran. A falling mutation score shows tests that no longer catch changes to
 the code, and a floor stops that from happening quietly.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: StrykerJS mutation testing, nightly workflow bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: test/mutation/nightly.config.mjs
+  locator: header comment and thresholds
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .github/workflows/mutation.yml
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

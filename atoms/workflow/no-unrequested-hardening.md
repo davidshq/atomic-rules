@@ -15,20 +15,6 @@ related:
   - workflow/ask-before-structural-churn
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/verify-before-building.mdc
-    locator: third paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: verify-before-building and supabase-cli-2116-upgrade entries
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -47,3 +33,21 @@ An agent pinned a platform setting to its current default during an upgrade. The
 because the default already matched, and the setting was due to be removed weeks later, which made the
 explicit key a scheduled breakage. It was reverted in review. Its rationale was also backwards: the
 safeguard it was meant to support did not depend on that default.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/verify-before-building.mdc
+  locator: third paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: verify-before-building and supabase-cli-2116-upgrade entries
+  origin: unknown
+  backed_by: incident
+```

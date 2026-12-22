@@ -15,34 +15,6 @@ related:
   - git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/README.md
-    locator: 'first paragraph: "It exists because rule text was not followed"'
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: human rule 1 and working rule 5, "Enforced by a hook"
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-31
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: edit-in-the-vm-not-the-host entry, why three layers
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0052-agent-rules-as-versioned-code.md
-    locator: Decision, when it should be a gate, a rule, or neither; Consequences
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-15
 ---
 
 ## Rule
@@ -95,3 +67,35 @@ A check is code: a second source's first security-hygiene regex shipped unable t
 was written for, because it had never rejected anything.
 
 Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was folded into this atom.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/README.md
+  locator: 'first paragraph: "It exists because rule text was not followed"'
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: human rule 1 and working rule 5, "Enforced by a hook"
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-31
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: edit-in-the-vm-not-the-host entry, why three layers
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0052-agent-rules-as-versioned-code.md
+  locator: Decision, when it should be a gate, a rule, or neither; Consequences
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-15
+```

@@ -15,26 +15,6 @@ related:
   - safety/a-conflict-is-not-permission-to-stop-things
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, startup bullets; Docker, "Check before starting Docker"
-    origin: user
-    backed_by: stated
-    date: 2026-05-28
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/SKILL.md
-    locator: steps 1 and 7
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: AGENTS.md
-    locator: Golden rules, leave local Supabase running
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -64,3 +44,27 @@ before every start costs a round trip for a step that is always wanted.
 
 The source's commit that added "do not stop the environment" was written by a maintainer, which is the
 `user` origin here.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, startup bullets; Docker, "Check before starting Docker"
+  origin: user
+  backed_by: stated
+  date: 2026-05-28
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/SKILL.md
+  locator: steps 1 and 7
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: AGENTS.md
+  locator: Golden rules, leave local Supabase running
+  origin: unknown
+  backed_by: stated
+```

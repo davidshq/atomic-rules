@@ -15,26 +15,6 @@ related:
   - tooling/one-definition-of-what-gets-checked
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/markdown-tables.mdc
-    locator: second paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-25
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/project-overview.mdc
-    locator: Prettier bullet
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: markdown-tables entry, whole-repo format trigger
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -55,3 +35,27 @@ script that looks scoped may not be.
 Agents repeatedly ran the whole-repo format after small documentation edits, rewriting unrelated markdown
 tables into churn. The trap was worse because `format -- <paths>` looked scoped and still formatted
 everything.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/markdown-tables.mdc
+  locator: second paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-25
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/project-overview.mdc
+  locator: Prettier bullet
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: markdown-tables entry, whole-repo format trigger
+  origin: unknown
+  backed_by: incident
+```

@@ -14,20 +14,6 @@ related:
   - database/migrations-harden-when-another-database-runs-them
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/sql-expert-review.mdc
-    locator: DDL paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-26
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: sql-expert-review entry, backfill and ALTER TYPE lock split triggers
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -57,3 +43,21 @@ migrations modeled the bad pattern, which agents copied.
 ## Variants
 
 The source uses a lock timeout of 5s.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/sql-expert-review.mdc
+  locator: DDL paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-26
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: sql-expert-review entry, backfill and ALTER TYPE lock split triggers
+  origin: unknown
+  backed_by: incident
+```

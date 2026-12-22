@@ -15,20 +15,6 @@ related:
   - testing/run-the-commit-hook-checks-before-handing-over
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/pr-creation-gate.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-21
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: pr-creation-gate entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -46,3 +32,21 @@ Where branch pushes do not run CI, the first integration signal would otherwise 
 ## Seen in practice
 
 A user-level rule kept overriding the project's, so the last bullet was added to say which one wins.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/pr-creation-gate.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-21
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: pr-creation-gate entry
+  origin: unknown
+  backed_by: incident
+```

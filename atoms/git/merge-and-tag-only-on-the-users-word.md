@@ -13,14 +13,6 @@ related:
   - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: end of section 6; section 7 item 1
-    origin: user
-    backed_by: stated
-    date: 2026-12-06
 ---
 
 ## Rule
@@ -33,3 +25,15 @@ passed on that code.
 
 Both actions are seen by others and are hard to take back. Where pushing a tag starts the release
 workflow, the tag is the publication, and the release workflow may not repeat every check.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: end of section 6; section 7 item 1
+  origin: user
+  backed_by: stated
+  date: 2026-12-06
+```

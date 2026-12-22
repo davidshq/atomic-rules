@@ -14,32 +14,6 @@ related:
   - tooling/one-isolated-browser-per-agent-session
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, Rails, second bullet; E2E (Playwright), first bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Playwright E2E, "Tests run serially"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/e2e-sweep-discipline.mdc
-    locator: first paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-24
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/testing-patterns.mdc
-    locator: Agent runs paragraph
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -62,3 +36,33 @@ beside a background sweep. Do not run a parallel-worker suite against one shared
 Two runs on one database load fixtures over each other and delete each other's rows, and the failures
 look like flaky tests. Agents, and several agent sessions, start runs without knowing one is already
 going.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, Rails, second bullet; E2E (Playwright), first bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Playwright E2E, "Tests run serially"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/e2e-sweep-discipline.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-24
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/testing-patterns.mdc
+  locator: Agent runs paragraph
+  origin: unknown
+  backed_by: incident
+```

@@ -14,25 +14,6 @@ related:
   - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/skills/production-cloud-promotion/SKILL.md
-    locator: Phase 1 and Phase 4
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/commands/backup.md
-    locator: step 4
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: production-cloud-promotion entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Steps
@@ -52,3 +33,26 @@ Better still, make the push command refuse to run without a verified backup fold
 A backup step handed to a person is the step that gets skipped, and an exit code says nothing about
 whether the files hold anything. The comparison afterwards is the only check that the change did what
 the classification said it would.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/skills/production-cloud-promotion/SKILL.md
+  locator: Phase 1 and Phase 4
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/commands/backup.md
+  locator: step 4
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: production-cloud-promotion entry
+  origin: unknown
+  backed_by: stated
+```

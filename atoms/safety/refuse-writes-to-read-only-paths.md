@@ -14,19 +14,6 @@ related:
   - git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: check_path, the reference clone branch
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: agent-vm/host-claude-settings.json
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -47,3 +34,20 @@ without the agent noticing.
 ## Notes
 
 Only the Write and Edit tools are checked. A shell command that writes there is not caught.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: check_path, the reference clone branch
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: agent-vm/host-claude-settings.json
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

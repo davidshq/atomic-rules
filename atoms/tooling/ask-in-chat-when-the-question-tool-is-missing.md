@@ -14,20 +14,6 @@ related:
   - workflow/timed-default-instead-of-a-blocking-question
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/chat-prompts-when-ask-unavailable.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-20
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: chat-prompts-when-ask-unavailable entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -45,3 +31,21 @@ fallback, the agent has to improvise one.
 ## Seen in practice
 
 Agents without the tool improvised badly, including opening a browser page to ask.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/chat-prompts-when-ask-unavailable.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-20
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: chat-prompts-when-ask-unavailable entry
+  origin: unknown
+  backed_by: incident
+```

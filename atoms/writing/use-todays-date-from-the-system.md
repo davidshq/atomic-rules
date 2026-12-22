@@ -13,20 +13,6 @@ related:
   - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/use-system-date.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-17
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: use-system-date entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -39,3 +25,21 @@ documents keep the date they actually describe.
 
 A model defaults to a year from its training data, so it writes past years into fresh documents and
 searches for out-of-date results.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/use-system-date.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-17
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: use-system-date entry
+  origin: unknown
+  backed_by: stated
+```

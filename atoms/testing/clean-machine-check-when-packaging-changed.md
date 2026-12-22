@@ -13,14 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 5, item 3
-    origin: user
-    backed_by: stated
-    date: 2026-12-06
 ---
 
 ## Rule
@@ -43,3 +35,15 @@ The check is slow, which is why it is tied to the files that can break it.
 
 For a compiler with an editor, the source builds, runs and debugs a program on the clean machine, the
 editor part included.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 5, item 3
+  origin: user
+  backed_by: stated
+  date: 2026-12-06
+```

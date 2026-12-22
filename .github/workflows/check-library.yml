@@ -18,7 +18,7 @@ jobs:
           python-version: "3.x"
       - run: pip install "pyyaml==6.0.*"   # its output defines the canonical style
 
-      # Fails on any atom error, including frontmatter not in the canonical style.
+      # Fails on any atom error, including frontmatter or sources not in the canonical style.
       - name: Check atoms
         run: python3 .agents/skills/extract-atomic-rules/scripts/check_library.py .
 

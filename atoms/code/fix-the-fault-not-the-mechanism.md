@@ -15,13 +15,6 @@ related:
   - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Turbo navigation, first two paragraphs
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -48,3 +41,14 @@ plain-HTTP action from an HTTPS page failed, and an earlier fix opted every form
 says to build form actions with the framework's path helpers, and to make the reverse proxy forward
 the original protocol. It forbids bringing back the blanket opt-out to cover a wrong action URL or
 proxy setting.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Turbo navigation, first two paragraphs
+  origin: unknown
+  backed_by: incident
+```

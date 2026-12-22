@@ -14,20 +14,6 @@ related:
   - testing/prove-a-new-check-can-fail
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/sql-expert-review.mdc
-    locator: pgls paragraph, partial-index predicates
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: sql-expert-review entry, planner-only predicates trigger
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -50,3 +36,21 @@ index.
 A rewrite of a full-text search function dropped the predicate that reached its index. Result counts,
 permission scenarios and contract tests all still passed, and only the query plan changed. Nothing
 noticed for six weeks.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/sql-expert-review.mdc
+  locator: pgls paragraph, partial-index predicates
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: sql-expert-review entry, planner-only predicates trigger
+  origin: unknown
+  backed_by: incident
+```

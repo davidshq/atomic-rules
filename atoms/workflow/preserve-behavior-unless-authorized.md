@@ -16,25 +16,6 @@ related:
   - workflow/dont-unify-deliberate-differences
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, first two bullets
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Error-message policies
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.proposal, first rule
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -66,3 +47,26 @@ During a framework migration, error handling written as `error.message || fallba
 shared error helpers. One helper accepted more shapes of rejection, and another changed the message
 shown when an HTTP failure had no body. The project's guide now says to treat these swaps as changes
 in behavior, with tests.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, first two bullets
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Error-message policies
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.proposal, first rule
+  origin: unknown
+  backed_by: stated
+```

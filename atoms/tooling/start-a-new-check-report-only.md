@@ -15,13 +15,6 @@ related:
   - workflow/check-the-existing-tool-before-building-a-new-check
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-manual-coverage-docs.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -41,3 +34,14 @@ A check that cries wolf gets disabled, and then a green run asserts something no
 A coverage check was written naively twice in one day and was wrong both times: scraping the whole
 package file reported seven mismatches where there was one, and a filesystem walk counted 3,496 test
 files where there were 656, because a mutation-testing sandbox held six copies of the source tree.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-manual-coverage-docs.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+```

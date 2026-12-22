@@ -13,38 +13,6 @@ related:
   - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: opening paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, "Rules go in this repo, never only in agent memory"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, "When a correction or lesson applies…"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/guidance-in-repo-not-memory.mdc
-    locator: first paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0052-agent-rules-as-versioned-code.md
-    locator: Incidents become rules, closing paragraph
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-14
 ---
 
 ## Rule
@@ -65,3 +33,39 @@ agent should follow is saved to memory, the memory entry is a pointer to the cop
 Memory belongs to one agent on one machine. The repo is what the user reads and reviews, what the next
 session and any other tool see, and what version control keeps. A rule that exists only in memory
 cannot be reviewed, and is lost when the memory is.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: opening paragraph
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, "Rules go in this repo, never only in agent memory"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, "When a correction or lesson applies…"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/guidance-in-repo-not-memory.mdc
+  locator: first paragraph
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0052-agent-rules-as-versioned-code.md
+  locator: Incidents become rules, closing paragraph
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-14
+```

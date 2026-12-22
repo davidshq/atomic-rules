@@ -15,19 +15,6 @@ related:
   - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, fourth bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.design, second rule
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -53,3 +40,20 @@ work is done, with the cheaper option beside it.
 
 "Specific approval persists" means one approved change can be carried through many edits. It does not
 extend to the next rename of the same kind, which still needs its own yes.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, fourth bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.design, second rule
+  origin: unknown
+  backed_by: stated
+```

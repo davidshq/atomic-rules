@@ -15,25 +15,6 @@ related:
   - tooling/encode-a-house-convention-as-a-lint-rule
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: app/eslint-semantic-classes.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-semantic-class-whitelist.mjs
-    locator: header comment and fixture check
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0037-generated-semantic-class-allowlist.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -54,3 +35,26 @@ A hand-kept list cannot tell a name that exists from one that used to, or from a
 
 A hand-kept list had 133 entries, 56 of them wildcard families like `app-.*`. A typo inside a
 family, or a class whose CSS had been deleted, passed lint.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: app/eslint-semantic-classes.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-semantic-class-whitelist.mjs
+  locator: header comment and fixture check
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0037-generated-semantic-class-allowlist.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

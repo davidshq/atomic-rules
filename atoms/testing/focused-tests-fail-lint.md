@@ -14,19 +14,6 @@ related:
   - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: eslint.config.mjs
-    locator: test/javascript block, `vitest/no-focused-tests`
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Formatting conventions, "Spec rule sets"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -39,3 +26,20 @@ hook and CI both run it.
 Focusing a test is a normal step while debugging, by a person or an agent. Left in, it makes the
 runner skip everything else and still report success, so the suite looks green while running a
 fraction of itself. Lint is the cheapest place to catch it, before the commit.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: eslint.config.mjs
+  locator: test/javascript block, `vitest/no-focused-tests`
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Formatting conventions, "Spec rule sets"
+  origin: unknown
+  backed_by: stated
+```

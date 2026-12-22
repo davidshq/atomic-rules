@@ -13,14 +13,6 @@ related: []
 enforced_by:
   - python/lint-enforces-docstrings
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 21
-    origin: user
-    backed_by: incident
-    date: 2026-12-09
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ code.
 
 This is `personal`: many teams leave tests and obvious private helpers without docstrings on purpose,
 and turn the linter's checks off for them.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 21
+  origin: user
+  backed_by: incident
+  date: 2026-12-09
+```

@@ -14,38 +14,6 @@ related:
   - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, E2E (Playwright), last bullet; Documentation, "State the rule, not the incident" (the leaked-users example)
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Playwright E2E, "Clean up anything a spec creates in the shared dev DB"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Completing a screenshot batch
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/e2e-sweep-discipline.mdc
-    locator: fourth paragraph
-    origin: unknown
-    backed_by: stated
-    date: 2026-09-14
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/testing/TESTING.md
-    locator: Flakiness and maintenance guardrails, first bullet
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -78,3 +46,39 @@ only when the test passes, which is when it matters least.
 
 The project's end-to-end suite once leaked user accounts into the shared development database on every
 run, until the after-all cleanup became a rule.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, E2E (Playwright), last bullet; Documentation, "State the rule, not the incident" (the leaked-users example)
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Playwright E2E, "Clean up anything a spec creates in the shared dev DB"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Completing a screenshot batch
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/e2e-sweep-discipline.mdc
+  locator: fourth paragraph
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-14
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/testing/TESTING.md
+  locator: Flakiness and maintenance guardrails, first bullet
+  origin: unknown
+  backed_by: incident
+```

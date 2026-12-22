@@ -12,21 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"Downloads inside a Hyper-V VM or WSL on this machine can arrive corrupted"'
-    origin: user
-    backed_by: incident
-    date: 2026-12-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/project-overview.mdc
-    locator: Playwright MCP bullet
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-16
 ---
 
 ## Rule
@@ -53,3 +38,22 @@ offloads turned off as well. The fix that held was to download on the host and c
 
 A browser-automation server that died at launch for a missing sandbox flag was diagnosed from scratch on
 every walk, until one line in the session hazards said it is never a product or suite fault.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"Downloads inside a Hyper-V VM or WSL on this machine can arrive corrupted"'
+  origin: user
+  backed_by: incident
+  date: 2026-12-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/project-overview.mdc
+  locator: Playwright MCP bullet
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-16
+```

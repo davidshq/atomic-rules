@@ -13,14 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: JavaScript, second bullet
-    origin: user
-    backed_by: incident
-    date: 2025-07-07
 ---
 
 ## Rule
@@ -37,3 +29,15 @@ creates a second lockfile or rewrites the first, and the project's builds stop b
 ## Seen in practice
 
 The rule was added in a commit whose message scolds the agent for using npm in a yarn project.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: JavaScript, second bullet
+  origin: user
+  backed_by: incident
+  date: 2025-07-07
+```

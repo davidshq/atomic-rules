@@ -16,19 +16,6 @@ related:
   - testing/prove-a-new-check-can-fail
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, JavaScript, "Mutation testing is always incremental"; Tests, Rails, Ruby mutation testing
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: StrykerJS mutation testing
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +37,20 @@ losing its results. Incremental runs keep the cost in proportion to the change.
 
 The source uses StrykerJS (`incremental: true`, cache file under `tmp/`) and Mutant
 (`--since origin/main`, which has no cross-run cache, hence the re-run-survivors rule).
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, JavaScript, "Mutation testing is always incremental"; Tests, Rails, Ruby mutation testing
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: StrykerJS mutation testing
+  origin: unknown
+  backed_by: stated
+```

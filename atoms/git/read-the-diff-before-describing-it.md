@@ -14,26 +14,6 @@ related:
   - writing/commit-messages-say-what-and-why
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/git.md
-    locator: rule 13, "--stat is not the change"
-    origin: user
-    backed_by: incident
-    date: 2026-11-09
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, "Commit messages must describe the staged patch"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/commands/ccm.md
-    locator: steps 1 and 2
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -57,3 +37,27 @@ is what a reader of the log needs.
 
 A message for eight staged spec files was written from the diffstat alone and came out vague. The diff
 held a list of specific measured behaviors.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 13, "--stat is not the change"
+  origin: user
+  backed_by: incident
+  date: 2026-11-09
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, "Commit messages must describe the staged patch"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/commands/ccm.md
+  locator: steps 1 and 2
+  origin: unknown
+  backed_by: stated
+```

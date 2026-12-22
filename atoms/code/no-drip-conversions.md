@@ -17,20 +17,6 @@ related:
   - code/refactors-ship-as-their-own-changes
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/pragmatic-refactoring.mdc
-    locator: drip conversions sentence
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-23
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: pragmatic-refactoring entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -48,3 +34,21 @@ pattern wins: the codebase ends up with both, indefinitely, and every reader mus
 This is the opposite answer to `rails/partials-declare-their-locals`, which converts each partial when it
 is touched for another reason. A lint baseline (`tooling/lint-ratchet-with-a-per-file-baseline`) is a
 middle way: it stops new uses without forcing a sweep.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/pragmatic-refactoring.mdc
+  locator: drip conversions sentence
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-23
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: pragmatic-refactoring entry
+  origin: unknown
+  backed_by: stated
+```

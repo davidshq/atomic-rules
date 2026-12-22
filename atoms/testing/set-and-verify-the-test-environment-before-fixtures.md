@@ -14,13 +14,6 @@ related:
   - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, Rails, third bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ environment, so a script that forgets to switch wipes the development database t
 
 The source uses Rails with `RAILS_ENV=test`, run inside a server container that inherits
 `RAILS_ENV=development`.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, Rails, third bullet
+  origin: unknown
+  backed_by: stated
+```

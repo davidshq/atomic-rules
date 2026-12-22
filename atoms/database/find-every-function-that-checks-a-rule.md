@@ -15,20 +15,6 @@ related:
   - database/commit-a-stamped-schema-snapshot
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/sql-expert-review.mdc
-    locator: Predicate drift paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-06-24
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: sql-expert-review entry, predicate drift trigger
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Steps
@@ -58,3 +44,21 @@ table would have shown all of them at once.
 
 Added in review (2026-12-21), not in the source: the committed schema snapshot as an alternative to
 the catalog.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/sql-expert-review.mdc
+  locator: Predicate drift paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-06-24
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: sql-expert-review entry, predicate drift trigger
+  origin: unknown
+  backed_by: incident
+```

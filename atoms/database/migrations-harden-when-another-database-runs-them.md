@@ -16,26 +16,6 @@ related:
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/skills/supabase-migration/SKILL.md
-    locator: Migrations are immutable
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: supabase-migration immutability scope entry
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0044-immutable-migrations-fix-forward.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -61,3 +41,27 @@ read too loosely, it invites editing files others have run. Naming the hardening
 
 Added in review (2026-12-21), not in the source: the limit on comment-only edits for tools that
 checksum applied files.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/skills/supabase-migration/SKILL.md
+  locator: Migrations are immutable
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: supabase-migration immutability scope entry
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0044-immutable-migrations-fix-forward.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

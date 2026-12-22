@@ -12,21 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/sources.md
-    locator: rule 17
-    origin: user
-    backed_by: incident
-    date: 2026-11-16
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/design-system.mdc
-    locator: reference app sentence
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Rule
@@ -57,3 +42,22 @@ standards vote from memory, with only a note that they were unchecked.
 
 A claim about how a chat app separates its panels was wrong, with the app's screenshot already on the
 page.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/sources.md
+  locator: rule 17
+  origin: user
+  backed_by: incident
+  date: 2026-11-16
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: reference app sentence
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

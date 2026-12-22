@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/git.md
-    locator: rule 12
-    origin: unknown
-    backed_by: stated
-    date: 2026-11-07
 ---
 
 ## Rule
@@ -37,3 +29,15 @@ work straight to main.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the Why; the source gives no reason.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 12
+  origin: unknown
+  backed_by: stated
+  date: 2026-11-07
+```

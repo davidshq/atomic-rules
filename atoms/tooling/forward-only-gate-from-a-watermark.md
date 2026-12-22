@@ -16,31 +16,6 @@ related:
   - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-security-definer-hygiene.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-task-visibility.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-new-table-grants.mjs
-    locator: header comment and watermark constant
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0013-security-definer-hygiene-gate.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -64,3 +39,32 @@ keeps someone from silencing a new failure by moving the start date.
 A file scan covers only files from the watermark onward, while a check against the live system covers
 everything that exists. The source's decision record names its watermarked scan as the weaker kind for
 that reason, and keeps catalog checks beside it.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-security-definer-hygiene.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-task-visibility.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-new-table-grants.mjs
+  locator: header comment and watermark constant
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0013-security-definer-hygiene-gate.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

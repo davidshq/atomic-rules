@@ -13,13 +13,6 @@ related:
   - rails/permitted-params-live-in-controllers
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: 3. Keep rules in the model and controllers thin
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +35,14 @@ saves the same record skips it, and the bad data gets in anyway.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the database constraint as a backstop.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: 3. Keep rules in the model and controllers thin
+  origin: user
+  backed_by: stated
+```

@@ -15,20 +15,6 @@ related:
   - docs/append-only-histories-are-never-rewritten
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, "The files in docs\todo\ hold what is still to do, not what is done"
-    origin: user
-    backed_by: stated
-    date: 2026-12-18
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Documentation, second bullet, "Remove an entry when it is done"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +28,21 @@ there.
 
 A to-do list that keeps its done items stops being a list of work. The reader has to find the open
 ones among them each time.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, "The files in docs\todo\ hold what is still to do, not what is done"
+  origin: user
+  backed_by: stated
+  date: 2026-12-18
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Documentation, second bullet, "Remove an entry when it is done"
+  origin: unknown
+  backed_by: stated
+```

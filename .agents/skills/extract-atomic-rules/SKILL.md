@@ -135,7 +135,7 @@ extraction in a session.
 For each candidate that survived, search the library: read `INDEX.md`, and grep `atoms/` for the key
 terms. Then:
 
-- **Same decision, already an atom:** add a `sources` entry to it. If the new source has a better
+- **Same decision, already an atom:** add an entry to its `## Sources`. If the new source has a better
   reason, an incident, or a useful qualification, work that into the atom. Do not add a second atom.
 - **Same subject, different answer** (one repo squashes commits, another forbids it): write the new
   atom, and name each in the other's `conflicts`. The library records practices; it does not pick a
@@ -168,7 +168,7 @@ be caught, and they stop the next reading from considering the same text again.
 python3 <skill>/scripts/check_library.py <library-root> --fix
 ```
 
-`--fix` puts each atom's frontmatter into the library's one style. Fix every other error by hand.
+`--fix` puts each atom's frontmatter and sources into the library's one style. Fix every other error by hand.
 Read the warnings: one about a home folder or an e-mail address means private text got into an atom.
 
 Then tell the user, briefly:
@@ -194,4 +194,4 @@ and mention it to the user, who may know why it was dropped.
 ## A single file, not a repo
 
 For a pasted file or one path, skip the inventory. Use `repo: local` and the file's name in
-`sources`, with `commit: none`, and ask where it came from if that is not clear.
+`## Sources`, with `commit: none`, and ask where it came from if that is not clear.

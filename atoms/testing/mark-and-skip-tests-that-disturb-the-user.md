@@ -14,21 +14,6 @@ related:
   - safety/no-runs-that-interrupt-the-user
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/legacy_tests/run_legacy_tests.py
-    locator: host_skip
-    origin: unknown
-    backed_by: stated
-    date: 2026-11-05
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"These are the programs whose .external sidecar starts with network:"'
-    origin: user
-    backed_by: stated
-    date: 2026-11-25
 ---
 
 ## Check
@@ -50,3 +35,22 @@ The source uses a sidecar file beside each test program, whose first line names 
 (opening a port makes Windows Defender Firewall ask the user, again for every new build) and
 `clipboard:` (the test overwrites the user's clipboard, and the clipboard history makes it fail now and
 then). Linux, WSL and CI run both.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/legacy_tests/run_legacy_tests.py
+  locator: host_skip
+  origin: unknown
+  backed_by: stated
+  date: 2026-11-05
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"These are the programs whose .external sidecar starts with network:"'
+  origin: user
+  backed_by: stated
+  date: 2026-11-25
+```

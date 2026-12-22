@@ -15,25 +15,6 @@ related:
   - meta/guard-messages-say-what-to-do-instead
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/host-clone-guard.sh
-    locator: whole file
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: app/.husky/pre-commit
-    locator: first line
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: edit-in-the-vm-not-the-host entry, hook paragraph
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Check
@@ -64,3 +45,26 @@ dependency install. A tracked hook plus a per-clone flag survives both.
 The source adds a second layer for agents: the helper also writes permission denies for file edits in
 that clone into its local agent settings. That blocks the edit itself, which a git hook cannot, but it
 does not stop a shell redirect, so the hook stays as the backstop.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/host-clone-guard.sh
+  locator: whole file
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: app/.husky/pre-commit
+  locator: first line
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: edit-in-the-vm-not-the-host entry, hook paragraph
+  origin: unknown
+  backed_by: incident
+```

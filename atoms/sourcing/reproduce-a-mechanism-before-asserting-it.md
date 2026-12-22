@@ -15,20 +15,6 @@ related:
   - database/migration-comments-state-the-decision
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/verify-before-building.mdc
-    locator: second paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: verify-before-building entry, also prevents
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -45,3 +31,21 @@ A plausible explanation, once written, gets cited.
 
 One paragraph of a decision record explaining a database setting was rewritten three times in one day,
 as each confident explanation turned out wrong.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/verify-before-building.mdc
+  locator: second paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: verify-before-building entry, also prevents
+  origin: unknown
+  backed_by: incident
+```

@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 6, "First ask where the merge runs" and "When GitHub cannot be used"
-    origin: user
-    backed_by: stated
-    date: 2026-12-20
 ---
 
 ## Rule
@@ -38,3 +30,15 @@ and wait for the answer without a time limit.
 A blocking question holds a long procedure for hours when the user has stepped away, over a choice
 they would have waved through. A default with a short window keeps things moving and still lets them
 steer. The costly fallback is different: taking it unasked spends hours of their machine.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 6, "First ask where the merge runs" and "When GitHub cannot be used"
+  origin: user
+  backed_by: stated
+  date: 2026-12-20
+```

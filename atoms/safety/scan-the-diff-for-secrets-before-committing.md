@@ -16,20 +16,6 @@ related:
   - git/commit-only-on-an-explicit-request
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-secrets-in-git.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-28
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: no-secrets-in-git entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Steps
@@ -59,3 +45,21 @@ placeholders and documented seed users, and lists them so the scan does not cry 
 
 Corrected in review (2026-12-22): the source scans `git diff -U0`, which leaves out staged edits and new
 files.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-secrets-in-git.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-28
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: no-secrets-in-git entry
+  origin: unknown
+  backed_by: stated
+```

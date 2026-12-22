@@ -13,14 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"A program left running comes from a build folder of its own"'
-    origin: user
-    backed_by: incident
-    date: 2026-11-29
 ---
 
 ## Rule
@@ -43,3 +35,15 @@ checks fail.
 
 The source sets `CARGO_TARGET_DIR=target/claude-<name>`, and a cleanup tool removes such a folder two
 days after it was last written unless a program in it still runs.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"A program left running comes from a build folder of its own"'
+  origin: user
+  backed_by: incident
+  date: 2026-11-29
+```

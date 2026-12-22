@@ -14,19 +14,6 @@ related:
   - meta/a-rule-carries-its-incident
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: throughout, e.g. "(user, 2026-12-06)"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"written by Claude on 2026-12-16, after the user asked whether a rule was needed"'
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -41,3 +28,20 @@ own mark on the sentence it adds.
 Rules pile up, and months later someone must decide whether one still applies. The mark shows whether
 it is the user's ruling or the agent's own suggestion, and how old it is. Without it an agent treats
 its own earlier text as the user's decision.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: throughout, e.g. "(user, 2026-12-06)"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"written by Claude on 2026-12-16, after the user asked whether a rule was needed"'
+  origin: unknown
+  backed_by: stated
+```

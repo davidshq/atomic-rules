@@ -14,26 +14,6 @@ related:
   - safety/verify-the-backup-on-disk-before-a-production-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/production-cloud-promotion.mdc
-    locator: Hard gates, CI clause
-    origin: unknown
-    backed_by: stated
-    date: 2026-09-14
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/skills/production-cloud-promotion/SKILL.md
-    locator: Phase 3, CI on the promote tip
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: production-cloud-promotion entry, CI on the promote tip
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -49,3 +29,27 @@ sources:
 Where CI runs only on pull requests and the main branch, a long-lived working branch can reach a
 production push with no CI result on the commit that will touch production. The rule closes that gap
 without making CI run on every branch push.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/production-cloud-promotion.mdc
+  locator: Hard gates, CI clause
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-14
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/skills/production-cloud-promotion/SKILL.md
+  locator: Phase 3, CI on the promote tip
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: production-cloud-promotion entry, CI on the promote tip
+  origin: unknown
+  backed_by: stated
+```

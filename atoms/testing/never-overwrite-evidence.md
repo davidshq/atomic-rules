@@ -13,19 +13,6 @@ related:
   - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Comparison baselines, first bullet; Capture and verification, "Never overwrite a capture"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
-    locator: Make the change easy to find, "Preserve the original PNGs"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +29,20 @@ sources:
 
 Evidence is worth something only if it is what was captured at the time. An overwritten screenshot
 destroys the record of the earlier state, often the very state someone later needs to compare with.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Comparison baselines, first bullet; Capture and verification, "Never overwrite a capture"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
+  locator: Make the change easy to find, "Preserve the original PNGs"
+  origin: unknown
+  backed_by: stated
+```

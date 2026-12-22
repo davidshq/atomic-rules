@@ -15,19 +15,6 @@ related:
   - git/user-owns-the-index
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/SKILL.md
-    locator: introduction and "Data"
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
-    locator: Capture isolated comparisons, third bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -50,3 +37,20 @@ alone and lets the same steps run against both versions at once.
 
 The copy of the data keeps the newer schema, so an old version can fail on a migration the branch
 added. The source accepts that risk and asks to flag it, not work around it.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/SKILL.md
+  locator: introduction and "Data"
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
+  locator: Capture isolated comparisons, third bullet
+  origin: unknown
+  backed_by: stated
+```

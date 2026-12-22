@@ -14,25 +14,6 @@ related:
 enforced_by:
   - tooling/lint-ratchet-with-a-per-file-baseline
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Frontend, bullets two and three
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: section 10 (server-rendered views first), first two bullets
-    origin: user
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Stimulus conventions, bullets four and five
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -52,3 +33,26 @@ sources:
 Markup in JavaScript strings escapes the template system's escaping, its partials and its linting, and
 splits one screen's markup across two languages. Keeping it on the server keeps one source for what the
 page shows.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Frontend, bullets two and three
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: section 10 (server-rendered views first), first two bullets
+  origin: user
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Stimulus conventions, bullets four and five
+  origin: unknown
+  backed_by: stated
+```

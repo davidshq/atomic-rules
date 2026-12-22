@@ -15,14 +15,6 @@ related:
   - sourcing/dependency-license-policy-in-ci
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/other-projects.md
-    locator: rule 3
-    origin: user
-    backed_by: stated
-    date: 2026-10-03
 ---
 
 ## Rule
@@ -47,3 +39,15 @@ An agent that has read a neighboring codebase will reproduce it. Whether that is
 the license and on whether its design is one to follow, and the agent cannot tell either from the
 code. Stating the tier with its reason (a copyleft license, an unchecked license, an unsound design)
 decides it once.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/other-projects.md
+  locator: rule 3
+  origin: user
+  backed_by: stated
+  date: 2026-10-03
+```

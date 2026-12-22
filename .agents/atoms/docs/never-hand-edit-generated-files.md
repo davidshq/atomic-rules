@@ -12,6 +12,11 @@ Before editing a file, look at its first lines for a notice that it is generated
 generator, have it put that notice at the top of its output, naming the source and the command or tool
 that generates it. If the format has no comments, say it in the project's docs instead.
 
+The same holds for a generated part of a hand-written document. A count or figure that a tool can compute
+(tests per suite, pass rates, coverage) is written there by that tool, between markers it owns, when it
+runs. Never edit those numbers by hand, and do not add a "progress" paragraph that restates them.
+
 **Why:** The next run of the generator overwrites a hand edit without a warning, and until then the file and its
 source disagree. A notice in the file itself reaches whoever opens it, including an agent that never read
-the project's rules.
+the project's rules. A hand-written count is wrong the next time anything changes; one a tool writes is
+wrong only if the tool has not run, and a check can tell when that is.

@@ -13,13 +13,6 @@ related:
   - docs/completed-work-moves-to-the-archive
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, "When retiring or consolidating a skill or doc"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +35,14 @@ unless someone picks them out. Asking first lets the user catch a rule the agent
 
 When a migration's tooling and checklists were retired, the commit that did it was titled as
 preserving the "standing manual-testing guidance" from them.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, "When retiring or consolidating a skill or doc"
+  origin: unknown
+  backed_by: stated
+```

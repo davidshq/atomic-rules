@@ -12,13 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Large-case memory and load benchmark
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -35,3 +28,14 @@ for example), do not compare its timings with runs made without it.
 
 Machine load, thermal state and caches drift over minutes. Interleaving spreads that drift over both
 sides equally; sequential batches put all of it on one side and report it as the change's effect.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Large-case memory and load benchmark
+  origin: unknown
+  backed_by: stated
+```

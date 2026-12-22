@@ -13,13 +13,6 @@ related:
   - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/panel.md
-    locator: rule 4, "Count effort in Claude's time, not a person's"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ for. Say which of these applies, or recommend doing it.
 An agent's sense of effort comes from text written by people, for whom a refactor is a week. Carried
 over unchanged, it argues against work that would cost minutes, and the user gets advice calibrated to
 someone else's costs.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/panel.md
+  locator: rule 4, "Count effort in Claude's time, not a person's"
+  origin: unknown
+  backed_by: stated
+```

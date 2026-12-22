@@ -13,13 +13,6 @@ related:
   - git/rename-tracked-files-with-git-mv
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/guard_tool.py
-    locator: MOVE_OR_DELETE, tracked, check_command
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Check
@@ -42,3 +35,14 @@ The agent deleted and re-created files where a rename was asked for, against the
 ## Notes
 
 Only the first path of each command is checked, and a move done inside a script is not seen.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/guard_tool.py
+  locator: MOVE_OR_DELETE, tracked, check_command
+  origin: unknown
+  backed_by: incident
+```

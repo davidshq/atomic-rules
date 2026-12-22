@@ -17,14 +17,6 @@ related:
   - code/written-to-be-read-once
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: Migration comments, decision not narrative
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-02
 ---
 
 ## Rule
@@ -47,3 +39,15 @@ Treat a claim in it as permanent, and a story told there as one nobody will trim
 A migration header stated that a keyword would not parse on the previous database version; it did, and a
 later migration had to spend fifteen lines correcting the claim. A comment review found 224 comment lines
 against 47 lines of SQL, mostly repeating the log.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: Migration comments, decision not narrative
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-02
+```

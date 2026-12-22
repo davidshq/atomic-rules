@@ -14,13 +14,6 @@ related:
   - safety/scan-tracked-files-for-private-paths
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/legacy_tests/mask.py
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -41,3 +34,14 @@ fixtures independent of where the repo is checked out.
 
 Keep the masking in one module that every recorder imports. A second recorder that masks on its own
 will miss a spelling.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/legacy_tests/mask.py
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

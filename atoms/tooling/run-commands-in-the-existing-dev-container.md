@@ -15,13 +15,6 @@ related:
   - tooling/shape-commands-to-match-the-allow-list
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, first bullet; Docker section
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -44,3 +37,14 @@ The project runs in Docker. Do not run its build, test or server commands on the
 A throwaway container starts from the image, so tools installed during the session are missing, and
 it may attach to other volumes or databases. Each one also leaves debris. Working in the one running
 container keeps the environment the user knows and can see.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, first bullet; Docker section
+  origin: unknown
+  backed_by: stated
+```

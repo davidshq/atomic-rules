@@ -13,14 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 1
-    origin: user
-    backed_by: incident
-    date: 2026-11-30
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ and the release ships with two versions in it.
 
 A merge left one package manifest at the previous version, because the plan put the change at a later
 step and the agent waited for it.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 1
+  origin: user
+  backed_by: incident
+  date: 2026-11-30
+```

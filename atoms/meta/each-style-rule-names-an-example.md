@@ -13,13 +13,6 @@ related:
   - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: opening paragraph, "Each rule names a place in the code that already follows it"
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -36,3 +29,14 @@ followed and not only wished for.
 
 Added in review (2026-12-21), not in the source: that a rule with no example yet is a proposal, and the
 Why.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: opening paragraph, "Each rule names a place in the code that already follows it"
+  origin: user
+  backed_by: stated
+```

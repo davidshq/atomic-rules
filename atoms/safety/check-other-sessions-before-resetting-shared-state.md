@@ -17,26 +17,6 @@ related:
   - safety/never-discard-changes-you-did-not-make
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/SKILL.md
-    locator: Concurrency guardrail; step 5; When not to use this
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Branch comparison workflow, last paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-vm-mutation-without-permission.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-23
 ---
 
 ## Rule
@@ -62,3 +42,27 @@ data, and its results are wrong without any error.
 
 The source checks the list of running agent sessions (`ListAgents` in Claude Code) before syncing the
 comparison instance's database.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/SKILL.md
+  locator: Concurrency guardrail; step 5; When not to use this
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Branch comparison workflow, last paragraph
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-vm-mutation-without-permission.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-23
+```

@@ -12,19 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 2, the fork bullet
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/other-projects.md
-    locator: rule 3, the fork tier
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -37,3 +24,20 @@ of its own. Push, and open a pull request, only when the user asks.
 
 The fork's main branch must stay able to follow the original. A pull request speaks for the user to
 other maintainers, so the user decides when it is sent.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 2, the fork bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/other-projects.md
+  locator: rule 3, the fork tier
+  origin: unknown
+  backed_by: stated
+```

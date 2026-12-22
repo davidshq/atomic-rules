@@ -12,13 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: JavaScript, third bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -41,3 +34,14 @@ moment its last caller goes is the only moment someone knows for sure that it is
 
 Added in review (2026-12-21), not in the source: the search for references by name, and the exception
 for code that callers outside the repo may use.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: JavaScript, third bullet
+  origin: unknown
+  backed_by: stated
+```

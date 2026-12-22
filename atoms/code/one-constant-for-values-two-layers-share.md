@@ -15,13 +15,6 @@ related:
   - code/centralize-shared-copy-not-every-label
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: 7. One constant for values the controller and view share
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -39,3 +32,14 @@ a value the server accepts that the form can never send.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the sentence on layers in different languages.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: 7. One constant for values the controller and view share
+  origin: user
+  backed_by: stated
+```

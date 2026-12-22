@@ -14,25 +14,6 @@ related:
   - tooling/start-a-new-check-report-only
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/hooks/README.md
-    locator: table, "Tests", "Known limits", last paragraph
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/check-task-visibility.mjs
-    locator: header, known gap, accepted
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-manual-coverage-docs.mjs
-    locator: selftest flag
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -54,3 +35,26 @@ exception. Where the repo has no test suite for its tooling, give the script a `
 A hook reads the text of a command, so it is always an approximation. Tests keep a fix for one false
 alarm from opening a hole elsewhere. The listed limits stop the user and the agent from believing a
 rule is fully enforced when it is not.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/hooks/README.md
+  locator: table, "Tests", "Known limits", last paragraph
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/check-task-visibility.mjs
+  locator: header, known gap, accepted
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-manual-coverage-docs.mjs
+  locator: selftest flag
+  origin: unknown
+  backed_by: stated
+```

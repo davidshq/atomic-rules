@@ -6,7 +6,7 @@ check, and writes `INDEX.md`. The rest of the house style is for whoever writes 
 
 ## Template
 
-```markdown
+````markdown
 ---
 id: git/read-the-diff-before-describing-it
 title: Read the diff before describing it
@@ -22,14 +22,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/git.md
-    locator: rule 13, fourth bullet
-    origin: user
-    backed_by: incident
-    date: 2026-11-09
 ---
 
 ## Rule
@@ -47,7 +39,19 @@ behaviors changed, and that is what the reader of the log needs.
 
 A message for 8 staged spec files was written from the diffstat alone and came
 out vague. The diff held a list of specific measured behaviors.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 13, fourth bullet
+  origin: user
+  backed_by: incident
+  date: 2026-11-09
 ```
+````
 
 ## Frontmatter
 
@@ -55,9 +59,9 @@ Every atom writes its frontmatter in the one style the template shows. The field
 of the table below. The lists of atom ids (`requires`, `conflicts`, `related`, `enforced_by`) are
 indented blocks with one id per row, so that adding a link changes one line. Other lists of plain values
 go on one line (`tags: [a, b]`), or as an indented block when that line would pass 120 characters. An
-empty list is `[]`. `params` and `sources` are indented blocks. Dates are
+empty list is `[]`. `params` is an indented block. Dates are
 unquoted, and strings are quoted only where YAML needs it. The checker reports any other style as an
-error, and `check_library.py <root> --fix` rewrites it without touching the body. Write it as you
+error, and `check_library.py <root> --fix` rewrites it without touching the body's prose. Write it as you
 like, then run `--fix`.
 
 | field | required | meaning |
@@ -75,7 +79,6 @@ like, then run `--fix`.
 | `related` | no | Atoms a reader of this one may also want. |
 | `enforced_by` | no | `guard` atoms that enforce this rule. |
 | `status` | yes | `draft` until the library's owner has read it, then `reviewed`. Extraction always writes `draft`. |
-| `sources` | yes | One entry per place the rule was found. |
 
 ### `kind`
 
@@ -86,8 +89,8 @@ like, then run `--fix`.
 | `procedure` | Ordered steps for one occasion. It belongs in a skill or a command. | `## Steps` |
 | `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
 
-Every atom also has `## Why`. `## Seen in practice`, `## Variants` and `## Notes` are optional. The
-sections come in that order, after the payload, and there are no others.
+Every atom also has `## Why` and, as its last section, `## Sources`. `## Seen in practice`, `## Variants`
+and `## Notes` are optional and come between them, in that order. There are no other sections.
 
 ### `scope`
 
@@ -97,7 +100,11 @@ sections come in that order, after the payload, and there are no others.
 - `personal`: a matter of taste that another careful person could decide the other way (a spelling
   convention, a tone). It is kept so that a profile can pick it, never so that it is pressed on anyone.
 
-### A `sources` entry
+### `## Sources`
+
+The section holds one `yaml` code block and nothing else: a list with one entry per place the rule was
+found. It is required. It sits at the end, not in the frontmatter, so that the rule comes near the top of
+the file. Its style is the frontmatter's, and `--fix` rewrites it the same way.
 
 | field | required | meaning |
 |---|---|---|

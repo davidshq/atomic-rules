@@ -16,20 +16,6 @@ related:
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/minimum-agent-instructions.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-20
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: preamble and the minimum-agent-instructions entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -59,3 +45,21 @@ there.
 This conflicts with `meta/a-rule-carries-its-incident`, which keeps the incident in the rule's own
 body. The source is not fully consistent itself: two of its newest rules still end with a dated
 **Why** paragraph.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/minimum-agent-instructions.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-20
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: preamble and the minimum-agent-instructions entry
+  origin: unknown
+  backed_by: stated
+```

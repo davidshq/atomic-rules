@@ -13,13 +13,6 @@ related:
   - code/mark-review-only-comments
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: section 9 (write code and comments a reviewer reads once), first two bullets
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -32,3 +25,14 @@ is, add a one-line comment saying why. Comments use plain words and explain why,
 
 Code is read many more times than it is written, and agents produce compact, clever code easily. A
 reviewer who has to work out what a line does has less attention left for whether it is right.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: section 9 (write code and comments a reviewer reads once), first two bullets
+  origin: user
+  backed_by: stated
+```

@@ -12,28 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/openspec.md
-    locator: rule 11
-    origin: user
-    backed_by: stated
-    date: 2026-11-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/use-openspec-for-significant-work.mdc
-    locator: whole rule
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: use-openspec-for-significant-work entry
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Rule
@@ -57,3 +35,29 @@ row and the spec edit carry the same facts.
 ## Seen in practice
 
 The user objected to an agent proposing a new plan for every small interaction change.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/openspec.md
+  locator: rule 11
+  origin: user
+  backed_by: stated
+  date: 2026-11-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/use-openspec-for-significant-work.mdc
+  locator: whole rule
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: use-openspec-for-significant-work entry
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

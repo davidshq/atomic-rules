@@ -14,13 +14,6 @@ related:
   - web/check-rendered-visibility-not-presence
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-css-custom-properties.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Check
@@ -39,3 +32,14 @@ browser drops it, and the element quietly falls back.
 Two styles still used names from before a token rename; one left a filled shape fully transparent and the
 other drew labels black on black in the dark theme. Nothing threw, logged or failed a test. Only reading
 the computed style showed it.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-css-custom-properties.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+```

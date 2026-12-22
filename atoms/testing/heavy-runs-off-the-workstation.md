@@ -16,14 +16,6 @@ related:
   - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"Large runs go in the suites VM, not on the host"'
-    origin: user
-    backed_by: stated
-    date: 2026-11-05
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ separate runner it costs the user nothing while they work.
 The source counts as heavy: a whole suite, a whole family of verification programs, or more than about
 20 programs. Its runner is a local VM, reached by a flag of its check tool. Browser-driven runs follow
 the same rule.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"Large runs go in the suites VM, not on the host"'
+  origin: user
+  backed_by: stated
+  date: 2026-11-05
+```

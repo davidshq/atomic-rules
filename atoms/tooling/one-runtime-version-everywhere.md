@@ -13,26 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: JavaScript, first bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: How to update Quepid's dependencies, step 1 (the files that pin the Ruby version)
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: supabase-cli-2116-upgrade entry
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-01
 ---
 
 ## Rule
@@ -59,3 +39,27 @@ between them was one of the two failures its last upgrade caused, and it now upg
 The source pins Node.js 26.x and lists version selectors, Docker images, CI and Node type definitions.
 Its dependency-update checklist does the same for Ruby: the version file, the Gemfile, both CI
 configurations and the development and production Dockerfiles, changed together.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: JavaScript, first bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: How to update Quepid's dependencies, step 1 (the files that pin the Ruby version)
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: supabase-cli-2116-upgrade entry
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-01
+```

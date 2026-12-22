@@ -14,13 +14,6 @@ related: []
 enforced_by:
   - safety/refuse-writes-to-read-only-paths
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 2, the reference clone bullets
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -34,3 +27,14 @@ by pulling, and changed in no other way.
 
 A comparison target is only useful while it stays exactly at the commit that was agreed. One stray
 edit or checkout, and every later comparison is against something nobody chose.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 2, the reference clone bullets
+  origin: unknown
+  backed_by: stated
+```

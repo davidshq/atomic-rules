@@ -14,20 +14,6 @@ related:
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/supabase-patterns.mdc
-    locator: SQL paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: supabase-patterns search_path placement entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -48,3 +34,21 @@ One migration pinned the search path of 26 validator functions by ALTER; a later
 to one of them with a full-body replace and silently removed its pin. Nobody noticed for four weeks,
 because the catalog check only looked at DEFINER functions. The check was widened to all functions in the
 same change.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/supabase-patterns.mdc
+  locator: SQL paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: supabase-patterns search_path placement entry
+  origin: unknown
+  backed_by: incident
+```

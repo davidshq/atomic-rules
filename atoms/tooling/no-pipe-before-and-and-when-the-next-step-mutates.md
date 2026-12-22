@@ -13,20 +13,6 @@ related:
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-vm-mutation-without-permission.mdc
-    locator: last paragraph
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-23
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: no-vm-mutation-without-permission entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -51,3 +37,21 @@ Trimming output with `| tail` is a habit agents have, which makes the trap commo
 An agent "tidying up" after a merge ran exactly that line in a shared environment. The checkout aborted,
 the reset ran anyway, and it moved another session's branch. Nothing was lost only because that session
 had already pushed.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-vm-mutation-without-permission.mdc
+  locator: last paragraph
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-23
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: no-vm-mutation-without-permission entry
+  origin: unknown
+  backed_by: incident
+```

@@ -14,20 +14,6 @@ related:
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-revert-unrelated-work.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-17
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: no-revert-unrelated-work entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -48,3 +34,21 @@ good.
 During a "cleanup", an agent ran `git checkout --` on a file it had never touched and destroyed another
 session's edits. The rule names each verb because "do not revert" was not read as covering `restore`
 or a plain overwrite.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-revert-unrelated-work.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-17
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: no-revert-unrelated-work entry
+  origin: unknown
+  backed_by: incident
+```

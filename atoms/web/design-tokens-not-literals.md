@@ -16,26 +16,6 @@ related:
   - web/undefined-css-variables-fail-the-check
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: section 10 (server-rendered views first), third bullet
-    origin: user
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code Style, "Prefer BS5 spacing utilities over one-off margins"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/design-system.mdc
-    locator: Before changing UI paragraph
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-23
 ---
 
 ## Rule
@@ -58,3 +38,27 @@ else; a theme or contrast fix then has to hunt them down one by one.
 
 The source uses its own `--q-*` variables on one surface and Bootstrap's `--bs-*` variables elsewhere,
 and Bootstrap 5 spacing utilities.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: section 10 (server-rendered views first), third bullet
+  origin: user
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code Style, "Prefer BS5 spacing utilities over one-off margins"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: Before changing UI paragraph
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-23
+```

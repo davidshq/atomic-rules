@@ -13,25 +13,6 @@ related:
   - testing/checks-perform-the-key-action
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: test/playwright/core_smoke.spec.ts
-    locator: header comment
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: test/playwright/core_pages.spec.ts
-    locator: header comment
-    origin: unknown
-    backed_by: incident
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Playwright E2E, Structure, popover_visibility.spec.ts
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -51,3 +32,26 @@ visibility catches the same failure on every run.
 The source's spec headers cite the rule as "CLAUDE.md trap #5", a numbering that no longer exists in
 its rules file; the trap is now the "Verify visually" bullet. A reference to a rule by number breaks
 when the rules are renumbered.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: test/playwright/core_smoke.spec.ts
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: test/playwright/core_pages.spec.ts
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Playwright E2E, Structure, popover_visibility.spec.ts
+  origin: unknown
+  backed_by: stated
+```

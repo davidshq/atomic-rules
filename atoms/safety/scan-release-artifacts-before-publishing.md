@@ -13,14 +13,6 @@ related:
   - safety/nothing-private-in-the-repo
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 5, items 1 and 2
-    origin: user
-    backed_by: stated
-    date: 2026-12-01
 ---
 
 ## Rule
@@ -35,3 +27,15 @@ and the candidate is built again.
 A build embeds things the source does not show: the build machine's paths in debug information,
 bundled third-party files with their own licenses. The only way to see what will be published is to
 look at the files that will be published.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 5, items 1 and 2
+  origin: user
+  backed_by: stated
+  date: 2026-12-01
+```

@@ -13,21 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, last bullet
-    origin: user
-    backed_by: stated
-    date: 2026-11-12
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 2
-    origin: user
-    backed_by: stated
-    date: 2026-11-12
 ---
 
 ## Rule
@@ -45,3 +30,22 @@ At each merge into the main branch, review the new commits of {{upstream}}:
 
 A project that reimplements, ports or forks another drifts from it without anyone deciding so. A
 review tied to each release keeps the list of differences a set of choices.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, last bullet
+  origin: user
+  backed_by: stated
+  date: 2026-11-12
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 2
+  origin: user
+  backed_by: stated
+  date: 2026-11-12
+```

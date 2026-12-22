@@ -13,19 +13,6 @@ related:
   - safety/nothing-private-in-the-repo
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/repo_check/check_repo.py
-    locator: PATH_PATTERNS, ALLOWED
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .github/workflows/repo-check.yml
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -56,3 +43,20 @@ every change (a quick-check step, a pre-commit hook or a CI job on push) is what
 Host names cannot be recognized by pattern; the script says to check them by eye. Allowing by file and
 text, never by file alone, keeps one allowed example from hiding a real path added later in the same
 file.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/repo_check/check_repo.py
+  locator: PATH_PATTERNS, ALLOWED
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .github/workflows/repo-check.yml
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

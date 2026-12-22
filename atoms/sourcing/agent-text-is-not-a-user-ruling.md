@@ -14,14 +14,6 @@ related:
   - sourcing/follow-the-rule-and-ask-when-it-is-in-the-way
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/sources.md
-    locator: rule 15, first two bullets
-    origin: user
-    backed_by: incident
-    date: 2026-11-13
 ---
 
 ## Rule
@@ -43,3 +35,15 @@ the next. Its own guesses harden into constraints nobody chose.
 The agent advised against a change because a port "changes as little as possible" and had "decided to
 keep" a certain file. Both were its own words, from a README sentence and a study's recommendation,
 and it had read a three-day-old copy of a repo that was by then being modernized.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/sources.md
+  locator: rule 15, first two bullets
+  origin: user
+  backed_by: incident
+  date: 2026-11-13
+```

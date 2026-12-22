@@ -16,20 +16,6 @@ related:
   - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/living-histories.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-13
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: living-histories entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -56,3 +42,21 @@ spec or a hook run.
 
 This marks an exception to the practice of removing done to-do items (`docs/todo-files-hold-only-open-work`):
 a file declared a history keeps its ticked rows.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/living-histories.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-13
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: living-histories entry
+  origin: unknown
+  backed_by: incident
+```

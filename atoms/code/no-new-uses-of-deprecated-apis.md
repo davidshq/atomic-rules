@@ -14,21 +14,6 @@ related:
   - code/no-drip-conversions
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-deprecated-apis.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-27
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/react-19-event-types.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-13
 ---
 
 ## Rule
@@ -51,3 +36,22 @@ rule caught new uses of them.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the last bullet, which leaves existing uses alone.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-deprecated-apis.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-27
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/react-19-event-types.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-13
+```

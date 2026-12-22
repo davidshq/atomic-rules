@@ -14,19 +14,6 @@ related:
   - git/user-owns-the-index
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: tools/check/fetch_merge.py
-    locator: module docstring, apply_patch
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .github/workflows/macos-suites.yml
-    locator: header comment
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -42,3 +29,20 @@ fetches them and:
 
 A runner's output carries the runner's identity the same way a workstation's carries the user's.
 Applying without staging keeps the user's review of what goes into the commit.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: tools/check/fetch_merge.py
+  locator: module docstring, apply_patch
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .github/workflows/macos-suites.yml
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+```

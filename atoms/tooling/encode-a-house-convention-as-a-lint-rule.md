@@ -15,37 +15,6 @@ related:
   - meta/human-guides-own-shared-conventions
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: scripts/eslint/json_helpers.mjs
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: eslint.config.mjs
-    locator: the `quepid-http` block
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Stimulus HTTP conventions, opening line
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/supabase-patterns.mdc
-    locator: first sentence
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: app/eslint.config.js
-    locator: no-restricted-syntax block
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -80,3 +49,38 @@ linter's restricted-imports rule.
 
 The same project bans an inline error-message idiom with the linter's restricted-syntax rule and an AST
 selector, and the message names the helper that maps database and network errors to user-facing text.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: scripts/eslint/json_helpers.mjs
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: eslint.config.mjs
+  locator: the `quepid-http` block
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Stimulus HTTP conventions, opening line
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/supabase-patterns.mdc
+  locator: first sentence
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: app/eslint.config.js
+  locator: no-restricted-syntax block
+  origin: unknown
+  backed_by: stated
+```

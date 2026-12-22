@@ -16,20 +16,6 @@ related:
 enforced_by:
   - git/hook-refuses-writes-in-a-marked-clone
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/edit-in-the-vm-not-the-host.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-02
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: edit-in-the-vm-not-the-host entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -56,3 +42,21 @@ other machine's database. Reconciling cost more than the work.
 
 A second checkout can still be worth keeping, for example to keep some credentials out of the agent's
 sandbox.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/edit-in-the-vm-not-the-host.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-02
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: edit-in-the-vm-not-the-host entry
+  origin: unknown
+  backed_by: incident
+```

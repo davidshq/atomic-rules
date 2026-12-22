@@ -15,33 +15,6 @@ related:
   - meta/generate-tool-copies-from-one-canonical-tree
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: openspec/config.yaml
-    locator: rules
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-16
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: context and rules
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: openspec/config.yaml
-    locator: rules and operations
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/openspec-generated-files.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-06
 ---
 
 ## Rule
@@ -74,3 +47,34 @@ behavior a user or operator can observe. A design names the existing files it fo
 renames and moves for approval. Tasks include tests for each layer, updates to manual test scenarios
 and configuration examples, a final task listing the exact test and lint commands, and nothing about
 staging, committing or merging.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: openspec/config.yaml
+  locator: rules
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-16
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: context and rules
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: openspec/config.yaml
+  locator: rules and operations
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/openspec-generated-files.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-06
+```

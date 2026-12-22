@@ -13,13 +13,6 @@ related:
   - meta/one-rules-file-imported-per-tool
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: opening paragraphs and the @docs/rules imports
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -43,3 +36,14 @@ The root file stays short enough to read whole, and each topic can be edited and
 pointer that stays behind keeps the numbering stable and shows a reader what exists without opening
 every file. The sentence for other agents matters because an import is silently ignored by a tool that
 does not know the syntax.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: opening paragraphs and the @docs/rules imports
+  origin: unknown
+  backed_by: stated
+```

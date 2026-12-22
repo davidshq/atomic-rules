@@ -15,19 +15,6 @@ related:
   - meta/every-rule-records-who-and-when
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: the "*Why:*" paragraphs, e.g. working rules 20, 21, 23
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: the "*Why:*" paragraphs
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -42,3 +29,20 @@ specifics (the run took 24 minutes, the step only moved code). A rule with no in
 A bare rule is followed to the letter and misapplied at its edges. The incident shows what the rule is
 for, so that an agent can tell a case the rule was written for from one that only looks alike. It also
 lets the user retire a rule once its cause is gone.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: the "*Why:*" paragraphs, e.g. working rules 20, 21, 23
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: the "*Why:*" paragraphs
+  origin: unknown
+  backed_by: stated
+```

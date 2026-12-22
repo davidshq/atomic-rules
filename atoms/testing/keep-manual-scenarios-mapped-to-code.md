@@ -18,51 +18,6 @@ related:
   - docs/code-change-updates-its-docs-in-the-same-change
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Manual testing tracker, first four bullets
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/manual-testing/SKILL.md
-    locator: Files; Finding what's due
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Manual testing tracker
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/manual-testing-docs.mdc
-    locator: first paragraph, new component files
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-09
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/manual-testing-timestamps.mdc
-    locator: source files opened during a walk
-    origin: unknown
-    backed_by: incident
-    date: 2026-08-30
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: manual-testing-docs and manual-testing-timestamps entries
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/manual-test-status.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -93,3 +48,52 @@ having the agent act on what is due keeps the list from becoming a report nobody
 The sources compare uncommitted files by modification time, and say so: a checkout, stash, rebase or
 fresh clone rewrites that time with no content change, so a walked scenario can show as due again, and
 tools that preserve timestamps can hide changes.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Manual testing tracker, first four bullets
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/manual-testing/SKILL.md
+  locator: Files; Finding what's due
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Manual testing tracker
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/manual-testing-docs.mdc
+  locator: first paragraph, new component files
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-09
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/manual-testing-timestamps.mdc
+  locator: source files opened during a walk
+  origin: unknown
+  backed_by: incident
+  date: 2026-08-30
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: manual-testing-docs and manual-testing-timestamps entries
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/manual-test-status.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+```

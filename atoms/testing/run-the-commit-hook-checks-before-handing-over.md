@@ -18,19 +18,6 @@ related:
 enforced_by:
   - tooling/versioned-pre-commit-hook-installed-by-setup
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code Style, Agent checklist, Modern JS bullets two and three
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Formatting conventions, ESLint paragraph ("run the full lint command before finishing")
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -51,3 +38,20 @@ or fix the formatting by hand. The checks take seconds for the agent to run befo
 
 The source runs ESLint and a Prettier check for JavaScript, Stylelint for CSS and RuboCop for Ruby, all
 inside the dev container.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code Style, Agent checklist, Modern JS bullets two and three
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Formatting conventions, ESLint paragraph ("run the full lint command before finishing")
+  origin: unknown
+  backed_by: stated
+```

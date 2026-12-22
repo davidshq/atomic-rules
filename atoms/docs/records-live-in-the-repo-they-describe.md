@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 2, "A game port's records go in the game's repo, not here"
-    origin: user
-    backed_by: stated
-    date: 2026-11-06
 ---
 
 ## Rule
@@ -33,3 +25,15 @@ case, a lesson) goes in A.
 
 Someone who opens B later looks in B. Records kept in the repo where the agent happened to be sitting
 are found by nobody, and they fill that repo with another project's history.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 2, "A game port's records go in the game's repo, not here"
+  origin: user
+  backed_by: stated
+  date: 2026-11-06
+```

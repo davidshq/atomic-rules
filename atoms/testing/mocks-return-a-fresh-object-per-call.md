@@ -14,25 +14,6 @@ related:
   - testing/test-at-the-layer-that-can-see-the-behavior
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/testing-patterns.mdc
-    locator: harness paragraph
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: testing-patterns entry
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0049-colocated-api-contract-tests.md
-    locator: Decision
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -48,3 +29,26 @@ own edits come back, so refresh and discard tests pass whether or not the code i
 ## Seen in practice
 
 Same-reference mocks hid a bug that discarded a settings form's input, for months.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/testing-patterns.mdc
+  locator: harness paragraph
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: testing-patterns entry
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0049-colocated-api-contract-tests.md
+  locator: Decision
+  origin: unknown
+  backed_by: incident
+```

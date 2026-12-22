@@ -14,13 +14,6 @@ related:
 enforced_by:
   - web/e2e-asserts-real-visibility
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Bootstrap 5 JavaScript on core, "Verify visually"
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -40,3 +33,14 @@ and the user sees nothing.
 During a move from one major version of a CSS framework to the next, popovers were created, attached
 and referenced by `aria-describedby`, and showed nothing on screen. Old patch rules on shared selectors
 and a smaller root font size were overriding the new framework's styles.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Bootstrap 5 JavaScript on core, "Verify visually"
+  origin: unknown
+  backed_by: incident
+```

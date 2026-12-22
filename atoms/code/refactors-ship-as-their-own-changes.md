@@ -15,20 +15,6 @@ related:
   - git/bulk-reformat-in-its-own-commit
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/pragmatic-refactoring.mdc
-    locator: refactor-only PR sentences
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-23
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/adr/0053-refactors-ship-as-their-own-changes.md
-    locator: Decision
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -46,3 +32,21 @@ neither. On its own, a refactor is checked by one question: do the existing test
 ## Notes
 
 Added in review (2026-12-21), not in the source: the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/pragmatic-refactoring.mdc
+  locator: refactor-only PR sentences
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-23
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/adr/0053-refactors-ship-as-their-own-changes.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+```

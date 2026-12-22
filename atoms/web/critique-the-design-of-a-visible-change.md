@@ -14,14 +14,6 @@ related:
   - web/design-tokens-not-literals
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/design-system.mdc
-    locator: After a visible UI change paragraph, critique sentences
-    origin: user
-    backed_by: incident
-    date: 2026-11-02
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ The source runs a `design-critique` skill on the screenshot.
 ## Notes
 
 Added in review (2026-12-22), not in the source: the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: After a visible UI change paragraph, critique sentences
+  origin: user
+  backed_by: incident
+  date: 2026-11-02
+```

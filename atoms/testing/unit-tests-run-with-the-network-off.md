@@ -14,19 +14,6 @@ related:
   - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .github/workflows/test.yml
-    locator: frontend job, "Frontend tests and lint" step; test job, Ollama comment
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .github/workflows/mutation.yml
-    locator: the mutation-tests step
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -50,3 +37,20 @@ The source runs its frontend tests and lint, and its scheduled mutation run, wit
 records that no database, identity provider, search endpoint or model service is needed. The two
 backend tests that call a real model skip elsewhere, and run only in the one job that starts a small
 local model server.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .github/workflows/test.yml
+  locator: frontend job, "Frontend tests and lint" step; test job, Ollama comment
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .github/workflows/mutation.yml
+  locator: the mutation-tests step
+  origin: unknown
+  backed_by: stated
+```

@@ -16,25 +16,6 @@ related:
   - meta/human-guides-own-shared-conventions
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: CLAUDE.md
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: CLAUDE.md
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .claude/commands/review-chat.md
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -61,3 +42,26 @@ loaded. One file with imports has one place to edit and one place to review.
 A second source's `CLAUDE.md` holds one line pointing at `AGENTS.md` as canonical, without an
 import. Its one slash command is also only a pointer: "Follow the shared code-review instructions in
 `AGENTS.md`", so the review rules have one home and every tool reaches them.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: CLAUDE.md
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: CLAUDE.md
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .claude/commands/review-chat.md
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

@@ -18,13 +18,6 @@ related:
 enforced_by:
   - tooling/versioned-pre-commit-hook-installed-by-setup
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code Style, "Agent checklist — match the linter for the file you touch"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -69,3 +62,14 @@ where two languages disagree (trailing commas required in one and forbidden in t
 
 Added in review (2026-12-21), not in the source: the narrowing to how code looks, so structure is left
 to `code/follow-an-existing-pattern-and-name-it`.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code Style, "Agent checklist — match the linter for the file you touch"
+  origin: unknown
+  backed_by: stated
+```

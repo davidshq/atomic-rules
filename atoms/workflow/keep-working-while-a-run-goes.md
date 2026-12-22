@@ -13,14 +13,6 @@ related:
   - testing/no-heavy-work-beside-a-timed-run
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"A run does not stop the work beside it"'
-    origin: user
-    backed_by: incident
-    date: 2026-12-10
 ---
 
 ## Rule
@@ -45,3 +37,15 @@ document the run never reads wastes those 30 minutes.
 
 The edit of a status document was left until a coverage run ended, though only the run's numbers
 depended on it.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"A run does not stop the work beside it"'
+  origin: user
+  backed_by: incident
+  date: 2026-12-10
+```

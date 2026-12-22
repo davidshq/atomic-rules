@@ -18,38 +18,6 @@ related:
   - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Documentation, second bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.proposal, third rule
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/not-doing.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-07-18
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: not-doing entry
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/testing/TESTING.md
-    locator: Explicitly do NOT automate
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -88,3 +56,39 @@ The source's rows include stopping the backend mid-test, email-link flows, devic
 reduced-motion timing, drag-and-drop mechanics in a simulated DOM ("false confidence") and pixel diffing
 of screens ("diffs on font rendering and every intentional token tweak; near-zero defect catch"). The
 last is a different answer from projects that keep visual regression suites.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Documentation, second bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.proposal, third rule
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/not-doing.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-07-18
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: not-doing entry
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/testing/TESTING.md
+  locator: Explicitly do NOT automate
+  origin: unknown
+  backed_by: stated
+```

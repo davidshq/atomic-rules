@@ -14,13 +14,6 @@ related:
   - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/testing/TESTING.md
-    locator: Flakiness and maintenance guardrails
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -35,3 +28,14 @@ sources:
 
 A fixed sleep is too short on a slow run and wasted time on a fast one, and a test that reads the real
 clock fails on the one day its boundary moves. Both look like product bugs when they fail.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/testing/TESTING.md
+  locator: Flakiness and maintenance guardrails
+  origin: unknown
+  backed_by: stated
+```

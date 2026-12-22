@@ -15,21 +15,6 @@ related:
 enforced_by:
   - testing/mark-and-skip-tests-that-disturb-the-user
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"Never run a program on the host that can make Windows ask the user something"'
-    origin: user
-    backed_by: stated
-    date: 2026-11-25
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"The hidden desktop does not hide SHELL"'
-    origin: user
-    backed_by: incident
-    date: 2026-11-06
 ---
 
 ## Rule
@@ -61,3 +46,22 @@ On Windows, a program that opens a network port makes the firewall ask for permi
 build is a new executable, so it asks again. The source marks such test programs with a sidecar file,
 skips them on a Windows host and runs them in a VM. A program that listens on the loopback address
 only was found to raise no prompt.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"Never run a program on the host that can make Windows ask the user something"'
+  origin: user
+  backed_by: stated
+  date: 2026-11-25
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"The hidden desktop does not hide SHELL"'
+  origin: user
+  backed_by: incident
+  date: 2026-11-06
+```

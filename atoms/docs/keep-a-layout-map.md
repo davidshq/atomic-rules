@@ -13,13 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: '"Layout"'
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -33,3 +26,14 @@ directory), list them too.
 
 Searching a large repo from scratch each session is slow and finds look-alikes. A maintained map is
 one read, and it holds what a listing cannot: what each thing is for.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: '"Layout"'
+  origin: unknown
+  backed_by: stated
+```

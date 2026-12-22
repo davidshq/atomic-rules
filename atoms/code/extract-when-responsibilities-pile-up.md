@@ -15,20 +15,6 @@ related:
   - code/no-drip-conversions
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/pragmatic-refactoring.mdc
-    locator: first two paragraphs
-    origin: unknown
-    backed_by: incident
-    date: 2026-06-23
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: pragmatic-refactoring entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -60,3 +46,21 @@ change, but not at the cost of piling another responsibility onto the file.
 
 Added in review (2026-12-21), not in the source: "propose" in place of "extract", and that the rule does
 not authorize a split the user has not agreed to.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/pragmatic-refactoring.mdc
+  locator: first two paragraphs
+  origin: unknown
+  backed_by: incident
+  date: 2026-06-23
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: pragmatic-refactoring entry
+  origin: unknown
+  backed_by: incident
+```

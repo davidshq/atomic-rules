@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: working rule 23
-    origin: user
-    backed_by: incident
-    date: 2026-12-12
 ---
 
 ## Rule
@@ -36,3 +28,15 @@ Editor context arrives looking like part of the user's message, but the user did
 
 After a session of work on one repo, the agent reviewed the staged changes of another, because a file
 of that other repo was open in the editor.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: working rule 23
+  origin: user
+  backed_by: incident
+  date: 2026-12-12
+```

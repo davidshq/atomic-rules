@@ -14,19 +14,6 @@ related:
   - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .git-blame-ignore-revs
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Formatting conventions, end of the Prettier paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -43,3 +30,20 @@ A reformat touches every line it passes over, so `git blame` stops pointing at t
 meant something. Kept apart, it can be skipped: GitHub reads the file by name, and locally
 `git config blame.ignoreRevsFile .git-blame-ignore-revs` does the same. Mixed into a feature commit,
 it hides the feature's real lines and cannot be skipped without hiding them too.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .git-blame-ignore-revs
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Formatting conventions, end of the Prettier paragraph
+  origin: unknown
+  backed_by: stated
+```

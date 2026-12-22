@@ -15,14 +15,6 @@ related:
   - git/commit-only-on-an-explicit-request
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/no-secrets-in-git.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-06-28
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ The rule says when to scan, and `safety/scan-the-diff-for-secrets-before-committ
 that only the rule takes up context in every session.
 
 Added in review (2026-12-22), not in the source: the split into a rule and a procedure, and the Why.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/no-secrets-in-git.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-06-28
+```

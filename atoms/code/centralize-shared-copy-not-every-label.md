@@ -16,20 +16,6 @@ related:
   - code/no-translation-catalog-before-a-second-language
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/copy-centralization.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: stated
-    date: 2026-08-26
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: copy-centralization entry
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -46,3 +32,21 @@ sources:
 Hints that explain the same concept, written separately in each component, drift apart and teach users
 contradictory vocabulary. A single file holding every label is the opposite failure: nobody can find
 anything in it, and nothing in it needed to be shared.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/copy-centralization.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-26
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: copy-centralization entry
+  origin: unknown
+  backed_by: stated
+```

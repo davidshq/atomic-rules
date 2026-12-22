@@ -17,13 +17,6 @@ enforced_by:
   - safety/mask-local-paths-when-recording-output
   - safety/scan-ci-output-before-it-enters-the-repo
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: Explicit Human Rules, rule 2
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +40,14 @@ history.
 
 The source allows the user's name, email address and GitHub usernames, as they appear in commit
 authorship and repo references.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 2
+  origin: user
+  backed_by: stated
+```

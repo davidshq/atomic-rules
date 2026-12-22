@@ -13,14 +13,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: .claude/skills/release/SKILL.md
-    locator: section 4, item 3
-    origin: user
-    backed_by: incident
-    date: 2026-12-16
 ---
 
 ## Rule
@@ -42,3 +34,15 @@ every step ran again for another three and a quarter hours.
 ## Variants
 
 The source waits one hour for an automated reviewer.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: .claude/skills/release/SKILL.md
+  locator: section 4, item 3
+  origin: user
+  backed_by: incident
+  date: 2026-12-16
+```

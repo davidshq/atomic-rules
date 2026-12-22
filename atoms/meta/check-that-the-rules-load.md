@@ -15,13 +15,6 @@ related:
   - meta/one-skills-folder-for-every-tool
 enforced_by: []
 status: draft
-sources:
-  - repo: local
-    commit: none
-    path: AGENTS.md
-    locator: the bullet on changes to CLAUDE.md, AGENTS.md or .agents/
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -43,3 +36,14 @@ rule, and nobody finds out until the rule is broken.
 
 The source has a script that follows the imports from the root file, then starts a throwaway session and
 compares what it loaded with what the manifest lists. A hook runs it when a session starts.
+
+## Sources
+
+```yaml
+- repo: local
+  commit: none
+  path: AGENTS.md
+  locator: the bullet on changes to CLAUDE.md, AGENTS.md or .agents/
+  origin: unknown
+  backed_by: stated
+```

@@ -14,19 +14,6 @@ related:
   - meta/one-rules-file-imported-per-tool
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Documentation, "Documentation audience and authority"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: opening paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +34,20 @@ agent-only counterpart says so at its top, and links to it.
 Conventions that live only in the agent's file are invisible to human contributors, and conventions
 copied into both drift. With one authority per convention, a person and an agent working on the same
 code follow the same rule.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Documentation, "Documentation audience and authority"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: opening paragraph
+  origin: unknown
+  backed_by: stated
+```

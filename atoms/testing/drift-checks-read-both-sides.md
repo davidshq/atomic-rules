@@ -15,25 +15,6 @@ related:
   - database/commit-a-stamped-schema-snapshot
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-list-column-catalog.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: incident
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-filter-rrule-lockstep.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/verify-design-system-components-catalog.mjs
-    locator: header comment
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -63,3 +44,26 @@ still shipped a runtime "unknown column id" error from the server.
 The source runs three: list columns and sort ids against the server's validator, filter values and a
 recurrence pattern against their parsing functions, and the CSS components against the design-system
 catalog page.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-list-column-catalog.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-filter-rrule-lockstep.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/verify-design-system-components-catalog.mjs
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+```

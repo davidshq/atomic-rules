@@ -15,20 +15,6 @@ related:
   - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/verify-before-building.mdc
-    locator: first and last paragraphs
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-01
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: verify-before-building entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -51,3 +37,21 @@ out to be text matching and lint with no database. It proposed reconciling migra
 existing commands already do and a document already gated on. And it shipped a 130-line integrity script
 that would have failed the annotation edits another check requires. All three were findable by reading
 first.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/verify-before-building.mdc
+  locator: first and last paragraphs
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-01
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: verify-before-building entry
+  origin: unknown
+  backed_by: incident
+```

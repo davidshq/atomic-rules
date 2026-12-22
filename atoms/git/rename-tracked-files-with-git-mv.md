@@ -14,13 +14,6 @@ related:
 enforced_by:
   - git/refuse-plain-move-or-delete-of-tracked-files
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: Explicit Human Rules, rule 1, "One exception"
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -32,3 +25,14 @@ and deleting the old one. Deleting a tracked file is the user's call: say which 
 
 `git mv` records the change as a rename, so `git log --follow` and blame keep working. A plain move
 shows as a deletion and an unrelated new file, and a reviewer cannot see what changed inside it.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: Explicit Human Rules, rule 1, "One exception"
+  origin: user
+  backed_by: stated
+```

@@ -10,6 +10,9 @@ Before adding a rule to any rules file, skill, guide or tool config, search the 
   new case needs more.
 - If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
 - A file that points at others for its rules says which one wins when they disagree.
+- A plan or a task list does not restate the standing rules, such as the testing cadence or the git rules.
+  It names the rules file in one line at most, and says only what this change does differently.
 
 **Why:** Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
-happened to read. One copy has one place to review and one place to fix.
+happened to read. One copy has one place to review and one place to fix. In
+a plan, restated rules also bury the few things specific to the change.

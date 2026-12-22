@@ -13,14 +13,6 @@ related:
   - sourcing/agent-text-is-not-a-user-ruling
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/sources.md
-    locator: rule 15, last two bullets
-    origin: user
-    backed_by: stated
-    date: 2026-11-13
 ---
 
 ## Rule
@@ -35,3 +27,15 @@ under either answer.
 Both silent paths go wrong. Overriding the rule discards a decision the user made for reasons the
 agent may not see. Obeying it without a word hides a better option from the one person who can change
 the rule.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/sources.md
+  locator: rule 15, last two bullets
+  origin: user
+  backed_by: stated
+  date: 2026-11-13
+```

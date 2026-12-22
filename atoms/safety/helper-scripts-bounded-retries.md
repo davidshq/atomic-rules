@@ -14,14 +14,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/testing.md
-    locator: '"A script of Claude''s that runs beside a check…"'
-    origin: agent
-    backed_by: incident
-    date: 2026-12-16
 ---
 
 ## Rule
@@ -43,3 +35,15 @@ then refused, most likely because the account, which locks after ten failed logi
 ## Variants
 
 The source uses three attempts, 15 seconds apart.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/testing.md
+  locator: '"A script of Claude''s that runs beside a check…"'
+  origin: agent
+  backed_by: incident
+  date: 2026-12-16
+```

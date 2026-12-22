@@ -16,19 +16,6 @@ related:
   - docs/never-hand-edit-generated-files
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: scripts/dump-current-schema.sh
-    locator: header comment
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/supabase-patterns.mdc
-    locator: copy live bodies sentence
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +34,20 @@ sources:
 Migration history is append-only, so searching it returns every past version of a definition with no sign
 of which one is live. Agents copying an old body from history reintroduce removed code. A snapshot answers
 "what does the database look like now" directly, and the stamp makes it cheap to know whether to trust it.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: scripts/dump-current-schema.sh
+  locator: header comment
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/supabase-patterns.mdc
+  locator: copy live bodies sentence
+  origin: unknown
+  backed_by: stated
+```

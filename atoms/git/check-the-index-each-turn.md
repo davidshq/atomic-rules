@@ -13,20 +13,6 @@ related:
   - git/read-the-diff-before-describing-it
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/git.md
-    locator: rule 13, first three bullets
-    origin: user
-    backed_by: stated
-    date: 2026-11-09
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: General Configuration / Execution, "Commit messages must describe the staged patch"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -39,3 +25,21 @@ output. Never rely on an earlier listing, a snapshot or your memory of it.
 
 The user may commit, stage or unstage between turns. What was staged five minutes ago is not what is
 staged now.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 13, first three bullets
+  origin: user
+  backed_by: stated
+  date: 2026-11-09
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: General Configuration / Execution, "Commit messages must describe the staged patch"
+  origin: unknown
+  backed_by: stated
+```

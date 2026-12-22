@@ -13,13 +13,6 @@ related:
   - rails/record-rules-are-model-validations
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: 4. Permitted params belong to controllers
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ same fields whether or not it should.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the fallback for Rails before 8.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: 4. Permitted params belong to controllers
+  origin: user
+  backed_by: stated
+```

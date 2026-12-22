@@ -15,19 +15,6 @@ related:
   - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: rules.design, first rule
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: opening paragraph, "Each rule names a place in the code that already follows it"
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +34,20 @@ really matches. A codebase where each change brings its own pattern ends up with
 
 Added in review (2026-12-21), not in the source: which pattern to follow when the project has more than
 one.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: rules.design, first rule
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: opening paragraph, "Each rule names a place in the code that already follows it"
+  origin: user
+  backed_by: stated
+```

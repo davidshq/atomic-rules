@@ -14,27 +14,6 @@ related:
   - docs/todo-files-hold-only-open-work
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, "What is completed moves to the archive when it is completed"
-    origin: user
-    backed_by: stated
-    date: 2026-11-13
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Documentation, second bullet, "Archive completed plans only after their acceptance criteria pass"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/documents.md
-    locator: rule 7, "An answer moves only after the live text says it"
-    origin: user
-    backed_by: incident
-    date: 2026-12-09
 ---
 
 ## Rule
@@ -75,3 +54,28 @@ file per finished document multiplied the files.
 
 Merged in review (2026-12-22): `docs/live-text-says-the-answer-before-archiving` was folded into this
 atom.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, "What is completed moves to the archive when it is completed"
+  origin: user
+  backed_by: stated
+  date: 2026-11-13
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Documentation, second bullet, "Archive completed plans only after their acceptance criteria pass"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/documents.md
+  locator: rule 7, "An answer moves only after the live text says it"
+  origin: user
+  backed_by: incident
+  date: 2026-12-09
+```

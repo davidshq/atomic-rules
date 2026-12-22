@@ -14,14 +14,6 @@ related:
   - workflow/ask-when-a-request-leaves-a-product-choice-open
 enforced_by: []
 status: draft
-sources:
-  - repo: local
-    commit: none
-    path: session
-    locator: review of a design for adopting atoms across repos
-    origin: user
-    backed_by: incident
-    date: 2026-12-21
 ---
 
 ## Rule
@@ -48,3 +40,15 @@ Asked for a pragmatic review of a mechanism for sharing a rules library across r
 assumed one user with every repo on one machine. On that basis it cut version pinning and remote
 fetching as unneeded. The library was meant for the owner, collaborators and the public. Every cut
 followed from a premise nobody had stated, and nobody was asked about it.
+
+## Sources
+
+```yaml
+- repo: local
+  commit: none
+  path: session
+  locator: review of a design for adopting atoms across repos
+  origin: user
+  backed_by: incident
+  date: 2026-12-21
+```

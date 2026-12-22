@@ -14,19 +14,6 @@ related:
   - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
-    locator: Capture isolated comparisons, fourth bullet
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/screenshot_review.md
-    locator: Capture and verification, second bullet; the paragraph on diff boxes
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +34,20 @@ Recapture a mismatched state before attributing its difference to the change.
 Most "differences" in a careless comparison come from state, not code: a different scroll offset, a
 half-finished animation, another user's data. Reporting them as effects of the change sends the
 reviewer chasing nothing.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .agents/skills/branch-ui-diff/references/comparison-gallery.md
+  locator: Capture isolated comparisons, fourth bullet
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/screenshot_review.md
+  locator: Capture and verification, second bullet; the paragraph on diff boxes
+  origin: unknown
+  backed_by: stated
+```

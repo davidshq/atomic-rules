@@ -13,13 +13,6 @@ related:
   - workflow/preserve-behavior-unless-authorized
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, third bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -33,3 +26,14 @@ not do.
 
 Rolling back is the easy way to get a green run, and it silently throws away work the user asked
 for. The user decided the new implementation was wanted; whether to give it up is theirs to decide.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, third bullet
+  origin: unknown
+  backed_by: stated
+```

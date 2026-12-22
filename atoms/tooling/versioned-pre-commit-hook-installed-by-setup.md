@@ -14,31 +14,6 @@ related:
   - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .githooks/pre-commit
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: .pre-commit-config.yaml
-    locator: whole file
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Pre-commit hooks
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: bin/install-git-hooks
-    locator: whole file
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Check
@@ -64,3 +39,32 @@ only staged files keeps the hook fast enough that nobody turns it off.
 The source's hook runs RuboCop on Ruby, ESLint and Prettier on JavaScript and TypeScript, and Stylelint
 on CSS. A hook does not stop an agent that never commits;
 `testing/run-the-commit-hook-checks-before-handing-over` has the agent run the same checks itself.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .githooks/pre-commit
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: .pre-commit-config.yaml
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Pre-commit hooks
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: bin/install-git-hooks
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+```

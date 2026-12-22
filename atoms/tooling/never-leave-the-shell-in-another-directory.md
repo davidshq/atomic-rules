@@ -14,20 +14,6 @@ related:
   - docs/records-live-in-the-repo-they-describe
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: .cursor/rules/stay-in-the-primary-working-directory.mdc
-    locator: whole rule
-    origin: unknown
-    backed_by: incident
-    date: 2026-09-19
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: docs/agent-rules-ledger.md
-    locator: stay-in-the-primary-working-directory entry
-    origin: unknown
-    backed_by: incident
 ---
 
 ## Rule
@@ -49,3 +35,21 @@ Output from the wrong tree looks perfectly normal.
 A deploy ended with a `cd` into a neighboring repo to append a log entry. The user's next `git pull`
 answered "Already up to date" from that neighbor, and the agent reported the app repo unchanged on the
 strength of it.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/stay-in-the-primary-working-directory.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: incident
+  date: 2026-09-19
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/agent-rules-ledger.md
+  locator: stay-in-the-primary-working-directory entry
+  origin: unknown
+  backed_by: incident
+```

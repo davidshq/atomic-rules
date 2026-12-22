@@ -14,26 +14,6 @@ related:
   - docs/one-home-per-kind-of-information
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Scope and change control, "Check the existing rules first so each rule is stated once"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: openspec/config.yaml
-    locator: header comment and context, "link to them rather than restating them here"
-    origin: unknown
-    backed_by: stated
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: openspec/config.yaml
-    locator: rules.tasks, first entry
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-16
 ---
 
 ## Rule
@@ -56,3 +36,27 @@ a plan, restated rules also bury the few things specific to the change.
 ## Notes
 
 Merged in review (2026-12-22): `meta/plans-name-standing-rules-once` was folded into this atom.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Scope and change control, "Check the existing rules first so each rule is stated once"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: openspec/config.yaml
+  locator: header comment and context, "link to them rather than restating them here"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: openspec/config.yaml
+  locator: rules.tasks, first entry
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-16
+```

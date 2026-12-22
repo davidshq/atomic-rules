@@ -15,25 +15,6 @@ related:
   - testing/mutation-testing-runs-incrementally
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, JavaScript, "Property-based tests"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Property-based tests, "Prove the property can fail"; StrykerJS, upgrade bullets
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: DEVELOPER_GUIDE.md
-    locator: Routine visual regression checks, last paragraph
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -54,3 +35,26 @@ failure, not merely that a dry run passes.
 A check can pass for the wrong reason: it asserts "one of the errors" instead of "the first error", its
 selector matches nothing, its tolerance swallows the change. Breaking the code once is the cheapest way
 to find out.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, JavaScript, "Property-based tests"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Property-based tests, "Prove the property can fail"; StrykerJS, upgrade bullets
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Routine visual regression checks, last paragraph
+  origin: unknown
+  backed_by: stated
+```

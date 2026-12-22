@@ -7,15 +7,18 @@ described in ``references/atom-format.md`` of this skill.
 Usage:
     check_library.py <library-root>            check, then write INDEX.md
     check_library.py <library-root> --check    check only, write nothing
-    check_library.py <library-root> --fix      first rewrite frontmatter into the canonical style
+    check_library.py <library-root> --fix      first rewrite frontmatter and sources into the
+                                               canonical style
                                                (--check and --fix cannot be combined)
 
 The frontmatter of every atom must be in one canonical style: the fields in the order
 atom-format.md gives, lists of atom ids (LINK_FIELDS) as an indented block with one id per
 row, other lists of plain values on one line (`tags: [a, b]`) unless that line would pass 120
-characters, then as an indented block, an empty list as `[]`, `params` and `sources` as
-indented blocks, and strings quoted only where YAML needs it. An atom in any other style is an
-error; --fix rewrites it, and never touches the body.
+characters, then as an indented block, an empty list as `[]`, `params` as an indented block,
+and strings quoted only where YAML needs it. The `sources` list is not in the frontmatter: it
+is a YAML code block in `## Sources`, the atom's last section, in the same style. An atom in
+any other style is an error; --fix rewrites it, moves `sources` out of the frontmatter if it is
+there, and never touches the rest of the body.
 
 The body is checked against the part of the "House style" in atom-format.md that a program
 can check: section order, ASCII punctuation, line length (errors) and word choice (warnings).
@@ -54,12 +57,14 @@ LINK_FIELDS = ("requires", "conflicts", "related", "enforced_by")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PARAM = re.compile(r"\{\{\s*([a-z0-9_]+)\s*\}\}")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+SOURCES_HEADING = "\n## Sources\n"
+SOURCES_BLOCK = re.compile(r"\s*```yaml\n(.*\n)```\s*", re.S)
 
 # The canonical order of the fields, as atom-format.md lists them. A field not
 # listed here keeps its place after these.
 FIELD_ORDER = (
     "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
-    "requires", "conflicts", "related", "enforced_by", "status", "sources",
+    "requires", "conflicts", "related", "enforced_by", "status",
 )
 SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes")
 MAX_BODY_LINE = 110  # outside code blocks and tables
@@ -91,8 +96,16 @@ PRIVATE = [
 
 
 def load(path: Path) -> tuple[dict | None, str, str]:
-    """Return an atom's frontmatter, its body, and an error message if any."""
-    text = path.read_text(encoding="utf-8")
+    """Return an atom's fields, its body, and an error message if any."""
+    return parse(path.read_text(encoding="utf-8"))
+
+
+def parse(text: str) -> tuple[dict | None, str, str]:
+    """Split an atom's text into its fields, its body, and an error message if any.
+
+    The list in `## Sources` becomes the field `sources`, and the body comes back without
+    that section.
+    """
     if not text.startswith("---"):
         return None, text, "no frontmatter"
     end = text.find("\n---", 3)
@@ -104,7 +117,20 @@ def load(path: Path) -> tuple[dict | None, str, str]:
         return None, text, f"frontmatter is not valid YAML: {error}"
     if not isinstance(meta, dict):
         return None, text, "frontmatter is not a mapping"
-    return meta, text[end + 4:], ""
+    body = text[end + 4:]
+    start = body.rfind(SOURCES_HEADING)
+    if start == -1:
+        return meta, body, ""
+    if "sources" in meta:
+        return None, text, "`sources` is both in the frontmatter and in `## Sources`"
+    block = SOURCES_BLOCK.fullmatch(body[start + len(SOURCES_HEADING):])
+    if not block:
+        return None, text, "`## Sources` must be the last section and hold one ```yaml block only"
+    try:
+        meta["sources"] = yaml.safe_load(block.group(1))
+    except yaml.YAMLError as error:
+        return None, text, f"`## Sources` is not valid YAML: {error}"
+    return meta, body[:start].rstrip() + "\n", ""
 
 
 def normalize(value):
@@ -140,20 +166,11 @@ def ordered(mapping: dict, order: tuple[str, ...]) -> list[str]:
 
 def canonical_frontmatter(meta: dict) -> str:
     """Render frontmatter in the library's one style (see the module docstring)."""
-    meta = normalize(meta)
+    meta = {key: value for key, value in normalize(meta).items() if key != "sources"}
     lines: list[str] = []
     for key in ordered(meta, FIELD_ORDER):
         value = meta[key]
-        if key == "sources" and isinstance(value, list) and value:
-            lines.append("sources:")
-            for source in value:
-                if not isinstance(source, dict) or not source:
-                    lines.append(f"  - {scalar(source)}")
-                    continue
-                for number, field in enumerate(ordered(source, SOURCE_ORDER)):
-                    lead = "  - " if number == 0 else "    "
-                    lines.append(f"{lead}{field}: {scalar(source[field])}")
-        elif isinstance(value, list) and value and (
+        if isinstance(value, list) and value and (
                 key in LINK_FIELDS or len(f"{key}: {scalar(value)}") > MAX_LINE):
             lines.append(f"{key}:")
             lines += [f"  - {scalar(item)}" for item in value]
@@ -165,9 +182,29 @@ def canonical_frontmatter(meta: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def canonical_sources(sources) -> str:
+    """Render the YAML of `## Sources` in the library's one style."""
+    sources = normalize(sources)
+    if not isinstance(sources, list) or not sources:
+        return scalar(sources) + "\n"
+    lines: list[str] = []
+    for source in sources:
+        if not isinstance(source, dict) or not source:
+            lines.append(f"- {scalar(source)}")
+            continue
+        for number, field in enumerate(ordered(source, SOURCE_ORDER)):
+            lead = "- " if number == 0 else "  "
+            lines.append(f"{lead}{field}: {scalar(source[field])}")
+    return "\n".join(lines) + "\n"
+
+
 def canonical_text(meta: dict, body: str) -> str:
-    """Return the whole atom with its frontmatter in the canonical style."""
-    return "---\n" + canonical_frontmatter(meta) + "---" + body
+    """Return the whole atom with its frontmatter and sources in the canonical style."""
+    text = "---\n" + canonical_frontmatter(meta) + "---" + body
+    if "sources" in meta:
+        text = (text.rstrip() + "\n" + SOURCES_HEADING + "\n```yaml\n"
+                + canonical_sources(meta["sources"]) + "```\n")
+    return text
 
 
 def prose_lines(body: str) -> list[str]:
@@ -288,9 +325,12 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     if len(summary) > 160:
         warnings.append(f"`summary` is {len(summary)} characters; keep it under 160")
     frontmatter = canonical_frontmatter(meta)
+    source_text = canonical_sources(sources)
     for pattern, what in PRIVATE:
         if pattern.search(frontmatter):
             warnings.append(f"the frontmatter holds {what}")
+        if pattern.search(source_text):
+            warnings.append(f"`## Sources` holds {what}")
         if pattern.search(body):
             warnings.append(f"the body holds {what}")
     style_errors, style_warnings = check_style(meta, body)
@@ -332,7 +372,7 @@ def main() -> int:
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--check", action="store_true", help="write nothing")
     mode.add_argument("--fix", action="store_true",
-                      help="rewrite frontmatter that is not in the canonical style")
+                      help="rewrite frontmatter and sources that are not in the canonical style")
     args = parser.parse_args()
 
     if not yaml.__version__.startswith(YAML_SERIES):
@@ -357,16 +397,16 @@ def main() -> int:
         errors, warnings = check_atom(rel, meta, body)
         canonical = canonical_text(meta, body)
         if canonical != path.read_text(encoding="utf-8"):
-            # Refuse a rewrite that would change what the frontmatter means.
-            fixed = yaml.safe_load(canonical_frontmatter(meta))
-            if normalize(fixed) != normalize(meta):
-                errors.append("frontmatter is not in the canonical style, and --fix cannot "
+            # Refuse a rewrite that would change what the atom says.
+            fixed, fixed_body, _ = parse(canonical)
+            if normalize(fixed) != normalize(meta) or fixed_body.rstrip() != body.rstrip():
+                errors.append("frontmatter or sources not in the canonical style, and --fix cannot "
                               "rewrite it without changing its meaning; fix it by hand")
             elif args.fix:
                 path.write_text(canonical, encoding="utf-8")
                 print(f"fixed {rel}")
             else:
-                errors.append("frontmatter is not in the canonical style; run with --fix")
+                errors.append("frontmatter or sources not in the canonical style; run with --fix")
         problems += [("error", rel, e) for e in errors]
         problems += [("warning", rel, w) for w in warnings]
         if errors:

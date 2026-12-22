@@ -12,13 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Code Style, third bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -31,3 +24,14 @@ passes to the page, or the framework's helpers that include the mount prefix.
 
 A root-relative URL works in development, where the app sits at `/`, and breaks only in the deployments
 that mount it under a prefix, which are rarely the ones anyone tests.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Code Style, third bullet
+  origin: unknown
+  backed_by: stated
+```

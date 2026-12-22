@@ -12,14 +12,6 @@ conflicts: []
 related: []
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/writing.md
-    locator: rule 14 "This limits rules 9 and 10"; rule 19 "This is an exception to rule 14"
-    origin: user
-    backed_by: stated
-    date: 2026-11-09
 ---
 
 ## Rule
@@ -32,3 +24,15 @@ When a new rule overlaps an older one, write the relation into the rule: "This l
 
 Two rules that both apply leave the agent to guess which one wins, and it guesses differently each
 session. One sentence settles it where the reader will look.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/writing.md
+  locator: rule 14 "This limits rules 9 and 10"; rule 19 "This is an exception to rule 14"
+  origin: user
+  backed_by: stated
+  date: 2026-11-09
+```

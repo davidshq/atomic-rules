@@ -14,13 +14,6 @@ related:
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Docker, "A port-3000 bind error is not permission…" and "If multiple servers exist…"
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ expected one:
 What holds the port is usually the user's own server or another session's. Killing it to free the
 port, or quietly starting a second app elsewhere, solves the agent's problem by creating one for
 someone else.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Docker, "A port-3000 bind error is not permission…" and "If multiple servers exist…"
+  origin: unknown
+  backed_by: stated
+```

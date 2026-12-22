@@ -13,13 +13,6 @@ related:
   - web/design-tokens-not-literals
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/ai_coding_styleguide.md
-    locator: section 10 (server-rendered views first), fourth bullet
-    origin: user
-    backed_by: stated
 ---
 
 ## Rule
@@ -38,3 +31,14 @@ low-contrast hints readily. Stating a fixed bar turns "accessible" into somethin
 ## Notes
 
 The source also keeps an automated accessibility smoke test on a dialog in its end-to-end suite.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/ai_coding_styleguide.md
+  locator: section 10 (server-rendered views first), fourth bullet
+  origin: user
+  backed_by: stated
+```

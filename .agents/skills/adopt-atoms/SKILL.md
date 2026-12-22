@@ -133,7 +133,7 @@ It is relative to `.agents/`, the folder of the file that holds it.
 For each atom:
 
 - **`rule` and `pattern`**: render `## Rule` and `## Why`. Leave out `## Seen in practice`,
-  `## Variants` and `## Notes`: they help a person choose an atom, not an agent follow it.
+  `## Variants`, `## Notes` and `## Sources`: they help a person choose an atom, not an agent follow it.
 - **`procedure`**: do not write it under `.agents/atoms/`. Write it as a skill, as described below.
 - **`guard`**: a guard is a hook or a check, not prose, and this skill does not install it. List
   every adopted guard at the end of `.agents/atoms.md` under `## Guards to install by hand`, with its

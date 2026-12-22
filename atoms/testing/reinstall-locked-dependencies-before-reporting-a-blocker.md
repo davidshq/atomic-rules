@@ -15,13 +15,6 @@ related:
   - tooling/use-the-projects-package-manager
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, JavaScript, second bullet
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -47,3 +40,14 @@ The source uses `yarn install --frozen-lockfile --check-files` inside the runnin
 This is a narrow, named remedy. A project that also adopts
 `testing/environment-failure-is-not-a-product-failure` can hold both: this repair is
 tried first, and only then does the failure count as the environment's.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, JavaScript, second bullet
+  origin: unknown
+  backed_by: stated
+```

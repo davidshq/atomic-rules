@@ -15,19 +15,6 @@ related:
   - testing/shared-fixture-for-cross-language-contracts
 enforced_by: []
 status: draft
-sources:
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: AGENTS.md
-    locator: Tests, JavaScript, "Property-based tests (fast-check)"
-    origin: unknown
-    backed_by: stated
-  - repo: o19s/quepid
-    commit: 180f2b209fe1
-    path: docs/js_tooling.md
-    locator: Property-based tests (fast-check)
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -51,3 +38,20 @@ holds", add or extend a property test for it beside its example tests.
 
 Example tests check the cases someone thought of. A property checks the invariant against inputs
 nobody thought of, and the shrunk counterexample hands over the smallest failing case.
+
+## Sources
+
+```yaml
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: AGENTS.md
+  locator: Tests, JavaScript, "Property-based tests (fast-check)"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: docs/js_tooling.md
+  locator: Property-based tests (fast-check)
+  origin: unknown
+  backed_by: stated
+```

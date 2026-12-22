@@ -13,14 +13,6 @@ related:
   - git/user-owns-the-index
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: docs/rules/git.md
-    locator: rule 18
-    origin: user
-    backed_by: incident
-    date: 2026-11-18
 ---
 
 ## Rule
@@ -45,3 +37,15 @@ cannot be staged piece by piece, and has to be collected first.
 Three fixes waited in three worktrees where the user could not commit them one by one. Later, three
 pieces of work were each handed over on a branch of their own, when they belonged on the branch in
 progress.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 18
+  origin: user
+  backed_by: incident
+  date: 2026-11-18
+```

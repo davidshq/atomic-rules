@@ -15,20 +15,6 @@ related:
   - meta/rules-live-in-the-repo-not-agent-memory
 enforced_by: []
 status: draft
-sources:
-  - repo: davidshq/qb64rust
-    commit: 4511b75e40a1
-    path: AGENTS.md
-    locator: '"Read docs\DECISIONS.md before changing direction…" and "Project decisions"'
-    origin: unknown
-    backed_by: stated
-    date: 2026-10-07
-  - repo: davidshq/tasks-api
-    commit: e0bd83ff0bc8
-    path: AGENTS.md
-    locator: paragraph before Golden rules
-    origin: unknown
-    backed_by: stated
 ---
 
 ## Rule
@@ -49,3 +35,21 @@ log is short enough to scan and says where the reasoning is.
 
 The source keeps a second log for minor rows (how documents are arranged, a one-time exception) so
 that the main log stays readable.
+
+## Sources
+
+```yaml
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: AGENTS.md
+  locator: '"Read docs\DECISIONS.md before changing direction…" and "Project decisions"'
+  origin: unknown
+  backed_by: stated
+  date: 2026-10-07
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: AGENTS.md
+  locator: paragraph before Golden rules
+  origin: unknown
+  backed_by: stated
+```
