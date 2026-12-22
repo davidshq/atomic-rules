@@ -9,7 +9,8 @@ tags: [docstrings, lint, ruff]
 params: {}
 requires: []
 conflicts: []
-related: [python/docstrings-on-everything]
+related:
+  - python/docstrings-on-everything
 enforced_by: []
 status: draft
 sources:

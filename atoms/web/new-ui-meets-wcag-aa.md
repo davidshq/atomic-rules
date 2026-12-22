@@ -9,7 +9,8 @@ tags: [accessibility, ui]
 params: {}
 requires: []
 conflicts: []
-related: [web/design-tokens-not-literals]
+related:
+  - web/design-tokens-not-literals
 enforced_by: []
 status: draft
 sources:

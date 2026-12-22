@@ -2,7 +2,7 @@
 id: docs/completed-work-moves-to-the-archive
 title: What is completed moves to the archive when it is completed
 kind: rule
-summary: A finished document, or the finished part of one, moves to an archive; only what is open or still in use stays in the live documents.
+summary: Finished work moves to an archive once the live document says what it decided; only what is open or still in use stays live.
 scope: universal
 applies_to: []
 tags: [archive, documentation]
@@ -10,7 +10,8 @@ params:
   archive: 'where completed and superseded documents go: a folder, or a single file with a section per document'
 requires: []
 conflicts: []
-related: [docs/live-text-says-the-answer-before-archiving, docs/todo-files-hold-only-open-work]
+related:
+  - docs/todo-files-hold-only-open-work
 enforced_by: []
 status: draft
 sources:
@@ -27,6 +28,13 @@ sources:
     locator: Documentation, second bullet, "Archive completed plans only after their acceptance criteria pass"
     origin: unknown
     backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: docs/rules/documents.md
+    locator: rule 7, "An answer moves only after the live text says it"
+    origin: user
+    backed_by: incident
+    date: 2026-12-09
 ---
 
 ## Rule
@@ -38,6 +46,9 @@ When something is completed, move it to the archive, {{archive}}, then.
 - **What stays:** a step not done, a question not answered, a rule that new work still follows, a
   reference that describes the code as it is now.
 - A plan counts as completed only once its acceptance criteria pass; do not archive it before.
+- Before an answered question or a finished step moves, write what it decided into the part of the live
+  document it shapes: the design, the plan, the order of steps. A line that only says "answered, moved to
+  the archive" is not enough.
 - A document that is all completed moves whole, and its file is deleted. When only part is completed,
   that part moves, under the same headings, and each names the other at its top.
 - Keep only what is still valuable: what was wrong, why, and what was done, with its commit. Cut text
@@ -46,9 +57,21 @@ When something is completed, move it to the archive, {{archive}}, then.
 ## Why
 
 Only what is relevant should be in view. A live folder where finished plans sit beside open ones makes
-every reader, and every agent, sort them again.
+every reader, and every agent, sort them again. But archiving a discussion takes its conclusion with it,
+so a live document that does not state the conclusion points readers at a place they should not need to
+open.
+
+## Seen in practice
+
+Two answered questions of a design study were moved to the archive, leaving only a line that said so. The
+study no longer said which of two mechanisms had been chosen or in which order two features came.
 
 ## Variants
 
 The source uses one archive file per repo, with each finished document as a section of it, because a
 file per finished document multiplied the files.
+
+## Notes
+
+Merged in review (2026-12-22): `docs/live-text-says-the-answer-before-archiving` was folded into this
+atom.

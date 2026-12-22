@@ -9,7 +9,9 @@ tags: [shell, output, transparency]
 params: {}
 requires: []
 conflicts: []
-related: [testing/read-the-log-never-rerun-to-read, tooling/detach-multi-hour-jobs-from-the-agent-shell]
+related:
+  - testing/read-the-log-never-rerun-to-read
+  - tooling/detach-multi-hour-jobs-from-the-agent-shell
 enforced_by: []
 status: draft
 sources:

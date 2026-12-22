@@ -13,7 +13,7 @@ related:
   - database/migrations-harden-when-another-database-runs-them
   - database/find-every-function-that-checks-a-rule
   - testing/drift-checks-read-both-sides
-  - docs/generated-numbers-never-by-hand
+  - docs/never-hand-edit-generated-files
 enforced_by: []
 status: draft
 sources:

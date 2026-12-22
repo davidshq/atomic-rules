@@ -11,7 +11,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - testing/machine-time-is-the-users-time
+  - testing/large-runs-once-at-the-end-of-a-change
   - testing/mutation-score-floor-in-ci
   - testing/prove-a-new-check-can-fail
 enforced_by: []

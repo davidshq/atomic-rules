@@ -10,7 +10,9 @@ params:
   variety: the spelling variety, with a few examples
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, writing/ascii-only]
+related:
+  - writing/smallest-diff-no-churn
+  - writing/ascii-only
 enforced_by: []
 status: draft
 sources:

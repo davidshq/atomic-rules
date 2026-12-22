@@ -15,7 +15,8 @@ related:
   - web/design-tokens-not-literals
   - meta/human-guides-own-shared-conventions
   - code/follow-an-existing-pattern-and-name-it
-enforced_by: [tooling/versioned-pre-commit-hook-installed-by-setup]
+enforced_by:
+  - tooling/versioned-pre-commit-hook-installed-by-setup
 status: draft
 sources:
   - repo: o19s/quepid

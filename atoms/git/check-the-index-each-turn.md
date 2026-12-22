@@ -9,7 +9,8 @@ tags: [staging, review]
 params: {}
 requires: []
 conflicts: []
-related: [git/read-the-diff-before-describing-it]
+related:
+  - git/read-the-diff-before-describing-it
 enforced_by: []
 status: draft
 sources:

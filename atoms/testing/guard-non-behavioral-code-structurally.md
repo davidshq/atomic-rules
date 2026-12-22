@@ -9,7 +9,9 @@ tags: [performance, regressions]
 params: {}
 requires: []
 conflicts: []
-related: [database/find-every-function-that-checks-a-rule, testing/prove-a-new-check-can-fail]
+related:
+  - database/find-every-function-that-checks-a-rule
+  - testing/prove-a-new-check-can-fail
 enforced_by: []
 status: draft
 sources:

@@ -11,9 +11,10 @@ Usage:
                                                (--check and --fix cannot be combined)
 
 The frontmatter of every atom must be in one canonical style: the fields in the order
-atom-format.md gives, lists of plain values on one line (`tags: [a, b]`) unless that line
-would pass 120 characters, then as an indented block, `params` and `sources` as indented
-blocks, and strings quoted only where YAML needs it. An atom in any other style is an
+atom-format.md gives, lists of atom ids (LINK_FIELDS) as an indented block with one id per
+row, other lists of plain values on one line (`tags: [a, b]`) unless that line would pass 120
+characters, then as an indented block, an empty list as `[]`, `params` and `sources` as
+indented blocks, and strings quoted only where YAML needs it. An atom in any other style is an
 error; --fix rewrites it, and never touches the body.
 
 The body is checked against the part of the "House style" in atom-format.md that a program
@@ -76,7 +77,7 @@ WORDS = [
     (re.compile(r"\b(?:e\.g|i\.e)\.", re.I), "for example, or that is"),
 ]
 YAML_SERIES = "6.0."  # the PyYAML series whose output defines the canonical style
-MAX_LINE = 120  # a list whose one-line form is longer goes in block style
+MAX_LINE = 120  # a list whose one-line form is longer goes in block style; LINK_FIELDS always do
 SOURCE_ORDER = ("repo", "commit", "path", "locator", "origin", "backed_by", "date")
 
 # Text that should not reach a shared library: a home folder, a Windows user
@@ -152,7 +153,8 @@ def canonical_frontmatter(meta: dict) -> str:
                 for number, field in enumerate(ordered(source, SOURCE_ORDER)):
                     lead = "  - " if number == 0 else "    "
                     lines.append(f"{lead}{field}: {scalar(source[field])}")
-        elif isinstance(value, list) and value and len(f"{key}: {scalar(value)}") > MAX_LINE:
+        elif isinstance(value, list) and value and (
+                key in LINK_FIELDS or len(f"{key}: {scalar(value)}") > MAX_LINE):
             lines.append(f"{key}:")
             lines += [f"  - {scalar(item)}" for item in value]
         elif isinstance(value, dict) and value:

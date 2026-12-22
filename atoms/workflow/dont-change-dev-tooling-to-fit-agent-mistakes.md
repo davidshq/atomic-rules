@@ -9,7 +9,8 @@ tags: [dev-environment, scope]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/run-commands-in-the-existing-dev-container]
+related:
+  - tooling/run-commands-in-the-existing-dev-container
 enforced_by: []
 status: draft
 sources:

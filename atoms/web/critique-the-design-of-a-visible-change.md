@@ -9,7 +9,9 @@ tags: [ui, design, review, screenshots]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots, web/design-tokens-not-literals]
+related:
+  - testing/prove-ui-changes-with-screenshots
+  - web/design-tokens-not-literals
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,9 @@ tags: [review, browser, handover]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots, workflow/leave-the-dev-server-running]
+related:
+  - testing/prove-ui-changes-with-screenshots
+  - workflow/leave-the-dev-server-running
 enforced_by: []
 status: draft
 sources:

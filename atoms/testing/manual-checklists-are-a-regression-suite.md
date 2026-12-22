@@ -9,7 +9,9 @@ tags: [manual-testing, regressions, coverage]
 params: {}
 requires: []
 conflicts: []
-related: [testing/keep-manual-scenarios-mapped-to-code, testing/record-only-the-coverage-actually-run]
+related:
+  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
 sources:

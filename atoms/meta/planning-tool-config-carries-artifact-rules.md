@@ -7,10 +7,10 @@ scope: stack
 applies_to: [openspec]
 tags: [planning, structure]
 params: {}
-requires: [workflow/use-openspec-for-significant-work]
+requires:
+  - workflow/use-openspec-for-significant-work
 conflicts: []
 related:
-  - meta/plans-name-standing-rules-once
   - meta/state-each-rule-once
   - meta/generate-tool-copies-from-one-canonical-tree
 enforced_by: []

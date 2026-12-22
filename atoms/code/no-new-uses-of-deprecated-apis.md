@@ -9,7 +9,9 @@ tags: [apis, deprecation, maintenance]
 params: {}
 requires: []
 conflicts: []
-related: [code/follow-an-existing-pattern-and-name-it, code/no-drip-conversions]
+related:
+  - code/follow-an-existing-pattern-and-name-it
+  - code/no-drip-conversions
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [test-runs, parallel-work]
 params: {}
 requires: []
 conflicts: []
-related: [testing/no-heavy-work-beside-a-timed-run]
+related:
+  - testing/no-heavy-work-beside-a-timed-run
 enforced_by: []
 status: draft
 sources:

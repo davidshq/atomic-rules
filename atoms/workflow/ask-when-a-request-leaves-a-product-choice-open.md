@@ -9,7 +9,9 @@ tags: [product, questions, scope]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/removing-a-user-facing-control-needs-a-yes, workflow/design-docs-only-for-open-questions]
+related:
+  - workflow/removing-a-user-facing-control-needs-a-yes
+  - workflow/design-docs-only-for-open-questions
 enforced_by: []
 status: draft
 sources:

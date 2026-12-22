@@ -5,7 +5,8 @@ kind: rule
 summary: When asking for a decision with the question tool, show the content, such as before and after, inside the dialog, never only in chat text before it.
 scope: universal
 tags: [questions, tools]
-related: [tooling/ask-in-chat-when-the-question-tool-is-missing]
+related:
+  - tooling/ask-in-chat-when-the-question-tool-is-missing
 status: draft
 sources:
   - repo: local

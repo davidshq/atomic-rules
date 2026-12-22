@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - meta/gate-invariants-keep-judgment-in-prose
+  - meta/enforce-a-rule-that-text-did-not-hold
   - testing/prove-a-new-check-can-fail
   - workflow/check-the-existing-tool-before-building-a-new-check
 enforced_by: []

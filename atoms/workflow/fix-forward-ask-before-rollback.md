@@ -9,7 +9,8 @@ tags: [regressions, scope]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/preserve-behavior-unless-authorized]
+related:
+  - workflow/preserve-behavior-unless-authorized
 enforced_by: []
 status: draft
 sources:

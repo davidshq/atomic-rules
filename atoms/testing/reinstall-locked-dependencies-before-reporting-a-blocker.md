@@ -10,7 +10,9 @@ params:
   reinstall: the command that restores dependencies from the lockfile
 requires: []
 conflicts: []
-related: [testing/environment-failure-is-not-a-product-failure, tooling/use-the-projects-package-manager]
+related:
+  - testing/environment-failure-is-not-a-product-failure
+  - tooling/use-the-projects-package-manager
 enforced_by: []
 status: draft
 sources:

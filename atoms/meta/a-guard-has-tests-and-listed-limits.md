@@ -9,7 +9,9 @@ tags: [hooks, enforcement]
 params: {}
 requires: []
 conflicts: []
-related: [meta/enforce-a-rule-that-text-did-not-hold, tooling/start-a-new-check-report-only]
+related:
+  - meta/enforce-a-rule-that-text-did-not-hold
+  - tooling/start-a-new-check-report-only
 enforced_by: []
 status: draft
 sources:

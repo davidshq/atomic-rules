@@ -9,7 +9,9 @@ tags: [servers, ports, dev-environment]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/leave-the-dev-server-running, safety/check-other-sessions-before-resetting-shared-state]
+related:
+  - workflow/leave-the-dev-server-running
+  - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
 sources:

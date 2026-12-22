@@ -10,8 +10,10 @@ params:
   isolated_runner: where such programs run instead
 requires: []
 conflicts: []
-related: [testing/heavy-runs-off-the-workstation]
-enforced_by: [testing/mark-and-skip-tests-that-disturb-the-user]
+related:
+  - testing/heavy-runs-off-the-workstation
+enforced_by:
+  - testing/mark-and-skip-tests-that-disturb-the-user
 status: draft
 sources:
   - repo: davidshq/qb64rust

@@ -13,7 +13,8 @@ related:
   - git/hook-refuses-writes-in-a-marked-clone
   - safety/never-discard-changes-you-did-not-make
   - meta/enforce-a-rule-that-text-did-not-hold
-enforced_by: [git/hook-refuses-writes-in-a-marked-clone]
+enforced_by:
+  - git/hook-refuses-writes-in-a-marked-clone
 status: draft
 sources:
   - repo: davidshq/tasks-api

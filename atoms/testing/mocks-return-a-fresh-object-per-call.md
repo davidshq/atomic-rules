@@ -9,7 +9,9 @@ tags: [mocking, state]
 params: {}
 requires: []
 conflicts: []
-related: [code/no-test-hooks-in-production-code, testing/test-at-the-layer-that-can-see-the-behavior]
+related:
+  - code/no-test-hooks-in-production-code
+  - testing/test-at-the-layer-that-can-see-the-behavior
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [copy, ui, i18n]
 params: {}
 requires: []
 conflicts: []
-related: [code/centralize-shared-copy-not-every-label]
+related:
+  - code/centralize-shared-copy-not-every-label
 enforced_by: []
 status: draft
 sources:

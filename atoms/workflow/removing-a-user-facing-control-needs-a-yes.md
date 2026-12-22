@@ -9,7 +9,9 @@ tags: [ui, consent, product]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/preserve-behavior-unless-authorized, workflow/ask-when-a-request-leaves-a-product-choice-open]
+related:
+  - workflow/preserve-behavior-unless-authorized
+  - workflow/ask-when-a-request-leaves-a-product-choice-open
 enforced_by: []
 status: draft
 sources:

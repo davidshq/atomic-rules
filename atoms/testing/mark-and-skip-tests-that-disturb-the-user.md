@@ -10,7 +10,8 @@ params:
   markers: the kinds of disturbance marked, and how
 requires: []
 conflicts: []
-related: [safety/no-runs-that-interrupt-the-user]
+related:
+  - safety/no-runs-that-interrupt-the-user
 enforced_by: []
 status: draft
 sources:

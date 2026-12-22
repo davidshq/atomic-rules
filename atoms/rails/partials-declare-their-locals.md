@@ -8,8 +8,11 @@ applies_to: [rails]
 tags: [views, partials]
 params: {}
 requires: []
-conflicts: [code/no-drip-conversions]
-related: [writing/smallest-diff-no-churn, rails/permitted-params-live-in-controllers]
+conflicts:
+  - code/no-drip-conversions
+related:
+  - writing/smallest-diff-no-churn
+  - rails/permitted-params-live-in-controllers
 enforced_by: []
 status: draft
 sources:

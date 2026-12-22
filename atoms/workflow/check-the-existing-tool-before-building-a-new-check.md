@@ -12,7 +12,7 @@ conflicts: []
 related:
   - workflow/no-unrequested-hardening
   - sourcing/reproduce-a-mechanism-before-asserting-it
-  - meta/gate-invariants-keep-judgment-in-prose
+  - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []
 status: draft
 sources:

@@ -10,7 +10,8 @@ params:
   allowed_identity: what is public anyway and may appear
 requires: []
 conflicts: []
-related: [safety/scan-release-artifacts-before-publishing]
+related:
+  - safety/scan-release-artifacts-before-publishing
 enforced_by:
   - safety/scan-tracked-files-for-private-paths
   - safety/mask-local-paths-when-recording-output

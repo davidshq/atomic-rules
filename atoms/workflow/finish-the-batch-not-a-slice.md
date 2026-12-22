@@ -9,7 +9,9 @@ tags: [planning, completion, reporting]
 params: {}
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass, testing/record-only-the-coverage-actually-run]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
 sources:

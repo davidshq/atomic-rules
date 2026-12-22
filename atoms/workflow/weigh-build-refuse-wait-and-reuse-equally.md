@@ -9,7 +9,9 @@ tags: [product, recommendations, decisions]
 params: {}
 requires: []
 conflicts: []
-related: [docs/keep-a-not-doing-list, docs/keep-a-monitor-for-worth-list]
+related:
+  - docs/keep-a-not-doing-list
+  - docs/keep-a-monitor-for-worth-list
 enforced_by: []
 status: draft
 sources:

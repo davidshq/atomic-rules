@@ -10,7 +10,10 @@ params:
   secret_pattern: the regex of key prefixes and assignments the project scans for
 requires: []
 conflicts: []
-related: [safety/no-secrets-get-committed, safety/nothing-private-in-the-repo, git/commit-only-on-an-explicit-request]
+related:
+  - safety/no-secrets-get-committed
+  - safety/nothing-private-in-the-repo
+  - git/commit-only-on-an-explicit-request
 enforced_by: []
 status: draft
 sources:

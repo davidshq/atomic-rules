@@ -16,7 +16,8 @@ scope: universal
 applies_to: []
 tags: [commit-messages, review]
 params: {}
-requires: [git/check-the-index-each-turn]
+requires:
+  - git/check-the-index-each-turn
 conflicts: []
 related: []
 enforced_by: []
@@ -51,8 +52,10 @@ out vague. The diff held a list of specific measured behaviors.
 ## Frontmatter
 
 Every atom writes its frontmatter in the one style the template shows. The fields come in the order
-of the table below. Lists of plain values go on one line (`tags: [a, b]`), or as an indented block
-when that line would pass 120 characters. `params` and `sources` are indented blocks. Dates are
+of the table below. The lists of atom ids (`requires`, `conflicts`, `related`, `enforced_by`) are
+indented blocks with one id per row, so that adding a link changes one line. Other lists of plain values
+go on one line (`tags: [a, b]`), or as an indented block when that line would pass 120 characters. An
+empty list is `[]`. `params` and `sources` are indented blocks. Dates are
 unquoted, and strings are quoted only where YAML needs it. The checker reports any other style as an
 error, and `check_library.py <root> --fix` rewrites it without touching the body. Write it as you
 like, then run `--fix`.

@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - tooling/gate-on-an-allowlist-of-expected-findings
-  - meta/gate-invariants-keep-judgment-in-prose
+  - meta/enforce-a-rule-that-text-did-not-hold
   - tooling/encode-a-house-convention-as-a-lint-rule
 enforced_by: []
 status: draft

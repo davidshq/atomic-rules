@@ -13,7 +13,7 @@ related:
   - tooling/lint-ratchet-with-a-per-file-baseline
   - database/migrations-harden-when-another-database-runs-them
   - code/every-exception-carries-its-reason
-  - meta/gate-invariants-keep-judgment-in-prose
+  - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,9 @@ tags: [e2e, layers]
 params: {}
 requires: []
 conflicts: []
-related: [testing/new-logic-ships-with-its-test, testing/mocks-return-a-fresh-object-per-call]
+related:
+  - testing/new-logic-ships-with-its-test
+  - testing/mocks-return-a-fresh-object-per-call
 enforced_by: []
 status: draft
 sources:

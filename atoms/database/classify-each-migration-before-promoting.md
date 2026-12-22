@@ -9,7 +9,9 @@ tags: [migrations, production, data-loss]
 params: {}
 requires: []
 conflicts: []
-related: [safety/verify-the-backup-on-disk-before-a-production-change, safety/promote-only-a-tip-ci-passed]
+related:
+  - safety/verify-the-backup-on-disk-before-a-production-change
+  - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft
 sources:

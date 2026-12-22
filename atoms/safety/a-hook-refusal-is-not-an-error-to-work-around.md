@@ -9,7 +9,8 @@ tags: [hooks, permissions]
 params: {}
 requires: []
 conflicts: []
-related: [meta/guard-messages-say-what-to-do-instead]
+related:
+  - meta/guard-messages-say-what-to-do-instead
 enforced_by: []
 status: draft
 sources:

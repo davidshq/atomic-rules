@@ -9,7 +9,8 @@ tags: [worktrees, handover]
 params: {}
 requires: []
 conflicts: []
-related: [git/user-owns-the-index]
+related:
+  - git/user-owns-the-index
 enforced_by: []
 status: draft
 sources:

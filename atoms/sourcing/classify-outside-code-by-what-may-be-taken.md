@@ -10,7 +10,9 @@ params:
   tiers: each outside project, its tier and the reason
 requires: []
 conflicts: []
-related: [git/fork-work-on-a-branch-push-only-when-asked, sourcing/dependency-license-policy-in-ci]
+related:
+  - git/fork-work-on-a-branch-push-only-when-asked
+  - sourcing/dependency-license-policy-in-ci
 enforced_by: []
 status: draft
 sources:

@@ -8,8 +8,11 @@ applies_to: []
 tags: [provenance, rationale]
 params: {}
 requires: []
-conflicts: [meta/state-the-rule-not-the-incident, meta/keep-a-rules-ledger]
-related: [meta/every-rule-records-who-and-when]
+conflicts:
+  - meta/state-the-rule-not-the-incident
+  - meta/keep-a-rules-ledger
+related:
+  - meta/every-rule-records-who-and-when
 enforced_by: []
 status: draft
 sources:

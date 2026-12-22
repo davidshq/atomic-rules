@@ -10,7 +10,9 @@ params: {}
 requires: []
 conflicts: []
 related: []
-enforced_by: [tooling/refuse-backslash-text-in-shell-commands, tooling/scan-for-stray-control-bytes]
+enforced_by:
+  - tooling/refuse-backslash-text-in-shell-commands
+  - tooling/scan-for-stray-control-bytes
 status: draft
 sources:
   - repo: davidshq/qb64rust

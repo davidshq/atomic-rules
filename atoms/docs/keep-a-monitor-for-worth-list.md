@@ -10,7 +10,9 @@ params:
   monitor_list: the file that lists deliberately deferred options
 requires: []
 conflicts: []
-related: [docs/keep-a-not-doing-list, docs/keep-a-dated-decision-log]
+related:
+  - docs/keep-a-not-doing-list
+  - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
 sources:

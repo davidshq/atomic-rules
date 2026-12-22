@@ -9,7 +9,8 @@ tags: [tone]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn]
+related:
+  - writing/smallest-diff-no-churn
 enforced_by: []
 status: draft
 sources:

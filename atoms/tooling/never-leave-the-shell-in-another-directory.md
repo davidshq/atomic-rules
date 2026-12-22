@@ -9,7 +9,9 @@ tags: [shell, working-directory, repos]
 params: {}
 requires: []
 conflicts: []
-related: [review/review-the-repo-in-session-not-the-open-file, docs/records-live-in-the-repo-they-describe]
+related:
+  - review/review-the-repo-in-session-not-the-open-file
+  - docs/records-live-in-the-repo-they-describe
 enforced_by: []
 status: draft
 sources:

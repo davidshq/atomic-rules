@@ -9,7 +9,9 @@ tags: [privacy, fixtures, golden-files]
 params: {}
 requires: []
 conflicts: []
-related: [safety/nothing-private-in-the-repo, safety/scan-tracked-files-for-private-paths]
+related:
+  - safety/nothing-private-in-the-repo
+  - safety/scan-tracked-files-for-private-paths
 enforced_by: []
 status: draft
 sources:

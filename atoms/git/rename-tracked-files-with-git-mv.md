@@ -9,8 +9,10 @@ tags: [renames, history]
 params: {}
 requires: []
 conflicts: []
-related: [git/user-owns-the-index]
-enforced_by: [git/refuse-plain-move-or-delete-of-tracked-files]
+related:
+  - git/user-owns-the-index
+enforced_by:
+  - git/refuse-plain-move-or-delete-of-tracked-files
 status: draft
 sources:
   - repo: davidshq/qb64rust

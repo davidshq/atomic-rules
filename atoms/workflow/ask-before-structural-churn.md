@@ -9,7 +9,10 @@ tags: [refactoring, scope, diffs]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, workflow/preserve-behavior-unless-authorized, safety/a-yes-covers-one-action]
+related:
+  - writing/smallest-diff-no-churn
+  - workflow/preserve-behavior-unless-authorized
+  - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,9 @@ tags: [postgres, functions, security]
 params: {}
 requires: []
 conflicts: []
-related: [database/find-every-function-that-checks-a-rule, tooling/forward-only-gate-from-a-watermark]
+related:
+  - database/find-every-function-that-checks-a-rule
+  - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft
 sources:

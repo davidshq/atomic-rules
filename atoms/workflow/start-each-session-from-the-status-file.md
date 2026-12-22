@@ -10,7 +10,8 @@ params:
   status_file: the path of the status file
 requires: []
 conflicts: []
-related: [docs/keep-a-dated-decision-log]
+related:
+  - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
 sources:

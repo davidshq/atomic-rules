@@ -9,7 +9,9 @@ tags: [privacy, ci, artifacts]
 params: {}
 requires: []
 conflicts: []
-related: [safety/nothing-private-in-the-repo, git/user-owns-the-index]
+related:
+  - safety/nothing-private-in-the-repo
+  - git/user-owns-the-index
 enforced_by: []
 status: draft
 sources:

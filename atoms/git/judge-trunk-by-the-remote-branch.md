@@ -10,7 +10,8 @@ params:
   trunk: the remote-tracking trunk branch, such as origin/main
 requires: []
 conflicts: []
-related: [testing/mutation-testing-runs-incrementally]
+related:
+  - testing/mutation-testing-runs-incrementally
 enforced_by: []
 status: draft
 sources:

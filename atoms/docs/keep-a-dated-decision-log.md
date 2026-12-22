@@ -11,7 +11,8 @@ params:
   decision_records: where standing decisions are recorded, such as ADRs or a decision log
 requires: []
 conflicts: []
-related: [meta/rules-live-in-the-repo-not-agent-memory]
+related:
+  - meta/rules-live-in-the-repo-not-agent-memory
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,10 @@ tags: [consent, commits]
 params: {}
 requires: []
 conflicts: []
-related: [git/user-owns-the-index, safety/a-yes-covers-one-action, git/merge-and-tag-only-on-the-users-word]
+related:
+  - git/user-owns-the-index
+  - safety/a-yes-covers-one-action
+  - git/merge-and-tag-only-on-the-users-word
 enforced_by: []
 status: draft
 sources:

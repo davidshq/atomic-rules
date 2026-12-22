@@ -9,7 +9,9 @@ tags: [diffs, editing]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/ask-before-structural-churn, code/style-from-config-then-guidelines-then-code]
+related:
+  - workflow/ask-before-structural-churn
+  - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
 sources:

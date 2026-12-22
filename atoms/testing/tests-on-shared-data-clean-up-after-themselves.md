@@ -9,7 +9,9 @@ tags: [e2e, fixtures, databases, cleanup]
 params: {}
 requires: []
 conflicts: []
-related: [testing/checks-perform-the-key-action, testing/concurrent-runs-share-no-writable-state]
+related:
+  - testing/checks-perform-the-key-action
+  - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
 sources:

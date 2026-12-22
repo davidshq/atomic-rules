@@ -9,7 +9,9 @@ tags: [regressions, manual-testing, triage]
 params: {}
 requires: []
 conflicts: []
-related: [testing/compare-versions-side-by-side-not-in-place, testing/never-weaken-a-check-to-make-it-pass]
+related:
+  - testing/compare-versions-side-by-side-not-in-place
+  - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
 sources:

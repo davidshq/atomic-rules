@@ -10,7 +10,9 @@ params:
   service: the dev server's service name
 requires: []
 conflicts: []
-related: [workflow/leave-the-dev-server-running, tooling/shape-commands-to-match-the-allow-list]
+related:
+  - workflow/leave-the-dev-server-running
+  - tooling/shape-commands-to-match-the-allow-list
 enforced_by: []
 status: draft
 sources:

@@ -11,7 +11,8 @@ params:
 requires: []
 conflicts: []
 related: []
-enforced_by: [safety/refuse-writes-to-read-only-paths]
+enforced_by:
+  - safety/refuse-writes-to-read-only-paths
 status: draft
 sources:
   - repo: davidshq/qb64rust

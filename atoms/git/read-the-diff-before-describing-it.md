@@ -7,9 +7,11 @@ scope: universal
 applies_to: []
 tags: [commit-messages, review]
 params: {}
-requires: [git/check-the-index-each-turn]
+requires:
+  - git/check-the-index-each-turn
 conflicts: []
-related: [writing/commit-messages-say-what-and-why]
+related:
+  - writing/commit-messages-say-what-and-why
 enforced_by: []
 status: draft
 sources:

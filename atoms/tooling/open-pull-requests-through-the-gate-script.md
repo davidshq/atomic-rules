@@ -10,7 +10,9 @@ params:
   pr_command: the project's script that runs the gate and then creates the pull request
 requires: []
 conflicts: []
-related: [git/commit-only-on-an-explicit-request, testing/run-the-commit-hook-checks-before-handing-over]
+related:
+  - git/commit-only-on-an-explicit-request
+  - testing/run-the-commit-hook-checks-before-handing-over
 enforced_by: []
 status: draft
 sources:

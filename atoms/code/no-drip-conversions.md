@@ -8,7 +8,8 @@ applies_to: []
 tags: [refactoring, scope]
 params: {}
 requires: []
-conflicts: [rails/partials-declare-their-locals]
+conflicts:
+  - rails/partials-declare-their-locals
 related:
   - workflow/ask-before-structural-churn
   - code/extract-when-responsibilities-pile-up

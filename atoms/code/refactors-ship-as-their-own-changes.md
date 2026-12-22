@@ -9,7 +9,10 @@ tags: [refactoring, scope, review]
 params: {}
 requires: []
 conflicts: []
-related: [code/no-drip-conversions, workflow/ask-before-structural-churn, git/bulk-reformat-in-its-own-commit]
+related:
+  - code/no-drip-conversions
+  - workflow/ask-before-structural-churn
+  - git/bulk-reformat-in-its-own-commit
 enforced_by: []
 status: draft
 sources:

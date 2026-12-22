@@ -11,7 +11,9 @@ params:
   runner: where heavy runs go, and the command that sends them there
 requires: []
 conflicts: []
-related: [safety/no-runs-that-interrupt-the-user, testing/machine-time-is-the-users-time]
+related:
+  - safety/no-runs-that-interrupt-the-user
+  - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
 sources:

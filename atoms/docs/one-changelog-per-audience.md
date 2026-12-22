@@ -9,7 +9,8 @@ tags: [changelog, documentation, release]
 params: {}
 requires: []
 conflicts: []
-related: [docs/changelog-entry-ships-with-the-change]
+related:
+  - docs/changelog-entry-ships-with-the-change
 enforced_by: []
 status: draft
 sources:

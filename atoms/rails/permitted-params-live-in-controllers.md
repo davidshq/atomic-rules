@@ -9,7 +9,8 @@ tags: [controllers, strong-parameters]
 params: {}
 requires: []
 conflicts: []
-related: [rails/record-rules-are-model-validations]
+related:
+  - rails/record-rules-are-model-validations
 enforced_by: []
 status: draft
 sources:

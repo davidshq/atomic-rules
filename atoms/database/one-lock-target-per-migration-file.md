@@ -10,7 +10,8 @@ params:
   lock_timeout: how long an alter may wait for its lock before failing, such as 5s
 requires: []
 conflicts: []
-related: [database/migrations-harden-when-another-database-runs-them]
+related:
+  - database/migrations-harden-when-another-database-runs-them
 enforced_by: []
 status: draft
 sources:

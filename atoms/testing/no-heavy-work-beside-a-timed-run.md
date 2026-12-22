@@ -9,7 +9,8 @@ tags: [test-runs, timeouts]
 params: {}
 requires: []
 conflicts: []
-related: [workflow/keep-working-while-a-run-goes]
+related:
+  - workflow/keep-working-while-a-run-goes
 enforced_by: []
 status: draft
 sources:

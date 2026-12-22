@@ -9,7 +9,8 @@ tags: [rules, conflicts]
 params: {}
 requires: []
 conflicts: []
-related: [sourcing/agent-text-is-not-a-user-ruling]
+related:
+  - sourcing/agent-text-is-not-a-user-ruling
 enforced_by: []
 status: draft
 sources:

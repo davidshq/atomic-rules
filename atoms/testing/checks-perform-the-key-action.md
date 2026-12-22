@@ -9,7 +9,9 @@ tags: [e2e, manual-testing, coverage]
 params: {}
 requires: []
 conflicts: []
-related: [testing/record-only-the-coverage-actually-run, testing/tests-on-shared-data-clean-up-after-themselves]
+related:
+  - testing/record-only-the-coverage-actually-run
+  - testing/tests-on-shared-data-clean-up-after-themselves
 enforced_by: []
 status: draft
 sources:

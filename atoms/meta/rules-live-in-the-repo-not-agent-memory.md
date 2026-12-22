@@ -9,7 +9,8 @@ tags: [memory, persistence]
 params: {}
 requires: []
 conflicts: []
-related: [docs/keep-a-dated-decision-log]
+related:
+  - docs/keep-a-dated-decision-log
 enforced_by: []
 status: draft
 sources:

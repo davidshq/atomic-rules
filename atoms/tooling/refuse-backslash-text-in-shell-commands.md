@@ -9,7 +9,8 @@ tags: [hooks, escaping]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/no-backslash-text-through-the-shell]
+related:
+  - tooling/no-backslash-text-through-the-shell
 enforced_by: []
 status: draft
 sources:

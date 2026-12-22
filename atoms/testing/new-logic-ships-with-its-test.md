@@ -10,7 +10,9 @@ params:
   strict_areas: the parts of the code where every logic change needs a test
 requires: []
 conflicts: []
-related: [testing/mutation-score-floor-in-ci, testing/test-at-the-layer-that-can-see-the-behavior]
+related:
+  - testing/mutation-score-floor-in-ci
+  - testing/test-at-the-layer-that-can-see-the-behavior
 enforced_by: []
 status: draft
 sources:

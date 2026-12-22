@@ -9,7 +9,9 @@ tags: [provenance]
 params: {}
 requires: []
 conflicts: []
-related: [sourcing/agent-text-is-not-a-user-ruling, meta/a-rule-carries-its-incident]
+related:
+  - sourcing/agent-text-is-not-a-user-ruling
+  - meta/a-rule-carries-its-incident
 enforced_by: []
 status: draft
 sources:

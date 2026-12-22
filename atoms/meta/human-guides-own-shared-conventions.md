@@ -9,7 +9,9 @@ tags: [structure, agents-md, documentation]
 params: {}
 requires: []
 conflicts: []
-related: [meta/state-each-rule-once, meta/one-rules-file-imported-per-tool]
+related:
+  - meta/state-each-rule-once
+  - meta/one-rules-file-imported-per-tool
 enforced_by: []
 status: draft
 sources:

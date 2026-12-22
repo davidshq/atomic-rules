@@ -9,7 +9,9 @@ tags: [shell, long-runs, background-processes]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/tee-dont-hide-command-output, workflow/keep-working-while-a-run-goes]
+related:
+  - tooling/tee-dont-hide-command-output
+  - workflow/keep-working-while-a-run-goes
 enforced_by: []
 status: draft
 sources:

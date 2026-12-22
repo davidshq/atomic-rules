@@ -9,7 +9,8 @@ tags: [e2e, css, regressions]
 params: {}
 requires: []
 conflicts: []
-related: [testing/checks-perform-the-key-action]
+related:
+  - testing/checks-perform-the-key-action
 enforced_by: []
 status: draft
 sources:

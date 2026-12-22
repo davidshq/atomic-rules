@@ -9,8 +9,10 @@ tags: [css, verification, browser]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots]
-enforced_by: [web/e2e-asserts-real-visibility]
+related:
+  - testing/prove-ui-changes-with-screenshots
+enforced_by:
+  - web/e2e-asserts-real-visibility
 status: draft
 sources:
   - repo: o19s/quepid

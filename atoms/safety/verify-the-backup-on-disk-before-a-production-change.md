@@ -9,7 +9,9 @@ tags: [backup, production, verification]
 params: {}
 requires: []
 conflicts: []
-related: [database/classify-each-migration-before-promoting, safety/promote-only-a-tip-ci-passed]
+related:
+  - database/classify-each-migration-before-promoting
+  - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft
 sources:

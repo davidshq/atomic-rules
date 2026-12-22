@@ -8,7 +8,8 @@ applies_to: []
 tags: [rules, provenance, context-budget]
 params: {}
 requires: []
-conflicts: [meta/a-rule-carries-its-incident]
+conflicts:
+  - meta/a-rule-carries-its-incident
 related:
   - meta/state-the-rule-not-the-incident
   - meta/every-rule-records-who-and-when

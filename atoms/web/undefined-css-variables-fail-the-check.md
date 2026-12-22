@@ -9,7 +9,9 @@ tags: [css, tokens, silent-failures]
 params: {}
 requires: []
 conflicts: []
-related: [web/design-tokens-not-literals, web/check-rendered-visibility-not-presence]
+related:
+  - web/design-tokens-not-literals
+  - web/check-rendered-visibility-not-presence
 enforced_by: []
 status: draft
 sources:

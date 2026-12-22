@@ -8,8 +8,11 @@ applies_to: []
 tags: [rules, multi-tool, ci]
 params: {}
 requires: []
-conflicts: [meta/one-skills-folder-for-every-tool, meta/one-rules-file-imported-per-tool]
-related: [meta/planning-tool-config-carries-artifact-rules]
+conflicts:
+  - meta/one-skills-folder-for-every-tool
+  - meta/one-rules-file-imported-per-tool
+related:
+  - meta/planning-tool-config-carries-artifact-rules
 enforced_by: []
 status: draft
 sources:

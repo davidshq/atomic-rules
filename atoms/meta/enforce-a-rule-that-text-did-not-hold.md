@@ -1,18 +1,17 @@
 ---
 id: meta/enforce-a-rule-that-text-did-not-hold
-title: Enforce by hook a rule that text did not hold
+title: Enforce by a check what a program can check
 kind: pattern
-summary: When a written rule is broken more than once, move it into a mechanical check, and note in the rule that it is enforced and by what.
+summary: Write a mechanical check, not a rule, for what a program can judge without knowing intent, and for a rule that text did not hold; name it in the rule.
 scope: universal
 applies_to: []
-tags: [hooks, enforcement]
+tags: [hooks, enforcement, rules, gates]
 params: {}
 requires: []
 conflicts: []
 related:
   - meta/guard-messages-say-what-to-do-instead
   - meta/a-guard-has-tests-and-listed-limits
-  - meta/gate-invariants-keep-judgment-in-prose
   - git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 status: draft
@@ -37,14 +36,35 @@ sources:
     origin: unknown
     backed_by: incident
     date: 2026-09-02
+  - repo: davidshq/tasks-api
+    commit: e0bd83ff0bc8
+    path: docs/adr/0052-agent-rules-as-versioned-code.md
+    locator: Decision, when it should be a gate, a rule, or neither; Consequences
+    origin: unknown
+    backed_by: stated
+    date: 2026-08-15
 ---
 
 ## Rule
 
-When the agent has broken a written rule more than once, stop rewording the rule. Add a mechanical
-check that refuses the action or asks the user: a pre-tool hook, a permission, a CI step. Then add a
-line to the rule: "**Enforced by a hook** (`<path>`, <date>)", with what the hook does. Keep the hook
-for rules whose breach is costly and whose trigger a program can recognize; leave judgment to text.
+Decide by what a check would need to know:
+
+- **Invariant:** checkable from code, config or the live system without knowing what anyone intended.
+  Write a mechanical check, not a rule. Then write the case that makes it fail and watch it fail. Derive
+  the check's data from the artifact it governs, and prefer the live system's state to scanning source
+  text.
+- **Judgment:** the check would need to know what the user wanted (did they ask for this commit, may this
+  control go). Keep a short rule; a check here is noise.
+
+When the agent has broken a written rule more than once, stop rewording the rule. If its breach is costly
+and a program can recognize its trigger, add a check that refuses the action or asks the user: a pre-tool
+hook, a permission, a CI step.
+
+Once a check covers a rule, cut the part it covers down to one line that names the check and says what it
+does: "**Enforced by a hook** (`<path>`, <date>)". Do not keep both the full text and the check.
+
+A check must actually run, in a hook or CI. An unreachable one is worse than none, because it looks like
+coverage, and one that raises false alarms teaches people to bypass it.
 
 Layers can stack, each covering the last one's hole: a rule targets judgment, a permission deny targets
 the tool call, and a git hook targets history. A deny on the edit tools blocks an edit but not a shell
@@ -54,7 +74,8 @@ redirect; a commit hook catches what slips through.
 
 A rule in text depends on the agent recalling it at the right moment, and the moments it matters most
 are the ones where attention is elsewhere. A check does not forget. The note in the rule tells the
-agent that a refusal it meets is the rule at work, not a fault.
+agent that a refusal it meets is the rule at work, not a fault. A check also leaves the prompt, which
+saves context.
 
 ## Seen in practice
 
@@ -63,3 +84,14 @@ and a commit hook were layered under it.
 
 A project's hook was added after the agent staged files against the rule and deleted tracked files
 where a rename was asked for.
+
+## Notes
+
+Some rules read like judgment and are invariants in disguise: "every behavior change has a test" can be
+approximated by a diff-shape check (a change to the API folder that touches no test). A second source
+names that rule as its most often violated, because it was filed as discipline only.
+
+A check is code: a second source's first security-hygiene regex shipped unable to match the functions it
+was written for, because it had never rejected anything.
+
+Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was folded into this atom.

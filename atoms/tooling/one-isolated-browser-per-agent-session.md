@@ -9,7 +9,9 @@ tags: [browser, concurrency, mcp]
 params: {}
 requires: []
 conflicts: []
-related: [testing/concurrent-runs-share-no-writable-state, safety/check-other-sessions-before-resetting-shared-state]
+related:
+  - testing/concurrent-runs-share-no-writable-state
+  - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
 sources:

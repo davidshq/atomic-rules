@@ -7,9 +7,12 @@ scope: universal
 applies_to: []
 tags: [secrets, git, security]
 params: {}
-requires: [safety/scan-the-diff-for-secrets-before-committing]
+requires:
+  - safety/scan-the-diff-for-secrets-before-committing
 conflicts: []
-related: [safety/nothing-private-in-the-repo, git/commit-only-on-an-explicit-request]
+related:
+  - safety/nothing-private-in-the-repo
+  - git/commit-only-on-an-explicit-request
 enforced_by: []
 status: draft
 sources:

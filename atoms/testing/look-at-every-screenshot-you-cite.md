@@ -9,7 +9,9 @@ tags: [screenshots, verification, honesty]
 params: {}
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots, testing/match-state-before-comparing-screenshots]
+related:
+  - testing/prove-ui-changes-with-screenshots
+  - testing/match-state-before-comparing-screenshots
 enforced_by: []
 status: draft
 sources:

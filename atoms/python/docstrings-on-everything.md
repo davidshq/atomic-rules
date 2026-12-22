@@ -10,7 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related: []
-enforced_by: [python/lint-enforces-docstrings]
+enforced_by:
+  - python/lint-enforces-docstrings
 status: draft
 sources:
   - repo: davidshq/qb64rust

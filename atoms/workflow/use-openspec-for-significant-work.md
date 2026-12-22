@@ -8,9 +8,11 @@ applies_to: []
 tags: [specs, planning, openspec]
 params:
   openspec_version: 'the OpenSpec CLI version to install: latest, or the version the project pins'
-requires: [workflow/design-docs-only-for-open-questions]
+requires:
+  - workflow/design-docs-only-for-open-questions
 conflicts: []
-related: [meta/planning-tool-config-carries-artifact-rules]
+related:
+  - meta/planning-tool-config-carries-artifact-rules
 enforced_by: []
 status: draft
 sources:

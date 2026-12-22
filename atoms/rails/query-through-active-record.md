@@ -9,7 +9,8 @@ tags: [active-record, performance, n-plus-one]
 params: {}
 requires: []
 conflicts: []
-related: [code/reuse-the-helper-that-exists]
+related:
+  - code/reuse-the-helper-that-exists
 enforced_by: []
 status: draft
 sources:

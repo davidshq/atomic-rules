@@ -10,7 +10,9 @@ params:
   capture_dir: where captures are saved
 requires: []
 conflicts: []
-related: [testing/prove-ui-changes-with-screenshots, testing/look-at-every-screenshot-you-cite]
+related:
+  - testing/prove-ui-changes-with-screenshots
+  - testing/look-at-every-screenshot-you-cite
 enforced_by: []
 status: draft
 sources:

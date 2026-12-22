@@ -9,7 +9,8 @@ tags: [structure, imports]
 params: {}
 requires: []
 conflicts: []
-related: [meta/one-rules-file-imported-per-tool]
+related:
+  - meta/one-rules-file-imported-per-tool
 enforced_by: []
 status: draft
 sources:

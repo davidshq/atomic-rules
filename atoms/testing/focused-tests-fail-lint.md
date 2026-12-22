@@ -10,7 +10,8 @@ params:
   focus_markers: the framework's markers that run only some tests, such as `it.only` or `fdescribe`
 requires: []
 conflicts: []
-related: [testing/never-weaken-a-check-to-make-it-pass]
+related:
+  - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
 sources:

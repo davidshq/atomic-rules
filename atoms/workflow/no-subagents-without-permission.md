@@ -9,7 +9,8 @@ tags: [subagents, delegation]
 params: {}
 requires: []
 conflicts: []
-related: [safety/a-yes-covers-one-action]
+related:
+  - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft
 sources:

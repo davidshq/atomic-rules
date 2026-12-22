@@ -9,7 +9,9 @@ tags: [provenance, decisions]
 params: {}
 requires: []
 conflicts: []
-related: [meta/every-rule-records-who-and-when, sourcing/follow-the-rule-and-ask-when-it-is-in-the-way]
+related:
+  - meta/every-rule-records-who-and-when
+  - sourcing/follow-the-rule-and-ask-when-it-is-in-the-way
 enforced_by: []
 status: draft
 sources:

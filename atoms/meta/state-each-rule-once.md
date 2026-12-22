@@ -5,13 +5,12 @@ kind: rule
 summary: Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
 scope: universal
 applies_to: []
-tags: [structure, duplication]
+tags: [structure, duplication, planning]
 params: {}
 requires: []
 conflicts: []
 related:
   - meta/human-guides-own-shared-conventions
-  - meta/plans-name-standing-rules-once
   - docs/one-home-per-kind-of-information
 enforced_by: []
 status: draft
@@ -28,6 +27,13 @@ sources:
     locator: header comment and context, "link to them rather than restating them here"
     origin: unknown
     backed_by: stated
+  - repo: davidshq/qb64rust
+    commit: 4511b75e40a1
+    path: openspec/config.yaml
+    locator: rules.tasks, first entry
+    origin: unknown
+    backed_by: stated
+    date: 2026-10-16
 ---
 
 ## Rule
@@ -38,8 +44,15 @@ Before adding a rule to any rules file, skill, guide or tool config, search the 
   new case needs more.
 - If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
 - A file that points at others for its rules says which one wins when they disagree.
+- A plan or a task list does not restate the standing rules, such as the testing cadence or the git rules.
+  It names the rules file in one line at most, and says only what this change does differently.
 
 ## Why
 
 Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
-happened to read. One copy has one place to review and one place to fix.
+happened to read. One copy has one place to review and one place to fix. In
+a plan, restated rules also bury the few things specific to the change.
+
+## Notes
+
+Merged in review (2026-12-22): `meta/plans-name-standing-rules-once` was folded into this atom.

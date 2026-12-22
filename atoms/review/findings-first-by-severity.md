@@ -9,7 +9,8 @@ tags: [reporting]
 params: {}
 requires: []
 conflicts: []
-related: [review/role-played-review-panel]
+related:
+  - review/role-played-review-panel
 enforced_by: []
 status: draft
 sources:

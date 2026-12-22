@@ -9,7 +9,9 @@ tags: [security, gates, scanners]
 params: {}
 requires: []
 conflicts: []
-related: [meta/gate-invariants-keep-judgment-in-prose, tooling/lint-ratchet-with-a-per-file-baseline]
+related:
+  - meta/enforce-a-rule-that-text-did-not-hold
+  - tooling/lint-ratchet-with-a-per-file-baseline
 enforced_by: []
 status: draft
 sources:

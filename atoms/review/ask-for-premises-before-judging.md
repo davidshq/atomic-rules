@@ -9,7 +9,9 @@ tags: [design, assumptions, panel]
 params: {}
 requires: []
 conflicts: []
-related: [review/role-played-review-panel, workflow/ask-when-a-request-leaves-a-product-choice-open]
+related:
+  - review/role-played-review-panel
+  - workflow/ask-when-a-request-leaves-a-product-choice-open
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [estimates, recommendations]
 params: {}
 requires: []
 conflicts: []
-related: [testing/machine-time-is-the-users-time]
+related:
+  - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
 sources:

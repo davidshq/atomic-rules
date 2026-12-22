@@ -10,7 +10,8 @@ params:
   helper_dirs: where the project keeps shared helpers
 requires: []
 conflicts: []
-related: [code/follow-an-existing-pattern-and-name-it]
+related:
+  - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft
 sources:

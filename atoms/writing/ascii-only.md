@@ -9,7 +9,9 @@ tags: [punctuation, style, encoding]
 params: {}
 requires: []
 conflicts: []
-related: [writing/one-spelling-variety-in-new-text, tooling/scan-for-stray-control-bytes]
+related:
+  - writing/one-spelling-variety-in-new-text
+  - tooling/scan-for-stray-control-bytes
 enforced_by: []
 status: draft
 sources:

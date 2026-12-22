@@ -13,7 +13,8 @@ related:
   - safety/a-yes-covers-one-action
   - git/rename-tracked-files-with-git-mv
   - testing/compare-versions-side-by-side-not-in-place
-enforced_by: [git/ask-before-index-commands]
+enforced_by:
+  - git/ask-before-index-commands
 status: draft
 sources:
   - repo: davidshq/qb64rust

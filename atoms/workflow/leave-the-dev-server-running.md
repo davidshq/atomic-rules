@@ -10,7 +10,9 @@ params:
   start_command: the command that starts the dev server in the background
 requires: []
 conflicts: []
-related: [tooling/run-commands-in-the-existing-dev-container, safety/a-conflict-is-not-permission-to-stop-things]
+related:
+  - tooling/run-commands-in-the-existing-dev-container
+  - safety/a-conflict-is-not-permission-to-stop-things
 enforced_by: []
 status: draft
 sources:

@@ -75,7 +75,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R trunk-is-origin-main | new | git/judge-trunk-by-the-remote-branch | |
 | R minimum-agent-instructions; Ledger preamble | new | meta/keep-a-rules-ledger | pattern; conflicts with meta/a-rule-carries-its-incident |
 | ADR-0052, where a convention lives | new | meta/place-each-convention-by-when-it-must-fire | pattern |
-| ADR-0052, gate, rule, or neither | new | meta/gate-invariants-keep-judgment-in-prose | |
+| ADR-0052, gate, rule, or neither | new | meta/enforce-a-rule-that-text-did-not-hold | folded in from gate-invariants-keep-judgment-in-prose 2026-12-22 |
 | R guidance-in-repo-not-memory (second paragraph); sync script; ADR-0052 | new | meta/generate-tool-copies-from-one-canonical-tree | pattern; third arrangement in the library |
 | R guidance-in-repo-not-memory (first paragraph) | merged | meta/rules-live-in-the-repo-not-agent-memory | |
 | R monitor-for-worth; MONITOR-FOR-WORTH.md | new | docs/keep-a-monitor-for-worth-list | pattern |

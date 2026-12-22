@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - docs/keep-a-dated-decision-log
-  - meta/plans-name-standing-rules-once
+  - meta/state-each-rule-once
   - docs/changelog-entry-ships-with-the-change
 enforced_by: []
 status: draft

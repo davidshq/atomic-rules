@@ -10,7 +10,9 @@ params:
   marker: the prefix for review-only comments
 requires: []
 conflicts: []
-related: [code/written-to-be-read-once, docs/describe-the-present-not-the-history]
+related:
+  - code/written-to-be-read-once
+  - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
 sources:

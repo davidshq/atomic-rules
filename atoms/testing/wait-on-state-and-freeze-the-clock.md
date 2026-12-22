@@ -9,7 +9,9 @@ tags: [flaky-tests, time, async]
 params: {}
 requires: []
 conflicts: []
-related: [testing/confirm-a-red-before-blaming-the-code, testing/never-weaken-a-check-to-make-it-pass]
+related:
+  - testing/confirm-a-red-before-blaming-the-code
+  - testing/never-weaken-a-check-to-make-it-pass
 enforced_by: []
 status: draft
 sources:

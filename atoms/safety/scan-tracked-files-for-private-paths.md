@@ -9,7 +9,8 @@ tags: [privacy, ci]
 params: {}
 requires: []
 conflicts: []
-related: [safety/nothing-private-in-the-repo]
+related:
+  - safety/nothing-private-in-the-repo
 enforced_by: []
 status: draft
 sources:

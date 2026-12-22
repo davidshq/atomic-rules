@@ -9,7 +9,9 @@ tags: [screenshots, visual-regression, comparison]
 params: {}
 requires: []
 conflicts: []
-related: [testing/look-at-every-screenshot-you-cite, testing/screenshot-tests-capture-only-fixture-controlled-content]
+related:
+  - testing/look-at-every-screenshot-you-cite
+  - testing/screenshot-tests-capture-only-fixture-controlled-content
 enforced_by: []
 status: draft
 sources:

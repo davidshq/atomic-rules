@@ -9,7 +9,8 @@ tags: [testing, mocking, design]
 params: {}
 requires: []
 conflicts: []
-related: [code/written-to-be-read-once]
+related:
+  - code/written-to-be-read-once
 enforced_by: []
 status: draft
 sources:

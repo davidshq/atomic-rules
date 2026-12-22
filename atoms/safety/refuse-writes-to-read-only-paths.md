@@ -9,7 +9,9 @@ tags: [hooks, reference]
 params: {}
 requires: []
 conflicts: []
-related: [safety/reference-clones-are-read-only, git/hook-refuses-writes-in-a-marked-clone]
+related:
+  - safety/reference-clones-are-read-only
+  - git/hook-refuses-writes-in-a-marked-clone
 enforced_by: []
 status: draft
 sources:

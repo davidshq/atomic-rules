@@ -15,7 +15,8 @@ related:
   - code/style-from-config-then-guidelines-then-code
   - testing/three-tiers-of-checks
   - tooling/one-definition-of-what-gets-checked
-enforced_by: [tooling/versioned-pre-commit-hook-installed-by-setup]
+enforced_by:
+  - tooling/versioned-pre-commit-hook-installed-by-setup
 status: draft
 sources:
   - repo: o19s/quepid

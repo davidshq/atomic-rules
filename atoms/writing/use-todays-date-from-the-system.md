@@ -9,7 +9,8 @@ tags: [dates, documentation, search]
 params: {}
 requires: []
 conflicts: []
-related: [docs/describe-the-present-not-the-history]
+related:
+  - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
 sources:

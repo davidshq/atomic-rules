@@ -9,7 +9,8 @@ tags: [validation, models, controllers]
 params: {}
 requires: []
 conflicts: []
-related: [rails/permitted-params-live-in-controllers]
+related:
+  - rails/permitted-params-live-in-controllers
 enforced_by: []
 status: draft
 sources:

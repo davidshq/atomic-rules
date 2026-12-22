@@ -9,7 +9,8 @@ tags: [readability, comments, review]
 params: {}
 requires: []
 conflicts: []
-related: [code/mark-review-only-comments]
+related:
+  - code/mark-review-only-comments
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [screenshots, evidence]
 params: {}
 requires: []
 conflicts: []
-related: [testing/record-only-the-coverage-actually-run]
+related:
+  - testing/record-only-the-coverage-actually-run
 enforced_by: []
 status: draft
 sources:

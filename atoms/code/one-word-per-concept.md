@@ -9,7 +9,8 @@ tags: [naming, consistency]
 params: {}
 requires: []
 conflicts: []
-related: [code/follow-an-existing-pattern-and-name-it]
+related:
+  - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft
 sources:

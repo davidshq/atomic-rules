@@ -9,7 +9,8 @@ tags: [shell, git, safety]
 params: {}
 requires: []
 conflicts: []
-related: [safety/check-other-sessions-before-resetting-shared-state]
+related:
+  - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
 sources:

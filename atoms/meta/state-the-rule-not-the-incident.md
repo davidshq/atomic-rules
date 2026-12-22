@@ -8,8 +8,10 @@ applies_to: []
 tags: [rationale, documentation]
 params: {}
 requires: []
-conflicts: [meta/a-rule-carries-its-incident]
-related: [docs/describe-the-present-not-the-history]
+conflicts:
+  - meta/a-rule-carries-its-incident
+related:
+  - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft
 sources:

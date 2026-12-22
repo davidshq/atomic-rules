@@ -9,7 +9,8 @@ tags: [documentation, reference]
 params: {}
 requires: []
 conflicts: []
-related: [testing/keep-manual-scenarios-mapped-to-code]
+related:
+  - testing/keep-manual-scenarios-mapped-to-code
 enforced_by: []
 status: draft
 sources:

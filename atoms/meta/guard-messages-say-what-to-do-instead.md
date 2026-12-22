@@ -9,7 +9,9 @@ tags: [hooks, enforcement]
 params: {}
 requires: []
 conflicts: []
-related: [meta/enforce-a-rule-that-text-did-not-hold, safety/a-hook-refusal-is-not-an-error-to-work-around]
+related:
+  - meta/enforce-a-rule-that-text-did-not-hold
+  - safety/a-hook-refusal-is-not-an-error-to-work-around
 enforced_by: []
 status: draft
 sources:

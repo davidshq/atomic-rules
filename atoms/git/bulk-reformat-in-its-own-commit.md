@@ -9,7 +9,9 @@ tags: [formatting, blame]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, code/style-from-config-then-guidelines-then-code]
+related:
+  - writing/smallest-diff-no-churn
+  - code/style-from-config-then-guidelines-then-code
 enforced_by: []
 status: draft
 sources:

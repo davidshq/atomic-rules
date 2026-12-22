@@ -12,7 +12,8 @@ params:
   full: the full suite
 requires: []
 conflicts: []
-related: [testing/large-runs-once-at-the-end-of-a-change, testing/no-redundant-large-runs]
+related:
+  - testing/large-runs-once-at-the-end-of-a-change
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [contracts, fixtures]
 params: {}
 requires: []
 conflicts: []
-related: [testing/property-tests-for-crisp-invariants]
+related:
+  - testing/property-tests-for-crisp-invariants
 enforced_by: []
 status: draft
 sources:

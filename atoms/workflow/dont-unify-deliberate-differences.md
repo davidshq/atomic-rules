@@ -10,7 +10,8 @@ params:
   surfaces: the parts of the product that deliberately differ
 requires: []
 conflicts: []
-related: [workflow/preserve-behavior-unless-authorized]
+related:
+  - workflow/preserve-behavior-unless-authorized
 enforced_by: []
 status: draft
 sources:

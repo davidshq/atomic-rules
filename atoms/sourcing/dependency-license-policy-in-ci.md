@@ -10,7 +10,8 @@ params:
   checker: the tool and where it runs
 requires: []
 conflicts: []
-related: [sourcing/classify-outside-code-by-what-may-be-taken]
+related:
+  - sourcing/classify-outside-code-by-what-may-be-taken
 enforced_by: []
 status: draft
 sources:

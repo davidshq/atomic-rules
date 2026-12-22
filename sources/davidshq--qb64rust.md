@@ -92,7 +92,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | archive read only when needed | new | docs/archive-is-read-only-when-needed | |
 | archive: when a study is archived, numbering | skipped | | project procedure |
 | what is completed moves to the archive | new | docs/completed-work-moves-to-the-archive | one-file archive kept as a variant |
-| an answer moves only after the live text says it | new | docs/live-text-says-the-answer-before-archiving | |
+| an answer moves only after the live text says it | new | docs/completed-work-moves-to-the-archive | folded in from live-text-says-the-answer-before-archiving 2026-12-22 |
 | todo files hold what is still to do; a done item is removed | new | docs/todo-files-hold-only-open-work | two bullets, one atom |
 | a document describes things as they are now | new | docs/describe-the-present-not-the-history | |
 | paperwork at the merge cadence | new | workflow/paperwork-at-merge-cadence | |
@@ -127,7 +127,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | "the panel" | new | review/role-played-review-panel | |
 | the languages a feature is compared with | skipped | | the list is this project's. "Keep a standing comparison set" could be lifted later. |
 | count effort in Claude's time | new | workflow/count-effort-in-agent-time | |
-| a run's machine time is the user's time | new | testing/machine-time-is-the-users-time | |
+| a run's machine time is the user's time | new | testing/large-runs-once-at-the-end-of-a-change | folded in from machine-time-is-the-users-time 2026-12-22 |
 
 ### docs/rules/sources.md
 
@@ -143,7 +143,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | rule 6, opening paragraph | split | testing/three-tiers-of-checks, testing/read-the-log-never-rerun-to-read | |
 | opening: the pass cache and when an uncached run is due | skipped | | project test tooling |
 | large runs go once, at the end | new | testing/large-runs-once-at-the-end-of-a-change | |
-| no extra `just merge` or `just full` | split | testing/no-redundant-large-runs, testing/three-tiers-of-checks | first bullet (full run only at a merge) moved to three-tiers-of-checks 2026-12-21 |
+| no extra `just merge` or `just full` | split | testing/large-runs-once-at-the-end-of-a-change, testing/three-tiers-of-checks | first bullet (full run only at a merge) moved to three-tiers-of-checks 2026-12-21; folded in from no-redundant-large-runs 2026-12-22 |
 | a failure that passes alone needs nothing | merged | testing/confirm-a-red-before-blaming-the-code | first an atom of its own, pass-on-rerun-is-reported-in-one-line; merged 2026-12-21 |
 | a merge can run on GitHub's runners | skipped | | project tooling; the asking part is in the release skill |
 | while a full run goes, host runs stay small | new | testing/no-heavy-work-beside-a-timed-run | |
@@ -187,7 +187,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| the skill as a whole, and AGENTS.md rule 7's pointer | new | meta/occasion-procedures-live-in-a-skill | pattern |
+| the skill as a whole, and AGENTS.md rule 7's pointer | new | meta/place-each-convention-by-when-it-must-fire | pattern; folded in from occasion-procedures-live-in-a-skill 2026-12-22 |
 | section 1 | new | workflow/settle-the-version-before-the-merge | |
 | section 2 | new | workflow/review-upstream-commits-at-each-release | second source passage |
 | section 3 | skipped | | covered by workflow/paperwork-at-merge-cadence |
@@ -205,9 +205,9 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| rules.tasks, entry 1: do not restate the standing rules | new | meta/plans-name-standing-rules-once | |
+| rules.tasks, entry 1: do not restate the standing rules | new | meta/state-each-rule-once | folded in from plans-name-standing-rules-once 2026-12-22 |
 | rules.tasks, entries 2 and 3; rules.design | new | docs/one-home-per-kind-of-information | pattern, several entries |
-| rules.tasks, entry 2: counts written by a tool, never by hand | new | docs/generated-numbers-never-by-hand | |
+| rules.tasks, entry 2: counts written by a tool, never by hand | new | docs/never-hand-edit-generated-files | folded in from generated-numbers-never-by-hand 2026-12-22 |
 | rules.tasks, entry 4: name the reference pages | merged | docs/code-change-updates-its-docs-in-the-same-change | same rule as working rule 16; no source entry added, same repo |
 | the file as a whole | new | meta/planning-tool-config-carries-artifact-rules | pattern |
 

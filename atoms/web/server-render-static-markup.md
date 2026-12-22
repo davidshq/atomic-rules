@@ -9,8 +9,10 @@ tags: [javascript, templates, hotwire]
 params: {}
 requires: []
 conflicts: []
-related: [tooling/encode-a-house-convention-as-a-lint-rule]
-enforced_by: [tooling/lint-ratchet-with-a-per-file-baseline]
+related:
+  - tooling/encode-a-house-convention-as-a-lint-rule
+enforced_by:
+  - tooling/lint-ratchet-with-a-per-file-baseline
 status: draft
 sources:
   - repo: o19s/quepid

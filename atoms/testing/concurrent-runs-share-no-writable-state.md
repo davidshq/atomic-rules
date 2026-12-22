@@ -9,7 +9,9 @@ tags: [concurrency, databases, test-runs]
 params: {}
 requires: []
 conflicts: []
-related: [testing/no-heavy-work-beside-a-timed-run, tooling/one-isolated-browser-per-agent-session]
+related:
+  - testing/no-heavy-work-beside-a-timed-run
+  - tooling/one-isolated-browser-per-agent-session
 enforced_by: []
 status: draft
 sources:

@@ -10,7 +10,8 @@ params:
   env_var: the variable that selects the environment
 requires: []
 conflicts: []
-related: [testing/concurrent-runs-share-no-writable-state]
+related:
+  - testing/concurrent-runs-share-no-writable-state
 enforced_by: []
 status: draft
 sources:

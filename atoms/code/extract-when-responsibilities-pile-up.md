@@ -9,7 +9,10 @@ tags: [refactoring, modularity, design]
 params: {}
 requires: []
 conflicts: []
-related: [writing/smallest-diff-no-churn, code/extract-on-the-second-copy, code/no-drip-conversions]
+related:
+  - writing/smallest-diff-no-churn
+  - code/extract-on-the-second-copy
+  - code/no-drip-conversions
 enforced_by: []
 status: draft
 sources:

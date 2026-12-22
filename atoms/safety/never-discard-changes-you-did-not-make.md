@@ -9,7 +9,9 @@ tags: [git, concurrency]
 params: {}
 requires: []
 conflicts: []
-related: [git/user-owns-the-index, safety/check-other-sessions-before-resetting-shared-state]
+related:
+  - git/user-owns-the-index
+  - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft
 sources:

@@ -9,7 +9,8 @@ tags: [hooks, renames]
 params: {}
 requires: []
 conflicts: []
-related: [git/rename-tracked-files-with-git-mv]
+related:
+  - git/rename-tracked-files-with-git-mv
 enforced_by: []
 status: draft
 sources:

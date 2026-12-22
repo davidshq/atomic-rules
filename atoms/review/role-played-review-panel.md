@@ -10,7 +10,9 @@ params:
   roles: the fixed roles of the panel
 requires: []
 conflicts: []
-related: [review/findings-first-by-severity, review/ask-for-premises-before-judging]
+related:
+  - review/findings-first-by-severity
+  - review/ask-for-premises-before-judging
 enforced_by: []
 status: draft
 sources:

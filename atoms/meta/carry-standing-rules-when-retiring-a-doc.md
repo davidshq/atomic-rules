@@ -9,7 +9,8 @@ tags: [documentation, skills, consolidation]
 params: {}
 requires: []
 conflicts: []
-related: [docs/live-text-says-the-answer-before-archiving, docs/completed-work-moves-to-the-archive]
+related:
+  - docs/completed-work-moves-to-the-archive
 enforced_by: []
 status: draft
 sources:

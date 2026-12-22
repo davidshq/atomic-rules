@@ -11,7 +11,9 @@ params:
   spacing: the project's spacing utilities
 requires: []
 conflicts: []
-related: [web/new-ui-meets-wcag-aa, web/undefined-css-variables-fail-the-check]
+related:
+  - web/new-ui-meets-wcag-aa
+  - web/undefined-css-variables-fail-the-check
 enforced_by: []
 status: draft
 sources:
