@@ -28,3 +28,10 @@ jobs:
             echo "::error file=INDEX.md::INDEX.md is out of date. Run check_library.py . --fix and commit INDEX.md."
             exit 1
           fi
+
+      - name: Test the check of the adopted rules
+        run: python3 -m unittest discover -s .agents/skills/adopt-atoms/scripts
+
+      # The files only: CI has no Claude Code to check a real load with.
+      - name: Adopted rules are in place
+        run: python3 .agents/skills/adopt-atoms/scripts/check_adopted.py .

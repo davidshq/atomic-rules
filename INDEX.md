@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-227 atoms.
+230 atoms.
 
 
 ## code
@@ -51,6 +51,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Keep deferred bets with their flip criteria](atoms/docs/keep-a-monitor-for-worth-list.md): Record each deliberately deferred option with its baseline and when to revisit it; agents refresh the metrics and raise it in chat, never adopt it. (rule, universal, 1 repo, draft)
 - [Keep a list of what was decided not to change](atoms/docs/keep-a-not-doing-list.md): Record each deliberate decision not to change something, with its reason, in one file; check it before proposing a change and cite what it says. (rule, universal, 2 repos, draft)
 - [The live text says the answer before the question is archived](atoms/docs/live-text-says-the-answer-before-archiving.md): Before an answered question or a finished step moves to the archive, write what it decided into the part of the live document it shapes. (rule, universal, 1 repo, draft)
+- [Change the source of a generated file, never the file](atoms/docs/never-hand-edit-generated-files.md): Never edit a generated file by hand; change what it is generated from, run the generator, and have the file's header name both. (rule, universal, 1 repo, draft)
 - [One changelog per audience](atoms/docs/one-changelog-per-audience.md): Keep a changelog for people using the product, behavior only, and one for integrators, with contract changes by name and breaking changes marked. (rule, universal, 1 repo, draft)
 - [One home per kind of information](atoms/docs/one-home-per-kind-of-information.md): Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there. (rule, universal, 2 repos, draft)
 - [Records live in the repo they describe](atoms/docs/records-live-in-the-repo-they-describe.md): When work spans several repos, a piece of work's plan, decisions, status and to-dos go in the repo it changes; only findings about another repo go there. (rule, universal, 1 repo, draft)
@@ -79,6 +80,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [A guard has tests and a list of what it misses](atoms/meta/a-guard-has-tests-and-listed-limits.md): Keep unit tests beside a hook and a README that states what it asks, what it refuses, its known gaps and how the user can turn it off. (pattern, universal, 2 repos, draft)
 - [A rule carries the incident that prompted it](atoms/meta/a-rule-carries-its-incident.md): Follow each rule with a short "Why" that names the specific failure it answers, with the date and what went wrong. (pattern, universal, 1 repo, draft)
 - [Carry standing rules over when retiring a doc or skill](atoms/meta/carry-standing-rules-when-retiring-a-doc.md): Before retiring or merging a skill or document, list the standing rules it holds and where each will go, and what you would drop; ask before editing. (rule, universal, 1 repo, draft)
+- [Check that the rules still load after changing them](atoms/meta/check-that-the-rules-load.md): After changing rules files, their imports or skill links, check that the agent tool really loads each one; a broken import fails without an error. (rule, universal, 1 repo, draft)
 - [Each style rule names an example in the code](atoms/meta/each-style-rule-names-an-example.md): Each style rule names a file or class in the codebase that already follows it, so the reader has a model to copy. (pattern, universal, 1 repo, draft)
 - [Enforce by hook a rule that text did not hold](atoms/meta/enforce-a-rule-that-text-did-not-hold.md): When a written rule is broken more than once, move it into a mechanical check, and note in the rule that it is enforced and by what. (pattern, universal, 2 repos, draft)
 - [Every rule records who made it and when](atoms/meta/every-rule-records-who-and-when.md): Mark each rule with its author and date, and say so plainly when the agent wrote the rule itself. (pattern, universal, 1 repo, draft)
@@ -217,6 +219,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [One runtime version everywhere](atoms/tooling/one-runtime-version-everywhere.md): Use the one supported version of the language runtime, and change every place that selects it together - version files, images, CI and type definitions. (rule, universal, 2 repos, draft)
 - [Open pull requests through the gate script](atoms/tooling/open-pull-requests-through-the-gate-script.md): Open pull requests with the project's wrapper, which runs the local integration gate first; never the bare create command. (rule, universal, 1 repo, draft)
 - [Pick the running instance that belongs to this checkout](atoms/tooling/pick-the-instance-that-belongs-to-this-checkout.md): A script that reuses a running container or server picks the one bound to this checkout, and stops with a message when there are several or only others. (rule, universal, 1 repo, draft)
+- [Put the content to decide on inside the question dialog](atoms/tooling/put-content-inside-the-question-dialog.md): When asking for a decision with the question tool, show the content, such as before and after, inside the dialog, never only in chat text before it. (rule, universal, 1 repo, draft)
 - [Refuse shell commands that pass backslash text to a writer](atoms/tooling/refuse-backslash-text-in-shell-commands.md): A pre-tool hook on Bash that refuses a backslash in a heredoc body or in a command that runs an inline script or writes with sed or awk. (guard, stack, claude-code+bash, 1 repo, draft)
 - [Run commands inside the existing dev container](atoms/tooling/run-commands-in-the-existing-dev-container.md): Run the project's commands with exec in the dev container that is already running; never start a throwaway container, not even as a fallback. (rule, stack, docker, 1 repo, draft)
 - [Scan tracked files for stray control bytes](atoms/tooling/scan-for-stray-control-bytes.md): A script that flags bytes 0x00 to 0x1F other than tab, LF and the CR of CRLF in tracked text files, skipping byte-exact fixtures. (guard, universal, 1 repo, draft)

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.agents/skills/adopt-atoms/scripts/check_adopted.py\" \"$CLAUDE_PROJECT_DIR\" --hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

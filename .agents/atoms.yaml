@@ -21,3 +21,9 @@ atoms:
       secret_pattern: >-
         `-----BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]|gh[pousr]_[A-Za-z0-9]|github_pat_[A-Za-z0-9]|sk-(ant|proj)-[A-Za-z0-9]|sk_live_[A-Za-z0-9]|AIza[A-Za-z0-9]|xox[abeprs]-[A-Za-z0-9]|(password|passwd|secret|token|api_?key)[^A-Za-z0-9 ]?(=| *[:=] *[^A-Za-z0-9 <{$(])[A-Za-z0-9]`
         (`grep -nEi -e`, with the pattern in single quotes)
+  - meta/one-rules-file-imported-per-tool
+  - id: meta/one-skills-folder-for-every-tool
+    params:
+      skills_dir: .agents/skills
+  - docs/never-hand-edit-generated-files
+  - meta/check-that-the-rules-load

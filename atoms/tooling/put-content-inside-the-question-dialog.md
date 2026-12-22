@@ -1,0 +1,39 @@
+---
+id: tooling/put-content-inside-the-question-dialog
+title: Put the content to decide on inside the question dialog
+kind: rule
+summary: When asking for a decision with the question tool, show the content, such as before and after, inside the dialog, never only in chat text before it.
+scope: universal
+tags: [questions, tools]
+related: [tooling/ask-in-chat-when-the-question-tool-is-missing]
+status: draft
+sources:
+  - repo: local
+    commit: none
+    path: the agent's memory
+    locator: put-content-inside-question-dialogs
+    origin: user
+    backed_by: incident
+    date: 2026-12-21
+---
+
+## Rule
+
+When you ask the user to approve or choose something with the structured question tool, put what they are
+deciding on inside the dialog: the diff, the before and after, or the text itself. Never leave it only in
+chat text written before the dialog.
+
+- If the tool has a preview field, give each option a preview of its own result. For an edit, that is the
+  text before and after.
+- If it has none, put the content in the question text.
+- Apply only what the user picked.
+
+## Why
+
+The dialog can hide the chat text written before it. The user is then asked to approve something they
+cannot see, and has to guess or close the dialog to look.
+
+## Seen in practice
+
+An agent showed a diff in chat and then opened a dialog asking whether to apply it. The dialog hid the
+diff, and the user could not see what they were approving.

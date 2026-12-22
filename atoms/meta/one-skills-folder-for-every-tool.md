@@ -41,3 +41,10 @@ gives every tool the same text, and a team whose members use different tools kee
 The source uses `.agents/skills/`, read by Codex, Cursor and Gemini, with `.claude/skills` as the
 symlink. Tools that copy the project tree may trip on the symlink: the source's mutation-testing
 config excludes both folders for that reason.
+
+## Notes
+
+Added in review (2026-12-22), not in the source: Git for Windows checks a symlink out as a small text file
+unless `core.symlinks` is on and the user may create symlinks (Developer Mode, or Git run as an
+administrator). The tool then finds no skills and reports no error. A project with contributors on Windows
+should document the setting, and how to repair a clone made without it.

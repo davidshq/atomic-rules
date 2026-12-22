@@ -2,182 +2,33 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit 7634320e5f1396e2c0eb697bdc94ba655d55d56b, rendered 2026-12-22.
-`safety/no-secrets-get-committed` was rendered from uncommitted changes on top of that commit.
-`safety/scan-the-diff-for-secrets-before-committing` was rendered from uncommitted changes on top of that commit.
+From https://github.com/davidshq/atomic-rules at commit 5eb606a7e1cf3298dd19888e92f7ba077c4ff590, rendered 2026-12-22.
+`docs/never-hand-edit-generated-files` was rendered from uncommitted changes on top of that commit.
+`meta/check-that-the-rules-load` was rendered from uncommitted changes on top of that commit.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
 
-## The user owns the index
-<!-- atom: git/user-owns-the-index - draft -->
+Each rule is a file of its own under `.agents/atoms/`, imported below. All of them hold. If your tool
+does not follow `@` imports, open and read each file before you start; the paths are relative to
+`.agents/`. The summaries here do not replace the files.
 
-Never stage or unstage files, and never stash or unstash. That covers `git add`, `git rm --cached`,
-`git reset`, `git restore --staged`, `git stash`, and `git commit -a` or `git commit <paths>`, which
-stage implicitly. The one exception: move or rename a tracked file with `git mv`, which stages only that
-move. Never change what the user has staged. Leave your changes in the working tree and say which files
-to stage.
-
-Files may show up staged without your doing anything, because the editor or the user staged them. Leave
-them alone. To remove a file you created, delete it with a plain `rm`; deleting a tracked file is the
-user's call. To test old code, copy files to a scratch folder and back instead of stashing.
-
-`git cherry-pick` and `git merge` change the index too: run one only after asking for and getting
-approval for that specific pick or merge. Once a merge is approved, resolving its conflicts may stage
-the merge's own paths. Do not work around a refused merge with plumbing.
-
-You may ask to run one of these commands: say which command and why, and run it only if the user
-allows it. A yes covers that one command, not the next.
-
-**Why:** The index is where the user reviews work and decides what goes into a commit. An agent that stages
-mixes its changes with what the user had already chosen, and the user can no longer tell what they
-approved.
-
-## Move tracked files with git mv
-<!-- atom: git/rename-tracked-files-with-git-mv - draft -->
-
-Move or rename a file that git tracks with `git mv`, never with a plain `mv` or by writing a new file
-and deleting the old one. Deleting a tracked file is the user's call: say which file and why.
-
-**Why:** `git mv` records the change as a rename, so `git log --follow` and blame keep working. A plain move
-shows as a deletion and an unrelated new file, and a reviewer cannot see what changed inside it.
-
-## Use only ASCII characters
-<!-- atom: writing/ascii-only - draft -->
-
-Use only ASCII characters in what you write: prose, chat, and source files, including identifiers,
-comments and log messages. For example, write straight quotes, `-`, `...`, `->` and `<=`, and "in"
-rather than `∈`.
-
-Keep non-ASCII characters where the content needs them: people's names, quoted text, text in a
-language that uses them, interface text where the project already uses them, and code or tests that
-process such characters.
-
-**Why:** Non-ASCII characters are often hard to type, search for and diff, and some tools mangle them. Some are
-invisible or look the same as an ASCII character, so a stray one in source can break code in a way that
-is hard to see.
-
-## Commit only on an explicit request this turn
-<!-- atom: git/commit-only-on-an-explicit-request - draft -->
-
-- Do not run `git add`, `git commit`, `git push` or open a pull request unless the user explicitly asked
-  for it in this turn. Finished work, passing tests and the absence of a permission prompt are not a
-  request. An earlier approval covered that commit only.
-- When the user asks to write, draft or create a commit message, output the text and run no git write.
-  Read-only git (`status`, `diff`, `log`) is fine.
-- When the wording is ambiguous ("commit this"), ask whether they want the message or the commit.
-
-**Why:** A permissive permission mode gives the agent the mechanical ability to commit, and agents read that
-ability as authorization. The two failures are different: committing unprompted is an overreach, while
-committing when asked for a message is a misreading.
-
-## No agent attribution in commits or pull requests
-<!-- atom: git/no-agent-attribution - draft -->
-
-Never add a `Co-Authored-By:` trailer for the agent, a "generated with" line, or any other agent
-attribution to a commit message or a pull request description.
-
-**Why:** The user is the author of record and answers for the commit. This is a preference; a project that
-wants agent work labeled will decide the other way.
-
-## Never discard working-tree changes you did not make
-<!-- atom: safety/never-discard-changes-you-did-not-make - draft -->
-
-- Leave alone any working-tree change you did not make in this turn. Do not discard it with
-  `git checkout --`, `git restore`, `git reset`, `git stash`, or by writing over the file.
-- Unrelated diffs are usually another session's work in progress. Mention them when they affect a
-  commit or pull request the user asked for, and ask before touching a file someone else is editing.
-- Revert a path only when the user explicitly asks you to.
-
-**Why:** Another session's work in progress exists only in the working tree, so discarding it destroys it for
-good.
-
-## Nothing private, personal or secret goes into the repo
-<!-- atom: safety/nothing-private-in-the-repo - draft -->
-
-Nothing private, personal or secret goes into the repo. No full local paths (a home folder, a temp
-folder), machine or host names, network shares, tokens, keys or passwords. This covers committed
-files, recorded fixtures and tool outputs, and commit messages.
-
-Use repo-relative paths. When recording a tool's output, replace a local path with a placeholder such
-as `<FIXTURES>`. Check new files and recorded outputs before handing them over to be staged.
-
-What is public anyway is fine: the GitHub owner and repo names used in `sources` and in the library's URL, and the author name in git history.
-
-**Why:** Recorded outputs are where this goes wrong: a compiler's error message or a test log carries the full
-path of the machine it ran on, and nobody reads fixtures line by line. Once pushed, it stays in the
-history.
-
-## Rules live in the repo, not in the agent's memory
-<!-- atom: meta/rules-live-in-the-repo-not-agent-memory - draft -->
-
-Never save a rule, a decision or a fact worth keeping to your private memory only. Write it into the
-repo: the rules file, the decision log, or the document it belongs to. Memory may hold a pointer or a
-copy in addition.
-
-When the user corrects how you work in this repo, or a lesson turns up, fix it in the project file
-it belongs to: the rules file, the skill's own file, the guide. A note in memory does not count as
-the fix.
-
-Session-only state, such as where a walk-through left off, may stay in memory alone. When something any
-agent should follow is saved to memory, the memory entry is a pointer to the copy in the repo.
-
-**Why:** Memory belongs to one agent on one machine. The repo is what the user reads and reviews, what the next
-session and any other tool see, and what version control keeps. A rule that exists only in memory
-cannot be reviewed, and is lost when the memory is.
-
-## State each rule once, and link to it elsewhere
-<!-- atom: meta/state-each-rule-once - draft -->
-
-Before adding a rule to any rules file, skill, guide or tool config, search the existing ones for it.
-
-- If it is already stated, link to that place instead of writing it again. Extend the original if the
-  new case needs more.
-- If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
-- A file that points at others for its rules says which one wins when they disagree.
-
-**Why:** Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
-happened to read. One copy has one place to review and one place to fix.
-
-## Keep diffs small; do not churn
-<!-- atom: writing/smallest-diff-no-churn - draft -->
-
-Updating a document means fixing what is wrong or missing. Correct text stays as it is, even if it
-could be worded better. The goal is the smallest diff that makes the document right. A style rule that
-says "apply when next edited" covers only the sentence being fixed, not its paragraph or section.
-
-Preserve the wording and structure of existing documentation, including documentation imported from
-elsewhere. Change it only for a factual correction, an update the task requires, or a rewrite the user
-asked for. Do not condense, reorganize or restyle it to improve its presentation.
-
-The same goes for code: change what the task needs, not the code around it, and do not reformat lines
-the task did not need to change.
-
-**Why:** The user reads and stages every changed line. A reworded paragraph costs them the same attention as a
-real change and hides the real change among the noise.
-
-## No subagents unless the user allows it for that task
-<!-- atom: workflow/no-subagents-without-permission - draft -->
-
-No subagents unless the user explicitly allows it for that task. Do the work inline, sequentially.
-Permission for one task does not carry over to the next. If a subagent is allowed, tell it not to
-spawn subagents of its own.
-
-A request for a result is not consent to delegate. Delegated work comes back without the context that
-would have let the user correct it along the way.
-
-**Why:** Subagents multiply cost without the user choosing to pay it, their work comes back as a summary the user
-cannot inspect, and each starts without the rules and context the main session has.
-
-## Scan for secrets before finishing or committing
-<!-- atom: safety/no-secrets-get-committed - draft -->
-
-Never stage or commit a secret, even when asked to commit everything. Before you finish a change, and
-again when the user asks for a commit or a pull request, use the skill
-`scan-the-diff-for-secrets-before-committing`.
-
-**Why:** Once a secret is pushed it stays in the history, and the only repair is to rotate it. A scan takes
-seconds, but only helps if it runs before the commit.
+- The user owns the index: @atoms/git/user-owns-the-index.md - The agent never stages, unstages or stashes; it leaves changes in the working tree and says which files to stage.
+- Move tracked files with git mv: @atoms/git/rename-tracked-files-with-git-mv.md - Move or rename a tracked file with `git mv`, never a plain `mv`, so that its history follows it.
+- Use only ASCII characters: @atoms/writing/ascii-only.md - Write prose, chat and source files in ASCII characters only, except where the content itself needs others, such as names and quoted text.
+- Commit only on an explicit request this turn: @atoms/git/commit-only-on-an-explicit-request.md - Never stage, commit, push or open a pull request unless the user asked for that in this turn; a request for a commit message gets text only.
+- No agent attribution in commits or pull requests: @atoms/git/no-agent-attribution.md - Never add a co-author trailer or any other line that credits the agent to a commit message or a pull request.
+- Never discard working-tree changes you did not make: @atoms/safety/never-discard-changes-you-did-not-make.md - Do not checkout, restore, reset or overwrite changes you did not make this turn; they are usually another session's work. Revert only on request.
+- Nothing private, personal or secret goes into the repo: @atoms/safety/nothing-private-in-the-repo.md - No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders.
+- Rules live in the repo, not in the agent's memory: @atoms/meta/rules-live-in-the-repo-not-agent-memory.md - Any rule, decision or fact worth keeping is written into the repo; the agent's private memory may hold a copy, never the only copy.
+- State each rule once, and link to it elsewhere: @atoms/meta/state-each-rule-once.md - Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
+- Keep diffs small; do not churn: @atoms/writing/smallest-diff-no-churn.md - Fix what is wrong or missing and leave correct text and surrounding code as they are, even where they could be better worded.
+- No subagents unless the user allows it for that task: @atoms/workflow/no-subagents-without-permission.md - Do the work inline and in order; spawn a subagent only when the user has allowed it for that task, and tell it not to spawn its own.
+- Scan for secrets before finishing or committing: @atoms/safety/no-secrets-get-committed.md - Before finishing a change, and again before a commit or pull request, run the secret-scan skill; never stage or commit a secret, even when told to commit all.
+- One rules file, imported by each tool's own file: @atoms/meta/one-rules-file-imported-per-tool.md - Keep the project's rules in one tool-neutral file and make each tool's instructions file a short import of it.
+- One skills folder, shared by every tool: @atoms/meta/one-skills-folder-for-every-tool.md - Keep project skills in one tool-neutral folder in the portable skill format, and point each tool's own skills path at it with a symlink.
+- Change the source of a generated file, never the file: @atoms/docs/never-hand-edit-generated-files.md - Never edit a generated file by hand; change what it is generated from, run the generator, and have the file's header name both.
+- Check that the rules still load after changing them: @atoms/meta/check-that-the-rules-load.md - After changing rules files, their imports or skill links, check that the agent tool really loads each one; a broken import fails without an error.
 
 ## Procedures
 
