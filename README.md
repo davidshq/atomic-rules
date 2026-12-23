@@ -9,6 +9,8 @@ behind it and the repository it was found in. Most come from real agent setups, 
 failure that prompted them. You pick the atoms you want, and they are rendered into a rules file your
 agents read.
 
+New here? [START-HERE.md](START-HERE.md) is a short list of the atoms to look at first.
+
 Browse the rules in [INDEX.md](INDEX.md), by domain: git, testing, code, review, safety, workflow,
 writing, docs, sourcing, tooling, meta (how rules are kept), and a few stacks. Its last section lists
 the atoms by stack.
@@ -99,6 +101,7 @@ request: it covers what makes a good atom, and the licensing terms a contributio
 ```
 atoms/<domain>/<slug>.md    the atoms
 sources/<owner>--<repo>.md  one report per repository read
+START-HERE.md               short list of the atoms to look at first, kept by hand
 INDEX.md                    generated list of atoms
 .agents/skills/             the skills, shared by every agent (.claude/skills links here)
 AGENTS.md                   instructions for agents working on this library

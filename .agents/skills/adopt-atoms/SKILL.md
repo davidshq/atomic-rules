@@ -51,8 +51,10 @@ An entry is either an atom id, or an `id` with `params` for an atom that has pla
 ### 1. Read the manifest
 
 Read `.agents/atoms.yaml`. If there is none, the repo is adopting for the first time. Fetch the
-library (step 2), show the user its `INDEX.md`, ask which atoms to adopt, and write the manifest from
-their answer, with `library` set to the URL above and no `ref`.
+library (step 2) and show the user its `START-HERE.md`, then the atoms for the repo's own stack from
+"By stack" in `INDEX.md`. That section holds only titles: give each atom's summary, and suggest the few
+that fit the repo best. Show the rest of `INDEX.md` only when they ask for more. Ask which atoms to
+adopt, and write the manifest from their answer, with `library` set to the URL above and no `ref`.
 
 ### 2. Fetch the library
 

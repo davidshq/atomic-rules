@@ -24,7 +24,9 @@ The body is checked against the part of the "House style" in atom-format.md that
 can check: section order, ASCII punctuation, line length (errors) and word choice (warnings).
 Those are fixed by hand.
 
-Exit code 1 when an atom has an error. Warnings do not fail the run. Under GitHub
+Every link to an atom in START-HERE.md, the hand-written short list, must lead to a file.
+
+Exit code 1 when an atom or START-HERE.md has an error. Warnings do not fail the run. Under GitHub
 Actions, errors and warnings are also printed as annotations on the files.
 
 The canonical style is what PyYAML 6.0 writes, so the checker needs PyYAML 6.0.x
@@ -55,6 +57,7 @@ BACKINGS = {"incident", "stated"}
 REQUIRED = ("id", "title", "kind", "summary", "scope", "status", "sources")
 LINK_FIELDS = ("requires", "conflicts", "related", "enforced_by")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+ATOM_LINK = re.compile(r"\]\((atoms/[^)#\s]+)")
 PARAM = re.compile(r"\{\{\s*([a-z0-9_]+)\s*\}\}")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SOURCES_HEADING = "\n## Sources\n"
@@ -380,6 +383,15 @@ def render_index(atoms: dict[str, dict]) -> str:
     return "\n".join(out) + "\n"
 
 
+def check_start_here(root: Path) -> list[str]:
+    """Return an error for each atom START-HERE.md links to that does not exist."""
+    path = root / "START-HERE.md"
+    if not path.is_file():
+        return []
+    targets = ATOM_LINK.findall(path.read_text(encoding="utf-8"))
+    return [f"links to {t}, which does not exist" for t in targets if not (root / t).is_file()]
+
+
 def main() -> int:
     """Check the library named on the command line and write its index."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
@@ -436,6 +448,10 @@ def main() -> int:
                                      f"`{field}` names {target!r}, which does not exist"))
                     bad.add(f"atoms/{atom_id}.md")
 
+    for message in check_start_here(args.root):
+        problems.append(("error", "START-HERE.md", message))
+        bad.add("START-HERE.md")
+
     failed = len(bad)
     labels = {"error": "ERROR", "warning": "warn "}
     for level, rel, message in problems:
@@ -445,7 +461,7 @@ def main() -> int:
     if os.environ.get("GITHUB_ACTIONS") == "true":
         for level, rel, message in problems:
             print(f"::{level} file={rel}::{message}")
-    print(f"{len(atoms)} atoms, {failed} with errors")
+    print(f"{len(atoms)} atoms, {failed} files with errors")
     if not args.check and not failed:
         (args.root / "INDEX.md").write_text(render_index(atoms), encoding="utf-8")
         print("wrote INDEX.md")
