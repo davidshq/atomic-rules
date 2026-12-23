@@ -19,10 +19,10 @@ status: draft
 
 ## Rule
 
-Best is one file that holds the version, with all others reading it. Where that is not possible,
-keep a script that takes the new version, checks its format, writes it into each file on its list
-and searches for places that still hold the old one. It has a dry run. A new file that carries the
-version is added to the script in the same change.
+When the version stands in more than one file, best is to make one file hold it, with all others
+reading it. Where that is not possible, keep a script that takes the new version, checks its format,
+writes it into each file on its list and searches for places that still hold the old one. It has a
+dry run. A new file that carries the version is added to the script in the same change.
 
 ## Why
 

@@ -3,8 +3,8 @@ id: testing/test-at-the-layer-that-can-see-the-behavior
 title: Test at the layer that can see the behavior
 kind: rule
 summary: Behavior a simulated DOM cannot run (layout, scrolling, observers, focus traps) needs a real-browser test; a cosmetic style tweak needs no new one.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [e2e, layers]
 params: {}
 requires: []

@@ -3,8 +3,8 @@ id: testing/try-the-production-build-before-deploying
 title: Try the production build before deploying
 kind: rule
 summary: Before a deploy, build for production, serve that output locally and walk the main paths; the development server does not show build problems.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [build, deployment, smoke-test]
 params:
   build_command: the command that makes a production build

@@ -71,7 +71,7 @@ like, then run `--fix`.
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
 | `scope` | yes | `universal`, `stack` or `personal` (below). |
-| `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool. Examples: `[rust]`, `[windows]`, `[claude-code]`. Node.js is `nodejs`, never `node`. |
+| `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool, or a kind of project. Examples: `[rust]`, `[windows]`, `[claude-code]`, `[browser-extension]`. Node.js is `nodejs`, never `node`. |
 | `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. |
 | `params` | no | A mapping of placeholder name to what it stands for, as a phrase with no capital and no final period ("the path of the decision log"). Every `{{name}}` in the body is listed here. |
 | `requires` | no | Atoms this one makes no sense without. |
@@ -95,9 +95,13 @@ no other sections.
 
 ### `scope`
 
-- `universal`: holds for any project and any stack. Git is assumed: an atom that needs only git is
-  `universal`, and `git` is never listed in `applies_to`.
-- `stack`: holds only with a certain language, OS or tool. Name it in `applies_to`.
+- `universal`: any project, on any stack, could meet the situation the rule is about. When that
+  situation is a special one, the rule and the summary open with it ("When ..."). Git is
+  assumed: an atom that needs only git is `universal`, and `git` is never listed in `applies_to`.
+- `stack`: holds only with a certain language, OS or tool, or in a certain kind of project, such as a
+  browser extension or a scraper. Name it in `applies_to`. Because `applies_to` is there for finding
+  atoms, name a kind of project only when several atoms share it. Otherwise the atom is `universal`
+  and opens with "When ...".
 - `personal`: a matter of taste that another careful person could decide the other way (a spelling
   convention, a tone). It is kept so that a profile can pick it, never so that it is pressed on anyone.
 

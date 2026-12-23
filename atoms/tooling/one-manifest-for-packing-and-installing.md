@@ -2,7 +2,7 @@
 id: tooling/one-manifest-for-packing-and-installing
 title: One manifest for packing and installing
 kind: rule
-summary: The list of files a product ships stands in one place, and the package build, the installer, the uninstaller and the tests all read it.
+summary: When a product has its own installer, list its files in one manifest that the package build, installer, uninstaller and tests all read.
 scope: universal
 applies_to: []
 tags: [packaging, release]
@@ -19,9 +19,9 @@ status: draft
 
 ## Rule
 
-Keep the list of shipped files in one manifest. The script that builds the package copies what the
-manifest names, and the installer installs what it names. Neither has a list of its own. The
-uninstaller and the test fixtures read the same file.
+When a product has its own installer, keep the list of shipped files in one manifest. The script
+that builds the package copies what the manifest names, and the installer installs what it names.
+Neither has a list of its own. The uninstaller and the test fixtures read the same file.
 
 ## Why
 

@@ -372,8 +372,8 @@ def render_index(atoms: dict[str, dict]) -> str:
         for stack in atoms[atom_id].get("applies_to") or []:
             stacks.setdefault(str(stack), []).append(atom_id)
     out += ["", "## By stack", "",
-            "The atoms that need a certain language, OS or tool, by each value of `applies_to`. An atom that",
-            "names several is listed under each."]
+            "The atoms that need a certain language, OS, tool or kind of project, by each value of",
+            "`applies_to`. An atom that names several is listed under each."]
     for stack in sorted(stacks):
         out += ["", f"### {stack}", ""]
         out += [f"- [{atoms[i].get('title')}](atoms/{i}.md) ({i.split('/')[0]})" for i in stacks[stack]]

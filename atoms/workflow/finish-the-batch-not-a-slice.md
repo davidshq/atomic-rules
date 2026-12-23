@@ -2,7 +2,7 @@
 id: workflow/finish-the-batch-not-a-slice
 title: Finish the requested batch, not a convenient slice of it
 kind: rule
-summary: A request for the next step means the whole next batch and its acceptance checks; never hand back after one helper or test, or present preparatory work as done.
+summary: When asked for the next step of a plan, do the whole next batch with its acceptance checks; do not hand back after one helper or test.
 scope: universal
 applies_to: []
 tags: [planning, completion, reporting]

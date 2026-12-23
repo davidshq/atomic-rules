@@ -3,8 +3,8 @@ id: testing/offer-a-signed-in-view-of-the-change
 title: Offer the user a signed-in view of the change
 kind: rule
 summary: After a visible change, offer to open the exact page in the user's own browser, already signed in; never a bare URL or a headless agent browser.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [review, browser, handover]
 params: {}
 requires: []

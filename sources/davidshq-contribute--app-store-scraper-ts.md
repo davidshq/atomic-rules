@@ -7,8 +7,8 @@
 - extracted: 2026-12-22
 - result: cited by 8 new atoms, some shared with the other mac-project repos; 3 existing atoms
   gained a source; 6 rows skipped
-- second pass (2026-12-23, same commit), of guides and decision records: 2 atoms new or first attested here,
-  2 existing atoms gained a source, 3 rows skipped.
+- second pass (2026-12-23, same commit), of guides and decision records: 1 atom new or first attested here,
+  3 existing atoms gained a source, 3 rows skipped.
 
 ## Origin
 
@@ -60,7 +60,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/DEV-DECISIONS.md, App page consolidation: single fetch for privacy, similar, version history | new | code/fetch-a-page-once-and-take-everything |  |
+| docs/DEV-DECISIONS.md, App page consolidation: single fetch for privacy, similar, version history | merged | code/read-shared-state-once-per-run |  |
 | docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make; Don’t rename `App.reviews` to `App.ratingsCount` | new | code/keep-a-misleading-public-name-and-document-it |  |
 | docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make | merged | docs/keep-a-not-doing-list |  |
 | docs/POSTPONED.md, 4.1 [Low] HTML Scraping Tests Rely on Static Fixtures | merged | testing/live-api-tests-are-scheduled-and-do-not-block |  |

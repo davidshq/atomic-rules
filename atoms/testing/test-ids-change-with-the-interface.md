@@ -3,8 +3,8 @@ id: testing/test-ids-change-with-the-interface
 title: Test ids change with the interface
 kind: rule
 summary: 'Test ids are a contract between the app and its browser tests: name them by feature, and change both sides in the same pull request.'
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [e2e, selectors]
 params: {}
 requires: []

@@ -129,6 +129,10 @@ when a rule has been generalized to death: nobody can disobey it, so it tells no
 good atom still says **when** it applies and **what to do**, and could be broken by an agent who
 ignored it. If the only general form is a platitude, it is a level-4 skip.
 
+The opposite failure is a rule that kept its detail but lost its setting. Ask: would a reader who has
+never seen the source know when this applies? If not, put the setting back in: name the situation in
+the rule and the summary, or the kind of project in `applies_to`.
+
 The reason and the incident are worth more than the rule's wording. A rule with a real failure
 behind it ("a 24-minute run was proposed after a step that only moved code") tells an adopter
 whether their situation is the same. Carry it over, retold plainly.

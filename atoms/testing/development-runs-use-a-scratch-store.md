@@ -2,7 +2,7 @@
 id: testing/development-runs-use-a-scratch-store
 title: Development runs use a scratch store
 kind: rule
-summary: Give a tool that keeps user data an option for the location of its store, and point every development and test run at a scratch one.
+summary: When a tool keeps user data in a fixed place, give it an option for another place, and point every development and test run at a scratch store.
 scope: universal
 applies_to: []
 tags: [development, data-loss]
@@ -18,7 +18,7 @@ status: draft
 
 ## Rule
 
-Every command of a tool that keeps data in a fixed place, such as a folder in the home folder,
+When a tool keeps user data in a fixed place, such as a folder in the home folder, every command
 accepts an option for another place (`--store <dir>`). Use it for every run of a development build.
 Never try a change on your own real data.
 

@@ -37,8 +37,8 @@ The index is where the user reviews work and decides what goes into a commit. ..
 
 - **kind**: `rule` (always in mind), `procedure` (steps for one occasion), `pattern` (how rules files
   are arranged), or `guard` (a hook or check that enforces a rule).
-- **scope**: `universal`, `stack` (needs a certain language or tool), or `personal` (a matter of
-  taste; adopt it only if it is yours).
+- **scope**: `universal`, `stack` (needs a certain language, tool or kind of project), or `personal`
+  (a matter of taste; adopt it only if it is yours).
 - **status**: `draft` until the library's owner has reviewed it. All atoms are currently drafts,
   and a rendered rules file marks each one.
 

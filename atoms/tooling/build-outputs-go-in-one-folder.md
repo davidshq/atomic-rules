@@ -2,7 +2,7 @@
 id: tooling/build-outputs-go-in-one-folder
 title: Build outputs go in one folder
 kind: rule
-summary: Write compiled programs only into the project's output folder, with an explicit output option, never into the repo root where the default puts them.
+summary: When the project compiles to a program, write it only to the output folder, with an explicit output option, never to the repo root.
 scope: universal
 applies_to: []
 tags: [builds, gitignore]
@@ -19,9 +19,10 @@ status: draft
 
 ## Rule
 
-Compiled programs go in `{{output_folder}}`, never in the repo root. Pass the output path
-explicitly, because the compiler's default is often the current folder. Create the folder if it is
-missing, and use the same path in documentation and in commands you give the user.
+When the project compiles to a program, the program goes in `{{output_folder}}`, never in the repo
+root. Pass the output path explicitly, because the compiler's default is often the current folder.
+Create the folder if it is missing, and use the same path in documentation and in commands you give
+the user.
 
 ## Why
 

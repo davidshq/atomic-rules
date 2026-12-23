@@ -3,8 +3,8 @@ id: testing/smoke-test-the-app-after-a-dependency-bump
 title: Smoke-test the running app after a dependency bump
 kind: rule
 summary: After updating dependencies, start the app, sign in, watch the browser console for new errors and exercise what the bump touches, before committing.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [dependencies, browser, verification]
 params: {}
 requires: []

@@ -1,6 +1,6 @@
 ---
 id: safety/a-conflict-is-not-permission-to-stop-things
-title: A conflict is not permission to stop things
+title: A taken port is not permission to stop things
 kind: rule
 summary: When a port is taken or several servers are running, find out exactly what holds it and report it; do not stop, retry or start another instance.
 scope: universal

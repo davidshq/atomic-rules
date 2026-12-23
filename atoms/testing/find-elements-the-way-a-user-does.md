@@ -3,8 +3,8 @@ id: testing/find-elements-the-way-a-user-does
 title: Find elements the way a user does
 kind: rule
 summary: UI tests find elements by role and name, then by label or text; a test id is the last resort, and CSS classes are never used.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [selectors, accessibility]
 params: {}
 requires: []

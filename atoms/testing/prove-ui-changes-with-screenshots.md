@@ -3,8 +3,8 @@ id: testing/prove-ui-changes-with-screenshots
 title: Prove a user-visible change with screenshots
 kind: rule
 summary: For any change a user can see, drive the app in a real browser and capture screenshots as proof; never substitute a description or memory of how it looks.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [screenshots, ui, verification]
 params: {}
 requires: []

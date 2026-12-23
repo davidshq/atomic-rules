@@ -3,8 +3,8 @@ id: testing/compare-a-branch-with-its-base-on-screen
 title: Compare a branch with its base on screen
 kind: procedure
 summary: Find the screens a branch affects, run the base version beside the current one, and capture the same states in both for a before and after report.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [web]
 tags: [screenshots, visual-regression]
 params:
   baseline_command: the command that starts the old version as a second instance on its own port

@@ -2,7 +2,7 @@
 id: tooling/scratch-files-only-under-the-scratch-folder
 title: Scratch files go only under the scratch folder
 kind: guard
-summary: A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or the checks' own folder.
+summary: A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or another allowed folder.
 scope: stack
 applies_to: [claude-code]
 tags: [hooks, scratch, build-folder]

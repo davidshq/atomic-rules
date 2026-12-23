@@ -2,7 +2,7 @@
 id: web/store-formatted-text-as-source-not-html
 title: Store formatted text as its source, not as HTML
 kind: rule
-summary: Save Markdown as written, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML.
+summary: When users can format text, save it as Markdown, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML.
 scope: stack
 applies_to: [web]
 tags: [security, xss, markdown]
