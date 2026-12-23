@@ -24,6 +24,8 @@ status: draft
 Do not adopt "convert the old pattern as files are touched" as a way to migrate. Either plan the
 conversion as one named change and do it, or leave the old pattern alone.
 
+A line you are changing anyway may take the new form. Do not convert the rest of the file with it.
+
 ## Why
 
 An "as you go" cleanup competes with all the other rules that keep producing the old pattern, and the old
@@ -34,6 +36,9 @@ pattern wins: the codebase ends up with both, indefinitely, and every reader mus
 This is the opposite answer to `rails/partials-declare-their-locals`, which converts each partial when it
 is touched for another reason. A lint baseline (`tooling/lint-ratchet-with-a-per-file-baseline`) is a
 middle way: it stops new uses without forcing a sweep.
+
+Changed in review (2026-12-23), on the library owner's decision: the exception for a line that is
+being changed anyway, as in `code/no-new-uses-of-deprecated-apis`. It is not in the source.
 
 ## Sources
 

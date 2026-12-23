@@ -42,7 +42,7 @@ Another source corrects a wrong entry with a note in a later entry, never in the
 
 ## Notes
 
-This marks an exception to the practice of removing done to-do items (`docs/todo-files-hold-only-open-work`):
+This marks an exception to the practice of archiving done to-do items (`docs/todo-files-hold-only-open-work`):
 a file declared a history keeps its ticked rows.
 
 ## Sources

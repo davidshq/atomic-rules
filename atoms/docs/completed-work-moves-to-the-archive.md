@@ -20,8 +20,8 @@ status: draft
 
 When something is completed, move it to the archive, {{archive}}, then.
 
-- **What moves:** a step or phase that is done, an answered question, a finished review's findings and
-  its record of what was built, a measurement that only served a step now done.
+- **What moves:** a step or phase that is done, a finished to-do item, an answered question, a finished
+  review's findings and its record of what was built, a measurement that only served a step now done.
 - **What stays:** a step not done, a question not answered, a rule that new work still follows, a
   reference that describes the code as it is now.
 - A plan counts as completed only once its acceptance criteria pass; do not archive it before.
@@ -51,8 +51,7 @@ The source uses one archive file per repo, with each finished document as a sect
 file per finished document multiplied the files.
 
 A second source moves each finished to-do item to an archive file beside the to-do list and checks
-for leftovers at the end of a session. `docs/todo-files-hold-only-open-work` removes such items
-instead.
+for leftovers at the end of a session.
 
 ## Notes
 

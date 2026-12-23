@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/a-log-line-says-what-was-done
+  - code/no-success-message-after-a-failure
 enforced_by: []
 status: draft
 ---

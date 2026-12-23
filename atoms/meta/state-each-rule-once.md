@@ -5,13 +5,15 @@ kind: rule
 summary: Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
 scope: universal
 applies_to: []
-tags: [structure, duplication, planning]
+tags: [structure, duplication, planning, context-size]
 params: {}
 requires: []
 conflicts: []
 related:
   - meta/human-guides-own-shared-conventions
   - docs/one-home-per-kind-of-information
+  - meta/keep-a-rules-ledger
+  - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
 status: draft
 ---
@@ -22,6 +24,8 @@ Before adding a rule to any rules file, skill, guide or tool config, search the 
 
 - If it is already stated, link to that place instead of writing it again. Extend the original if the
   new case needs more.
+- Keep the rules file short. If the new rule can replace an existing one, or a few words would make an
+  existing one cover the new case, do that. Append a new rule only when neither is possible.
 - If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
 - A file that points at others for its rules says which one wins when they disagree.
 - A plan or a task list does not restate the standing rules, such as the testing cadence or the git rules.
@@ -31,11 +35,15 @@ Before adding a rule to any rules file, skill, guide or tool config, search the 
 
 Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
 happened to read. One copy has one place to review and one place to fix. In
-a plan, restated rules also bury the few things specific to the change.
+a plan, restated rules also bury the few things specific to the change. Every rule is also read in every
+session, so a file that only grows ends with rules that overlap, contradict each other and are skipped.
 
 ## Notes
 
 Merged in review (2026-12-22): `meta/plans-name-standing-rules-once` was folded into this atom.
+
+Merged in review (2026-12-23): `meta/a-new-rule-replaces-or-tightens-an-old-one` was folded into this
+atom.
 
 ## Sources
 
@@ -59,4 +67,11 @@ Merged in review (2026-12-22): `meta/plans-name-standing-rules-once` was folded 
   origin: unknown
   backed_by: stated
   date: 2026-10-16
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Building, last bullet
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-27
 ```

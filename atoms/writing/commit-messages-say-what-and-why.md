@@ -2,7 +2,7 @@
 id: writing/commit-messages-say-what-and-why
 title: A commit message says what changed and why
 kind: rule
-summary: A subject of about 50 characters that completes "If applied, this commit will ...", and a body wrapped at 72 that names the specific behaviors, files or fixes.
+summary: A subject of up to 72 characters that completes "If applied, this commit will ...", and a wrapped body that names the specific behaviors, files or fixes.
 scope: universal
 applies_to: []
 tags: [commit-messages]
@@ -17,8 +17,8 @@ status: draft
 
 ## Rule
 
-A commit message has a subject of about 50 characters that completes the sentence "If applied, this
-commit will ...", and a body wrapped at 72 characters that says what changed and why. The body names the
+A commit message has a subject of at most about 72 characters that completes the sentence "If applied,
+this commit will ...", and a body wrapped at 72 characters that says what changed and why. The body names the
 specific behaviors, files or fixes that changed. It does not say "match the code" or "update specs".
 When a commit changes both code and documents, the subject is about the code.
 
@@ -26,6 +26,11 @@ When a commit changes both code and documents, the subject is about the code.
 
 The log is read by someone looking for when a behavior changed. A subject in that form reads as an
 action, and a body with specifics can be found by searching.
+
+## Notes
+
+Changed in review (2026-12-23), on the library owner's decision: a subject of at most about 72
+characters, as in `git/draft-a-commit-message-from-the-staged-changes`. The source says about 50.
 
 ## Sources
 

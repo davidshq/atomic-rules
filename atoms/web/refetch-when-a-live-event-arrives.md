@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/a-change-refreshes-every-query-it-touches
+  - web/query-keys-hold-every-input
   - web/each-subscription-has-a-name-and-a-watched-status
 enforced_by: []
 status: draft

@@ -10,7 +10,6 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/restore-global-state-even-when-a-test-fails
   - testing/reset-module-singletons-between-tests
 enforced_by: []
 status: draft
@@ -21,12 +20,20 @@ status: draft
 - Test one feature in each test.
 - No test needs another to have run before it.
 - Prepare what the test needs in the setup hook, and remove everything it left behind in the teardown
-  hook.
+  hook, which runs after a failure too. Do not clean up in the test's own last line.
+- That includes anything the whole process shares: `PATH`, another environment variable, the current
+  folder, the clock, the locale. Save the original in the setup and restore it in the teardown.
 
 ## Why
 
 A test that depends on another passes or fails with the order and the selection of the run. It cannot
-be run alone to find a fault, and one failure turns into many.
+be run alone to find a fault, and one failure turns into many. A failed assertion ends the test before
+its last line, so a change that is undone there leaks into every later test.
+
+## Notes
+
+Merged in review (2026-12-23): `testing/restore-global-state-even-when-a-test-fails` was folded into this
+atom.
 
 ## Sources
 
@@ -35,6 +42,18 @@ be run alone to find a fault, and one failure turns into many.
   commit: 7a1bc7252ccf
   path: TESTING.md
   locator: Functional tests, Guidelines, second bullet
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/CODE_REVIEW_LESSONS_LEARNED.md
+  locator: Summary, item 44
+  origin: unknown
+  backed_by: incident
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/testing/TEST_PATTERNS.md
+  locator: 5. Test Setup and Teardown
   origin: unknown
   backed_by: stated
 ```

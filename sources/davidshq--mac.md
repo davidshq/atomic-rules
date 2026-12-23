@@ -135,7 +135,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | src/test/performance/README.md, Bundle Size Tests (Required); Performance Benchmarks (Optional); docs/dev/TESTING.md, Performance Thresholds | new | testing/noisy-timings-report-exact-sizes-block |  |
 | docs/dev/TESTING.md, E2E test IDs and flaky tests | new | testing/test-ids-change-with-the-interface |  |
 | docs/dev/CODE_STYLE.md, Pre-commit hook (Husky) | new | tooling/run-the-installed-tool-not-a-bare-npx |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Invalidate All Affected Queries After Mutations | new | web/a-change-refreshes-every-query-it-touches |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Invalidate All Affected Queries After Mutations | new | web/query-keys-hold-every-input | folded in from a-change-refreshes-every-query-it-touches 2026-12-23 |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Skip Links for Keyboard Navigation | new | web/a-skip-link-comes-first |  |
 | docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Object Literals in useEffect Dependencies; Avoid Callback Functions in useEffect Dependencies; docs/dev/REALTIME_PATTERNS.md, Key Design Decisions | new | web/callbacks-stay-out-of-effect-dependencies |  |
 | docs/dev/REALTIME_PATTERNS.md, Key Design Decisions; Connection Health; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Monitor Real-time Subscription Health | new | web/each-subscription-has-a-name-and-a-watched-status |  |

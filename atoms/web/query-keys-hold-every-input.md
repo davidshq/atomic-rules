@@ -2,7 +2,7 @@
 id: web/query-keys-hold-every-input
 title: A query key holds every input that changes the result
 kind: rule
-summary: Put each filter, sort, page, user and role the query depends on into its cache key, and build keys with a shared factory, never ad hoc arrays.
+summary: Put every input a query depends on into its cache key, build keys with a shared factory, and after a mutation invalidate every query it can change.
 scope: stack
 applies_to: [tanstack-query]
 tags: [caching, state, silent-failures]
@@ -11,6 +11,7 @@ requires: []
 conflicts: []
 related:
   - web/server-state-stays-out-of-the-ui-store
+  - web/optimistic-updates-roll-back
 enforced_by: []
 status: draft
 ---
@@ -22,13 +23,25 @@ status: draft
   the key in the same edit.
 - Build keys with the project's key factory, from broad to narrow (`all`, `lists`, `list(filters)`),
   and use the same factory to invalidate.
-- After a mutation, invalidate every query that shows what it changed.
+- For each mutation, list what shows the changed data: the list, the detail page, every count, total
+  or average, and the user's own profile. Invalidate all of them when it succeeds.
 
 ## Why
 
 An input missing from the key makes two different questions share one answer: the second user or
 filter is shown the first one's data. A key typed by hand in two places drifts, and the invalidation
-then matches nothing, without an error.
+then matches nothing, without an error. When one query is left out after a mutation, the page the
+developer looks at is right and another one still shows the old number, until a reload hides the fault.
+
+## Seen in practice
+
+Deleting a review has to refresh the reviews and also the page of the reviewed item, which shows
+their number.
+
+## Notes
+
+Merged in review (2026-12-23): `web/a-change-refreshes-every-query-it-touches` was folded into this
+atom.
 
 ## Sources
 
@@ -55,6 +68,12 @@ then matches nothing, without an error.
   commit: 27dadf95e08d
   path: docs/best-practices/TANSTACK_BEST_PRACTICES.md
   locator: Always Use Query Key Helpers; Include All Variables That Affect Query Results
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/TANSTACK_BEST_PRACTICES.md
+  locator: Invalidate All Affected Queries After Mutations
   origin: unknown
   backed_by: stated
 ```

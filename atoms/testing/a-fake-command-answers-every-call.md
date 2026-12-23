@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - testing/mocks-match-the-real-shape
-  - testing/restore-global-state-even-when-a-test-fails
+  - testing/each-test-sets-up-its-own-state
 enforced_by: []
 status: draft
 ---

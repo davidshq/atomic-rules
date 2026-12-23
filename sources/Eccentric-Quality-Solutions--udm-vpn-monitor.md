@@ -119,7 +119,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/BASH_CODING_GUIDE.md, Enable Strict Mode; Error Handling in Library Modules; docs/reference/CODE_PATTERNS.md, Pattern: Use Strict Mode in Main Scripts | new | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
 | docs/reference/BASH_CODING_GUIDE.md, Temporary File Creation; Security Checklist | new | bash/temporary-files-come-from-mktemp |  |
 | docs/reference/BASH_CODING_GUIDE.md, Validate Numeric Input | new | bash/validate-a-number-before-arithmetic |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 29, Log Messages Must Accurately Reflect the Operation Performed | new | code/a-log-line-says-what-was-done |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 29, Log Messages Must Accurately Reflect the Operation Performed | new | code/no-success-message-after-a-failure | folded in from a-log-line-says-what-was-done 2026-12-23 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 25, Always Re-Check Critical State; lesson 15, Handle Race Conditions in Process Management Operations | new | code/check-the-real-state-before-a-critical-action |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 30; lesson 26, Handle Hash Collisions in Anonymization Functions | new | code/deduplicate-on-every-identifying-attribute |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Wrap Network Commands with Timeout | new | code/every-network-call-has-a-timeout |  |
@@ -128,7 +128,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 11, Always Persist Corrected Values After Validation | new | code/save-the-value-you-corrected |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Defer State Writes When Same-Run Logic Depends on Previous Value | new | code/write-the-new-value-after-its-readers-are-done |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Validate Paths Before Deletion Operations; Pattern: Protect Against Symlink Attacks in Deletion Operations | new | safety/check-the-path-before-a-recursive-delete |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 44 | new | testing/restore-global-state-even-when-a-test-fails |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 44 | new | testing/each-test-sets-up-its-own-state | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 53 | new | tooling/a-package-ships-the-files-its-scripts-load |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 50 | new | tooling/batch-commands-never-wait-for-a-person |  |
 | .cursor/rules/testing.mdc, "Per-test duration limit"; docs/testing/BATS_GUIDE.md, Slow Test Tagging, Running Tests | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from davidshq/dev-principles |
@@ -169,7 +169,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0022-phase-1-detection-deferred.md, Future Consideration | merged | docs/keep-a-monitor-for-worth-list |  |
 | docs/testing/TEST_MAINTENANCE.md, Common Fixture Parameter Mistakes | merged | testing/a-test-that-cannot-load-its-code-fails |  |
 | docs/testing/TEST_STRATEGY.md, Test Execution Best Practices | merged | testing/mark-slow-tests-and-leave-them-out-of-quick-runs |  |
-| docs/testing/TEST_PATTERNS.md, 5. Test Setup and Teardown | merged | testing/restore-global-state-even-when-a-test-fails |  |
+| docs/testing/TEST_PATTERNS.md, 5. Test Setup and Teardown | merged | testing/each-test-sets-up-its-own-state | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
 | docs/reference/DRY_OPPORTUNITIES.md, Acceptable Duplication (Do Not Chase) | merged | docs/keep-a-not-doing-list |  |
 | DEVELOPER.md, Error Handling | merged | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
 | DEVELOPER.md, 8. Git Pre-commit Hook | merged | tooling/versioned-pre-commit-hook-installed-by-setup |  |

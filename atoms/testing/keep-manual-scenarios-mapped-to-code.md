@@ -30,7 +30,8 @@ scenario: the source paths it exercises, when it was last driven end to end, the
   since they last ran, committed or not.
 - After changing code, check whether any tracked paths match your diff.
 - A scenario that is due only because of its age is yours to run, not just to report: drive it in the
-  same session and update the tracker.
+  same session and update the tracker. When many are due, propose a sample first, and name what it
+  leaves out.
 - When a scenario's code moves or a new one is added, update its paths. The tracker is only as useful
   as its mappings.
 - A source file you had to open to explain a row goes on that row's path list. A new top-level
@@ -48,6 +49,9 @@ having the agent act on what is due keeps the list from becoming a report nobody
 The sources compare uncommitted files by modification time, and say so: a checkout, stash, rebase or
 fresh clone rewrites that time with no content change, so a walked scenario can show as due again, and
 tools that preserve timestamps can hide changes.
+
+Changed in review (2026-12-23), not in the sources: the sample when many scenarios are due, to agree with
+`testing/run-the-manual-scenarios-that-are-due`.
 
 ## Sources
 

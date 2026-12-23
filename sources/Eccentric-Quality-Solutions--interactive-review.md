@@ -38,7 +38,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/test-strategy.md, Lessons from the defects, "A missing record must read as the safe value" | new | code/a-missing-record-is-not-a-delete | also from davidshq/bookmarks-raindrop-sync |
 | CLAUDE.md, Building, "Build the smallest thing that meets the ask" | new | code/build-the-smallest-thing-that-meets-the-request | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh, davidshq/chronicle |
 | docs/test-strategy.md, Lessons from the defects, "A failure must reach the caller" | new | code/no-success-message-after-a-failure | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| CLAUDE.md, Building, last bullet | new | meta/a-new-rule-replaces-or-tightens-an-old-one |  |
+| CLAUDE.md, Building, last bullet | new | meta/state-each-rule-once | folded in from a-new-rule-replaces-or-tightens-an-old-one 2026-12-23 |
 | CLAUDE.md, Scope, first bullet | new | review/a-review-request-means-report-and-stop | also from davidshq/QB64Fresh, davidshq/forgetfulme |
 | CLAUDE.md, Building, "Review findings are hypotheses, not facts" | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/forgetfulme |
 | CLAUDE.md, Verification, "A fix lands with a test that fails on the code before it"; docs/test-strategy.md, The diagnosis; The rules, rule 1; openspec/config.yaml, rules.tasks, first item | new | testing/a-fix-lands-with-a-test-that-fails-without-it |  |
