@@ -84,7 +84,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [One word per concept, across code, UI and docs](atoms/code/one-word-per-concept.md): Before naming something new, check what the rest of the app calls the same idea, and use that word in code, interface and documentation alike. (rule, universal, 1 repo, draft)
 - [Use only what the target machine has](atoms/code/only-tools-the-target-machine-has.md): Code for a constrained machine uses only the tools installed there; do not add or suggest a runtime or utility, and check each command before planning on it. (rule, universal, 1 repo, draft)
 - [Another program's ids are a cache, not an identity](atoms/code/outside-ids-are-a-cache-not-an-identity.md): Store an outside id together with a property that does not change, compare that property before acting on the id, and find the item again if it differs. (rule, universal, 1 repo, draft)
-- [Parse numbers from users strictly](atoms/code/parse-numbers-strictly.md): Reject input that is not entirely a number; `parseInt` turns "250abc" into 250, so a typo is saved as a value nobody entered. (rule, stack, javascript+typescript, 2 repos, draft)
 - [Parse quoted text with a parser, not a pattern](atoms/code/parse-quoted-text-with-a-parser.md): Read text that has quotes, escapes or comments with a real parser or one pass over the characters that tracks the quotes, never with patterns or cuts. (rule, universal, 1 repo, draft)
 - [Parse true and false explicitly](atoms/code/parse-true-and-false-explicitly.md): Text from a form, an environment variable or a scraper is not a boolean: the string "false" counts as true; accept a fixed list of words. (rule, universal, 1 repo, draft)
 - [Pass arguments as a list, not as a shell string](atoms/code/pass-arguments-as-a-list-not-a-shell-string.md): Start another program with a list of arguments and no shell; never build a command line by joining text that came from outside. (rule, universal, 1 repo, draft)
@@ -119,34 +118,17 @@ Written by `check_library.py`. Do not edit by hand.
 
 ## database
 
-- [A write confirms the row it changed](atoms/database/a-write-confirms-the-row-it-changed.md): Ask each update, insert or delete to return the affected row, and treat "no row" as a failure; without that, a write that matched nothing looks fine. (rule, stack, supabase, 1 repo, draft)
 - [Aggregate in the database](atoms/database/aggregate-in-the-database.md): Compute counts, sums and averages in a query or a database function; never fetch the rows and add them up in the client. (rule, universal, 1 repo, draft)
-- [An update policy needs a select policy](atoms/database/an-update-policy-needs-a-select-policy.md): A table whose users may update rows also needs a select policy for those rows; without it an update changes nothing and reports no error. (rule, stack, supabase+postgres, 1 repo, draft)
-- [Audit columns are stamped by the database](atoms/database/audit-columns-are-stamped-by-the-database.md): Columns such as `reviewed_by` are set by a trigger from the signed-in user, and a value the client sends for them is refused or overwritten. (rule, stack, postgres, 1 repo, draft)
-- [Check every query when a policy changes](atoms/database/check-every-query-when-a-policy-changes.md): Before changing a row-level security policy, find all queries on that table and check each for every role; a hidden row causes no error, only a wrong result. (rule, stack, postgres+supabase, 1 repo, draft)
 - [Classify each migration before promoting it](atoms/database/classify-each-migration-before-promoting.md): Before a production push, label each pending migration expand-only, data-transform, can-fail or destructive in chat, with production row counts. (procedure, universal, 1 repo, draft)
 - [Commit a stamped snapshot of the effective schema](atoms/database/commit-a-stamped-schema-snapshot.md): Commit a generated dump of the current schema, stamped with the migrations it was built from, so agents read what is live and staleness is cheap to detect. (rule, universal, 1 repo, draft)
-- [Compare the whole contract when a function replaces a query](atoms/database/compare-the-contract-when-a-function-replaces-a-query.md): When moving a query into a database function, compare its columns, filters, input normalization, row counts and cancellation with the old call. (rule, stack, postgres, 1 repo, draft)
-- [Write row-level security policies that stay fast](atoms/database/fast-row-level-security-policies.md): Index the columns policies use, wrap `auth.uid()` in a select, and move a check over three or more tables into a security definer function. (rule, stack, supabase+postgres, 3 repos, draft)
 - [Find every function that checks a rule before changing it](atoms/database/find-every-function-that-checks-a-rule.md): When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose. (procedure, universal, 1 repo, draft)
-- [Grant access in the migration itself](atoms/database/grant-access-in-the-migration-itself.md): A migration that creates a table states who may read and write it with explicit grants, and never relies on the database's default privileges. (rule, stack, postgres, 1 repo, draft)
 - [Keep SQL text static and bind the values](atoms/database/keep-sql-static-and-bind-the-values.md): Never build SQL by concatenating or templating values, names or fragments; keep the text static in the data layer and pass every value as a parameter. (rule, universal, 2 repos, draft)
-- [Limit which columns a role may change](atoms/database/limit-which-columns-a-role-may-change.md): Row-level security decides about rows, not columns; where roles may change different fields, a trigger or a column grant refuses the others. (rule, stack, postgres, 1 repo, draft)
-- [Merge duplicates before a stricter unique index](atoms/database/merge-duplicates-before-a-stricter-unique-index.md): Before a migration makes a uniqueness rule stricter, such as ignoring case, merge the rows that would now collide, with everything that refers to them. (rule, stack, postgres, 1 repo, draft)
 - [Migration comments state the decision, not the story](atoms/database/migration-comments-state-the-decision.md): A comment in an immutable migration says why the statement is there and what breaks if changed; the discovery story goes in the dev log. (rule, universal, 1 repo, draft)
 - [A migration file is immutable once it exists](atoms/database/migrations-are-immutable-once-created.md): Never edit an existing migration file, not even for a typo; put every correction in a new migration. (rule, personal, 2 repos, draft)
 - [A migration hardens once another database has run it](atoms/database/migrations-harden-when-another-database-runs-them.md): Edit a migration freely until it reaches a database nobody can rebuild or another machine runs it; after that, fix forward with a new file. (rule, universal, 1 repo, draft)
 - [Writes that belong together succeed or fail together](atoms/database/multi-step-writes-are-atomic.md): When one action needs several writes, do them in one transaction, one database function or a cascade; never as separate calls from the client. (rule, universal, 2 repos, draft)
-- [Never authorize from data the user can edit](atoms/database/never-authorize-from-data-the-user-can-edit.md): Access rules read roles from server-controlled data such as `app_metadata` or a table, never from `user_metadata`, which users can change. (rule, stack, supabase+postgres, 1 repo, draft)
-- [One lock target per migration file](atoms/database/one-lock-target-per-migration-file.md): A migration that alters an existing table holds only a lock timeout and that one alter; backfills, indexes and validation each go in later files. (rule, stack, postgres, 1 repo, draft)
 - [Page long lists with a cursor](atoms/database/page-long-lists-with-a-cursor.md): For lists that can grow long, page by the last row seen, on a unique sort order such as `(created_at, id)`, not by a growing offset. (rule, universal, 1 repo, draft)
 - [Promote a schema change to production](atoms/database/promote-a-schema-change-to-production.md): Back up and verify, state what each migration does to existing rows, push only the commit CI passed, then compare the live counts with the backup. (procedure, universal, 1 repo, draft)
-- [Escape and quote user input in PostgREST filters](atoms/database/quote-values-in-postgrest-filters.md): In `.or()` filter strings, escape LIKE wildcards in user input and wrap the value in double quotes; a bare comma would start a new condition. (rule, stack, supabase, 3 repos, draft)
-- [Repeat a partial index's condition in the query](atoms/database/repeat-a-partial-indexs-condition-in-the-query.md): To use a partial index, a query must state the index's condition itself; a check hidden inside a function does not count, so comment the repetition. (rule, stack, postgres, 1 repo, draft)
-- [Roles that act can write the audit log](atoms/database/roles-that-act-can-write-the-audit-log.md): Every role that can take an audited action may add its own entry to the audit log; test it as that role, because a refused entry is easy to miss. (rule, stack, postgres+supabase, 1 repo, draft)
-- [Row-level security on every exposed table](atoms/database/row-level-security-on-every-exposed-table.md): Turn on row-level security for each table in a schema the API exposes, in the migration that creates it, and test its policies as each kind of user. (rule, stack, supabase, 3 repos, draft)
-- [Set function options in the definition, never by ALTER](atoms/database/set-function-options-in-the-definition.md): Put a function's search_path and other SET options inside CREATE FUNCTION; a later CREATE OR REPLACE drops any option applied by ALTER FUNCTION. (rule, stack, postgres, 2 repos, draft)
-- [The service key never reaches a client](atoms/database/the-service-key-never-reaches-a-client.md): Ship only the publishable key in a browser, app or extension; the service key passes every access rule and stays on the server. (rule, stack, supabase, 2 repos, draft)
 - [Write a migration and check it from an empty database](atoms/database/write-and-check-a-migration.md): Write the change as a new file, apply it while drafting, then replay the whole chain, test the access rules and regenerate what depends on it. (procedure, universal, 2 repos, draft)
 
 ## docs
@@ -229,6 +211,20 @@ Written by `check_library.py`. Do not edit by hand.
 - [State the rule, not the incident](atoms/meta/state-the-rule-not-the-incident.md): A rule added after something went wrong states the rule and, if needed, why it holds; leave out dates, counts and the story of the occurrence. (pattern, personal, 1 repo, draft)
 - [Topic files imported by the root rules file](atoms/meta/topic-files-imported-by-the-root.md): Move a long topic out of the root rules file into its own file, leaving a one-line pointer and an import; tell tools that cannot import to read each file. (pattern, universal, 1 repo, draft)
 
+## postgres
+
+- [An update policy needs a select policy](atoms/postgres/an-update-policy-needs-a-select-policy.md): A table whose users may update rows also needs a select policy for those rows; without it an update changes nothing and reports no error. (rule, stack, supabase+postgres, 1 repo, draft)
+- [Audit columns are stamped by the database](atoms/postgres/audit-columns-are-stamped-by-the-database.md): Columns such as `reviewed_by` are set by a trigger from the signed-in user, and a value the client sends for them is refused or overwritten. (rule, stack, postgres, 1 repo, draft)
+- [Check every query when a policy changes](atoms/postgres/check-every-query-when-a-policy-changes.md): Before changing a row-level security policy, find all queries on that table and check each for every role; a hidden row causes no error, only a wrong result. (rule, stack, postgres+supabase, 1 repo, draft)
+- [Compare the whole contract when a function replaces a query](atoms/postgres/compare-the-contract-when-a-function-replaces-a-query.md): When moving a query into a database function, compare its columns, filters, input normalization, row counts and cancellation with the old call. (rule, stack, postgres, 1 repo, draft)
+- [Grant access in the migration itself](atoms/postgres/grant-access-in-the-migration-itself.md): A migration that creates a table states who may read and write it with explicit grants, and never relies on the database's default privileges. (rule, stack, postgres, 1 repo, draft)
+- [Limit which columns a role may change](atoms/postgres/limit-which-columns-a-role-may-change.md): Row-level security decides about rows, not columns; where roles may change different fields, a trigger or a column grant refuses the others. (rule, stack, postgres, 1 repo, draft)
+- [Merge duplicates before a stricter unique index](atoms/postgres/merge-duplicates-before-a-stricter-unique-index.md): Before a migration makes a uniqueness rule stricter, such as ignoring case, merge the rows that would now collide, with everything that refers to them. (rule, stack, postgres, 1 repo, draft)
+- [One lock target per migration file](atoms/postgres/one-lock-target-per-migration-file.md): A migration that alters an existing table holds only a lock timeout and that one alter; backfills, indexes and validation each go in later files. (rule, stack, postgres, 1 repo, draft)
+- [Repeat a partial index's condition in the query](atoms/postgres/repeat-a-partial-indexs-condition-in-the-query.md): To use a partial index, a query must state the index's condition itself; a check hidden inside a function does not count, so comment the repetition. (rule, stack, postgres, 1 repo, draft)
+- [Roles that act can write the audit log](atoms/postgres/roles-that-act-can-write-the-audit-log.md): Every role that can take an audited action may add its own entry to the audit log; test it as that role, because a refused entry is easy to miss. (rule, stack, postgres+supabase, 1 repo, draft)
+- [Set function options in the definition, never by ALTER](atoms/postgres/set-function-options-in-the-definition.md): Put a function's search_path and other SET options inside CREATE FUNCTION; a later CREATE OR REPLACE drops any option applied by ALTER FUNCTION. (rule, stack, postgres, 2 repos, draft)
+
 ## python
 
 - [Every Python definition gets a docstring](atoms/python/docstrings-on-everything.md): Each module, class, function and method the agent writes or edits gets a docstring, including tests, nested helpers and private names. (rule, personal, python, 1 repo, draft)
@@ -241,6 +237,15 @@ Written by `check_library.py`. Do not edit by hand.
 - [Permitted parameters belong to controllers](atoms/rails/permitted-params-live-in-controllers.md): Keep the list of permitted attributes in the controller with params.expect; share it between controllers through a controller concern, not a model constant. (rule, stack, rails, 1 repo, draft)
 - [Let the database do the querying](atoms/rails/query-through-active-record.md): Query through associations and scopes, fetch related rows with one subquery instead of a loop, preload what views render, and keep fixed queries out of loops. (rule, stack, rails, 1 repo, draft)
 - [Rules about what a record may hold are model validations](atoms/rails/record-rules-are-model-validations.md): Put rules about valid data in the model, as validations, enums or concerns, so every save path obeys them; keep controllers thin. (rule, stack, rails, 1 repo, draft)
+
+## react
+
+- [Callbacks stay out of effect dependencies](atoms/react/callbacks-stay-out-of-effect-dependencies.md): A hook that takes a callback or an options object keeps the latest one in a ref; as an effect dependency it would rerun the effect on every render. (rule, stack, react, 1 repo, draft)
+- [Error boundaries at the page, the section and the list item](atoms/react/error-boundaries-at-page-section-and-item.md): Wrap routes, major sections and repeated items in error boundaries, so that one bad record costs one card and not the page. (rule, stack, react, 1 repo, draft)
+- [Memoize only after measuring](atoms/react/memoize-only-after-measuring.md): Add `memo`, `useMemo` or `useCallback` when the profiler shows a slow render they fix, not as a habit; the React compiler already does most of it. (rule, stack, react, 1 repo, draft)
+- [Rapid handlers read the latest state](atoms/react/rapid-handlers-read-the-latest-state.md): A handler that can fire again before the next render computes from the latest state through a reducer or an updater function, not from the render's copy. (rule, stack, react, 1 repo, draft)
+- [Server data stays out of the UI store](atoms/react/server-state-stays-out-of-the-ui-store.md): Keep fetched data in the query cache only, shareable view state in the URL, and just interface state in the client store; never copy one into another. (rule, stack, react, 2 repos, draft)
+- [Subscribe to the part of the store you show](atoms/react/subscribe-to-the-part-of-the-store-you-show.md): A component reads the client store through its hook with a selector for the fields it shows, never the whole store and never a one-off read. (rule, stack, react, 1 repo, draft)
 
 ## review
 
@@ -301,6 +306,17 @@ Written by `check_library.py`. Do not edit by hand.
 - [Check dependency licenses in CI](atoms/sourcing/dependency-license-policy-in-ci.md): A dependency checker in CI refuses a dependency whose license the project's policy excludes. (guard, universal, 1 repo, draft)
 - [When a rule stands in the way, follow it and ask](atoms/sourcing/follow-the-rule-and-ask-when-it-is-in-the-way.md): When a rule conflicts with what the user now asks or with the better design, keep to it, raise it, and do the work both answers share. (rule, universal, 1 repo, draft)
 - [Reproduce a mechanism before asserting it](atoms/sourcing/reproduce-a-mechanism-before-asserting-it.md): Before a doc, decision record or comment names why something happens, reproduce it; if you cannot, write what was observed and call the cause unsettled. (rule, universal, 1 repo, draft)
+
+## supabase
+
+- [A write confirms the row it changed](atoms/supabase/a-write-confirms-the-row-it-changed.md): Ask each update, insert or delete to return the affected row, and treat "no row" as a failure; without that, a write that matched nothing looks fine. (rule, stack, supabase, 1 repo, draft)
+- [Ask the server who the user is before sensitive work](atoms/supabase/ask-the-server-who-the-user-is-before-sensitive-work.md): Use the locally stored session only to show the interface; before a sensitive action, have the auth server confirm the user. (rule, stack, supabase+web, 1 repo, draft)
+- [Give each subscription its own name and watch its status](atoms/supabase/each-subscription-has-a-name-and-a-watched-status.md): Each component instance opens its realtime channel under a unique name, watches its status, and removes the channel on unmount. (rule, stack, supabase, 1 repo, draft)
+- [Write row-level security policies that stay fast](atoms/supabase/fast-row-level-security-policies.md): Index the columns policies use, wrap `auth.uid()` in a select, and move a check over three or more tables into a security definer function. (rule, stack, supabase+postgres, 3 repos, draft)
+- [Never authorize from data the user can edit](atoms/supabase/never-authorize-from-data-the-user-can-edit.md): Access rules read roles from server-controlled data such as `app_metadata` or a table, never from `user_metadata`, which users can change. (rule, stack, supabase+postgres, 1 repo, draft)
+- [Escape and quote user input in PostgREST filters](atoms/supabase/quote-values-in-postgrest-filters.md): In `.or()` filter strings, escape LIKE wildcards in user input and wrap the value in double quotes; a bare comma would start a new condition. (rule, stack, supabase, 3 repos, draft)
+- [Row-level security on every exposed table](atoms/supabase/row-level-security-on-every-exposed-table.md): Turn on row-level security for each table in a schema the API exposes, in the migration that creates it, and test its policies as each kind of user. (rule, stack, supabase, 3 repos, draft)
+- [The service key never reaches a client](atoms/supabase/the-service-key-never-reaches-a-client.md): Ship only the publishable key in a browser, app or extension; the service key passes every access rule and stays on the server. (rule, stack, supabase, 2 repos, draft)
 
 ## testing
 
@@ -456,6 +472,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [No non-null assertions](atoms/typescript/no-non-null-assertions.md): Do not write `value!` to silence the compiler; rearrange the check so the type narrows, or use a type guard, and turn the lint rule on. (rule, stack, typescript, 1 repo, draft)
 - [No suppression of type errors at all](atoms/typescript/no-type-error-suppression-at-all.md): Use neither `@ts-ignore`, `@ts-expect-error` nor `@ts-nocheck`; a type error usually points at a larger problem, and that is what to fix. (rule, stack, typescript, 1 repo, draft)
 - [One tag field tells the variants apart](atoms/typescript/one-tag-field-tells-variants-apart.md): Model a value that takes several forms as a union with one shared literal field, and switch on it, instead of one type full of optional fields. (rule, stack, typescript, 1 repo, draft)
+- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md): Reject input that is not entirely a number; `parseInt` turns "250abc" into 250, so a typo is saved as a value nobody entered. (rule, stack, javascript+typescript, 2 repos, draft)
 
 ## web
 
@@ -463,10 +480,8 @@ Written by `check_library.py`. Do not edit by hand.
 - [A route guard waits for the sign-in check](atoms/web/a-route-guard-waits-for-the-sign-in-check.md): A protected page has three states: checking, signed in, signed out; show a loading state while checking, and redirect only once the answer is known. (rule, stack, web, 2 repos, draft)
 - [A skip link comes first](atoms/web/a-skip-link-comes-first.md): Make the first focusable element a link to the main content, hidden until it has the focus, on every page with a repeated header or menu. (rule, stack, web, 1 repo, draft)
 - [Actions shown on hover stay visible on touch](atoms/web/actions-shown-on-hover-stay-visible-on-touch.md): A control that appears only on hover is always visible on devices without hover, and appears on keyboard focus too. (rule, stack, web, 1 repo, draft)
-- [Ask the server who the user is before sensitive work](atoms/web/ask-the-server-who-the-user-is-before-sensitive-work.md): Use the locally stored session only to show the interface; before a sensitive action, have the auth server confirm the user. (rule, stack, supabase+web, 1 repo, draft)
 - [Buttons state their type](atoms/web/buttons-state-their-type.md): Write `type="button"` on every button that does not submit a form; without a type, a button inside a form submits it. (rule, stack, web, 1 repo, draft)
 - [Cache hashed files for good, and the page never](atoms/web/cache-hashed-files-for-good-and-the-page-never.md): Files whose names contain a content hash get a one-year immutable cache header; the HTML that names them is revalidated on every request. (rule, stack, web, 1 repo, draft)
-- [Callbacks stay out of effect dependencies](atoms/web/callbacks-stay-out-of-effect-dependencies.md): A hook that takes a callback or an options object keeps the latest one in a ref; as an effect dependency it would rerun the effect on every render. (rule, stack, react, 1 repo, draft)
 - [Cancel the request that was overtaken](atoms/web/cancel-the-request-that-was-overtaken.md): When a new search or filter starts, or the view closes, abort the earlier request, and never show an answer that belongs to older input. (rule, stack, web, 1 repo, draft)
 - [Check a link's protocol before rendering it](atoms/web/check-a-links-protocol-before-rendering-it.md): Pass any URL from the database or a user through a helper that allows only http and https before it becomes an `href`; otherwise render no link. (rule, stack, web, 2 repos, draft)
 - [Check a response before parsing it as JSON](atoms/web/check-a-response-before-parsing-it-as-json.md): Look at the status and content type before calling `json()`; error responses from middleware are often plain text or an HTML login page. (rule, stack, web, 1 repo, draft)
@@ -476,8 +491,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Use the design's variables and utilities, not literal values](atoms/web/design-tokens-not-literals.md): No color literals in views, scripts or new CSS; use the project's CSS variables and spacing utilities, and ask before adding a new color. (rule, stack, web, 4 repos, draft)
 - [Dialogs hold the focus and give it back](atoms/web/dialogs-hold-the-focus-and-give-it-back.md): A modal dialog moves focus into itself, keeps Tab inside, closes on Escape, and returns focus to the control that opened it. (rule, stack, web, 2 repos, draft)
 - [End-to-end tests assert real visibility](atoms/web/e2e-asserts-real-visibility.md): Browser tests for overlays assert real visibility with visibility matchers and computed styles, so present-but-invisible UI fails the suite. (guard, stack, web+playwright, 1 repo, draft)
-- [Give each subscription its own name and watch its status](atoms/web/each-subscription-has-a-name-and-a-watched-status.md): Each component instance opens its realtime channel under a unique name, watches its status, and removes the channel on unmount. (rule, stack, supabase, 1 repo, draft)
-- [Error boundaries at the page, the section and the list item](atoms/web/error-boundaries-at-page-section-and-item.md): Wrap routes, major sections and repeated items in error boundaries, so that one bad record costs one card and not the page. (rule, stack, react, 1 repo, draft)
 - [Errors are tied to their field](atoms/web/errors-are-tied-to-their-field.md): Connect a field's error message with `aria-describedby`, set `aria-invalid` on the field, and announce an error that appears after an action. (rule, stack, web, 1 repo, draft)
 - [An extension's service worker keeps no state in memory](atoms/web/extension-workers-keep-no-state-in-memory.md): The browser can stop an extension's background worker at any time; keep what must last in extension storage and read it back on each event. (rule, stack, browser-extension, 1 repo, draft)
 - [Extensions ask for the fewest permissions](atoms/web/extensions-ask-for-the-fewest-permissions.md): Request only what the core feature needs: named hosts rather than all sites, `activeTab` for the current tab, optional permissions for extras. (rule, stack, browser-extension, 1 repo, draft)
@@ -488,7 +501,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Element ids are unique for each instance](atoms/web/ids-are-unique-per-instance.md): A component that needs an `id` generates one for each instance, so two copies on a page never share it. (rule, stack, web+react, 1 repo, draft)
 - [Images get a reserved slot](atoms/web/images-get-a-reserved-slot.md): Give every image that loads later a container with a fixed aspect ratio, or width and height attributes, so that the page does not jump. (rule, stack, web, 1 repo, draft)
 - [A list keeps its state when the user comes back from a detail page](atoms/web/list-state-survives-the-detail-page.md): Carry the list's filters, sort and page in the link to a detail page, so Back restores them; accept only a return address inside the app. (rule, stack, web, 1 repo, draft)
-- [Memoize only after measuring](atoms/web/memoize-only-after-measuring.md): Add `memo`, `useMemo` or `useCallback` when the profiler shows a slow render they fix, not as a habit; the React compiler already does most of it. (rule, stack, react, 1 repo, draft)
 - [Native elements before ARIA](atoms/web/native-elements-before-aria.md): Use the HTML element that has the behavior built in (`button`, `a href`, `nav`, `main`, `label`) before adding a role to a `div`. (rule, stack, web, 2 repos, draft)
 - [Never build a sentence from translated pieces](atoms/web/never-build-a-sentence-from-pieces.md): Translate a whole sentence as one message with named placeholders and plural forms; never join fragments or add an "s" in code. (rule, stack, web+i18n, 1 repo, draft)
 - [Never put untrusted text into HTML](atoms/web/never-put-untrusted-text-into-html.md): Show text you did not write with `textContent` or the framework's normal output, never `innerHTML` or `dangerouslySetInnerHTML`; never use `eval`. (rule, stack, web+browser-extension, 3 repos, draft)
@@ -503,17 +515,14 @@ Written by `check_library.py`. Do not edit by hand.
 - [Panes respond to their own width](atoms/web/panes-respond-to-their-own-width.md): Content in a pane the user can resize, or that is reused in places of different width, reflows by container query, not by the width of the window. (rule, stack, web, 1 repo, draft)
 - [Plugins use the host's style variables](atoms/web/plugins-use-the-hosts-style-variables.md): In a plugin, take colors and spacing from the host's CSS variables and put styles in classes with your own prefix, not inline. (rule, stack, css+plugins, 1 repo, draft)
 - [A query key holds every input that changes the result](atoms/web/query-keys-hold-every-input.md): Put every input a query depends on into its cache key, build keys with a shared factory, and after a mutation invalidate every query it can change. (rule, stack, tanstack-query, 2 repos, draft)
-- [Rapid handlers read the latest state](atoms/web/rapid-handlers-read-the-latest-state.md): A handler that can fire again before the next render computes from the latest state through a reducer or an updater function, not from the render's copy. (rule, stack, react, 1 repo, draft)
 - [Refetch when a live event arrives](atoms/web/refetch-when-a-live-event-arrives.md): Treat a realtime event as a sign that something changed and refetch the query; the payload is one bare row without its joined data. (rule, stack, web, 1 repo, draft)
 - [Generated URLs keep working when the app lives under a subpath](atoms/web/relative-urls-for-subpath-mounting.md): When the app may be mounted under a path prefix, never generate a URL that leaves the prefix out; use the framework's prefix-aware helpers. (rule, stack, web, 1 repo, draft)
 - [Respect the reduced-motion setting](atoms/web/respect-reduced-motion.md): When the user's system asks for reduced motion, remove or shorten animations and transitions through a `prefers-reduced-motion` media query. (rule, stack, web, 2 repos, draft)
 - [Send the basic security headers](atoms/web/send-the-basic-security-headers.md): Every response of a site requires HTTPS and states that types are not guessed, who may frame it, what the referrer reveals, and where scripts may come from. (rule, stack, web, 1 repo, draft)
 - [Render static markup on the server](atoms/web/server-render-static-markup.md): In a server-rendered app, JavaScript owns behavior, state and truly dynamic repeated content; page and dialog markup is rendered by the server. (rule, stack, server-rendered-web, 1 repo, draft)
-- [Server data stays out of the UI store](atoms/web/server-state-stays-out-of-the-ui-store.md): Keep fetched data in the query cache only, shareable view state in the URL, and just interface state in the client store; never copy one into another. (rule, stack, react, 2 repos, draft)
 - [Status is never shown by color alone](atoms/web/status-is-never-shown-by-color-alone.md): Every status, error or change of state also has a text label or an icon with a name, so it reads without color. (rule, stack, web, 2 repos, draft)
 - [Status messages are announced](atoms/web/status-messages-are-announced.md): Put loading, saved and result-count messages in a `role="status"` region and urgent errors in `role="alert"`, so that a screen reader says them. (rule, stack, web, 2 repos, draft)
 - [Store formatted text as its source, not as HTML](atoms/web/store-formatted-text-as-source-not-html.md): Save Markdown as written, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML. (rule, stack, web, 1 repo, draft)
-- [Subscribe to the part of the store you show](atoms/web/subscribe-to-the-part-of-the-store-you-show.md): A component reads the client store through its hook with a selector for the fields it shows, never the whole store and never a one-off read. (rule, stack, react, 1 repo, draft)
 - [The page title names the view](atoms/web/the-page-title-names-the-view.md): Each route sets the document title to its own name followed by the product's, matching the visible heading. (rule, stack, web, 1 repo, draft)
 - [The server enforces what the interface hides](atoms/web/the-server-enforces-what-the-interface-hides.md): Hiding or disabling a control by permission is only a convenience; the same permission is checked on the server for every action it protects. (rule, stack, web, 1 repo, draft)
 - [Tracking waits for consent and stops when it is withdrawn](atoms/web/tracking-waits-for-consent-and-stops-with-it.md): Start analytics, marketing or error reporting only after consent, and switch the running client off when the user withdraws it. (rule, stack, web, 2 repos, draft)
@@ -571,3 +580,289 @@ Written by `check_library.py`. Do not edit by hand.
 - [Keep diffs small; do not churn](atoms/writing/smallest-diff-no-churn.md): Fix what is wrong or missing and leave correct text and surrounding code as they are, even where they could be better worded. (rule, universal, 4 repos, draft)
 - [Take today's date from the system](atoms/writing/use-todays-date-from-the-system.md): Use today's date, with its four-digit year, from the environment or the system clock for dates, examples and search ranges; never assume a year. (rule, universal, 8 repos, draft)
 - [Write plainly and specifically](atoms/writing/write-plainly-and-specifically.md): Short sentences with one idea each, the point first and references after it, and the specifics kept: names, counts, exact messages. (rule, universal, 1 repo, draft)
+
+## By stack
+
+The atoms that need a certain language, OS or tool, by each value of `applies_to`. An atom that
+names several is listed under each.
+
+### agent-plugins
+
+- [Raise the version with every plugin change](atoms/tooling/raise-the-version-with-every-plugin-change.md) (tooling)
+
+### bash
+
+- [A script is functions and one call to main](atoms/bash/a-script-is-functions-and-one-call-to-main.md) (bash)
+- [Declare an associative array before anything uses it](atoms/bash/declare-associative-arrays-before-use.md) (bash)
+- [Declare a local variable apart from the command that fills it](atoms/bash/declare-local-apart-from-the-command.md) (bash)
+- [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md) (bash)
+- [Find a file's own folder from BASH_SOURCE](atoms/bash/find-the-script-folder-from-bash-source.md) (bash)
+- [Give commands that can hang a timeout](atoms/bash/give-commands-that-can-hang-a-timeout.md) (bash)
+- [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md) (bash)
+- [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md) (bash)
+- [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md) (bash)
+- [Prompts and messages go to standard error](atoms/bash/messages-for-people-go-to-stderr.md) (bash)
+- [Never use printed file names as a list](atoms/bash/never-parse-ls-or-find-output.md) (bash)
+- [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md) (bash)
+- [Prefix the names in a function that returns by variable name](atoms/bash/prefix-the-names-in-functions-that-return-by-name.md) (bash)
+- [Quote every expansion and build lists in arrays](atoms/bash/quote-expansions-and-build-lists-in-arrays.md) (bash)
+- [Quote the heredoc delimiter unless you want expansion](atoms/bash/quote-the-heredoc-delimiter.md) (bash)
+- [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md) (bash)
+- [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md) (bash)
+- [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
+- [Strict mode in scripts, explicit checks in libraries](atoms/bash/strict-mode-in-scripts-explicit-checks-in-libraries.md) (bash)
+- [Temporary files come from mktemp](atoms/bash/temporary-files-come-from-mktemp.md) (bash)
+- [Check that a value is a number before doing arithmetic with it](atoms/bash/validate-a-number-before-arithmetic.md) (bash)
+- [Text with backslashes does not go through the shell](atoms/tooling/no-backslash-text-through-the-shell.md) (tooling)
+- [Refuse shell commands that pass backslash text to a writer](atoms/tooling/refuse-backslash-text-in-shell-commands.md) (tooling)
+
+### browser-extension
+
+- [Mock the host API in one setup file](atoms/testing/mock-the-host-api-in-one-setup-file.md) (testing)
+- [An extension's service worker keeps no state in memory](atoms/web/extension-workers-keep-no-state-in-memory.md) (web)
+- [Extensions ask for the fewest permissions](atoms/web/extensions-ask-for-the-fewest-permissions.md) (web)
+- [Never put untrusted text into HTML](atoms/web/never-put-untrusted-text-into-html.md) (web)
+- [No folder that starts with an underscore in an extension](atoms/web/no-underscore-folders-in-an-extension.md) (web)
+
+### claude-code
+
+- [Ask the user before a command that touches the index](atoms/git/ask-before-index-commands.md) (git)
+- [Refuse a plain move or delete of a tracked file](atoms/git/refuse-plain-move-or-delete-of-tracked-files.md) (git)
+- [Load key definitions at the start of a session](atoms/meta/load-key-definitions-at-session-start.md) (meta)
+- [Refuse writes into a read-only folder](atoms/safety/refuse-writes-to-read-only-paths.md) (safety)
+- [A monitoring hook never blocks the session](atoms/tooling/a-monitoring-hook-never-blocks-the-session.md) (tooling)
+- [Text with backslashes does not go through the shell](atoms/tooling/no-backslash-text-through-the-shell.md) (tooling)
+- [Refuse shell commands that pass backslash text to a writer](atoms/tooling/refuse-backslash-text-in-shell-commands.md) (tooling)
+- [Scratch files go only under the scratch folder](atoms/tooling/scratch-files-only-under-the-scratch-folder.md) (tooling)
+- [Search the deferred tools before calling a tool missing](atoms/tooling/search-deferred-tools-before-calling-one-missing.md) (tooling)
+- [Shape commands to match the approved permission rule](atoms/tooling/shape-commands-to-match-the-allow-list.md) (tooling)
+
+### cron
+
+- [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
+
+### css
+
+- [Plugins use the host's style variables](atoms/web/plugins-use-the-hosts-style-variables.md) (web)
+
+### cursor
+
+- [A stop hook checks that the app still loads](atoms/tooling/stop-hook-checks-the-running-app.md) (tooling)
+
+### docker
+
+- [Run commands inside the existing dev container](atoms/tooling/run-commands-in-the-existing-dev-container.md) (tooling)
+
+### github
+
+- [Read CI failures from the summary first](atoms/tooling/read-ci-failures-from-the-summary-first.md) (tooling)
+- [File the issue yourself, after searching for duplicates](atoms/workflow/file-the-issue-yourself-after-a-duplicate-search.md) (workflow)
+
+### github-actions
+
+- [The deploy job builds only the commit CI passed](atoms/safety/deploy-only-the-commit-ci-passed.md) (safety)
+
+### i18n
+
+- [Never build a sentence from translated pieces](atoms/web/never-build-a-sentence-from-pieces.md) (web)
+
+### javascript
+
+- [No test-only hooks in production code](atoms/code/no-test-hooks-in-production-code.md) (code)
+- [Run fake timers to the end and assert the outcome](atoms/testing/assert-outcomes-not-timer-steps.md) (testing)
+- [Assert async errors so that the test cannot pass silently](atoms/testing/assert-rejections-so-they-cannot-pass-silently.md) (testing)
+- [const by default, strict equality always](atoms/typescript/const-and-strict-equality.md) (typescript)
+- [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
+- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
+
+### jest
+
+- [Mock only the part you replace](atoms/testing/mock-only-the-part-you-replace.md) (testing)
+
+### nodejs
+
+- [Child-process handlers act once and clean up](atoms/code/child-process-handlers-settle-once.md) (code)
+- [Clean up before process.exit](atoms/code/clean-up-before-process-exit.md) (code)
+
+### npm
+
+- [Run the installed tool, not a bare npx](atoms/tooling/run-the-installed-tool-not-a-bare-npx.md) (tooling)
+
+### openspec
+
+- [The planning tool's config carries the rules for its artifacts](atoms/meta/planning-tool-config-carries-artifact-rules.md) (meta)
+
+### playwright
+
+- [End-to-end tests assert real visibility](atoms/web/e2e-asserts-real-visibility.md) (web)
+
+### playwright-mcp
+
+- [One isolated browser per agent session](atoms/tooling/one-isolated-browser-per-agent-session.md) (tooling)
+
+### plugins
+
+- [Mock the host API in one setup file](atoms/testing/mock-the-host-api-in-one-setup-file.md) (testing)
+- [Plugins use the host's style variables](atoms/web/plugins-use-the-hosts-style-variables.md) (web)
+
+### postgres
+
+- [An update policy needs a select policy](atoms/postgres/an-update-policy-needs-a-select-policy.md) (postgres)
+- [Audit columns are stamped by the database](atoms/postgres/audit-columns-are-stamped-by-the-database.md) (postgres)
+- [Check every query when a policy changes](atoms/postgres/check-every-query-when-a-policy-changes.md) (postgres)
+- [Compare the whole contract when a function replaces a query](atoms/postgres/compare-the-contract-when-a-function-replaces-a-query.md) (postgres)
+- [Grant access in the migration itself](atoms/postgres/grant-access-in-the-migration-itself.md) (postgres)
+- [Limit which columns a role may change](atoms/postgres/limit-which-columns-a-role-may-change.md) (postgres)
+- [Merge duplicates before a stricter unique index](atoms/postgres/merge-duplicates-before-a-stricter-unique-index.md) (postgres)
+- [One lock target per migration file](atoms/postgres/one-lock-target-per-migration-file.md) (postgres)
+- [Repeat a partial index's condition in the query](atoms/postgres/repeat-a-partial-indexs-condition-in-the-query.md) (postgres)
+- [Roles that act can write the audit log](atoms/postgres/roles-that-act-can-write-the-audit-log.md) (postgres)
+- [Set function options in the definition, never by ALTER](atoms/postgres/set-function-options-in-the-definition.md) (postgres)
+- [Write row-level security policies that stay fast](atoms/supabase/fast-row-level-security-policies.md) (supabase)
+- [Never authorize from data the user can edit](atoms/supabase/never-authorize-from-data-the-user-can-edit.md) (supabase)
+
+### python
+
+- [No test-only hooks in production code](atoms/code/no-test-hooks-in-production-code.md) (code)
+- [Every Python definition gets a docstring](atoms/python/docstrings-on-everything.md) (python)
+- [The linter enforces docstrings](atoms/python/lint-enforces-docstrings.md) (python)
+- [Run Python in the project's environment](atoms/python/run-python-in-the-projects-environment.md) (python)
+
+### rails
+
+- [Partials declare their locals](atoms/rails/partials-declare-their-locals.md) (rails)
+- [Permitted parameters belong to controllers](atoms/rails/permitted-params-live-in-controllers.md) (rails)
+- [Let the database do the querying](atoms/rails/query-through-active-record.md) (rails)
+- [Rules about what a record may hold are model validations](atoms/rails/record-rules-are-model-validations.md) (rails)
+
+### react
+
+- [Callbacks stay out of effect dependencies](atoms/react/callbacks-stay-out-of-effect-dependencies.md) (react)
+- [Error boundaries at the page, the section and the list item](atoms/react/error-boundaries-at-page-section-and-item.md) (react)
+- [Memoize only after measuring](atoms/react/memoize-only-after-measuring.md) (react)
+- [Rapid handlers read the latest state](atoms/react/rapid-handlers-read-the-latest-state.md) (react)
+- [Server data stays out of the UI store](atoms/react/server-state-stays-out-of-the-ui-store.md) (react)
+- [Subscribe to the part of the store you show](atoms/react/subscribe-to-the-part-of-the-store-you-show.md) (react)
+- [An automated accessibility check in component and page tests](atoms/testing/axe-check-in-component-and-page-tests.md) (testing)
+- [No snapshots of whole components](atoms/testing/no-snapshots-of-components.md) (testing)
+- [Element ids are unique for each instance](atoms/web/ids-are-unique-per-instance.md) (web)
+
+### ruby
+
+- [No test-only hooks in production code](atoms/code/no-test-hooks-in-production-code.md) (code)
+
+### server-rendered-web
+
+- [Render static markup on the server](atoms/web/server-render-static-markup.md) (web)
+
+### supabase
+
+- [An update policy needs a select policy](atoms/postgres/an-update-policy-needs-a-select-policy.md) (postgres)
+- [Check every query when a policy changes](atoms/postgres/check-every-query-when-a-policy-changes.md) (postgres)
+- [Roles that act can write the audit log](atoms/postgres/roles-that-act-can-write-the-audit-log.md) (postgres)
+- [A write confirms the row it changed](atoms/supabase/a-write-confirms-the-row-it-changed.md) (supabase)
+- [Ask the server who the user is before sensitive work](atoms/supabase/ask-the-server-who-the-user-is-before-sensitive-work.md) (supabase)
+- [Give each subscription its own name and watch its status](atoms/supabase/each-subscription-has-a-name-and-a-watched-status.md) (supabase)
+- [Write row-level security policies that stay fast](atoms/supabase/fast-row-level-security-policies.md) (supabase)
+- [Never authorize from data the user can edit](atoms/supabase/never-authorize-from-data-the-user-can-edit.md) (supabase)
+- [Escape and quote user input in PostgREST filters](atoms/supabase/quote-values-in-postgrest-filters.md) (supabase)
+- [Row-level security on every exposed table](atoms/supabase/row-level-security-on-every-exposed-table.md) (supabase)
+- [The service key never reaches a client](atoms/supabase/the-service-key-never-reaches-a-client.md) (supabase)
+
+### systemd
+
+- [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
+
+### tailwind
+
+- [No @apply in Tailwind](atoms/web/no-apply-in-tailwind.md) (web)
+- [Write Tailwind class names in full](atoms/web/write-tailwind-class-names-in-full.md) (web)
+
+### tanstack-query
+
+- [A fresh query client for each test](atoms/testing/fresh-query-client-per-test.md) (testing)
+- [A query key holds every input that changes the result](atoms/web/query-keys-hold-every-input.md) (web)
+
+### terminal
+
+- [Drive an interactive terminal program through a pseudo-terminal](atoms/tooling/drive-a-terminal-program-through-a-pty.md) (tooling)
+
+### typescript
+
+- [No test-only hooks in production code](atoms/code/no-test-hooks-in-production-code.md) (code)
+- [Run fake timers to the end and assert the outcome](atoms/testing/assert-outcomes-not-timer-steps.md) (testing)
+- [Assert async errors so that the test cannot pass silently](atoms/testing/assert-rejections-so-they-cannot-pass-silently.md) (testing)
+- [No .ts and .tsx test files of the same name side by side](atoms/testing/no-ts-and-tsx-tests-of-the-same-name.md) (testing)
+- [Changes to a public interface show up in review](atoms/tooling/public-interface-changes-show-up-in-review.md) (tooling)
+- [Check what an index returns](atoms/typescript/check-what-an-index-returns.md) (typescript)
+- [const by default, strict equality always](atoms/typescript/const-and-strict-equality.md) (typescript)
+- [Use `@ts-expect-error`, never `@ts-ignore`](atoms/typescript/expect-type-errors-do-not-ignore-them.md) (typescript)
+- [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
+- [No `any` in new TypeScript](atoms/typescript/no-any-in-typescript.md) (typescript)
+- [No non-null assertions](atoms/typescript/no-non-null-assertions.md) (typescript)
+- [No suppression of type errors at all](atoms/typescript/no-type-error-suppression-at-all.md) (typescript)
+- [One tag field tells the variants apart](atoms/typescript/one-tag-field-tells-variants-apart.md) (typescript)
+- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
+
+### vitest
+
+- [Mock only the part you replace](atoms/testing/mock-only-the-part-you-replace.md) (testing)
+
+### vue
+
+- [No snapshots of whole components](atoms/testing/no-snapshots-of-components.md) (testing)
+
+### web
+
+- [Ask the server who the user is before sensitive work](atoms/supabase/ask-the-server-who-the-user-is-before-sensitive-work.md) (supabase)
+- [Prepare browser tests through the API](atoms/testing/prepare-browser-tests-through-the-api.md) (testing)
+- [A health check after each deploy](atoms/tooling/health-check-after-a-deploy.md) (tooling)
+- [A stop hook checks that the app still loads](atoms/tooling/stop-hook-checks-the-running-app.md) (tooling)
+- [Verify that the built bundle holds its settings](atoms/tooling/verify-the-bundle-holds-its-settings.md) (tooling)
+- [A reload works on every client-side route](atoms/web/a-reload-works-on-every-client-side-route.md) (web)
+- [A route guard waits for the sign-in check](atoms/web/a-route-guard-waits-for-the-sign-in-check.md) (web)
+- [A skip link comes first](atoms/web/a-skip-link-comes-first.md) (web)
+- [Actions shown on hover stay visible on touch](atoms/web/actions-shown-on-hover-stay-visible-on-touch.md) (web)
+- [Buttons state their type](atoms/web/buttons-state-their-type.md) (web)
+- [Cache hashed files for good, and the page never](atoms/web/cache-hashed-files-for-good-and-the-page-never.md) (web)
+- [Cancel the request that was overtaken](atoms/web/cancel-the-request-that-was-overtaken.md) (web)
+- [Check a link's protocol before rendering it](atoms/web/check-a-links-protocol-before-rendering-it.md) (web)
+- [Check a response before parsing it as JSON](atoms/web/check-a-response-before-parsing-it-as-json.md) (web)
+- [Check that UI is visible, not only present](atoms/web/check-rendered-visibility-not-presence.md) (web)
+- [Clear stored auth state on sign-out and failed refresh](atoms/web/clear-stored-auth-on-sign-out.md) (web)
+- [Use the design's variables and utilities, not literal values](atoms/web/design-tokens-not-literals.md) (web)
+- [Dialogs hold the focus and give it back](atoms/web/dialogs-hold-the-focus-and-give-it-back.md) (web)
+- [End-to-end tests assert real visibility](atoms/web/e2e-asserts-real-visibility.md) (web)
+- [Errors are tied to their field](atoms/web/errors-are-tied-to-their-field.md) (web)
+- [Fix horizontal overflow at the flex item, not on the body](atoms/web/fix-overflow-at-the-flex-item.md) (web)
+- [A generic sign-in error only for wrong credentials](atoms/web/generic-message-only-for-wrong-credentials.md) (web)
+- [Give stored state a version](atoms/web/give-stored-state-a-version.md) (web)
+- [Headings do not skip levels](atoms/web/headings-do-not-skip-levels.md) (web)
+- [Element ids are unique for each instance](atoms/web/ids-are-unique-per-instance.md) (web)
+- [Images get a reserved slot](atoms/web/images-get-a-reserved-slot.md) (web)
+- [A list keeps its state when the user comes back from a detail page](atoms/web/list-state-survives-the-detail-page.md) (web)
+- [Native elements before ARIA](atoms/web/native-elements-before-aria.md) (web)
+- [Never build a sentence from translated pieces](atoms/web/never-build-a-sentence-from-pieces.md) (web)
+- [Never put untrusted text into HTML](atoms/web/never-put-untrusted-text-into-html.md) (web)
+- [Never restore permissions from storage](atoms/web/never-restore-permissions-from-storage.md) (web)
+- [New UI meets WCAG AA and works by keyboard](atoms/web/new-ui-meets-wcag-aa.md) (web)
+- [One place reports an error](atoms/web/one-place-reports-an-error.md) (web)
+- [Only the data layer calls the backend](atoms/web/only-the-data-layer-calls-the-backend.md) (web)
+- [Optimistic updates roll back on failure](atoms/web/optimistic-updates-roll-back.md) (web)
+- [Outside links and images do not leak the page](atoms/web/outside-links-and-images-do-not-leak-the-page.md) (web)
+- [Panes respond to their own width](atoms/web/panes-respond-to-their-own-width.md) (web)
+- [Refetch when a live event arrives](atoms/web/refetch-when-a-live-event-arrives.md) (web)
+- [Generated URLs keep working when the app lives under a subpath](atoms/web/relative-urls-for-subpath-mounting.md) (web)
+- [Respect the reduced-motion setting](atoms/web/respect-reduced-motion.md) (web)
+- [Send the basic security headers](atoms/web/send-the-basic-security-headers.md) (web)
+- [Status is never shown by color alone](atoms/web/status-is-never-shown-by-color-alone.md) (web)
+- [Status messages are announced](atoms/web/status-messages-are-announced.md) (web)
+- [Store formatted text as its source, not as HTML](atoms/web/store-formatted-text-as-source-not-html.md) (web)
+- [The page title names the view](atoms/web/the-page-title-names-the-view.md) (web)
+- [The server enforces what the interface hides](atoms/web/the-server-enforces-what-the-interface-hides.md) (web)
+- [Tracking waits for consent and stops when it is withdrawn](atoms/web/tracking-waits-for-consent-and-stops-with-it.md) (web)
+- [Undefined CSS variables fail the check](atoms/web/undefined-css-variables-fail-the-check.md) (web)
+
+### windows
+
+- [A program left running comes from a build folder of its own](atoms/tooling/long-running-builds-get-their-own-build-folder.md) (tooling)

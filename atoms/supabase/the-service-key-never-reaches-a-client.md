@@ -1,5 +1,5 @@
 ---
-id: database/the-service-key-never-reaches-a-client
+id: supabase/the-service-key-never-reaches-a-client
 title: The service key never reaches a client
 kind: rule
 summary: Ship only the publishable key in a browser, app or extension; the service key passes every access rule and stays on the server.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/row-level-security-on-every-exposed-table
+  - supabase/row-level-security-on-every-exposed-table
   - safety/no-secrets-get-committed
 enforced_by: []
 status: draft

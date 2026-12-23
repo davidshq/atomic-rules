@@ -1,5 +1,5 @@
 ---
-id: database/fast-row-level-security-policies
+id: supabase/fast-row-level-security-policies
 title: Write row-level security policies that stay fast
 kind: rule
 summary: Index the columns policies use, wrap `auth.uid()` in a select, and move a check over three or more tables into a security definer function.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/row-level-security-on-every-exposed-table
+  - supabase/row-level-security-on-every-exposed-table
 enforced_by: []
 status: draft
 ---
@@ -33,7 +33,7 @@ with ten rows can make each request slow on a table with a million.
 ## Notes
 
 The source gives 50 to 100 ms as the point at which to optimize. The sentence on `search_path` was
-added here; see `database/set-function-options-in-the-definition`.
+added here; see `postgres/set-function-options-in-the-definition`.
 
 Added in review (2026-12-23), not in the source: keeping the function out of an exposed schema.
 

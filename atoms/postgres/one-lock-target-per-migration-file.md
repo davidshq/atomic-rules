@@ -1,11 +1,11 @@
 ---
-id: database/one-lock-target-per-migration-file
+id: postgres/one-lock-target-per-migration-file
 title: One lock target per migration file
 kind: rule
 summary: A migration that alters an existing table holds only a lock timeout and that one alter; backfills, indexes and validation each go in later files.
 scope: stack
 applies_to: [postgres]
-tags: [migrations, locks, postgres]
+tags: [migrations, locks]
 params:
   lock_timeout: how long an alter may wait for its lock before failing, such as 5s
 requires: []

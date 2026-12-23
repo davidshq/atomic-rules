@@ -1,5 +1,5 @@
 ---
-id: web/callbacks-stay-out-of-effect-dependencies
+id: react/callbacks-stay-out-of-effect-dependencies
 title: Callbacks stay out of effect dependencies
 kind: rule
 summary: A hook that takes a callback or an options object keeps the latest one in a ref; as an effect dependency it would rerun the effect on every render.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/each-subscription-has-a-name-and-a-watched-status
+  - supabase/each-subscription-has-a-name-and-a-watched-status
   - code/release-what-you-register
 enforced_by: []
 status: draft

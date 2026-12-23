@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/ask-the-server-who-the-user-is-before-sensitive-work
+  - supabase/ask-the-server-who-the-user-is-before-sensitive-work
   - web/clear-stored-auth-on-sign-out
   - code/validate-data-where-it-enters
 enforced_by: []

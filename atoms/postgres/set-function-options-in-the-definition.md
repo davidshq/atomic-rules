@@ -1,11 +1,11 @@
 ---
-id: database/set-function-options-in-the-definition
+id: postgres/set-function-options-in-the-definition
 title: Set function options in the definition, never by ALTER
 kind: rule
 summary: Put a function's search_path and other SET options inside CREATE FUNCTION; a later CREATE OR REPLACE drops any option applied by ALTER FUNCTION.
 scope: stack
 applies_to: [postgres]
-tags: [postgres, functions, security]
+tags: [functions, security]
 params: {}
 requires: []
 conflicts: []

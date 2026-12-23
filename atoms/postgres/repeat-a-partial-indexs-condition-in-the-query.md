@@ -1,5 +1,5 @@
 ---
-id: database/repeat-a-partial-indexs-condition-in-the-query
+id: postgres/repeat-a-partial-indexs-condition-in-the-query
 title: Repeat a partial index's condition in the query
 kind: rule
 summary: To use a partial index, a query must state the index's condition itself; a check hidden inside a function does not count, so comment the repetition.

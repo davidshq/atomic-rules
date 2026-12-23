@@ -49,7 +49,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | testing, no mandatory 100% coverage; no E2E framework | skipped |  | choices for one package |
 | skill pragmatic-rating | new | review/rate-each-item-for-priority | with mac-store-crawler |
 | skill review-changes | new | review/review-the-sessions-own-changes | with mac-ai |
-| skill typescript-conventions, validation, numbers, URLs | new | code/validate-data-where-it-enters, code/parse-numbers-strictly |  |
+| skill typescript-conventions, validation, numbers, URLs | new | code/validate-data-where-it-enters, typescript/parse-numbers-strictly |  |
 | skill typescript-conventions, != null; ensureArray | skipped |  | style; mac-store-crawler forbids `!= null` |
 | ci.yml, integration job; weekly-tests.yml | new | testing/live-api-tests-are-scheduled-and-do-not-block | guard |
 | security-audit.yml | new | tooling/scheduled-dependency-audit | guard |

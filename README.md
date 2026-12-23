@@ -10,7 +10,8 @@ failure that prompted them. You pick the atoms you want, and they are rendered i
 agents read.
 
 Browse the rules in [INDEX.md](INDEX.md), by domain: git, testing, code, review, safety, workflow,
-writing, docs, sourcing, tooling, meta (how rules are kept), and a few stacks.
+writing, docs, sourcing, tooling, meta (how rules are kept), and a few stacks. Its last section lists
+the atoms by stack.
 
 ## What an atom looks like
 

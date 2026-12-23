@@ -1,5 +1,5 @@
 ---
-id: web/memoize-only-after-measuring
+id: react/memoize-only-after-measuring
 title: Memoize only after measuring
 kind: rule
 summary: Add `memo`, `useMemo` or `useCallback` when the profiler shows a slow render they fix, not as a habit; the React compiler already does most of it.
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/build-the-smallest-thing-that-meets-the-request
-  - web/callbacks-stay-out-of-effect-dependencies
+  - react/callbacks-stay-out-of-effect-dependencies
 enforced_by: []
 status: draft
 ---

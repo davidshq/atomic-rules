@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/set-function-options-in-the-definition
+  - postgres/set-function-options-in-the-definition
   - testing/guard-non-behavioral-code-structurally
   - database/commit-a-stamped-schema-snapshot
 enforced_by: []

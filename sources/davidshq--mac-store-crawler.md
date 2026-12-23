@@ -86,7 +86,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | Common Crawl 403; errors need statusCode | new | code/retries-are-bounded-and-only-for-transient-errors |  |
 | fetch and res.json(); 302 embeds the login | new | web/check-a-response-before-parsing-it-as-json | incidents |
 | Native fetch | new | sourcing/check-maintenance-before-adding-a-dependency | prefer the platform's own API |
-| Strict numeric validation | new | code/parse-numbers-strictly | incident |
+| Strict numeric validation | new | typescript/parse-numbers-strictly | incident |
 | Reset singletons | new | testing/reset-module-singletons-between-tests | incident |
 | Never use the production catalog in tests | new | safety/name-the-production-database-even-when-it-is-local | the same rule as CLAUDE.md, not cited again |
 | Controller mocks; module relocation | new | testing/mocks-match-the-real-shape | incidents |
@@ -121,7 +121,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-each-side-of-a-compound-condition |  |
 | docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/a-number-shows-where-it-comes-from |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/one-rate-budget-for-all-callers |  |
-| docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | code/parse-numbers-strictly |  |
+| docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | typescript/parse-numbers-strictly |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
 | CODE_STANDARDS.md, naming, imports, formatting, commit types, "Failed to" prefix | skipped |  | house style |
 | DB_FACADE.md; DEPENDENCY_INJECTION.md | skipped |  | the interface of one module; an injection container, which code/no-test-hooks-in-production-code argues against |

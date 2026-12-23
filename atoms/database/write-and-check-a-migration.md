@@ -15,7 +15,7 @@ requires: []
 conflicts: []
 related:
   - database/migrations-are-immutable-once-created
-  - database/one-lock-target-per-migration-file
+  - postgres/one-lock-target-per-migration-file
   - database/commit-a-stamped-schema-snapshot
   - database/find-every-function-that-checks-a-rule
   - database/classify-each-migration-before-promoting

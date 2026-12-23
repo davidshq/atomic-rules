@@ -1,5 +1,5 @@
 ---
-id: database/an-update-policy-needs-a-select-policy
+id: postgres/an-update-policy-needs-a-select-policy
 title: An update policy needs a select policy
 kind: rule
 summary: A table whose users may update rows also needs a select policy for those rows; without it an update changes nothing and reports no error.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/row-level-security-on-every-exposed-table
+  - supabase/row-level-security-on-every-exposed-table
 enforced_by: []
 status: draft
 ---

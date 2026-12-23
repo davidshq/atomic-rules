@@ -1,5 +1,5 @@
 ---
-id: web/each-subscription-has-a-name-and-a-watched-status
+id: supabase/each-subscription-has-a-name-and-a-watched-status
 title: Give each subscription its own name and watch its status
 kind: rule
 summary: Each component instance opens its realtime channel under a unique name, watches its status, and removes the channel on unmount.

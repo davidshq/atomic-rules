@@ -1,5 +1,5 @@
 ---
-id: database/never-authorize-from-data-the-user-can-edit
+id: supabase/never-authorize-from-data-the-user-can-edit
 title: Never authorize from data the user can edit
 kind: rule
 summary: Access rules read roles from server-controlled data such as `app_metadata` or a table, never from `user_metadata`, which users can change.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/row-level-security-on-every-exposed-table
+  - supabase/row-level-security-on-every-exposed-table
   - database/find-every-function-that-checks-a-rule
 enforced_by: []
 status: draft

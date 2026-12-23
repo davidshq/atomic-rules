@@ -293,6 +293,8 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
         errors.append("needs a `## Why` section")
     if meta.get("scope") not in SCOPES:
         errors.append(f"`scope` must be one of {sorted(SCOPES)}")
+    if not isinstance(meta.get("applies_to") or [], list):
+        errors.append("`applies_to` must be a list, such as `[react]`")
     if meta.get("scope") == "stack" and not meta.get("applies_to"):
         errors.append("`scope: stack` needs `applies_to`")
     if "git" in (meta.get("applies_to") or []):
@@ -340,7 +342,7 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
 
 
 def render_index(atoms: dict[str, dict]) -> str:
-    """Render INDEX.md: one line per atom, grouped by domain."""
+    """Render INDEX.md: one line per atom, grouped by domain, then links grouped by stack."""
     out = [
         "# Index of atoms",
         "",
@@ -364,6 +366,17 @@ def render_index(atoms: dict[str, dict]) -> str:
         if meta.get("status") == "draft":
             facts.append("draft")
         out.append(f"- [{meta.get('title')}](atoms/{atom_id}.md): {meta.get('summary')} ({', '.join(facts)})")
+
+    stacks: dict[str, list[str]] = {}
+    for atom_id in sorted(atoms):
+        for stack in atoms[atom_id].get("applies_to") or []:
+            stacks.setdefault(str(stack), []).append(atom_id)
+    out += ["", "## By stack", "",
+            "The atoms that need a certain language, OS or tool, by each value of `applies_to`. An atom that",
+            "names several is listed under each."]
+    for stack in sorted(stacks):
+        out += ["", f"### {stack}", ""]
+        out += [f"- [{atoms[i].get('title')}](atoms/{i}.md) ({i.split('/')[0]})" for i in stacks[stack]]
     return "\n".join(out) + "\n"
 
 

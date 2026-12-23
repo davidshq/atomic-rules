@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - typescript/no-any-in-typescript
-  - code/parse-numbers-strictly
+  - typescript/parse-numbers-strictly
 enforced_by: []
 status: draft
 ---

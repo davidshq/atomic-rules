@@ -75,8 +75,8 @@ files of their own.
 | security, Environment variables, third bullet | new | code/read-settings-through-one-module | with mac-store-crawler |
 | security, Dependency security | new | tooling/scheduled-dependency-audit | the mechanism is in app-store-scraper-ts |
 | security, XSS, PII, client rate limiting, the rest | skipped |  | general web security advice, or tied to one app's helper |
-| supabase, Row Level Security | split | database/row-level-security-on-every-exposed-table, database/fast-row-level-security-policies | whether, and how to keep it fast |
-| supabase, PostgREST Filter Sanitization | new | database/quote-values-in-postgrest-filters |  |
+| supabase, Row Level Security | split | supabase/row-level-security-on-every-exposed-table, supabase/fast-row-level-security-policies | whether, and how to keep it fast |
+| supabase, PostgREST Filter Sanitization | new | supabase/quote-values-in-postgrest-filters |  |
 | supabase, Migration Immutability | new | database/migrations-are-immutable-once-created | conflicts with database/migrations-harden-when-another-database-runs-them |
 | supabase, client, queries, real-time, performance | skipped |  | a summary of the product's documentation |
 | testing, Vitest without RTL, never against production | new | safety/name-the-production-database-even-when-it-is-local | the incident is in mac-store-crawler |
@@ -88,8 +88,8 @@ files of their own.
 | testing, the rest | skipped |  | general Testing Library and Playwright practice |
 | accessibility, principles, keyboard, contrast | merged | web/new-ui-meets-wcag-aa | visible focus added |
 | accessibility, ARIA and form examples | skipped |  | a tutorial |
-| react, State Management; zustand, stores and Query | new | web/server-state-stays-out-of-the-ui-store |  |
-| react, Error boundary patterns | new | web/error-boundaries-at-page-section-and-item |  |
+| react, State Management; zustand, stores and Query | new | react/server-state-stays-out-of-the-ui-store |  |
+| react, Error boundary patterns | new | react/error-boundaries-at-page-section-and-item |  |
 | react, callbacks in refs, focus only on open | skipped |  | a framework idiom |
 | react, hooks, performance, router, the rest | skipped |  | a tutorial |
 | tanstack-query, Query keys | new | web/query-keys-hold-every-input |  |
@@ -125,7 +125,7 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | .cursor/rules/typescript-standards.mdc, Discriminated unions for error shapes; Discriminated unions (state and data) | new | typescript/one-tag-field-tells-variants-apart |  |
 | .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac |
 | .cursor/rules/zustand-standards.mdc, Persistence | new | web/give-stored-state-a-version |  |
-| .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | web/subscribe-to-the-part-of-the-store-you-show |  |
+| .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/subscribe-to-the-part-of-the-store-you-show |  |
 | github-issues, monthly-review commands | skipped |  | already procedures: workflow/file-the-issue-yourself-after-a-duplicate-search, meta/review-the-rules-and-dependencies-periodically |
 | no-tests-review, quick-review, review-session-changes commands | skipped |  | covered by the review atoms, which already cite it |
 | react, lazy routes, image fallbacks, performance targets, prefetching; tailwind, the rest | skipped |  | general framework advice, with no case where an agent got it wrong |

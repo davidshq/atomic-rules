@@ -1,5 +1,5 @@
 ---
-id: database/check-every-query-when-a-policy-changes
+id: postgres/check-every-query-when-a-policy-changes
 title: Check every query when a policy changes
 kind: rule
 summary: Before changing a row-level security policy, find all queries on that table and check each for every role; a hidden row causes no error, only a wrong result.
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - database/find-every-function-that-checks-a-rule
-  - database/row-level-security-on-every-exposed-table
+  - supabase/row-level-security-on-every-exposed-table
 enforced_by: []
 status: draft
 ---

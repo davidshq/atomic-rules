@@ -1,5 +1,5 @@
 ---
-id: database/merge-duplicates-before-a-stricter-unique-index
+id: postgres/merge-duplicates-before-a-stricter-unique-index
 title: Merge duplicates before a stricter unique index
 kind: rule
 summary: Before a migration makes a uniqueness rule stricter, such as ignoring case, merge the rows that would now collide, with everything that refers to them.
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - database/classify-each-migration-before-promoting
-  - database/one-lock-target-per-migration-file
+  - postgres/one-lock-target-per-migration-file
 enforced_by: []
 status: draft
 ---

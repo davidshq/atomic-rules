@@ -203,3 +203,17 @@ one check, and name those files in `## Notes`. Copy code only from a repo whose 
 Start with these, and add one only when several atoms need it: `git`, `testing`, `writing`, `docs`,
 `review`, `safety`, `workflow`, `sourcing` (where a claim comes from), `meta` (how rules are kept), and a
 domain per stack (`rust`, `python`, `windows`). A topic narrower than a domain is a tag.
+
+When an atom fits both a topic and a stack that has a domain:
+
+- The stack's domain wins over `code`, `web` and `database`, if the atom needs that stack. An atom that
+  only names the stack as an example, or holds in other stacks as well, stays with the topic. The
+  `typescript` domain covers plain JavaScript too, so an atom for both is in `typescript`.
+- Any other topic wins over the stack. A testing rule for React is in `testing`.
+- Between two stacks where one builds on the other, take the narrower one only if the atom needs it: a
+  rule that holds on plain PostgreSQL is in `postgres`, one that needs Supabase's own functions, keys or
+  client is in `supabase`.
+
+`INDEX.md` also lists the atoms by each value of `applies_to`, so a stack's atoms can be found whatever
+their domain. Moving an atom changes its `id` and breaks the manifests that list it, so move one only for
+a good reason, and update every reference to it.

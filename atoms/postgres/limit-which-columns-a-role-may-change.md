@@ -1,5 +1,5 @@
 ---
-id: database/limit-which-columns-a-role-may-change
+id: postgres/limit-which-columns-a-role-may-change
 title: Limit which columns a role may change
 kind: rule
 summary: Row-level security decides about rows, not columns; where roles may change different fields, a trigger or a column grant refuses the others.
@@ -10,8 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/audit-columns-are-stamped-by-the-database
-  - database/row-level-security-on-every-exposed-table
+  - postgres/audit-columns-are-stamped-by-the-database
+  - supabase/row-level-security-on-every-exposed-table
   - web/the-server-enforces-what-the-interface-hides
 enforced_by: []
 status: draft

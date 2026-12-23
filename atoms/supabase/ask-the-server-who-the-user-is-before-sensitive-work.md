@@ -1,5 +1,5 @@
 ---
-id: web/ask-the-server-who-the-user-is-before-sensitive-work
+id: supabase/ask-the-server-who-the-user-is-before-sensitive-work
 title: Ask the server who the user is before sensitive work
 kind: rule
 summary: Use the locally stored session only to show the interface; before a sensitive action, have the auth server confirm the user.
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - web/clear-stored-auth-on-sign-out
-  - database/never-authorize-from-data-the-user-can-edit
+  - supabase/never-authorize-from-data-the-user-can-edit
 enforced_by: []
 status: draft
 ---

@@ -1,5 +1,5 @@
 ---
-id: database/row-level-security-on-every-exposed-table
+id: supabase/row-level-security-on-every-exposed-table
 title: Row-level security on every exposed table
 kind: rule
 summary: Turn on row-level security for each table in a schema the API exposes, in the migration that creates it, and test its policies as each kind of user.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/fast-row-level-security-policies
+  - supabase/fast-row-level-security-policies
 enforced_by: []
 status: draft
 ---

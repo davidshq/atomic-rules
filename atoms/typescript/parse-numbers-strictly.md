@@ -1,5 +1,5 @@
 ---
-id: code/parse-numbers-strictly
+id: typescript/parse-numbers-strictly
 title: Parse numbers from users strictly
 kind: rule
 summary: Reject input that is not entirely a number; `parseInt` turns "250abc" into 250, so a typo is saved as a value nobody entered.

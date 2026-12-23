@@ -1,5 +1,5 @@
 ---
-id: database/audit-columns-are-stamped-by-the-database
+id: postgres/audit-columns-are-stamped-by-the-database
 title: Audit columns are stamped by the database
 kind: rule
 summary: Columns such as `reviewed_by` are set by a trigger from the signed-in user, and a value the client sends for them is refused or overwritten.
@@ -10,8 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/limit-which-columns-a-role-may-change
-  - database/roles-that-act-can-write-the-audit-log
+  - postgres/limit-which-columns-a-role-may-change
+  - postgres/roles-that-act-can-write-the-audit-log
 enforced_by: []
 status: draft
 ---

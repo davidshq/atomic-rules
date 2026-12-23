@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/server-state-stays-out-of-the-ui-store
+  - react/server-state-stays-out-of-the-ui-store
 enforced_by: []
 status: draft
 ---

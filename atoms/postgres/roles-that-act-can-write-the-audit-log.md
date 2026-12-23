@@ -1,5 +1,5 @@
 ---
-id: database/roles-that-act-can-write-the-audit-log
+id: postgres/roles-that-act-can-write-the-audit-log
 title: Roles that act can write the audit log
 kind: rule
 summary: Every role that can take an audited action may add its own entry to the audit log; test it as that role, because a refused entry is easy to miss.
@@ -10,8 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/audit-columns-are-stamped-by-the-database
-  - database/check-every-query-when-a-policy-changes
+  - postgres/audit-columns-are-stamped-by-the-database
+  - postgres/check-every-query-when-a-policy-changes
 enforced_by: []
 status: draft
 ---

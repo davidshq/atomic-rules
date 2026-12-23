@@ -1,5 +1,5 @@
 ---
-id: web/error-boundaries-at-page-section-and-item
+id: react/error-boundaries-at-page-section-and-item
 title: Error boundaries at the page, the section and the list item
 kind: rule
 summary: Wrap routes, major sections and repeated items in error boundaries, so that one bad record costs one card and not the page.

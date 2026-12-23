@@ -13,7 +13,7 @@ related:
   - web/the-server-enforces-what-the-interface-hides
   - web/never-restore-permissions-from-storage
   - web/list-state-survives-the-detail-page
-  - web/ask-the-server-who-the-user-is-before-sensitive-work
+  - supabase/ask-the-server-who-the-user-is-before-sensitive-work
 enforced_by: []
 status: draft
 ---

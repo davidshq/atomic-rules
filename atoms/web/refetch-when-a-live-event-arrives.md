@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - web/query-keys-hold-every-input
-  - web/each-subscription-has-a-name-and-a-watched-status
+  - supabase/each-subscription-has-a-name-and-a-watched-status
 enforced_by: []
 status: draft
 ---

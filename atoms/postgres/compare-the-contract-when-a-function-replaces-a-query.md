@@ -1,5 +1,5 @@
 ---
-id: database/compare-the-contract-when-a-function-replaces-a-query
+id: postgres/compare-the-contract-when-a-function-replaces-a-query
 title: Compare the whole contract when a function replaces a query
 kind: rule
 summary: When moving a query into a database function, compare its columns, filters, input normalization, row counts and cancellation with the old call.

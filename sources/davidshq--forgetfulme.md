@@ -58,16 +58,16 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | database/an-update-policy-needs-a-select-policy |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | database/never-authorize-from-data-the-user-can-edit |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | postgres/an-update-policy-needs-a-select-policy |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | supabase/never-authorize-from-data-the-user-can-edit |  |
 | docs/architecture/SUPABASE_BEST_PRACTICES.md, Efficient Queries | new | database/page-long-lists-with-a-cursor |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, API Keys - Publishable vs Secret | new | database/the-service-key-never-reaches-a-client |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, API Keys - Publishable vs Secret | new | supabase/the-service-key-never-reaches-a-client |  |
 | docs/architecture/CHROME_EXTENSION_TESTING_BEST_PRACTICES.md, Chrome API Mocking | new | testing/mock-the-host-api-in-one-setup-file | also from davidshq/chatgpt-better |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Session Lifecycle | new | web/ask-the-server-who-the-user-is-before-sensitive-work |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Session Lifecycle | new | supabase/ask-the-server-who-the-user-is-before-sensitive-work |  |
 | docs/architecture/CHROME_EXTENSION_TESTING_BEST_PRACTICES.md, Critical Issue: Directory Naming Restrictions | new | web/no-underscore-folders-in-an-extension |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes, first and third bullets | merged | database/fast-row-level-security-policies |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Efficient Queries, "sanitize user input first" | merged | database/quote-values-in-postgrest-filters |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS) | merged | database/row-level-security-on-every-exposed-table |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes, first and third bullets | merged | supabase/fast-row-level-security-policies |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Efficient Queries, "sanitize user input first" | merged | supabase/quote-values-in-postgrest-filters |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS) | merged | supabase/row-level-security-on-every-exposed-table |  |
 | SUPABASE_BEST_PRACTICES.md, migrations workflow | skipped | | covered by the migration atoms in `database` |
 | SUPABASE_BEST_PRACTICES.md, error categories, offline queue, implementation options | skipped | | design of one product |
 | CHROME_EXTENSION_TESTING_BEST_PRACTICES.md, folder layout, coverage goals | skipped | | project choices |

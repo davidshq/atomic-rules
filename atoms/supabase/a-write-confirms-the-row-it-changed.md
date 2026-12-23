@@ -1,5 +1,5 @@
 ---
-id: database/a-write-confirms-the-row-it-changed
+id: supabase/a-write-confirms-the-row-it-changed
 title: A write confirms the row it changed
 kind: rule
 summary: Ask each update, insert or delete to return the affected row, and treat "no row" as a failure; without that, a write that matched nothing looks fine.
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/an-update-policy-needs-a-select-policy
+  - postgres/an-update-policy-needs-a-select-policy
   - code/no-success-message-after-a-failure
 enforced_by: []
 status: draft

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - tooling/encode-a-house-convention-as-a-lint-rule
-  - database/quote-values-in-postgrest-filters
+  - supabase/quote-values-in-postgrest-filters
 enforced_by: []
 status: draft
 ---

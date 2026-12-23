@@ -127,9 +127,9 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | Ledger, CLI upgrade version split | merged | tooling/one-runtime-version-everywhere | |
 | R sql-expert-review, predicate drift | new | database/find-every-function-that-checks-a-rule | |
 | R sql-expert-review, planner-only predicates | new | testing/guard-non-behavioral-code-structurally | |
-| R sql-expert-review, DDL | new | database/one-lock-target-per-migration-file | `stack: postgres` |
+| R sql-expert-review, DDL | new | postgres/one-lock-target-per-migration-file | `stack: postgres` |
 | R sql-expert-review, references, pgls, mega-RPC helpers | skipped | | tool and project detail |
-| R supabase-patterns, search_path | new | database/set-function-options-in-the-definition | `stack: postgres` |
+| R supabase-patterns, search_path | new | postgres/set-function-options-in-the-definition | `stack: postgres` |
 | R supabase-patterns, API import boundary | merged | tooling/encode-a-house-convention-as-a-lint-rule | |
 | R supabase-patterns, rest | skipped | | Supabase specifics |
 | migration skill, immutable; Ledger immutability scope | new | database/migrations-harden-when-another-database-runs-them | |
@@ -235,9 +235,9 @@ Where this table and an earlier one disagree about a passage, this one holds. `.
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursor/skills/extensions/SKILL.md, The two rules everything else follows; Putting extension items into a core surface; docs/adr/0030-extensions-capability-gate.md, Decision; Absence from the catalog is what makes something core | new | code/the-core-does-not-know-its-extensions |  |
-| .cursor/skills/supabase-migration/SKILL.md, 2. Write SQL in `supabase/migrations/`, "Every new `public` table"; SECURITY DEFINER RPCs, RPC checklist | new | database/grant-access-in-the-migration-itself |  |
+| .cursor/skills/supabase-migration/SKILL.md, 2. Write SQL in `supabase/migrations/`, "Every new `public` table"; SECURITY DEFINER RPCs, RPC checklist | new | postgres/grant-access-in-the-migration-itself |  |
 | .cursor/skills/production-cloud-promotion/SKILL.md, Phase 1 to Phase 4; Final checklist; .cursor/commands/backup.md, whole command | new | database/promote-a-schema-change-to-production |  |
-| .cursor/rules/sql-expert-review.mdc, pgls, "A predicate that exists to reach a PARTIAL index must be inline in the query" | new | database/repeat-a-partial-indexs-condition-in-the-query |  |
+| .cursor/rules/sql-expert-review.mdc, pgls, "A predicate that exists to reach a PARTIAL index must be inline in the query" | new | postgres/repeat-a-partial-indexs-condition-in-the-query |  |
 | .cursor/skills/supabase-migration/SKILL.md, Migration Workflow; Migration Checklist | new | database/write-and-check-a-migration | also from davidshq/mac |
 | .cursor/commands/ccm.md, whole command | new | git/draft-a-commit-message-from-the-staged-changes | also from davidshq/obsidian-plugins-advanced |
 | .cursor/skills/production-cloud-promotion/SKILL.md, Auth URL changes on linked projects | new | safety/change-one-production-setting-not-the-whole-config |  |

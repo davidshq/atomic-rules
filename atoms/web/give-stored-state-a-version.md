@@ -12,7 +12,7 @@ conflicts: []
 related:
   - code/validate-data-where-it-enters
   - web/never-restore-permissions-from-storage
-  - web/server-state-stays-out-of-the-ui-store
+  - react/server-state-stays-out-of-the-ui-store
   - web/clear-stored-auth-on-sign-out
 enforced_by: []
 status: draft

@@ -1,5 +1,5 @@
 ---
-id: database/quote-values-in-postgrest-filters
+id: supabase/quote-values-in-postgrest-filters
 title: Escape and quote user input in PostgREST filters
 kind: rule
 summary: In `.or()` filter strings, escape LIKE wildcards in user input and wrap the value in double quotes; a bare comma would start a new condition.

@@ -1,5 +1,5 @@
 ---
-id: web/rapid-handlers-read-the-latest-state
+id: react/rapid-handlers-read-the-latest-state
 title: Rapid handlers read the latest state
 kind: rule
 summary: A handler that can fire again before the next render computes from the latest state through a reducer or an updater function, not from the render's copy.

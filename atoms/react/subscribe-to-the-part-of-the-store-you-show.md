@@ -1,5 +1,5 @@
 ---
-id: web/subscribe-to-the-part-of-the-store-you-show
+id: react/subscribe-to-the-part-of-the-store-you-show
 title: Subscribe to the part of the store you show
 kind: rule
 summary: A component reads the client store through its hook with a selector for the fields it shows, never the whole store and never a one-off read.
@@ -10,9 +10,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/server-state-stays-out-of-the-ui-store
-  - web/memoize-only-after-measuring
-  - web/rapid-handlers-read-the-latest-state
+  - react/server-state-stays-out-of-the-ui-store
+  - react/memoize-only-after-measuring
+  - react/rapid-handlers-read-the-latest-state
 enforced_by: []
 status: draft
 ---

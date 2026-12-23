@@ -1,5 +1,5 @@
 ---
-id: database/grant-access-in-the-migration-itself
+id: postgres/grant-access-in-the-migration-itself
 title: Grant access in the migration itself
 kind: rule
 summary: A migration that creates a table states who may read and write it with explicit grants, and never relies on the database's default privileges.
@@ -10,8 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/row-level-security-on-every-exposed-table
-  - database/limit-which-columns-a-role-may-change
+  - supabase/row-level-security-on-every-exposed-table
+  - postgres/limit-which-columns-a-role-may-change
   - database/write-and-check-a-migration
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []

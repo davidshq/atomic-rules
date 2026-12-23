@@ -10,9 +10,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/ask-the-server-who-the-user-is-before-sensitive-work
-  - database/row-level-security-on-every-exposed-table
-  - database/never-authorize-from-data-the-user-can-edit
+  - supabase/ask-the-server-who-the-user-is-before-sensitive-work
+  - supabase/row-level-security-on-every-exposed-table
+  - supabase/never-authorize-from-data-the-user-can-edit
 enforced_by: []
 status: draft
 ---
