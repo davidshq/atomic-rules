@@ -48,4 +48,11 @@ the prose, instead of correcting the prose and archiving what was done.
   origin: user
   backed_by: incident
   date: 2026-12-09
+- repo: davidshq/garden
+  commit: 1aa574318178
+  path: content/health/nutrition/AGENTS.md
+  locator: '"Do not add dated review or evidence sections"'
+  origin: unknown
+  backed_by: stated
+  date: 2026-12-09
 ```

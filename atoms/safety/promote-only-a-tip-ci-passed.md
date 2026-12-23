@@ -12,7 +12,8 @@ conflicts: []
 related:
   - database/classify-each-migration-before-promoting
   - safety/verify-the-backup-on-disk-before-a-production-change
-enforced_by: []
+enforced_by:
+  - safety/deploy-only-the-commit-ci-passed
 status: draft
 ---
 

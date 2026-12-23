@@ -55,4 +55,17 @@ committing when asked for a message is a misreading.
   locator: no-auto-commit and commit-message-only entries
   origin: unknown
   backed_by: incident
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Scope, "Never commit, push, stage, branch, stash or open PRs"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
+- repo: davidshq/obsidian-plugins-advanced
+  commit: 78d2cd7abfd1
+  path: .cursor/commands/commit-message.md
+  locator: first line
+  origin: user
+  backed_by: stated
 ```

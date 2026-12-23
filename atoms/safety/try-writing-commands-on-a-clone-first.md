@@ -1,0 +1,61 @@
+---
+id: safety/try-writing-commands-on-a-clone-first
+title: Try writing commands on a clone of the live data first
+kind: rule
+summary: While finding out whether a command that writes does the right thing, run it on a clone of the live data; ask before the result goes into the real one.
+scope: universal
+applies_to: []
+tags: [data-loss, sandbox, approval]
+params: {}
+requires: []
+conflicts: []
+related:
+  - safety/a-yes-covers-one-action
+  - safety/verify-the-backup-on-disk-before-a-production-change
+  - safety/live-tests-use-only-the-test-account
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+While you are still finding out whether an operation that writes is right, do not run it on the live
+data. Make a copy in a scratch folder (for a git repo, a clone), point the command at the copy, and
+work there until the result is right.
+
+- Commands that only read, and dry runs, may run on the live data. Use them to look around before
+  you copy.
+- Making the result in the copy needs no approval. Putting it into the live data does: show what
+  would land, and ask.
+- When the data is a git repo, hand the finished work over as commits pulled from the clone instead
+  of doing it again.
+- At the end, check that the live data is unchanged, or name exactly what landed, and say so.
+
+## Why
+
+Approval to perform an operation is not approval to find out whether it works. A trial run on the
+live data leaves the user with a change they did not choose and have to undo. A clone takes seconds,
+and nothing done in it is lost.
+
+## Variants
+
+The source is a tool that commits into a store of collected files. Its commands take an option that
+names the store, so the same command runs on the clone or on the real one.
+
+## Sources
+
+```yaml
+- repo: Eccentric-Quality-Solutions/ruledex
+  commit: a2caa6ddc7c8
+  path: AGENTS.md
+  locator: Never run a writing command against the live store
+  origin: unknown
+  backed_by: stated
+  date: 2026-08-18
+- repo: Eccentric-Quality-Solutions/ruledex
+  commit: a2caa6ddc7c8
+  path: .claude/skills/ruledex-sandbox-run/SKILL.md
+  locator: opening; sections 1 to 3; Reporting
+  origin: unknown
+  backed_by: stated
+```

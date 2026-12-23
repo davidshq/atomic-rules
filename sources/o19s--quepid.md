@@ -10,6 +10,8 @@
   a source, 13 candidates skipped. It read what the first inventory did not classify: CI workflows,
   lint configs and the custom lint rules they load, hook helper scripts, `.git-blame-ignore-revs`,
   `CONTRIBUTING.md`, and the developer-guide and JS-tooling sections the first pass skipped.
+- command pass (2026-12-23, same commit), a second reading of the commands, skills and rules: 2 atoms new or
+  first attested here, 0 existing atoms gained or kept a source, 2 rows skipped.
 
 ## Origin
 
@@ -226,3 +228,14 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | JT, stylelint --fix before Prettier | skipped | | tool-order detail |
 | JT Controller test fixtures, builder and markup-wiring specs | skipped | | project test helpers |
 | .rubocop.yml, .herb.yml, .database_consistency.yml, .editorconfig, .vscode, .zed | skipped | | tool settings; the reasons on disabled cops support code/every-exception-carries-its-reason |
+
+## Candidates, command pass
+
+Where this table and an earlier one disagree about a passage, this one holds. The commit read is still current for these files on the main branch.
+
+| source | disposition | atom | note |
+|---|---|---|---|
+| .agents/skills/branch-ui-diff/SKILL.md, Steps | new | testing/compare-a-branch-with-its-base-on-screen |  |
+| .agents/skills/manual-testing/SKILL.md, whole skill | new | testing/run-the-manual-scenarios-that-are-due | also from davidshq/tasks-api |
+| review-chat command | skipped |  | a pointer to AGENTS.md |
+| branch-ui-diff, concurrency guardrail, mtime comparison | skipped |  | covered by the atoms the first pass took from it |

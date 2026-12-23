@@ -54,4 +54,10 @@ had already pushed.
   locator: no-vm-mutation-without-permission entry
   origin: unknown
   backed_by: incident
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/CODE_REVIEW_LESSONS_LEARNED.md
+  locator: Summary, item 41
+  origin: unknown
+  backed_by: incident
 ```

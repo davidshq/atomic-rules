@@ -45,4 +45,11 @@ ones among them each time.
   locator: Documentation, second bullet, "Remove an entry when it is done"
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Writing in the repo, "todo.md holds open items only"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
 ```

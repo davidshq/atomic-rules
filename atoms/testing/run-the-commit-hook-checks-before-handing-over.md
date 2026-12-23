@@ -54,4 +54,10 @@ inside the dev container.
   locator: Formatting conventions, ESLint paragraph ("run the full lint command before finishing")
   origin: unknown
   backed_by: stated
+- repo: davidshq/chronicle
+  commit: 454d9554bbd1
+  path: CLAUDE.md
+  locator: Code Quality, first bullet
+  origin: unknown
+  backed_by: stated
 ```

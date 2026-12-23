@@ -56,4 +56,10 @@ A new list column shipped display-only and then needed an editable follow-up.
   locator: Decision
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/project-conventions.mdc
+  locator: '"When multiple equally valid implementation paths exist"'
+  origin: unknown
+  backed_by: stated
 ```

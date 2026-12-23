@@ -50,6 +50,10 @@ study no longer said which of two mechanisms had been chosen or in which order t
 The source uses one archive file per repo, with each finished document as a section of it, because a
 file per finished document multiplied the files.
 
+A second source moves each finished to-do item to an archive file beside the to-do list and checks
+for leftovers at the end of a session. `docs/todo-files-hold-only-open-work` removes such items
+instead.
+
 ## Notes
 
 Merged in review (2026-12-22): `docs/live-text-says-the-answer-before-archiving` was folded into this
@@ -78,4 +82,10 @@ atom.
   origin: user
   backed_by: incident
   date: 2026-12-09
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: CLAUDE.md
+  locator: TODO and Completed Item Maintenance
+  origin: unknown
+  backed_by: stated
 ```

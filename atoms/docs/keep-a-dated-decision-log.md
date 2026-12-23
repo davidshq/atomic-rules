@@ -52,4 +52,16 @@ that the main log stays readable.
   locator: paragraph before Golden rules
   origin: unknown
   backed_by: stated
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: docs/DEV-DECISIONS.md
+  locator: 'whole file; v3.0.0: Changes we decided not to make'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: .cursor/rules/project-standards.mdc
+  locator: Design and deferred work
+  origin: unknown
+  backed_by: stated
 ```

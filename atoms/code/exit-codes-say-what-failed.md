@@ -1,0 +1,50 @@
+---
+id: code/exit-codes-say-what-failed
+title: Exit codes say what failed
+kind: rule
+summary: Give each kind of failure a command line tool can have its own exit code, name the codes in one place, and list them in the help text.
+scope: universal
+applies_to: []
+tags: [cli, errors]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/no-success-message-after-a-failure
+  - code/one-constant-for-values-two-layers-share
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+A program that scripts or schedulers call returns 0 only on success, and different codes for
+failures that the caller would treat differently: bad settings, a missing command, no permission, a
+failed check. Define them as named constants in one file. Never write the bare number at the place
+of the exit, and never give an existing code a new meaning.
+
+## Why
+
+A caller cannot read a message, but it can read a code. If every failure is 1, it cannot tell "try
+again later" from "fix the settings".
+
+## Variants
+
+The source uses 1 for a general error, then 2 for settings, 3 for validation, 4 for permissions, 5
+for a missing command and 6 for a state file.
+
+## Notes
+
+The help text and the rule about keeping a code's meaning were added in extraction. Shells use 124
+(`timeout`), 126, 127 and codes above 128 themselves, so stay below those.
+
+## Sources
+
+```yaml
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: DEVELOPER.md
+  locator: Error Code Constants
+  origin: unknown
+  backed_by: stated
+```

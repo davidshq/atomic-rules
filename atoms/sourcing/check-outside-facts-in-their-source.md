@@ -27,6 +27,9 @@ Check outside facts that a recommendation rests on; do not rely on memory alone.
   may stand. When in doubt, check.
 - A claim that could not be checked is marked as unchecked, and the reply says why.
 
+The same holds before you suggest configuration, setup steps, an API call or a version number for an
+outside system: open its current official documentation first.
+
 This covers other products' interfaces too. When the user names a reference app, open its screenshot and
 measure it (tones, separators, spacing); never describe it from memory.
 
@@ -60,4 +63,22 @@ page.
   origin: user
   backed_by: incident
   date: 2026-11-02
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/ai-standards.mdc
+  locator: Documentation and System-Specific Recommendations
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: CLAUDE.md
+  locator: Before You Start, External docs
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: CLAUDE.md
+  locator: Lessons Learned, "When recommending tools"
+  origin: unknown
+  backed_by: stated
 ```

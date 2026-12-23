@@ -77,4 +77,16 @@ staging, committing or merging.
   origin: unknown
   backed_by: stated
   date: 2026-08-06
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: openspec/config.yaml
+  locator: rules
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: openspec/config.yaml
+  locator: context and rules
+  origin: unknown
+  backed_by: stated
 ```

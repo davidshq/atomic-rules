@@ -68,4 +68,23 @@ cannot be reviewed, and is lost when the memory is.
   origin: unknown
   backed_by: stated
   date: 2026-06-14
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: CLAUDE.md
+  locator: Before You Start, Document learnings in the repo
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Writing in the repo, first bullet
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/documenting-knowledge.mdc
+  locator: second bullet
+  origin: unknown
+  backed_by: stated
 ```

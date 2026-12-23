@@ -46,4 +46,11 @@ and it had read a three-day-old copy of a repo that was by then being modernized
   origin: user
   backed_by: incident
   date: 2026-11-13
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Writing in the repo, "Do not paste subagent or persona output into the repo as fact"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
 ```

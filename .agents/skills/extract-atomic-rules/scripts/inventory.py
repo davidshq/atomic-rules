@@ -66,6 +66,8 @@ PATTERNS: list[tuple[str, str, str]] = [
     ("**/.cursorrules", "cursor", "rules"),
     ("**/.cursor/rules/**", "cursor", "rules"),
     ("**/.cursor/commands/**", "cursor", "command"),
+    ("**/.cursor/hooks.json", "cursor", "hook"),
+    ("**/.cursor/hooks/**", "cursor", "hook"),
     ("**/.cursor/mcp.json", "cursor", "mcp"),
     # GitHub Copilot
     ("**/.github/copilot-instructions.md", "copilot", "instructions"),

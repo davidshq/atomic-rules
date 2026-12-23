@@ -52,4 +52,11 @@ at the open dialog passes while the feature is broken.
   locator: rules.tasks, first rule
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Verification, "A user-visible feature is done only after it has been used end to end"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
 ```

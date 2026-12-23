@@ -72,4 +72,10 @@ to `code/follow-an-existing-pattern-and-name-it`.
   locator: Code Style, "Agent checklist — match the linter for the file you touch"
   origin: unknown
   backed_by: stated
+- repo: davidshq/forgetfulme
+  commit: bc910a87bf96
+  path: .cursor/rules/prettier-eslint.mdc
+  locator: opening paragraph
+  origin: unknown
+  backed_by: stated
 ```

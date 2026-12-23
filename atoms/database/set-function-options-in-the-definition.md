@@ -51,4 +51,10 @@ same change.
   locator: supabase-patterns search_path placement entry
   origin: unknown
   backed_by: incident
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/SUPABASE_BEST_PRACTICES.md
+  locator: Set search_path on All Functions
+  origin: unknown
+  backed_by: stated
 ```

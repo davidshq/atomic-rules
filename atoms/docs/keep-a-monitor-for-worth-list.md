@@ -60,4 +60,10 @@ Written criteria turn "maybe later" into something an agent can check.
   locator: monitor-for-worth entry
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/adr/0022-phase-1-detection-deferred.md
+  locator: Future Consideration
+  origin: unknown
+  backed_by: stated
 ```

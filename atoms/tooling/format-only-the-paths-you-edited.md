@@ -58,4 +58,10 @@ everything.
   locator: markdown-tables entry, whole-repo format trigger
   origin: unknown
   backed_by: incident
+- repo: davidshq/forgetfulme
+  commit: bc910a87bf96
+  path: .cursor/rules/prettier-eslint.mdc
+  locator: After editing
+  origin: unknown
+  backed_by: stated
 ```

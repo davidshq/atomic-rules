@@ -1,0 +1,48 @@
+---
+id: code/report-a-repeated-problem-once
+title: Report a repeated problem once
+kind: rule
+summary: The first time a problem occurs in a run, log it as a warning; log its repeats at debug level, and do not show the user the same notice again.
+scope: universal
+applies_to: []
+tags: [logging, errors]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/a-log-line-says-what-was-done
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Within one run, identify a problem by its kind and the item it concerns. Report the first occurrence
+as a warning. Log the repeats at debug level, and give their number in the summary at the end. Hold
+back notices to the user in the same way.
+
+## Why
+
+A hundred copies of one warning hide the one that is different, and people stop reading a log or a
+notice that repeats itself.
+
+## Notes
+
+The number in the summary was added in extraction.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: docs/manual/DATA_QUARANTINE.md
+  locator: First occurrence; Repeat occurrences
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/obsidian-plugins-advanced
+  commit: 78d2cd7abfd1
+  path: docs/adr/0007-error-handling-and-rate-limiting.md
+  locator: User Feedback
+  origin: unknown
+  backed_by: stated
+```

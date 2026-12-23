@@ -50,4 +50,10 @@ safeguard it was meant to support did not depend on that default.
   locator: verify-before-building and supabase-cli-2116-upgrade entries
   origin: unknown
   backed_by: incident
+- repo: o19s/splainer-search
+  commit: 5a5abc63cdbf
+  path: .cursor/rules/GENERAL.md
+  locator: first bullet
+  origin: user
+  backed_by: stated
 ```

@@ -50,6 +50,10 @@ linter's restricted-imports rule.
 The same project bans an inline error-message idiom with the linter's restricted-syntax rule and an AST
 selector, and the message names the helper that maps database and network errors to user-facing text.
 
+Two other projects use the restricted-syntax rule the same way: one bans SQL built from template
+literals in its controllers, the other bans deprecated event types and casts to `never` in its
+mocks.
+
 ## Sources
 
 ```yaml
@@ -80,6 +84,18 @@ selector, and the message names the helper that maps database and network errors
 - repo: davidshq/tasks-api
   commit: e0bd83ff0bc8
   path: app/eslint.config.js
+  locator: no-restricted-syntax block
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: eslint.config.js
+  locator: no-restricted-syntax blocks
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: eslint.config.js
   locator: no-restricted-syntax block
   origin: unknown
   backed_by: stated

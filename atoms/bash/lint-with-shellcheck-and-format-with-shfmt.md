@@ -1,0 +1,40 @@
+---
+id: bash/lint-with-shellcheck-and-format-with-shfmt
+title: ShellCheck and shfmt settle Bash style
+kind: rule
+summary: Run ShellCheck and shfmt on every Bash file, in the commit hook or CI; write no style rules or checks of your own for what they cover.
+scope: stack
+applies_to: [bash]
+tags: [lint, formatting]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/every-exception-carries-its-reason
+  - tooling/versioned-pre-commit-hook-installed-by-setup
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Every Bash file passes `shellcheck` and is formatted with `shfmt`, with one configuration that is
+kept in the repo. Run both in the commit hook or in CI. Fix a warning instead of disabling it; where
+it is wrong, disable that one code on that one line, with the reason. Do not write a checker of your
+own for something these tools report.
+
+## Why
+
+Most Bash mistakes look correct to a reader, and an agent repeats them from what it has seen.
+ShellCheck finds unquoted expansions, hidden exit codes and loops that run in a subshell every time.
+
+## Sources
+
+```yaml
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/BASH_CODING_GUIDE.md
+  locator: ShellCheck; shfmt; Project enforcement
+  origin: unknown
+  backed_by: stated
+```

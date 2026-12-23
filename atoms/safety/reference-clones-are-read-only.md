@@ -37,4 +37,10 @@ edit or checkout, and every later comparison is against something nobody chose.
   locator: working rule 2, the reference clone bullets
   origin: unknown
   backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: .cursor/rules/qb64fresh-core.mdc
+  locator: Directory context
+  origin: unknown
+  backed_by: stated
 ```

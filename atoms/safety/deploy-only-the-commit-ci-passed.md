@@ -1,0 +1,53 @@
+---
+id: safety/deploy-only-the-commit-ci-passed
+title: The deploy job builds only the commit CI passed
+kind: guard
+summary: The deploy workflow starts from a completed CI run, only if it succeeded, checks out that run's commit, and never cancels a deploy in progress.
+scope: stack
+applies_to: [github-actions]
+tags: [ci, deployment, production]
+params: {}
+requires: []
+conflicts: []
+related:
+  - tooling/health-check-after-a-deploy
+enforced_by: []
+status: draft
+---
+
+## Check
+
+The production deploy workflow is triggered by the completion of the CI workflow on the main branch,
+not by the push.
+
+- It runs only when that CI run succeeded and was itself started by a push, not by a pull request.
+- It checks out the commit that the CI run tested, not the branch's current tip.
+- Deploys queue: a newer one waits for the one in progress and does not cancel it.
+- The deployed release is labeled with the commit's hash.
+
+## Why
+
+Deploying on push races the tests. Even a deploy that waits for CI can ship an untested commit, when
+it checks out the branch and someone has pushed in the meantime. Cancelling a deploy halfway can
+leave the site between two versions. A CI run for a pull request can come from a fork, and this workflow
+holds the deploy secrets, so it must not build that code.
+
+## Variants
+
+On GitHub Actions: a `workflow_run` trigger, a condition that `conclusion` is `success` and `event` is
+`push`, a checkout of `github.event.workflow_run.head_sha`, and `cancel-in-progress: false`.
+
+## Notes
+
+Added in review (2026-12-23): the condition that a push started the CI run.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: .github/workflows/deploy.yml
+  locator: on, concurrency, if, and the checkout ref
+  origin: unknown
+  backed_by: stated
+```

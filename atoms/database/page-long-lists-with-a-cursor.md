@@ -1,0 +1,40 @@
+---
+id: database/page-long-lists-with-a-cursor
+title: Page long lists with a cursor
+kind: rule
+summary: For lists that can grow long, page by the last row seen, on a unique sort order such as `(created_at, id)`, not by a growing offset.
+scope: universal
+applies_to: []
+tags: [performance, pagination]
+params: {}
+requires: []
+conflicts: []
+related: []
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Order the list by columns that together are unique, such as `(created_at, id)`, with an index on
+them. Ask for the rows after the last one you have. Use an offset only for lists that stay short.
+
+## Why
+
+For an offset the database reads and drops all the rows before it, so every further page is slower.
+A row added meanwhile also shifts the pages, and the reader sees an entry twice or not at all.
+
+## Notes
+
+The effect of rows added meanwhile was added in extraction.
+
+## Sources
+
+```yaml
+- repo: davidshq/forgetfulme
+  commit: bc910a87bf96
+  path: docs/architecture/SUPABASE_BEST_PRACTICES.md
+  locator: Efficient Queries
+  origin: unknown
+  backed_by: stated
+```

@@ -45,6 +45,11 @@ The bare `openspec` name on npm is an unrelated placeholder package, so the obvi
 installs nothing useful. One project records the correct package name next to its install step for that
 reason.
 
+## Variants
+
+Another source sets the bar lower: every feature and every change to more than one file needs an
+OpenSpec change that the user has approved. Only a one-line fix goes without.
+
 ## Notes
 
 This atom picks a tool. It is not the rule about which work needs a design: that threshold is
@@ -93,4 +98,11 @@ Nothing stops a feature from shipping without a change folder unless a check is 
   locator: whole file
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Building, first bullet
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-27
 ```

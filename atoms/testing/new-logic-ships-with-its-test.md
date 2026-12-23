@@ -70,4 +70,10 @@ behavior changes. Its mutation-testing scope is set to the same areas.
   locator: test-behavior-changes entry
   origin: unknown
   backed_by: incident
+- repo: o19s/splainer-search
+  commit: 5a5abc63cdbf
+  path: .cursor/rules/GENERAL.md
+  locator: '"Create tests when you write new code"'
+  origin: user
+  backed_by: stated
 ```

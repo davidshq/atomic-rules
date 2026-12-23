@@ -1,0 +1,49 @@
+---
+id: database/audit-columns-are-stamped-by-the-database
+title: Audit columns are stamped by the database
+kind: rule
+summary: Columns such as `reviewed_by` are set by a trigger from the signed-in user, and a value the client sends for them is refused or overwritten.
+scope: stack
+applies_to: [postgres]
+tags: [audit, permissions]
+params: {}
+requires: []
+conflicts: []
+related:
+  - database/limit-which-columns-a-role-may-change
+  - database/roles-that-act-can-write-the-audit-log
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Who did something, and when, is written by a `BEFORE UPDATE` trigger from the caller's identity
+(`auth.uid()` in Supabase) and `now()`, only when the status really changes. The client never sends
+these columns.
+
+Also refuse an update that changes an audit column without the status change. A trigger declared
+`BEFORE UPDATE OF status` does not run for such an update.
+
+## Why
+
+A client that is allowed to update the row can write any name into `reviewed_by`. A record that the
+recorded person can change proves nothing.
+
+## Notes
+
+The second paragraph was added in extraction and tested: with only the source's trigger, an update
+that sets `reviewed_by` alone goes through. In the source a second trigger on the same table limits
+the columns. The trigger function must run with the rights of the caller, not of its owner, where
+the identity comes from the database role.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/SUPABASE_BEST_PRACTICES.md
+  locator: Use BEFORE UPDATE triggers for unforgeable audit attribution
+  origin: unknown
+  backed_by: stated
+```

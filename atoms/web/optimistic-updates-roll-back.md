@@ -1,0 +1,57 @@
+---
+id: web/optimistic-updates-roll-back
+title: Optimistic updates roll back on failure
+kind: rule
+summary: Update the interface before the server answers only where a rollback is harmless; keep a snapshot, restore it on error, and refetch when settled.
+scope: stack
+applies_to: [web]
+tags: [state, caching, ui]
+params: {}
+requires: []
+conflicts: []
+related:
+  - web/query-keys-hold-every-input
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Show a change before the server confirms it only for small actions that are easy to undo, such as a
+vote, a toggle or a reorder. Never do it for a payment, a deletion or anything the user would act
+on.
+
+Each optimistic update:
+
+1. cancels running fetches of the same data, so that they cannot overwrite it;
+2. keeps a snapshot of the old state;
+3. restores the snapshot when the request fails, and tells the user;
+4. refetches once the request has settled, either way.
+
+## Why
+
+Without a rollback, a failed write looks like a successful one until the next reload. Where the
+action matters, taking it back afterwards is worse than a short wait.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/LESSONS_LEARNED.md
+  locator: Use Optimistic Updates for Better UX
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/tanstack-query-standards.mdc
+  locator: Optimistic updates
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/TANSTACK_BEST_PRACTICES.md
+  locator: 'Optimistic Updates: Implement Rollback'
+  origin: unknown
+  backed_by: stated
+```

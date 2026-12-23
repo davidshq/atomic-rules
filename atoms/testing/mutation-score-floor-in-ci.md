@@ -8,7 +8,8 @@ applies_to: []
 tags: [mutation-testing, ci]
 params: {}
 requires: []
-conflicts: []
+conflicts:
+  - testing/mutation-testing-stays-out-of-ci
 related:
   - testing/mutation-testing-runs-incrementally
   - testing/new-logic-ships-with-its-test

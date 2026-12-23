@@ -1,0 +1,39 @@
+---
+id: typescript/named-exports-not-default
+title: Named exports, not default ones
+kind: rule
+summary: Export by name, and import only from a module's public entry file, never from a file inside it.
+scope: stack
+applies_to: [typescript, javascript]
+tags: [modules, imports]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/one-word-per-concept
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+- Export functions, classes and components by name. Use a default export only where a framework
+  demands one.
+- Import from the top level of another module, `from '../search'`, not from a file within it, `from
+  '../search/lib/parse'`. If something you need is not exported there, export it on purpose.
+
+## Why
+
+A default export can be given another name in every file that imports it, so a search for the name
+misses uses. An import from inside a module ties you to files its owner believes are free to move.
+
+## Sources
+
+```yaml
+- repo: opensearch-project/OpenSearch-Dashboards
+  commit: 7a1bc7252ccf
+  path: DEVELOPER_GUIDE.md
+  locator: Use native ES2015 module syntax; Use named exports
+  origin: unknown
+  backed_by: stated
+```

@@ -45,4 +45,22 @@ stream the user can follow.
   locator: first paragraph
   origin: unknown
   backed_by: stated
+- repo: davidshq/forgetfulme
+  commit: bc910a87bf96
+  path: .cursor/rules/playwright-e2e.mdc
+  locator: Run commands (never hide output)
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/testing.mdc
+  locator: first bullet; "Ensure tests stream output"
+  origin: unknown
+  backed_by: stated
+- repo: o19s/hello-ltr
+  commit: 39365b384377
+  path: .cursorrules
+  locator: '"When running tests, make sure the output is streamed"'
+  origin: user
+  backed_by: stated
 ```

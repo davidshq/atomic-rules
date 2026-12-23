@@ -1,0 +1,50 @@
+---
+id: database/multi-step-writes-are-atomic
+title: Writes that belong together succeed or fail together
+kind: rule
+summary: When one action needs several writes, do them in one transaction, one database function or a cascade; never as separate calls from the client.
+scope: universal
+applies_to: []
+tags: [consistency, data-loss, functions]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/batch-jobs-state-their-failure-strategy
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+When an action needs several writes that only make sense together (save a rating and update the
+average, delete a record and its children), do them in one transaction, one database function or a
+declared cascade. Never chain them as separate calls from the client.
+
+## Why
+
+Between two calls, the network can drop, the tab can close or the second write can be refused. The
+first one stays, and the data contradicts itself until someone notices.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/database-standards.mdc
+  locator: Transactions
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/dos-and-donts-standards.mdc
+  locator: Don't, multi-step deletes
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/LESSONS_LEARNED.md
+  locator: Atomic Multi-Step Mutations via DB RPC
+  origin: unknown
+  backed_by: stated
+```

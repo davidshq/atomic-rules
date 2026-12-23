@@ -57,6 +57,11 @@ reduced-motion timing, drag-and-drop mechanics in a simulated DOM ("false confid
 of screens ("diffs on font rendering and every intentional token tweak; near-zero defect catch"). The
 last is a different answer from projects that keep visual regression suites.
 
+**Postponed items.** A list of work put off for now, read before any review or recommendation. An
+item on it is not suggested again until the team takes it up. An item that is postponed is removed
+from the review document altogether, without a "moved" placeholder, and the review's counts are
+corrected.
+
 ## Sources
 
 ```yaml
@@ -89,6 +94,60 @@ last is a different answer from projects that keep visual regression suites.
   commit: e0bd83ff0bc8
   path: docs/testing/TESTING.md
   locator: Explicitly do NOT automate
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/ai-standards.mdc
+  locator: Postponed Items Check
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: .cursor/rules/ai-local-standards.mdc
+  locator: Postponed Items Check
+  origin: unknown
+  backed_by: stated
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: .cursor/rules/project-standards.mdc
+  locator: Design and deferred work
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/sumquest
+  commit: c6fbe19cf27d
+  path: NOT-DOING.md
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: docs/test-strategy.md
+  locator: Deliberately not building
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/ruledex
+  commit: a2caa6ddc7c8
+  path: TODO.md
+  locator: Deliberately not doing
+  origin: unknown
+  backed_by: stated
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: docs/DEV-DECISIONS.md
+  locator: 'v3.0.0: Changes we decided not to make'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: docs/adrs/ADR-0014-scope-and-excluded-features.md
+  locator: Decision
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/DRY_OPPORTUNITIES.md
+  locator: Acceptable Duplication (Do Not Chase)
   origin: unknown
   backed_by: stated
 ```

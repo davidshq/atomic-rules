@@ -57,4 +57,16 @@ to find out.
   locator: Routine visual regression checks, last paragraph
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: docs/test-strategy.md
+  locator: Lessons from the defects, "A test of the watcher must be able to fail without it"
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/ruledex-store
+  commit: 0b354060d794
+  path: hooks/README.md
+  locator: Verifying it works
+  origin: unknown
+  backed_by: stated
 ```

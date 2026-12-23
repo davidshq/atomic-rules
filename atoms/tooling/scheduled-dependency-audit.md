@@ -1,0 +1,56 @@
+---
+id: tooling/scheduled-dependency-audit
+title: A scheduled audit of the dependencies
+kind: guard
+summary: CI checks shipped dependencies for known vulnerabilities on every pull request and on a weekly schedule, so new advisories surface without a code change.
+scope: universal
+applies_to: []
+tags: [ci, dependencies, security]
+params:
+  audit_command: the package manager's audit command, limited to production dependencies
+requires: []
+conflicts: []
+related:
+  - tooling/gate-on-an-allowlist-of-expected-findings
+  - sourcing/check-maintenance-before-adding-a-dependency
+enforced_by: []
+status: draft
+---
+
+## Check
+
+A CI workflow runs the package manager's vulnerability audit over the dependencies that ship
+(`{{audit_command}}`) on pull requests, on the main branch, and on a weekly schedule. It can also be
+started by hand.
+
+## Why
+
+An advisory is published against a version you already use, so nothing in the repo changes on the
+day you become vulnerable. An audit that runs only on changes stays silent in a quiet repo. Leaving
+out development dependencies keeps the check on what users receive.
+
+## Variants
+
+The source runs `npm audit --omit=dev`, on Mondays.
+
+## Notes
+
+A blocking audit can stop unrelated pull requests on the day an advisory appears. A project that
+minds that can let only the scheduled run fail.
+
+## Sources
+
+```yaml
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: .github/workflows/security-audit.yml
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/security-standards.mdc
+  locator: Dependency security
+  origin: unknown
+  backed_by: stated
+```

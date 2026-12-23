@@ -34,6 +34,11 @@ A backup step handed to a person is the step that gets skipped, and an exit code
 whether the files hold anything. The comparison afterwards is the only check that the change did what
 the classification said it would.
 
+## Variants
+
+Another source applies this to a two-way sync: before a change that can delete, back up both sides,
+an export from the service and a copy of the local data.
+
 ## Sources
 
 ```yaml
@@ -53,6 +58,12 @@ the classification said it would.
   commit: e0bd83ff0bc8
   path: docs/agent-rules-ledger.md
   locator: production-cloud-promotion entry
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/bookmarks-raindrop-sync
+  commit: 620a3829816c
+  path: AGENTS.md
+  locator: Before any destructive sync change
   origin: unknown
   backed_by: stated
 ```

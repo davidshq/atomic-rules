@@ -61,4 +61,16 @@ and Bootstrap 5 spacing utilities.
   origin: unknown
   backed_by: stated
   date: 2026-06-23
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/TAILWIND_BEST_PRACTICES.md
+  locator: Use Semantic Design Tokens
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-curate
+  commit: fad532efef24
+  path: docs/DESIGN_REVIEW.md
+  locator: 2. Raw utility colors are overused across the app
+  origin: unknown
+  backed_by: stated
 ```

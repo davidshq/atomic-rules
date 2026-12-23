@@ -20,6 +20,7 @@ status: draft
 A commit message has a subject of about 50 characters that completes the sentence "If applied, this
 commit will ...", and a body wrapped at 72 characters that says what changed and why. The body names the
 specific behaviors, files or fixes that changed. It does not say "match the code" or "update specs".
+When a commit changes both code and documents, the subject is about the code.
 
 ## Why
 
@@ -43,4 +44,10 @@ action, and a body with specifics can be found by searching.
   origin: user
   backed_by: incident
   date: 2026-11-09
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: .cursor/rules/project-local-standards.mdc
+  locator: Commit Message Conventions, prioritize code over docs
+  origin: unknown
+  backed_by: stated
 ```

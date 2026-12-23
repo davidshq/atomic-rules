@@ -33,6 +33,15 @@ Deprecated APIs often still compile and run, so nothing fails and the old form s
 Legacy form-event types in a UI framework still typechecked after their replacement arrived, so only a
 rule caught new uses of them.
 
+## Variants
+
+A second source also replaces a deprecated use wherever it comes across one, if the fix is simple,
+and records it for later if it is not. It enforces the ban on two deprecated event types with a lint
+rule whose message names the replacement.
+
+Another source applies it to test frameworks: new tests are written only in the current framework,
+never in the legacy one, although its old tests still run.
+
 ## Notes
 
 Added in review (2026-12-21), not in the source: the last bullet, which leaves existing uses alone.
@@ -54,4 +63,28 @@ Added in review (2026-12-21), not in the source: the last bullet, which leaves e
   origin: unknown
   backed_by: stated
   date: 2026-08-13
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/ai-standards.mdc
+  locator: Deprecated APIs
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: eslint.config.js
+  locator: no-restricted-syntax, FormEvent and FormEventHandler
+  origin: unknown
+  backed_by: stated
+- repo: opensearch-project/OpenSearch-Dashboards
+  commit: 7a1bc7252ccf
+  path: CLAUDE.md
+  locator: Testing Conventions, "Selenium is legacy"
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/obsidian-plugins-advanced
+  commit: 78d2cd7abfd1
+  path: .cursorrules
+  locator: sixth bullet
+  origin: unknown
+  backed_by: stated
 ```

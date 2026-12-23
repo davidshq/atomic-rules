@@ -44,4 +44,10 @@ for code that callers outside the repo may use.
   locator: JavaScript, third bullet
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/CODE_REVIEW_LESSONS_LEARNED.md
+  locator: Summary, item 43
+  origin: unknown
+  backed_by: incident
 ```

@@ -1,0 +1,42 @@
+---
+id: web/panes-respond-to-their-own-width
+title: Panes respond to their own width
+kind: rule
+summary: Content in a pane the user can resize, or that is reused in places of different width, reflows by container query, not by the width of the window.
+scope: stack
+applies_to: [web]
+tags: [css, responsive]
+params: {}
+requires: []
+conflicts: []
+related:
+  - web/fix-overflow-at-the-flex-item
+  - web/design-tokens-not-literals
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Use a container query (`container-type: inline-size` on the pane, `@container (min-width: ...)`
+inside it) for the layout of anything in a pane the user can resize or collapse, and for a component
+that appears both in a wide page and in a sidebar.
+
+Keep viewport media queries for the page's own frame: whether there is a sidebar at all, and how
+many panes fit.
+
+## Why
+
+The window can be wide while the pane is narrow. A viewport breakpoint then picks the wide layout
+and squeezes it, and dragging the divider changes nothing.
+
+## Sources
+
+```yaml
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/design-system.mdc
+  locator: Traps lint does not catch, "user-resized panes reflow"
+  origin: unknown
+  backed_by: stated
+```

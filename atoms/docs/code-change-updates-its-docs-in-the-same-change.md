@@ -87,4 +87,22 @@ bug fixes.
   origin: unknown
   backed_by: stated
   date: 2026-07-09
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/documentation-standards.mdc
+  locator: Documentation Maintenance, opening
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: .cursor/rules/documentation-maintenance.mdc
+  locator: Local paths
+  origin: unknown
+  backed_by: stated
+- repo: opensearch-project/OpenSearch-Dashboards
+  commit: 7a1bc7252ccf
+  path: CLAUDE.md
+  locator: Core API Changes
+  origin: unknown
+  backed_by: stated
 ```

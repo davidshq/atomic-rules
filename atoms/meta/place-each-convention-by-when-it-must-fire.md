@@ -85,4 +85,10 @@ Merged in review (2026-12-22): `meta/occasion-procedures-live-in-a-skill` was fo
   locator: opening paragraphs
   origin: unknown
   backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/README.md
+  locator: When to use rules, skills, agent mode, or commands
+  origin: unknown
+  backed_by: stated
 ```

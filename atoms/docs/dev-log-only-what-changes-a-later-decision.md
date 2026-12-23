@@ -9,7 +9,8 @@ tags: [documentation, maintainers, lessons]
 params:
   dev_log: where maintainers record how things were found and measured
 requires: []
-conflicts: []
+conflicts:
+  - docs/log-each-session-as-it-happens
 related:
   - docs/changelog-entry-ships-with-the-change
   - database/migration-comments-state-the-decision

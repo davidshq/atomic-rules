@@ -54,4 +54,16 @@ nobody thought of, and the shrunk counterexample hands over the smallest failing
   locator: Property-based tests (fast-check)
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: docs/test-strategy.md
+  locator: The rules, rule 3
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: docs/TESTING.md
+  locator: Property-Based Tests
+  origin: unknown
+  backed_by: stated
 ```

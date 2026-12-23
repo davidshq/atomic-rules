@@ -66,4 +66,17 @@ different counts for the same gate.
   origin: user
   backed_by: incident
   date: 2026-12-16
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Verification, first two bullets
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/testing.mdc
+  locator: '"Run relevant tests for your changes"'
+  origin: unknown
+  backed_by: stated
 ```

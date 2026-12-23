@@ -10,6 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
+  - testing/do-not-weaken-the-product-to-pass-a-test
   - workflow/preserve-behavior-unless-authorized
   - testing/prove-a-new-check-can-fail
   - workflow/finish-the-batch-not-a-slice
@@ -23,6 +24,7 @@ status: draft
 When a check fails after your change, the change is suspect, not the check. Do not:
 
 - rewrite a test or a manual test scenario so that it describes the new behavior;
+- delete or skip a test because it fails;
 - loosen a property, an assertion or a generator until it passes, without understanding the
   counterexample it printed;
 - raise a visual comparison's tolerance, or mask the area that changed, to accept an unexplained
@@ -70,4 +72,16 @@ the code now does, and the regression it caught is gone without anyone deciding 
   origin: unknown
   backed_by: incident
   date: 2026-08-24
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: .cursor/rules/test.mdc
+  locator: Tests, second bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/LESSONS_LEARNED.md
+  locator: 'E2E flaky tests: fix the test over increasing timeouts'
+  origin: unknown
+  backed_by: stated
 ```

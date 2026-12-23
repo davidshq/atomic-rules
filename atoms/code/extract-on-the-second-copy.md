@@ -24,6 +24,8 @@ status: draft
   copies to drift.
 - Stop where sharing would need mode flags or a bag of optional props to cover real differences between
   callers. Share the identical core and keep the differences in each caller.
+- Run the existing tests of every copy before you merge them, and again after: they show where the
+  copies differ in ways the code does not make plain.
 - A helper with only one caller is not this rule; that is premature abstraction.
 
 ## Why
@@ -38,6 +40,10 @@ copies in place when a clean seam exists.
 A review found an Escape-key fix in one tooltip component that its near-twin never got; no commit had
 ever touched both. The maintainer then set the default to favor shared code unless sharing itself
 becomes the problem.
+
+## Variants
+
+A guide for a React codebase waits until a piece of interface appears in three places.
 
 ## Sources
 
@@ -56,4 +62,16 @@ becomes the problem.
   origin: user
   backed_by: incident
   date: 2026-12-06
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: .cursor/rules/test.mdc
+  locator: Tests, fifth bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/REACT_BEST_PRACTICES.md
+  locator: Extract Repeated UI Patterns into Reusable Components
+  origin: unknown
+  backed_by: stated
 ```

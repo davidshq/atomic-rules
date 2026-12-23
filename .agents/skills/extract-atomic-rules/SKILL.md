@@ -35,6 +35,19 @@ INDEX.md                      written by scripts/check_library.py
 - **Keep private things out.** No home folders, machine names, e-mail addresses or keys in an atom.
   Retell an incident without the people's names and without quoting them, unless the user asks to
   keep quotes.
+- **From an organization's repos, use only the public ones.** Check with `gh repo view <owner>/<repo>
+  --json visibility`. This covers copies of a private repo's files found somewhere else too. A rule
+  whose only source is such a repo gets no atom, and a kept atom holds nothing that only it said. The
+  user's own private repos are fine. If the user owns the organization, ask before using a private repo
+  of it, and record the answer in the source report. If you cannot tell who owns it, ask that too.
+- **Label a private repo, and confirm its name.** Mark it `(private)` in its report. The first time the
+  library names a private repo, ask the user whether it may be named.
+- **Let the user rule on sensitive passages.** When an atom or report from a private repo mentions a
+  security weakness, where credentials are kept, a near miss with production, or somebody else's private
+  work, keep it out of the text or list it for the user to rule on: the passage, whether it is already
+  public, and a suggested rewording. Do this before the user commits.
+- **A fault in a private source goes to chat.** If you find one in its code or its rule, tell the user. In
+  `## Notes`, say what the review added, not what the source gets wrong.
 - **Mind whose words they are.** From the user's own repos, text may be kept close to the original.
   From anyone else's, state the practice in your own words, record the repo's license in the source
   report, and copy code only where the license allows it.
@@ -161,6 +174,11 @@ Write `sources/<owner>--<repo>.md`:
 
 The skipped rows matter. They show the user what was judged not to travel, so that a wrong call can
 be caught, and they stop the next reading from considering the same text again.
+
+**A private repo's report says less.** It leaves out files not read, set-up, infrastructure, architecture
+and local folder names. List its skipped rows too, except those that describe its environment,
+infrastructure, architecture or a weakness: give their number in the report, and show them to the user in
+chat.
 
 ### 7. Check, then report
 

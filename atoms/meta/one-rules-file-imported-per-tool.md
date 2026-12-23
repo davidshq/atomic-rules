@@ -43,6 +43,10 @@ A second source's `CLAUDE.md` holds one line pointing at `AGENTS.md` as canonica
 import. Its one slash command is also only a pointer: "Follow the shared code-review instructions in
 `AGENTS.md`", so the review rules have one home and every tool reaches them.
 
+Three related projects keep their rules in one tool's rules folder. Their `CLAUDE.md` says that the
+rules bind every assistant, and that a tool which does not load the folder by itself must open and
+read each file. Nothing checks that it does; an import does not depend on the agent complying.
+
 ## Sources
 
 ```yaml
@@ -62,6 +66,30 @@ import. Its one slash command is also only a pointer: "Follow the shared code-re
   commit: 180f2b209fe1
   path: .claude/commands/review-chat.md
   locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: CLAUDE.md
+  locator: Mandatory (every environment)
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: CLAUDE.md
+  locator: Cursor rules (mandatory in every environment)
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-curate
+  commit: fad532efef24
+  path: CLAUDE.md
+  locator: Mandatory (every environment)
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/ruledex
+  commit: a2caa6ddc7c8
+  path: AGENTS.md
+  locator: opening
   origin: unknown
   backed_by: stated
 ```

@@ -62,4 +62,16 @@ configurations and the development and production Dockerfiles, changed together.
   origin: unknown
   backed_by: incident
   date: 2026-09-01
+- repo: davidshq/dev-principles
+  commit: 59987ac99317
+  path: python/development-environment.md
+  locator: second bullet
+  origin: user
+  backed_by: stated
+- repo: davidshq/dev-principles
+  commit: 59987ac99317
+  path: typescript/development-environment.md
+  locator: first two bullets
+  origin: user
+  backed_by: stated
 ```

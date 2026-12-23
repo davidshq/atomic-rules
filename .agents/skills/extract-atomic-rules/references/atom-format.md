@@ -71,7 +71,7 @@ like, then run `--fix`.
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
 | `scope` | yes | `universal`, `stack` or `personal` (below). |
-| `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool. Examples: `[rust]`, `[windows]`, `[claude-code]`. |
+| `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool. Examples: `[rust]`, `[windows]`, `[claude-code]`. Node.js is `nodejs`, never `node`. |
 | `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. |
 | `params` | no | A mapping of placeholder name to what it stands for, as a phrase with no capital and no final period ("the path of the decision log"). Every `{{name}}` in the body is listed here. |
 | `requires` | no | Atoms this one makes no sense without. |

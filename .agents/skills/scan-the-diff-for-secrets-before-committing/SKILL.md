@@ -24,5 +24,5 @@ description: "Before finishing or committing, grep the working diff and review e
 **Why:** Scanning the history (`git log -p --all`) walks every ref and is not a check on what is about to be
 committed. The working diff and the staged paths are where a new secret actually is.
 
-From https://github.com/davidshq/atomic-rules at commit 855c466dbec311b3587193201bb01162bf2a9382, licensed CC BY 4.0
+From https://github.com/davidshq/atomic-rules at commit 41da42b1ca6c4fd63799316de9cc684cf90075aa, licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/).

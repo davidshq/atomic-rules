@@ -1,0 +1,58 @@
+---
+id: database/fast-row-level-security-policies
+title: Write row-level security policies that stay fast
+kind: rule
+summary: Index the columns policies use, wrap `auth.uid()` in a select, and move a check over three or more tables into a security definer function.
+scope: stack
+applies_to: [supabase, postgres]
+tags: [performance, security, functions]
+params: {}
+requires: []
+conflicts: []
+related:
+  - database/row-level-security-on-every-exposed-table
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+- Put an index on every column that a policy compares.
+- Write `(select auth.uid()) = user_id`, not `auth.uid() = user_id`, so that the function is
+  evaluated once per query and not once per row.
+- Start with a simple inline policy. Move the check into a security definer function when it joins
+  three or more tables, or when measurements show that the policy is slow. Set the function's
+  `search_path` in its definition.
+
+## Why
+
+A policy runs for the rows of every query on its table. A form that costs nothing on a test table
+with ten rows can make each request slow on a table with a million.
+
+## Notes
+
+The source gives 50 to 100 ms as the point at which to optimize. The sentence on `search_path` was
+added here; see `database/set-function-options-in-the-definition`.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/supabase-standards.mdc
+  locator: RLS performance; When to use security definer functions
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/forgetfulme
+  commit: bc910a87bf96
+  path: docs/architecture/SUPABASE_BEST_PRACTICES.md
+  locator: Row Level Security (RLS), Notes, first and third bullets
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/SUPABASE_BEST_PRACTICES.md
+  locator: Optimize RLS Policies for Query Plan Caching
+  origin: unknown
+  backed_by: stated
+```

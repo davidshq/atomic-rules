@@ -40,4 +40,16 @@ The rule was added in a commit whose message scolds the agent for using npm in a
   origin: user
   backed_by: incident
   date: 2025-07-07
+- repo: davidshq/dev-principles
+  commit: 59987ac99317
+  path: python/development-environment.md
+  locator: first bullet
+  origin: user
+  backed_by: stated
+- repo: o19s/hello-ltr
+  commit: 39365b384377
+  path: .cursorrules
+  locator: '"Always use uv"; "DO NOT uses pyenv"'
+  origin: user
+  backed_by: stated
 ```

@@ -69,4 +69,10 @@ in behavior, with tests.
   locator: rules.proposal, first rule
   origin: unknown
   backed_by: stated
+- repo: o19s/splainer-search
+  commit: 5a5abc63cdbf
+  path: .cursor/rules/GENERAL.md
+  locator: last bullet
+  origin: user
+  backed_by: stated
 ```

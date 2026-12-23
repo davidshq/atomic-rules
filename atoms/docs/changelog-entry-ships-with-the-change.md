@@ -23,13 +23,21 @@ status: draft
 
 - Add the changelog entries in the same step that finishes the change: when its plan is archived, or in
   the same commit when there is no plan.
-- Do not say that unfinished work shipped. Use an "Unreleased" heading or wait.
+- Do not say that unfinished work shipped. Use an "Unreleased" heading or wait. Do not refer to to-do
+  lists or open items either: the changelog records completed work only.
+- Record a fix only after you have checked that it works. Otherwise the entry has to be taken out again
+  when the fix fails.
 - Skip pure refactors, tests, tooling and spec-only changes.
 - Entries are dated and append-only; earlier ones are not rewritten.
 
 ## Why
 
 A changelog written later from memory misses things.
+
+## Variants
+
+Where one workspace holds several repos or packages, each with its own changelog, the entry goes in
+the changelog of the one whose files changed.
 
 ## Notes
 
@@ -57,5 +65,35 @@ scoped to paths, a code-only commit never loaded it.
   path: openspec/config.yaml
   locator: operations.archive.guidance, second item
   origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/documentation-standards.mdc
+  locator: Changelogs
+  origin: unknown
+  backed_by: stated
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: .cursor/rules/project-standards.mdc
+  locator: Documentation (this package)
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/commands/prep-for-commit.md
+  locator: first bullet
+  origin: user
+  backed_by: stated
+- repo: davidshq/iforgot2
+  commit: 5772a58fa856
+  path: .cursor/rules/keep-changelog.mdc
+  locator: whole rule
+  origin: user
+  backed_by: stated
+- repo: davidshq/ruledex-store
+  commit: 0b354060d794
+  path: osc/hello-ltr/.cursor/commands/prepare-for-commit.md
+  locator: first bullet
+  origin: user
   backed_by: stated
 ```

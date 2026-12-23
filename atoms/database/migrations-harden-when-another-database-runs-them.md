@@ -8,7 +8,8 @@ applies_to: []
 tags: [migrations, schema, history]
 params: {}
 requires: []
-conflicts: []
+conflicts:
+  - database/migrations-are-immutable-once-created
 related:
   - database/migration-comments-state-the-decision
   - workflow/fix-forward-ask-before-rollback

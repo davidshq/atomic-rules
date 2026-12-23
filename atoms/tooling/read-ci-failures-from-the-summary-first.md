@@ -1,0 +1,47 @@
+---
+id: tooling/read-ci-failures-from-the-summary-first
+title: Read CI failures from the summary first
+kind: procedure
+summary: To find why a pull request fails, list its checks, read the posted failure summary, then the report files, and read raw logs only for what is left.
+scope: stack
+applies_to: [github]
+tags: [ci, github, diagnosis]
+params: {}
+requires: []
+conflicts: []
+related:
+  - testing/read-the-log-never-rerun-to-read
+  - testing/confirm-a-red-before-blaming-the-code
+enforced_by: []
+status: draft
+---
+
+## Steps
+
+1. List the pull request's checks and note which failed (`gh pr checks <pull request>`).
+2. Look for a comment in which CI has posted a summary of the failed tests, and read that first.
+3. For a failed job the summary does not cover, download its test report and read the failures from
+   that (`gh run download <run id>`).
+4. Read raw logs only for jobs with no report, such as lint and type checks, and only the failed
+   steps (`gh run view <run id> --log-failed`).
+5. For each failure, check that the test's source is in this repo. Some suites live in another one.
+
+## Why
+
+Full CI logs run to many thousands of lines, nearly all from steps that passed. The summary and the
+report files hold the same failures in a few.
+
+## Notes
+
+Which jobs the summary covers differs by project. Write that down beside the procedure.
+
+## Sources
+
+```yaml
+- repo: opensearch-project/OpenSearch-Dashboards
+  commit: 7a1bc7252ccf
+  path: CLAUDE.md
+  locator: Analyzing CI Failures for a PR
+  origin: unknown
+  backed_by: stated
+```

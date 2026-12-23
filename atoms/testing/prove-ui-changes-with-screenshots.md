@@ -34,6 +34,12 @@ Snapshots of the page's structure are for driving clicks; the screenshot is the 
 An agent can describe a page it believes it built, correctly in every detail but the one that broke.
 A screenshot shows what the browser actually rendered, and lets the user check it in seconds.
 
+## Variants
+
+A second source does this after each commit that changes the interface: it works out the affected
+routes from the changed files, opens at least one page for each shared component, and says so when a
+page needs a sign-in it does not have.
+
 ## Notes
 
 The rule arrived in a maintainer's commit titled as adding browser notes for the agent, which is the
@@ -62,4 +68,10 @@ The rule arrived in a maintainer's commit titled as adding browser notes for the
   origin: user
   backed_by: incident
   date: 2026-11-02
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: .cursor/skills/post-commit-ui-browser/SKILL.md
+  locator: Workflow
+  origin: unknown
+  backed_by: stated
 ```

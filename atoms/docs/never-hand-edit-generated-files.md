@@ -42,6 +42,11 @@ wrong only if the tool has not run, and a check can tell when that is.
 The source generates an index and its rendered rules files. Each one starts with a line that says not to
 edit it, and the rendered rules also name the manifest they come from.
 
+## Variants
+
+Another source, a compiler that emits C, allows one exception: patching the output for a moment to
+test an idea about the generator. The patch is then removed and the generator fixed.
+
 ## Notes
 
 Merged in review (2026-12-22): `docs/generated-numbers-never-by-hand` was folded into this atom.
@@ -62,4 +67,22 @@ Merged in review (2026-12-22): `docs/generated-numbers-never-by-hand` was folded
   origin: unknown
   backed_by: stated
   date: 2026-10-16
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/dos-and-donts-standards.mdc
+  locator: Do, regenerate generated types
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: .cursor/rules/qb64fresh-codegen.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: docs/adrs/ADR-0017-generated-code-is-ephemeral.md
+  locator: Rule
+  origin: unknown
+  backed_by: stated
 ```

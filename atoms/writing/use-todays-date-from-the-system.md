@@ -42,4 +42,46 @@ searches for out-of-date results.
   locator: use-system-date entry
   origin: unknown
   backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/ai-standards.mdc
+  locator: Date and Time
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: CLAUDE.md
+  locator: Before You Start, External docs
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/documenting-knowledge.mdc
+  locator: first bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/obsidian-plugins-advanced
+  commit: 78d2cd7abfd1
+  path: .cursorrules
+  locator: first bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/chatgpt-better
+  commit: a4327bf3a35e
+  path: .cursorrules
+  locator: first bullet
+  origin: user
+  backed_by: stated
+- repo: davidshq/iforgot2
+  commit: 5772a58fa856
+  path: .cursor/rules/general.mdc
+  locator: last line
+  origin: user
+  backed_by: stated
+- repo: o19s/hello-ltr
+  commit: 39365b384377
+  path: .cursorrules
+  locator: '"Whenever providing hard-coded dates"'
+  origin: user
+  backed_by: stated
 ```

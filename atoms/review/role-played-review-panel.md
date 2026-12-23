@@ -37,6 +37,13 @@ languages engineer, an engineer of the implementation language, and a test engin
 A second source asks every code review to take three perspectives, inline and without subagents: an
 expert in the project's framework, a pragmatic engineer, and QA and regression risk.
 
+A third source has a panel for interface work only, loaded when dashboard files are touched: product
+designer, power user, frontend engineer, visual designer, product manager, pragmatic engineer, and
+accessibility and usability.
+
+Another source has the panel write one document with only its conclusions, not the voices. Its roles
+are a network engineer, a software architect, a tester, a platform expert and a senior engineer.
+
 ## Sources
 
 ```yaml
@@ -52,5 +59,17 @@ expert in the project's framework, a pragmatic engineer, and QA and regression r
   path: AGENTS.md
   locator: Code reviews, "Review from these perspectives"
   origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: .cursor/rules/design-review.mdc
+  locator: Panel Members; When to Use
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/commands/codebase-review.md
+  locator: second bullet
+  origin: user
   backed_by: stated
 ```

@@ -11,7 +11,8 @@ requires: []
 conflicts: []
 related:
   - web/design-tokens-not-literals
-enforced_by: []
+enforced_by:
+  - testing/axe-check-in-component-and-page-tests
 status: draft
 ---
 
@@ -20,13 +21,18 @@ status: draft
 New interface you add:
 
 - meets WCAG AA contrast;
-- can be reached and operated with the keyboard alone;
+- can be reached and operated with the keyboard alone, with a visible focus indicator;
 - gives every icon-only control an `aria-label`.
 
 ## Why
 
 Accessibility is cheap to build in and expensive to retrofit, and agents produce icon buttons and
 low-contrast hints readily. Stating a fixed bar turns "accessible" into something a reviewer can check.
+
+## Seen in practice
+
+On a second source's dark dashboard, the muted gray and red text colors failed AA contrast,
+and lighter shades replaced them.
 
 ## Notes
 
@@ -40,5 +46,35 @@ The source also keeps an automated accessibility smoke test on a dialog in its e
   path: docs/ai_coding_styleguide.md
   locator: section 10 (server-rendered views first), fourth bullet
   origin: user
+  backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/accessibility-standards.mdc
+  locator: Core principles; Keyboard navigation; Color contrast
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: docs/dev/CHAT_LESSONS_KB.md
+  locator: Dashboard - WCAG AA color contrast and focus visibility
+  origin: unknown
+  backed_by: incident
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/design-system/accessibility.md
+  locator: Color and non-text cues; Focus visible; Verification checklist
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md
+  locator: Icon Buttons Must Have Accessible Names; Visible Focus on All Interactive Elements; WCAG AA Contrast Requirements
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/obsidian-plugins-advanced
+  commit: 78d2cd7abfd1
+  path: docs/adr/0005-accessibility-implementation.md
+  locator: Keyboard Navigation; Focus Indicators
+  origin: unknown
   backed_by: stated
 ```

@@ -46,6 +46,11 @@ error was named as the cause of a frozen page; the page had loaded fine, the err
 reproduced in 158 attempts, and the real bug was a missing space in an accessible name. Three more
 first-pass diagnoses were retracted for the same reason.
 
+## Variants
+
+Another source compares several runs of the same code: when a different test fails each time, the
+machine is the cause; a real regression fails the same tests every time.
+
 ## Notes
 
 The one-line report fits a suite whose runner retries, on a machine where timing varies. A project that
@@ -80,4 +85,10 @@ treats every intermittent failure as a bug to hunt will decide the other way.
   locator: 'section 6: "a failure is run again alone before it is treated as real"'
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: docs/test-strategy.md
+  locator: The integration suite on this machine
+  origin: unknown
+  backed_by: incident
 ```

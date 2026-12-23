@@ -34,6 +34,11 @@ and formatter check only on those files. A failure blocks the commit.
 A hook in `.git/hooks` is not versioned, so each developer's differs and new ones have none. Linting
 only staged files keeps the hook fast enough that nobody turns it off.
 
+## Variants
+
+Another source has its setup script copy the hook into place, so the agent runs that script again
+whenever it changes the hook.
+
 ## Notes
 
 The source's hook runs RuboCop on Ruby, ESLint and Prettier on JavaScript and TypeScript, and Stylelint
@@ -65,6 +70,18 @@ on CSS. A hook does not stop an agent that never commits;
   commit: 180f2b209fe1
   path: bin/install-git-hooks
   locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/project-conventions.mdc
+  locator: '"When git commit hooks or associated scripts are updated"'
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: DEVELOPER.md
+  locator: 8. Git Pre-commit Hook
   origin: unknown
   backed_by: stated
 ```

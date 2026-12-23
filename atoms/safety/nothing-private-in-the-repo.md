@@ -41,6 +41,10 @@ history.
 The source allows the user's name, email address and GitHub usernames, as they appear in commit
 authorship and repo references.
 
+Another source is a tool that reads many repos, so its output can name private work. Its rule also bans
+the names of real repos, keeps the measurements and replaces only the identifiers, and says near the
+top of a document that the names in it are placeholders.
+
 ## Sources
 
 ```yaml
@@ -50,4 +54,16 @@ authorship and repo references.
   locator: Explicit Human Rules, rule 2
   origin: user
   backed_by: stated
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: CLAUDE.md
+  locator: Logging Best Practices, first bullet
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/ruledex
+  commit: a2caa6ddc7c8
+  path: AGENTS.md
+  locator: Docs must not name real repos, paths, or hosts
+  origin: unknown
+  backed_by: incident
 ```

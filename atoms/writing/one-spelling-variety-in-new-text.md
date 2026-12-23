@@ -53,4 +53,10 @@ The source uses American English ("license", "behavior", "color", "-ize").
   origin: unknown
   backed_by: stated
   date: 2026-06-22
+- repo: davidshq/sumquest
+  commit: c6fbe19cf27d
+  path: CLAUDE.md
+  locator: Spelling
+  origin: unknown
+  backed_by: stated
 ```

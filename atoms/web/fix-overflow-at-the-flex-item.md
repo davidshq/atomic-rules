@@ -1,0 +1,55 @@
+---
+id: web/fix-overflow-at-the-flex-item
+title: Fix horizontal overflow at the flex item, not on the body
+kind: rule
+summary: 'When a page scrolls sideways, give the flex or grid children that must shrink `min-width: 0`, or let them wrap; do not hide the overflow on `body`.'
+scope: stack
+applies_to: [web]
+tags: [css, layout]
+params: {}
+requires: []
+conflicts: []
+related: []
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+When a layout is wider than the screen, find the element that does not shrink and fix it there:
+
+- put `min-width: 0` on the flex or grid children that must shrink, truncate or scroll inside, and
+  on each such parent up to the page shell. In a column layout, that includes the main area;
+- let groups of links or chips wrap;
+- give wide content, such as a table, a scroll container of its own.
+
+Do not hide the problem with `overflow-x: hidden` on `body`. Check critical pages at a phone's
+width, by comparing the document's scroll width with its client width.
+
+## Why
+
+Flex and grid items do not shrink below their content by default, so one long word or a wide table
+pushes the whole page wider. Hiding the overflow on the body keeps the scroll bar away and cuts the
+content off.
+
+## Variants
+
+In Tailwind the class is `min-w-0`. The source's browser tests have a helper that asserts no
+horizontal overflow of the document.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/tailwind-standards.mdc
+  locator: 'Flex items, min-size: auto, and horizontal overflow'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: .cursor/rules/responsive-layout-local-standards.mdc
+  locator: Verification
+  origin: unknown
+  backed_by: stated
+```

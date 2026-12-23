@@ -1,0 +1,52 @@
+---
+id: code/bound-recursion-over-user-input
+title: Bound recursion over user input
+kind: rule
+summary: Code that follows includes, imports or nesting in a user's input detects cycles by canonical path, limits the depth, and shows the chain in the error.
+scope: universal
+applies_to: []
+tags: [input, robustness]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/report-every-error-not-just-the-first
+  - safety/cap-the-memory-of-risky-runs
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+When the input decides how deep your code recurses (includes, links, nested groups):
+
+- keep the chain of items that are open now, by canonical path, and report a cycle before reading an
+  item that is already in it;
+- stop at a fixed maximum depth, with an error of its own;
+- show the whole chain in both errors, not only the last item.
+
+## Why
+
+A file that includes itself, or nesting made on purpose, otherwise ends in a stack overflow that
+names no file.
+
+## Variants
+
+The source allows 64 levels.
+
+## Notes
+
+The source describes its cycle check as a set of all the paths visited. If a path stays in that set
+after its file is done, a file that is included twice, without a cycle, is refused as well. This
+atom therefore compares with the open chain only.
+
+## Sources
+
+```yaml
+- repo: davidshq/QB64Fresh
+  commit: 7732e84e6d4b
+  path: docs/adrs/ADR-0012-preprocessor-architecture.md
+  locator: Cycle Detection; Safety Limits; Error Types
+  origin: unknown
+  backed_by: stated
+```

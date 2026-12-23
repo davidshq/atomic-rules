@@ -20,6 +20,9 @@ status: draft
 the editor shows as open or selected is attached by the editor on its own, and does not say which repo
 to review. When in doubt, ask.
 
+The same goes for a review command that is stored in one repo and used while the work is in another:
+apply it to the repo that changed, with that repo's lint, tests, changelog and docs.
+
 ## Why
 
 Editor context arrives looking like part of the user's message, but the user did not choose it.
@@ -39,4 +42,10 @@ of that other repo was open in the editor.
   origin: user
   backed_by: incident
   date: 2026-12-12
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: AGENTS.md
+  locator: Learned User Preferences
+  origin: user
+  backed_by: stated
 ```

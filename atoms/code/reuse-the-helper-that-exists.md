@@ -53,4 +53,11 @@ requests, which is the reason for `origin: user`.
   locator: Code Style, boolean-param helper bullet
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: docs/reference/CODE_REVIEW_LESSONS_LEARNED.md
+  locator: lesson 6, Check for Code Duplication Across Files
+  origin: unknown
+  backed_by: incident
+  date: 2025-12-31
 ```

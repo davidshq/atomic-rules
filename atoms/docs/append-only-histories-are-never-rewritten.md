@@ -38,6 +38,8 @@ rows from the brainstorm log.
 The source's test-run log says when to add to it: after a full run you worked through, not for a single
 spec or a hook run.
 
+Another source corrects a wrong entry with a note in a later entry, never in the old one.
+
 ## Notes
 
 This marks an exception to the practice of removing done to-do items (`docs/todo-files-hold-only-open-work`):
@@ -59,4 +61,10 @@ a file declared a history keeps its ticked rows.
   locator: living-histories entry
   origin: unknown
   backed_by: incident
+- repo: davidshq/tasks-ops
+  commit: 7d5c3547dae0
+  path: README.md
+  locator: Conventions, first bullet
+  origin: unknown
+  backed_by: stated
 ```

@@ -83,4 +83,17 @@ file is the user's call.
   locator: rules.tasks, last rule
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Scope, "Never commit, push, stage, branch, stash or open PRs"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
+- repo: davidshq/garden
+  commit: 1aa574318178
+  path: content/AGENTS.md
+  locator: last bullet
+  origin: unknown
+  backed_by: stated
 ```

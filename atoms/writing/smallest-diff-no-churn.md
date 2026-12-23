@@ -56,4 +56,22 @@ real change and hides the real change among the noise.
   locator: Code Style, Agent checklist, opening paragraph
   origin: unknown
   backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/minimize-churn.mdc
+  locator: whole rule
+  origin: unknown
+  backed_by: stated
+- repo: Eccentric-Quality-Solutions/udm-vpn-monitor
+  commit: 1694599de917
+  path: .cursor/rules/code-patterns.mdc
+  locator: last bullet
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/garden
+  commit: 1aa574318178
+  path: content/AGENTS.md
+  locator: third bullet
+  origin: unknown
+  backed_by: stated
 ```

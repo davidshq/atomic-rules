@@ -23,6 +23,9 @@ past yes as a standing permission unless the user said it was one.
 Approval of a plan covers that plan's steps only. A later "cleanup" that seemed implied by it is not
 covered, and an earlier approval of a commit covered that commit.
 
+A short yes covers the items it names ("do 1 and 3"), and a question about an option is not a yes to it.
+Mention anything else you noticed in one line, and leave it.
+
 ## Why
 
 The user said yes to a specific action they could see. The next one may differ in ways that matter to
@@ -58,4 +61,11 @@ them, and they have not seen it.
   origin: unknown
   backed_by: incident
   date: 2026-07-04
+- repo: Eccentric-Quality-Solutions/interactive-review
+  commit: e9f366cf725d
+  path: CLAUDE.md
+  locator: Scope, "A short approval covers only the named items"
+  origin: unknown
+  backed_by: stated
+  date: 2026-09-23
 ```

@@ -1,0 +1,40 @@
+---
+id: code/refuse-to-start-with-a-default-secret
+title: Refuse to start with a default secret
+kind: rule
+summary: In production, or whenever sign-in is on, the program does not start while a secret still has its development default; a warning is not enough.
+scope: universal
+applies_to: []
+tags: [configuration, security]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/read-settings-through-one-module
+  - code/no-success-message-after-a-failure
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+If the code has a default for a secret (a session key, a signing key, an admin password) to make
+development easy, startup checks for it. In production, and in any environment where sign-in is
+turned on, the program stops with a message that names the setting. It also rejects a token that is
+too short.
+
+## Why
+
+Anyone who can read the source knows the default and can sign a session of their own. A warning in
+the log of a program that otherwise works is not read.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: docs/dev/DASHBOARD_AUTH.md
+  locator: Session secret
+  origin: unknown
+  backed_by: stated
+```

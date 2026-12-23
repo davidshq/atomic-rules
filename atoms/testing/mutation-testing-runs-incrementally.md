@@ -53,4 +53,34 @@ The source uses StrykerJS (`incremental: true`, cache file under `tmp/`) and Mut
   locator: StrykerJS mutation testing
   origin: unknown
   backed_by: stated
+- repo: davidshq/mac-ai
+  commit: e1086efd969d
+  path: .cursor/rules/testing-standards.mdc
+  locator: Mutation testing (Stryker)
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-curate
+  commit: fad532efef24
+  path: CLAUDE.md
+  locator: Mutation Testing
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: CLAUDE.md
+  locator: Mutation Testing
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: CLAUDE.md
+  locator: Mutation Testing
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/dev/TESTING.md
+  locator: Mutation Testing
+  origin: unknown
+  backed_by: stated
 ```
