@@ -40,6 +40,11 @@ dropped.
 The direct path was added in extraction. `npx --no-install` is no substitute: it still ran the
 package `tsc` from its own cache in a test.
 
+## Further reading
+
+- [npx](https://docs.npmjs.com/cli/v11/commands/npx): a package missing from the project is installed
+  into npm's cache and run from there.
+
 ## Sources
 
 ```yaml

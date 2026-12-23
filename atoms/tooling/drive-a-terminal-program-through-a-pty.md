@@ -47,6 +47,11 @@ the wrong row.
 The source met these with a program built on a Go terminal library. The details of the startup
 questions and of key handling differ between libraries.
 
+## Further reading
+
+- [pyte](https://pyte.readthedocs.io/en/latest/): an in-memory terminal emulator library, made for
+  reading the screens of terminal programs.
+
 ## Sources
 
 ```yaml

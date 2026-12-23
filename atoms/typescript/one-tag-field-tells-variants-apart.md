@@ -42,6 +42,11 @@ reader has to guess which fields go together. With a tag, the compiler knows wha
 
 Added here, not in the source: the `never` check.
 
+## Further reading
+
+- [TypeScript Handbook, narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html): discriminated unions, and how
+  the compiler narrows them.
+
 ## Sources
 
 ```yaml

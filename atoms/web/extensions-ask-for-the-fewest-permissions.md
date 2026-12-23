@@ -34,6 +34,15 @@ users away at installation, and make the store's review longer.
 
 The last bullet was added in extraction.
 
+## Further reading
+
+- [Chrome: declare permissions](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions):
+  required and optional permissions.
+- [Chrome: activeTab](https://developer.chrome.com/docs/extensions/develop/concepts/activeTab): temporary
+  access to the current tab.
+- [Chrome: web accessible resources](https://developer.chrome.com/docs/extensions/reference/manifest/web-accessible-resources):
+  why exposed files let a site recognize or attack the extension.
+
 ## Sources
 
 ```yaml

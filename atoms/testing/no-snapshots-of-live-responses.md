@@ -27,6 +27,11 @@ Live data changes daily for reasons that have nothing to do with your code. Each
 people learn to accept the new snapshot unread, and the one diff that mattered goes in with the
 rest.
 
+## Further reading
+
+- [Playwright: best practices](https://playwright.dev/docs/best-practices): test only what you control, not
+  outside servers.
+
 ## Sources
 
 ```yaml

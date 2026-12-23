@@ -26,6 +26,11 @@ is left out on the way down. Never pick a level because of its size: change the 
 People who use a screen reader move through a page by its headings. A gap sounds like a section that
 they missed.
 
+## Further reading
+
+- [W3C tutorial: Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/): avoid skipping levels on
+  the way down; closing several levels at once is fine.
+
 ## Sources
 
 ```yaml

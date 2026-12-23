@@ -28,6 +28,11 @@ A build embeds things the source does not show: the build machine's paths in deb
 bundled third-party files with their own licenses. The only way to see what will be published is to
 look at the files that will be published.
 
+## Further reading
+
+- [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): most compilers
+  write the path of the source into the debug information, and some flags prevent it.
+
 ## Sources
 
 ```yaml

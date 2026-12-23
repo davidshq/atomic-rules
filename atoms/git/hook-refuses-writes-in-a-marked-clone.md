@@ -46,6 +46,11 @@ The source adds a second layer for agents: the helper also writes permission den
 that clone into its local agent settings. That blocks the edit itself, which a git hook cannot, but it
 does not stop a shell redirect, so the hook stays as the backstop.
 
+## Further reading
+
+- [githooks](https://git-scm.com/docs/githooks): where Git looks for hooks, `core.hooksPath`, and that `--no-verify` bypasses
+  the pre-commit hook.
+
 ## Sources
 
 ```yaml

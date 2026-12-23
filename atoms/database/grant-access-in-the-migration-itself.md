@@ -26,7 +26,8 @@ decision.
 
 A new function is the other way round: PostgreSQL lets every role execute it by default. For one
 that runs with its owner's rights (`SECURITY DEFINER`), revoke that from `PUBLIC` in the same
-migration, then grant it to the roles that need it.
+migration, and by name from each role that default privileges grant it to (`anon` and `authenticated` in
+Supabase), then grant it to the roles that need it.
 
 A check over new migrations can enforce both.
 
@@ -41,6 +42,18 @@ production.
 A hosting service announced that it would revoke its default grants on existing projects from a
 certain date. From then on, a migration without grants would pass locally and in CI, where the
 defaults still existed, and fail in production only.
+
+## Notes
+
+Corrected in review (2026-12-23): the rule revoked from `PUBLIC` only. In PostgreSQL 18, a role that
+default privileges had granted the function to could still run it after that.
+
+## Further reading
+
+- [PostgreSQL, privileges](https://www.postgresql.org/docs/current/ddl-priv.html): which privileges `PUBLIC` gets by default: `EXECUTE` on
+  functions, nothing on tables.
+- [Supabase, database functions](https://supabase.com/docs/guides/database/functions): revoke from `public` and also from the role
+  being restricted.
 
 ## Sources
 

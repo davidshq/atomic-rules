@@ -68,6 +68,11 @@ was written for, because it had never rejected anything.
 
 Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was folded into this atom.
 
+## Further reading
+
+- [Hooks guide](https://code.claude.com/docs/en/hooks-guide): a hook always runs, rather than relying on
+  the model to choose to.
+
 ## Sources
 
 ```yaml

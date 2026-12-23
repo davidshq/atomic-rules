@@ -48,6 +48,13 @@ header.
 
 Added in review (2026-12-23), not in the source: the bullet on repeating a write.
 
+## Further reading
+
+- [Timeouts, retries and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/):
+  why retries add load, and why a write must be safe to repeat.
+- [Idempotent requests](https://docs.stripe.com/api/idempotent_requests): an example of a service that
+  accepts a key for this.
+
 ## Sources
 
 ```yaml

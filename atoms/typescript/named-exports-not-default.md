@@ -21,11 +21,24 @@ status: draft
   demands one.
 - Import from the top level of another module, `from '../search'`, not from a file within it, `from
   '../search/lib/parse'`. If something you need is not exported there, export it on purpose.
+- Files inside a module import each other directly, never through the module's own entry file, which
+  makes a circular import. Do not add an entry file to a folder that is not a module of its own.
 
 ## Why
 
 A default export can be given another name in every file that imports it, so a search for the name
 misses uses. An import from inside a module ties you to files its owner believes are free to move.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the last bullet, on the limits of entry files.
+
+## Further reading
+
+- [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html): use named exports in all code, because a default export has no
+  canonical name.
+- [Please stop using barrel files](https://tkdodo.eu/blog/please-stop-using-barrel-files): how entry
+  files that re-export a folder lead to circular imports.
 
 ## Sources
 

@@ -30,6 +30,11 @@ many panes fit.
 The window can be wide while the pane is narrow. A viewport breakpoint then picks the wide layout
 and squeezes it, and dragging the divider changes nothing.
 
+## Further reading
+
+- [MDN: container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries): styles that depend on the size of a
+  container instead of the window.
+
 ## Sources
 
 ```yaml

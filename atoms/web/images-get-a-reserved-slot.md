@@ -26,6 +26,11 @@ fill it with `object-fit: contain` or `cover`. If the size is known, `width` and
 Without a reserved space, the content below moves each time an image loads, and the user clicks the
 wrong thing.
 
+## Further reading
+
+- [web.dev: Optimize Cumulative Layout Shift](https://web.dev/articles/optimize-cls): images without
+  dimensions are a common cause of content that jumps.
+
 ## Sources
 
 ```yaml

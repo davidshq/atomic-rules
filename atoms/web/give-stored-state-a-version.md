@@ -43,6 +43,11 @@ The source uses the `version`, `migrate` and `partialize` options of Zustand's p
 
 Added here, not in the source: dropping the old state as the alternative to converting it.
 
+## Further reading
+
+- [Zustand: persist](https://zustand.docs.pmnd.rs/reference/middlewares/persist): one library's options for
+  choosing the stored fields and converting an old version.
+
 ## Sources
 
 ```yaml

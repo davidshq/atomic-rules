@@ -26,6 +26,11 @@ documents keep the date they actually describe.
 A model defaults to a year from its training data, so it writes past years into fresh documents and
 searches for out-of-date results.
 
+## Further reading
+
+- [Claude's training data](https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data):
+  each model has a date after which it knows nothing.
+
 ## Sources
 
 ```yaml

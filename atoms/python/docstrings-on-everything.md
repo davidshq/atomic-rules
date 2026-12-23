@@ -35,6 +35,13 @@ code.
 This is `personal`: many teams leave tests and obvious private helpers without docstrings on purpose,
 and turn the linter's checks off for them.
 
+## Further reading
+
+- [PEP 257](https://peps.python.org/pep-0257/): asks for docstrings on modules and on public functions,
+  classes and methods, which is less than this rule asks.
+- [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html): argues against part of it. Test modules and test
+  methods need no docstring, and one that only repeats the name should be left out.
+
 ## Sources
 
 ```yaml

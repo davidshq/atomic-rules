@@ -32,6 +32,13 @@ action, and a body with specifics can be found by searching.
 Changed in review (2026-12-23), on the library owner's decision: a subject of at most about 72
 characters, as in `git/draft-a-commit-message-from-the-staged-changes`. The source says about 50.
 
+## Further reading
+
+- [How to Write a Git Commit Message](https://cbea.ms/git-commit/): the source of "If applied, this commit
+  will ...". It aims at 50 characters for the subject, as a rule of thumb.
+- [git commit](https://git-scm.com/docs/git-commit): git's own advice is a subject of at most 50
+  characters, then a blank line.
+
 ## Sources
 
 ```yaml

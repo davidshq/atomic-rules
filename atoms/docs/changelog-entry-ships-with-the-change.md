@@ -44,6 +44,11 @@ the changelog of the one whose files changed.
 Load this rule always, not only for changelog paths: its trigger is an action, not a file. In the source,
 scoped to paths, a code-only commit never loaded it.
 
+## Further reading
+
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): a changelog is for people. It disagrees on
+  append-only: improving old entries is fine.
+
 ## Sources
 
 ```yaml

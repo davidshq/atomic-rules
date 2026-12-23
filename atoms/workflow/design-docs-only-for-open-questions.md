@@ -36,6 +36,11 @@ row and the spec edit carry the same facts.
 
 The user objected to an agent proposing a new plan for every small interaction change.
 
+## Further reading
+
+- [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/): what a design
+  document holds, and when not to write one.
+
 ## Sources
 
 ```yaml

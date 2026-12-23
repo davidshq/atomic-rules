@@ -46,6 +46,11 @@ never in the legacy one, although its old tests still run.
 
 Added in review (2026-12-21), not in the source: the last bullet, which leaves existing uses alone.
 
+## Further reading
+
+- [no-deprecated](https://typescript-eslint.io/rules/no-deprecated/): a lint rule that reports each use
+  of code marked `@deprecated`.
+
 ## Sources
 
 ```yaml

@@ -25,6 +25,9 @@ status: draft
 - Where the tool selects subjects by a diff, compare against the remote trunk branch, `{{trunk}}`, never
   the local trunk branch, which may be stale.
 - After a test-only edit, re-run just the subjects that had survivors, not whole subjects again.
+- The cache does not notice every change: StrykerJS misses changes in files that are neither mutated nor
+  tests, such as a shared helper, the settings or a new package version. After such a change, force a
+  re-check of the affected files only, and say that the other results may be out of date.
 - A full run is for a first baseline of code that has none, and you say that it is one.
 - Triage survivors file by file, as missing tests or dead code; do not chase a 100% score.
 
@@ -37,6 +40,15 @@ losing its results. Incremental runs keep the cost in proportion to the change.
 
 The source uses StrykerJS (`incremental: true`, cache file under `tmp/`) and Mutant
 (`--since origin/main`, which has no cross-run cache, hence the re-run-survivors rule).
+
+## Notes
+
+Added in review (2026-12-23), not in the source: what the cache does not notice.
+
+## Further reading
+
+- [Stryker: incremental mode](https://stryker-mutator.io/docs/stryker-js/incremental/): how it works, and which changes
+  it does not notice.
 
 ## Sources
 

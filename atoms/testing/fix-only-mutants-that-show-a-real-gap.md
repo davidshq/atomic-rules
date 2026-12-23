@@ -29,6 +29,13 @@ kind.
 The last few percent are mostly mutants that change nothing. Tests written for them tie the suite to
 the implementation and find no bugs.
 
+## Further reading
+
+- [Stryker: equivalent mutants](https://stryker-mutator.io/docs/mutation-testing-elements/equivalent-mutants/): mutants
+  that no test can kill, and why a score below 100% is fine.
+- [Google: State of Mutation Testing](https://research.google/pubs/state-of-mutation-testing-at-google/): showing
+  people only the mutants worth their time.
+
 ## Sources
 
 ```yaml

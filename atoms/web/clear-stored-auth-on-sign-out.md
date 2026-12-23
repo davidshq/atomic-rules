@@ -37,6 +37,11 @@ whose session has ended.
 A dashboard trusted the signed-in flag it had restored from storage. Users with an expired session
 reached protected pages, where every request then failed.
 
+## Further reading
+
+- [OWASP: HTML5 Security](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html): one
+  cross-site scripting hole gives away everything in local storage.
+
 ## Sources
 
 ```yaml

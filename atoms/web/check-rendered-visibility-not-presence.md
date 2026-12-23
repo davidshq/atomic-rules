@@ -34,6 +34,11 @@ During a move from one major version of a CSS framework to the next, popovers we
 and referenced by `aria-describedby`, and showed nothing on screen. Old patch rules on shared selectors
 and a smaller root font size were overriding the new framework's styles.
 
+## Further reading
+
+- [Playwright: Actionability](https://playwright.dev/docs/actionability): an element with `opacity: 0` counts
+  as visible there, so a passing check is no proof that the user sees it.
+
 ## Sources
 
 ```yaml

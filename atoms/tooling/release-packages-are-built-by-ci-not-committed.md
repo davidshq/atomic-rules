@@ -28,6 +28,11 @@ the same script.
 A committed archive is out of date after the next commit, and nobody can see in a diff what is in
 it. It also makes the repo larger for good, with each version.
 
+## Further reading
+
+- [About releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases):
+  a release packages software with links to its binary files.
+
 ## Sources
 
 ```yaml

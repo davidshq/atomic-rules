@@ -27,6 +27,11 @@ Text passed through a shell can lose a backslash, and an interpreter then writes
 into the file as a control byte. Nothing shows it in an editor. A scan catches it before it is
 committed, wherever it came from.
 
+## Further reading
+
+- [Trojan Source](https://trojansource.codes/): characters that no editor shows can also change what
+  code means; those are Unicode ones, outside this scan's range.
+
 ## Sources
 
 ```yaml

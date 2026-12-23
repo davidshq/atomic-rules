@@ -26,6 +26,11 @@ the text before a `read` to standard error, with `>&2`. A function whose result 
 A message on standard output ends up inside the captured value, where it is used as a path or a
 number. A prompt that is captured is never seen, and the script seems to hang.
 
+## Further reading
+
+- [Google Shell Style Guide, STDOUT vs STDERR](https://google.github.io/styleguide/shellguide.html#s3.1-stdout-vs-stderr): all error messages go to
+  standard error.
+
 ## Sources
 
 ```yaml

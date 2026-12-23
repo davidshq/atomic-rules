@@ -42,6 +42,11 @@ A project kept a second implementation of its core functions, about 290 lines, i
 failed to load, and logic to choose between them in more than nine files. Without the first the
 program could not work anyway. All of it was removed.
 
+## Further reading
+
+- [Yagni](https://martinfowler.com/bliki/Yagni.html): what a feature built for a need that is only
+  presumed costs, even when the guess turns out right.
+
 ## Sources
 
 ```yaml

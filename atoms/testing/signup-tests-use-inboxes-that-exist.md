@@ -2,7 +2,7 @@
 id: testing/signup-tests-use-inboxes-that-exist
 title: Sign-up tests use inboxes that exist
 kind: rule
-summary: A test that triggers real e-mail uses a disposable inbox that can receive it; without one it skips, and never falls back to a made-up address.
+summary: Test e-mail goes to a local mail catcher or to an inbox that can receive it; without either the test skips, and never uses a made-up address.
 scope: universal
 applies_to: []
 tags: [e2e, third-party, fixtures]
@@ -18,8 +18,10 @@ status: draft
 
 ## Rule
 
-A test that makes the system send real e-mail (sign-up, password reset, invitations) uses an address
-from a disposable-inbox service, `{{inbox_service}}`. When the service is not configured, the test
+Point the sending side at a local mail catcher, such as Mailpit, where you can: nothing leaves the
+machine. A test that must make the system send real e-mail (sign-up, password reset, invitations) uses an
+address from a disposable-inbox service, `{{inbox_service}}`, or the mail provider's own test addresses.
+When the service is not configured, the test
 skips with a clear reason. Never fall back to `@example.com` or another address that cannot receive
 mail, not even when the account is then confirmed through an admin API: the message has already been
 sent.
@@ -31,8 +33,18 @@ so a test suite can get the product's real mail marked as spam or its sending su
 
 ## Variants
 
-The source uses MailSlurp. A local mail catcher that never delivers avoids the problem where the
-sending side can be pointed at it.
+The source uses MailSlurp.
+
+## Notes
+
+Changed in review (2026-12-23): the mail catcher comes first; before, it was only a variant. The provider's
+test addresses were added.
+
+## Further reading
+
+- [Resend: test e-mails](https://resend.com/docs/dashboard/emails/send-test-emails): mail to addresses that
+  bounce harms the sender's reputation, and one provider's test addresses.
+- [Mailpit](https://mailpit.axllent.org/): a local mail catcher with an API for tests.
 
 ## Sources
 

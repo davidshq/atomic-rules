@@ -31,6 +31,11 @@ The delay looks the same in both directions in a test, but only one direction le
 The source's store can take more than 60 seconds to pass on a change, so a rejected picture could
 still be served from it.
 
+## Further reading
+
+- [How KV works](https://developers.cloudflare.com/kv/concepts/how-kv-works/): an example of such a
+  store; a change can take 60 seconds or more to be visible everywhere.
+
 ## Sources
 
 ```yaml

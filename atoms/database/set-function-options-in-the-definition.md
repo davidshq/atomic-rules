@@ -35,6 +35,21 @@ to one of them with a full-body replace and silently removed its pin. Nobody not
 because the catalog check only looked at DEFINER functions. The check was widened to all functions in the
 same change.
 
+## Notes
+
+A SET clause stops PostgreSQL from inlining a simple SQL function. In a test on PostgreSQL 18, a lookup by
+primary key through such a function read the whole table.
+
+Added in review (2026-12-23), not in the source: the note on inlining.
+
+## Further reading
+
+- [PostgreSQL, CREATE FUNCTION](https://www.postgresql.org/docs/current/sql-createfunction.html): why a security definer function needs a
+  safe `search_path`, set with the `SET` clause.
+- [PostgreSQL wiki, inlining of SQL
+  functions](https://wiki.postgresql.org/wiki/Inlining_of_SQL_functions): a function with a SET clause is
+  not inlined.
+
 ## Sources
 
 ```yaml

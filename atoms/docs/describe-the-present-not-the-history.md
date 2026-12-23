@@ -38,6 +38,11 @@ must replay the whole sequence to learn the present state, and the next agent co
 A dozen design studies were brought up to date by adding "since then" and "as of <date>" notes through
 the prose, instead of correcting the prose and archiving what was done.
 
+## Further reading
+
+- [Timeless documentation](https://developers.google.com/style/timeless-documentation): avoid words that
+  tie a text to a point in time.
+
 ## Sources
 
 ```yaml

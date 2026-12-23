@@ -33,6 +33,11 @@ Each optimistic update:
 Without a rollback, a failed write looks like a successful one until the next reload. Where the
 action matters, taking it back afterwards is worse than a short wait.
 
+## Further reading
+
+- [TanStack Query: Optimistic Updates](https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates):
+  the same steps in one library.
+
 ## Sources
 
 ```yaml

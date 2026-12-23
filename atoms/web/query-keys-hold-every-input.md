@@ -43,6 +43,13 @@ their number.
 Merged in review (2026-12-23): `web/a-change-refreshes-every-query-it-touches` was folded into this
 atom.
 
+## Further reading
+
+- [TanStack Query: Query Keys](https://tanstack.com/query/latest/docs/framework/react/guides/query-keys): a
+  variable that the query function uses belongs in the key.
+- [TkDodo: Effective React Query Keys](https://tkdodo.eu/blog/effective-react-query-keys): one key factory per
+  feature, from broad to narrow, by a maintainer of the library.
+
 ## Sources
 
 ```yaml

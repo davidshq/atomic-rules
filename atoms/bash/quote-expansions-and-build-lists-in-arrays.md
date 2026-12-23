@@ -25,7 +25,9 @@ status: draft
 
 ```bash
 args=(--quiet)
-[[ -n "$host" ]] && args+=(--host "$host")
+if [[ -n "$host" ]]; then
+    args+=(--host "$host")
+fi
 tool "${args[@]}"
 ```
 
@@ -35,6 +37,18 @@ tool "${args[@]}"
 
 An unquoted value is split at spaces and expanded as a file pattern. The script then works until a
 name holds a space or a `*`, and acts on the wrong files.
+
+## Notes
+
+Corrected in review (2026-12-23): the example used `[[ ... ]] && args+=(...)`, the form that
+`bash/no-bare-tests-or-increments-under-set-e` warns about.
+
+## Further reading
+
+- [Google Shell Style Guide, arrays](https://google.github.io/styleguide/shellguide.html#s6.7-arrays): use arrays for lists of elements, to avoid
+  quoting complications.
+- [BashPitfalls, number 2](https://mywiki.wooledge.org/BashPitfalls): always double-quote parameter
+  expansions.
 
 ## Sources
 

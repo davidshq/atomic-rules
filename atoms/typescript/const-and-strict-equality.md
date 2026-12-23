@@ -2,7 +2,7 @@
 id: typescript/const-and-strict-equality
 title: const by default, strict equality always
 kind: rule
-summary: Declare with `const`, with `let` only for a value that is reassigned, never `var`; compare with `===` and `!==`; let the linter enforce both.
+summary: Declare with `const`, with `let` only for a value that is reassigned, never `var`; compare with `===`, except `== null`; let the linter enforce both.
 scope: stack
 applies_to: [typescript, javascript]
 tags: [syntax, lint]
@@ -18,8 +18,10 @@ status: draft
 ## Rule
 
 - Declare with `const`. Use `let` only when the variable is reassigned. Never use `var`.
-- Compare with `===` and `!==`, never with `==` or `!=`.
-- Turn on the lint rules `prefer-const`, `no-var` and `eqeqeq`, so that nobody has to remember this.
+- Compare with `===` and `!==`, never with `==` or `!=`. One exception: `x == null` is true for both
+  `null` and `undefined`, and may be used to check for either.
+- Turn on the lint rules `prefer-const`, `no-var` and `eqeqeq` (with `{ "null": "ignore" }` for the
+  exception), so that nobody has to remember this.
 
 ## Why
 
@@ -29,6 +31,14 @@ status: draft
 ## Notes
 
 The names of the lint rules were added in extraction.
+
+Added in review (2026-12-23), not in the source: the exception for `== null`.
+
+## Further reading
+
+- [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html): `===` and `!==` everywhere, except in comparisons with `null`.
+- [ESLint, eqeqeq](https://eslint.org/docs/latest/rules/eqeqeq): why the strict operators are safer, and
+  the `null` option.
 
 ## Sources
 

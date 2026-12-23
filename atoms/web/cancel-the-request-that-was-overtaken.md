@@ -27,6 +27,13 @@ result, check that it was not aborted. An abort is not an error, so do not repor
 Answers do not arrive in the order the requests were sent. Without this, the slow answer for "ca"
 replaces the right one for "cat".
 
+## Further reading
+
+- [React: useEffect](https://react.dev/reference/react/useEffect): answers may arrive in a different order than
+  the requests were sent.
+- [MDN: AbortController](https://developer.mozilla.org/en-US/docs/Web/API/AbortController): how to abort a
+  request.
+
 ## Sources
 
 ```yaml

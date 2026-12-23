@@ -38,6 +38,17 @@ The source runs `npm audit --omit=dev`, on Mondays.
 A blocking audit can stop unrelated pull requests on the day an advisory appears. A project that
 minds that can let only the scheduled run fail.
 
+Added in review (2026-12-23), not in the source: GitHub turns scheduled workflows off in a public repo
+after 60 days without activity, which is when this audit matters most. Turn on the host's own
+vulnerability alerts as well.
+
+## Further reading
+
+- [Events that trigger workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows):
+  scheduled workflows in a public repo are disabled after 60 days without activity.
+- [Using Components with Known Vulnerabilities](https://owasp.org/www-project-top-ten/2017/A9_2017-Using_Components_with_Known_Vulnerabilities):
+  OWASP advises monitoring the components you use continuously, with tools that automate it.
+
 ## Sources
 
 ```yaml

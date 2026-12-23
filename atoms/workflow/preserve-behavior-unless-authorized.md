@@ -48,6 +48,13 @@ shared error helpers. One helper accepted more shapes of rejection, and another 
 shown when an HTTP failure had no body. The project's guide now says to treat these swaps as changes
 in behavior, with tests.
 
+## Further reading
+
+- [Definition of Refactoring](https://martinfowler.com/bliki/DefinitionOfRefactoring.html): changes the
+  structure without changing observable behavior.
+- [Hyrum's Law](https://www.hyrumslaw.com/): with enough users, somebody depends on every observable
+  behavior.
+
 ## Sources
 
 ```yaml

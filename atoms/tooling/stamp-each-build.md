@@ -29,6 +29,18 @@ a deliberate local build, and its stamp says that the tree was dirty.
 Between releases the version number stays the same, so it cannot tell two builds apart. A stamp
 answers "is this the build I tested?" without guessing.
 
+## Notes
+
+Added in review (2026-12-23), not in the source: a build time makes two builds of the same commit
+differ. Where builds must be reproducible, stamp the commit's time instead (`SOURCE_DATE_EPOCH`).
+
+## Further reading
+
+- [Timestamps](https://reproducible-builds.org/docs/timestamps/): argues against a recorded build time,
+  the biggest source of builds that cannot be reproduced.
+- [SOURCE_DATE_EPOCH](https://reproducible-builds.org/docs/source-date-epoch/): the standard variable for
+  passing the source's last change to build tools instead.
+
 ## Sources
 
 ```yaml

@@ -31,6 +31,11 @@ Mention anything else you noticed in one line, and leave it.
 The user said yes to a specific action they could see. The next one may differ in ways that matter to
 them, and they have not seen it.
 
+## Further reading
+
+- [OWASP, excessive agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/): have a human
+  approve high-impact actions before they are taken.
+
 ## Sources
 
 ```yaml

@@ -30,6 +30,13 @@ creates a second lockfile or rewrites the first, and the project's builds stop b
 
 The rule was added in a commit whose message scolds the agent for using npm in a yarn project.
 
+## Further reading
+
+- [Corepack](https://nodejs.org/api/corepack.html): `packageManager` in `package.json` names the one the
+  project uses.
+- [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci): installs from the lockfile and never writes
+  to it.
+
 ## Sources
 
 ```yaml

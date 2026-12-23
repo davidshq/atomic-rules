@@ -29,6 +29,11 @@ status: draft
 Two runs that use the same name overwrite each other. On a shared machine, another user can put a
 link under a name that can be guessed, and the script then writes wherever the link points.
 
+## Further reading
+
+- [systemd, Using /tmp/ and /var/tmp/ Safely](https://systemd.io/TEMPORARY_DIRECTORIES/): why a
+  guessable name in a shared temporary folder is a security hole.
+
 ## Sources
 
 ```yaml

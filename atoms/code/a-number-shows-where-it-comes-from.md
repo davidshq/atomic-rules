@@ -25,6 +25,11 @@ named constant that says what it is.
 Nobody dares to change a number they cannot explain. A value that is written out in several places
 is also changed in only some of them.
 
+## Further reading
+
+- [no-magic-numbers](https://eslint.org/docs/latest/rules/no-magic-numbers): the lint rule, with the
+  values that it can be told to ignore.
+
 ## Sources
 
 ```yaml

@@ -36,6 +36,11 @@ A check can pass for the wrong reason: it asserts "one of the errors" instead of
 selector matches nothing, its tolerance swallows the change. Breaking the code once is the cheapest way
 to find out.
 
+## Further reading
+
+- [Google: Mutation Testing](https://testing.googleblog.com/2021/04/mutation-testing.html): the same idea done
+  by a tool: break the code and see whether a test fails.
+
 ## Sources
 
 ```yaml

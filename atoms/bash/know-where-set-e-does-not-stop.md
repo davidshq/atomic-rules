@@ -43,6 +43,10 @@ places where a script checks something important, so the failure passes without 
 
 Each case was run in Bash 5.3 before this was written. `inherit_errexit` was added in extraction.
 
+## Further reading
+
+- [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): the exceptions of `set -e`, with an example of each.
+
 ## Sources
 
 ```yaml

@@ -33,6 +33,11 @@ one saved among the baselines can pass for an approved reference.
 
 The source uses `tmp/screenshots/`.
 
+## Further reading
+
+- [Visual comparisons](https://playwright.dev/docs/test-snapshots): the baselines, unlike these, are
+  committed and their changes reviewed.
+
 ## Sources
 
 ```yaml

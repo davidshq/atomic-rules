@@ -31,6 +31,11 @@ rendered table looks the same.
 This is `personal`: some people read tables in the source and want them lined up. Giving way to the
 formatter was added in extraction, not in the source.
 
+## Further reading
+
+- [GitHub Flavored Markdown](https://github.github.com/gfm/): the separator row needs only hyphens and
+  optional colons, and spaces around a cell's text are dropped.
+
 ## Sources
 
 ```yaml

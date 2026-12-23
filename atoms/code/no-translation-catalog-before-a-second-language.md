@@ -32,6 +32,11 @@ decided when a real second language shows what they are.
 Added in review (2026-12-21), not in the source: the source has one bullet; the Rule's detail and the
 Why were written in review.
 
+## Further reading
+
+- [Localization and internationalization](https://www.w3.org/International/questions/qa-i18n): the other
+  side; preparing for other languages afterwards can be awkward and expensive.
+
 ## Sources
 
 ```yaml

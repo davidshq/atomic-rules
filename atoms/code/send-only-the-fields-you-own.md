@@ -31,6 +31,11 @@ the tags and notes the user added there.
 
 The test was added in extraction.
 
+## Further reading
+
+- [RFC 7396](https://www.rfc-editor.org/rfc/rfc7396): JSON merge patch; a field that is left out stays,
+  and one sent as null is removed.
+
 ## Sources
 
 ```yaml

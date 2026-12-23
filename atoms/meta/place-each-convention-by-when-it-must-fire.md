@@ -56,6 +56,11 @@ In a tool without skills, a command or a document the root file points to does t
 
 Merged in review (2026-12-22): `meta/occasion-procedures-live-in-a-skill` was folded into this atom.
 
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): long files cost context and are followed less well;
+  rules for part of the code should load only there.
+
 ## Sources
 
 ```yaml

@@ -27,6 +27,13 @@ third-party widget that has to match your design.
 A class built with `@apply` brings back what utilities were meant to remove: a name to invent, a
 second file to open, and styles nobody dares to delete.
 
+## Further reading
+
+- [Tailwind: functions and directives](https://tailwindcss.com/docs/functions-and-directives): `@apply`, shown
+  on the classes of a third-party widget.
+- [Tailwind 3: Reusing Styles](https://v3.tailwindcss.com/docs/reusing-styles): an opposing view for small parts
+  such as a button in template languages, where a partial is too much.
+
 ## Sources
 
 ```yaml

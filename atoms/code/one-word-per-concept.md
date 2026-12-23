@@ -27,6 +27,11 @@ one is as well.
 Two words for one thing make readers wonder whether they are two things, and make searching unreliable.
 An agent naming in isolation picks a reasonable word that happens to differ from the one already in use.
 
+## Further reading
+
+- [Ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html): one shared language
+  for developers and users, used in the code as well.
+
 ## Sources
 
 ```yaml

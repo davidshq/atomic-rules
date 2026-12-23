@@ -27,6 +27,11 @@ is brought up to date at each merge into the main branch.
 A session begins with no memory of the last one. One short file that always says where the project
 stands replaces a guess made from recent commits.
 
+## Further reading
+
+- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents):
+  a progress file lets a new session see quickly where the work stands.
+
 ## Sources
 
 ```yaml

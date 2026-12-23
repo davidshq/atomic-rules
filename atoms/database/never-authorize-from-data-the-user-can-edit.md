@@ -22,10 +22,22 @@ A policy or a function that decides on access takes the role, the plan or the or
 table that users cannot write to, or from `app_metadata`. It never uses `user_metadata` or a field
 of the user's own profile row.
 
+A role in `app_metadata` is read from the user's token, so a change takes effect only when the token is
+refreshed, by default within an hour. Where a right must end at once, look it up in a table.
+
 ## Why
 
 Users can change their own `user_metadata` with a normal client call. A rule that trusts it lets
 anyone make themselves an administrator.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the delay before a change to `app_metadata` takes effect.
+
+## Further reading
+
+- [Supabase, Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): which metadata a user can
+  change, and that a change shows only after the token is refreshed.
 
 ## Sources
 

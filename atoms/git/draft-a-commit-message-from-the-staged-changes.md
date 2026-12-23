@@ -44,6 +44,13 @@ the message true to what will be committed, not to what the session happened to 
 
 Added here, not in the sources: step 4.
 
+## Further reading
+
+- [git commit, discussion](https://git-scm.com/docs/git-commit): a short summary line, a blank line, then the explanation. It
+  suggests 50 characters for the first line.
+- [Google, writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html): say what changes and why, with the
+  first line written as an order.
+
 ## Sources
 
 ```yaml

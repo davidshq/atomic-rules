@@ -30,6 +30,13 @@ Other sites, bookmarks and search engines keep the old address, and nobody sees 
 
 The source uses 24 hours, and the alias field of its static site generator.
 
+## Further reading
+
+- [Cool URIs](https://www.w3.org/Provider/Style/URI): why an address should outlive a
+  reorganization.
+- [Redirects](https://developers.google.com/search/docs/crawling-indexing/301-redirects): search engines read
+  a permanent server-side redirect most reliably.
+
 ## Sources
 
 ```yaml

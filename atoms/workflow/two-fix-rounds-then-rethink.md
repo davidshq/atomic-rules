@@ -40,6 +40,11 @@ Several of the defects found in one day had been introduced by that same day's f
 Another source has the agent search the web for the problem after two failed attempts, instead of
 trying a third idea of its own.
 
+## Further reading
+
+- [Best practices](https://code.claude.com/docs/en/best-practices): after two failed corrections, a clean
+  session with a better prompt works better than a third.
+
 ## Sources
 
 ```yaml

@@ -34,6 +34,11 @@ The source is an editor extension. Its list: editor buffers and what runs on sav
 whitespace trimming, encoding), the file watcher, the queue of git writes, reloaded state against
 state in memory, and the timing of asynchronous code.
 
+## Further reading
+
+- [Chesterton's Fence](https://fs.blog/chestertons-fence/): do not remove a thing until you know why it
+  is there.
+
 ## Sources
 
 ```yaml

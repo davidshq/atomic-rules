@@ -36,6 +36,11 @@ log is short enough to scan and says where the reasoning is.
 The source keeps a second log for minor rows (how documents are arranged, a one-time exception) so
 that the main log stays readable.
 
+## Further reading
+
+- [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions):
+  the article that made such records common; a reversed decision stays, marked as superseded.
+
 ## Sources
 
 ```yaml

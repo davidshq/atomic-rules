@@ -26,6 +26,11 @@ If the caller's variable has the same name as a local one, the function writes t
 caller keeps the old value, and there is no error. If it has the name of the reference itself, Bash
 only warns about a circular reference.
 
+## Further reading
+
+- [Greg's Wiki, BashProgramming](https://mywiki.wooledge.org/BashProgramming): shows a name reference that clashes with a
+  function's own local variables.
+
 ## Sources
 
 ```yaml

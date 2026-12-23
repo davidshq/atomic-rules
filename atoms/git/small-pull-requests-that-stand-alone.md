@@ -27,6 +27,11 @@ status: draft
 A small change is reviewed sooner and more carefully. In a large one, reviewers read the first files
 and skim the rest.
 
+## Further reading
+
+- [Google, small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html): small changes are reviewed more quickly and more thoroughly,
+  and are simpler to roll back.
+
 ## Sources
 
 ```yaml

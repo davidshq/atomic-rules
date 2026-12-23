@@ -19,7 +19,8 @@ status: draft
 
 The end-to-end suite opens each kind of overlay (dialog, dropdown, popover, tooltip) on the pages that
 use them and asserts real visibility: Playwright's `toBeVisible()`, which checks rendering rather than
-DOM presence, and for popovers, explicit computed-style assertions (display, opacity, size). A
+DOM presence, plus an assertion on the computed opacity, because `toBeVisible()` passes at `opacity: 0`.
+For popovers, also assert display and size. A
 regression that leaves an element present but invisible fails the suite.
 
 ## Why
@@ -32,6 +33,14 @@ visibility catches the same failure on every run.
 The source's spec headers cite the rule as "CLAUDE.md trap #5", a numbering that no longer exists in
 its rules file; the trap is now the "Verify visually" bullet. A reference to a rule by number breaks
 when the rules are renumbered.
+
+Added in review (2026-12-23), not in the source: the opacity assertion for every overlay. The source has it
+for popovers only.
+
+## Further reading
+
+- [Playwright: Actionability](https://playwright.dev/docs/actionability): what counts as visible: a size above
+  zero and no `visibility: hidden`. An element with `opacity: 0` counts as visible.
 
 ## Sources
 

@@ -48,6 +48,11 @@ replaced by a different one in the same file, and a pattern match misses aliases
 The source writes these limits down beside the rule, so nobody takes a green lint run for more than it
 proves.
 
+## Further reading
+
+- [Bulk suppressions](https://eslint.org/docs/latest/use/suppressions): ESLint can do this itself;
+  `--suppress-all` records the existing violations, and new ones are still reported.
+
 ## Sources
 
 ```yaml

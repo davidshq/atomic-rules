@@ -30,6 +30,11 @@ arrive three levels down.
 
 The source uses `cargo deny check` in its Rust CI, with no GPL code by way of a crate.
 
+## Further reading
+
+- [cargo-deny licenses](https://embarkstudios.github.io/cargo-deny/checks/licenses/index.html): checks that
+  every crate has license terms you accept.
+
 ## Sources
 
 ```yaml

@@ -46,6 +46,11 @@ asks whether the thing should exist, so the question needs an occasion of its ow
 The sources are one or two sentences each. The order, the verdict and the last paragraph were added
 here.
 
+## Further reading
+
+- [What to look for in a code review](https://google.github.io/eng-practices/review/reviewer/looking-for.html):
+  be especially vigilant about over-engineering.
+
 ## Sources
 
 ```yaml

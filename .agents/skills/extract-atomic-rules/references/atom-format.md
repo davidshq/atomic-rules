@@ -89,8 +89,9 @@ like, then run `--fix`.
 | `procedure` | Ordered steps for one occasion. It belongs in a skill or a command. | `## Steps` |
 | `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
 
-Every atom also has `## Why` and, as its last section, `## Sources`. `## Seen in practice`, `## Variants`
-and `## Notes` are optional and come between them, in that order. There are no other sections.
+Every atom also has `## Why` and, as its last section, `## Sources`. `## Seen in practice`, `## Variants`,
+`## Notes` and `## Further reading` are optional and come between them, in that order. There are
+no other sections.
 
 ### `scope`
 
@@ -139,6 +140,10 @@ The other sections each hold one thing:
   without names, quotes or project nouns unless they are needed to understand it.
 - `## Variants`: the source's value for a placeholder, or another source's different form of the rule.
 - `## Notes`: limits, relations to other atoms, why an atom is `personal`, and what a review changed.
+- `## Further reading`: links to trustworthy pages that explain why the rule is good, or that argue
+  against it: official documentation, a standard, a well-known style guide. One list item per page:
+  `- [title](https://...): what the page says about the rule.` Link only a page that was read and
+  that supports what the item says. Leave the section out when there is none.
 
 ## House style
 
@@ -149,7 +154,8 @@ the checker if it checks it, then in every atom, all in one change.
 
 - Punctuation is plain ASCII: straight quotes, `-`, `...`, `->`. Two exceptions: a symbol shown as
   itself, alone in backticks, and `sources`, where a locator quotes its file exactly.
-- Lines are at most 110 characters; wrap prose at about 100. Code blocks and tables are exempt.
+- Lines are at most 110 characters; wrap prose at about 100. Code blocks and tables are exempt,
+  and a link's address is not counted.
 - One word per concept, and no contractions or Latin abbreviations:
 
   | write | not |
@@ -181,6 +187,8 @@ the checker if it checks it, then in every atom, all in one change.
   source: ...". A correction starts with "Corrected in review (<date>)".
 - When a review finds an incident in `## Why`, move it to `## Seen in practice` without asking the user
   first, and show the before and after in the reply. Ask only about real judgment calls.
+- A review finishes one atom at a time: write its decided changes and links into the file before
+  starting on the next atom.
 
 Ids and param names are not restyled once published, because adopters' manifests name them.
 

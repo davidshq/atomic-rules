@@ -33,6 +33,11 @@ Counting first and moving the foreign keys were added in extraction. To pick one
 UUID, use `(array_agg(id ORDER BY id))[1]`: `min()` does not accept a UUID in Postgres 16 or 18
 (tested).
 
+## Further reading
+
+- [PostgreSQL, CREATE INDEX](https://www.postgresql.org/docs/current/sql-createindex.html): `UNIQUE` checks the rows that are already there
+  when the index is created.
+
 ## Sources
 
 ```yaml

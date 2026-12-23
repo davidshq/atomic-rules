@@ -22,8 +22,20 @@ A link to an address a user entered has `rel="noopener noreferrer"`. An image fr
 
 ## Why
 
-The other site otherwise learns from the referrer which page the reader came from. An image tells it
-without a click, as soon as the page is shown.
+The other site otherwise learns from the referrer where the reader came from: by default the site's
+address, and the full page address if the site sets a looser referrer policy or the browser is old. An
+image tells it without a click, as soon as the page is shown.
+
+## Notes
+
+Corrected in review (2026-12-23): the Why said that the other site always learns the page.
+
+## Further reading
+
+- [MDN: Referrer-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy):
+  what each policy sends; by default another site gets the origin only.
+- [MDN: noreferrer](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/noreferrer): it
+  leaves the referrer out, and acts as `noopener` as well.
 
 ## Sources
 

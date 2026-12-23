@@ -28,6 +28,11 @@ that the handler reads and updates.
 The variable belongs to the render in which the handler was made. Two quick clicks both start from
 the same old value, so one is lost or the wrong vote is sent.
 
+## Further reading
+
+- [React: Queueing a Series of State Updates](https://react.dev/learn/queueing-a-series-of-state-updates): how
+  an updater function receives the latest value.
+
 ## Sources
 
 ```yaml

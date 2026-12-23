@@ -26,18 +26,34 @@ component shows: `useStore((s) => s.count)`.
   in it.
 - Not a one-off read (`useStore.getState().count`) while rendering: it does not subscribe, so the
   component keeps showing the old value.
+- Not a selector that builds a new object or array (`(s) => ({ a: s.a, b: s.b })`): the result looks
+  changed every time, so the component renders too often, and in Zustand 5 it can loop until it crashes.
+  Use one selector per field, or wrap it in `useShallow`.
 
 Direct reads are for code outside rendering, such as event handlers and listeners. In an update,
 return new objects; a store that is changed in place may tell nobody.
 
 ## Why
 
-Both mistakes look right in the code and on the first render. One makes the page slow, the other
+The first two mistakes look right in the code and on the first render. One makes the page slow, the other
 makes it stale, and neither gives an error.
 
 ## Variants
 
 The source uses Zustand. Redux has the same pair in `useSelector` and `store.getState()`.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the selector that builds a new object.
+
+## Further reading
+
+- [Zustand: useShallow](https://zustand.docs.pmnd.rs/learn/guides/prevent-rerenders-with-use-shallow): a
+  selector causes a render when its result is not the same object as before.
+- [Redux: Deriving Data with Selectors](https://redux.js.org/usage/deriving-data-selectors): the same for a
+  selector that returns a new array or object.
+- [Zustand: migrating to v5](https://zustand.docs.pmnd.rs/reference/migrations/migrating-to-v5): why such a
+  selector can now loop without end.
 
 ## Sources
 

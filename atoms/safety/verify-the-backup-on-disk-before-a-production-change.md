@@ -21,10 +21,12 @@ status: draft
 1. Run the backup script yourself when it can run unattended. Do not hand it to the user.
 2. Check the result on disk, not only the exit code: the run folder exists, each dump file is present and
    non-empty, each export file has the expected shape and record count. An empty export after a zero
-   exit is a failed backup.
+   exit is a failed backup. Now and then, and before a change that destroys data, restore it into a
+   scratch database: only that proves the backup can be used.
 3. Record where the backup is. Keep it out of git.
-4. After the change, compare live row counts against the backup. A mismatch you cannot explain means stop
-   and restore, not "probably fine".
+4. After the change, compare live row counts against the backup. A mismatch you cannot explain means
+   stop, tell the user and propose the restore, not "probably fine". Do not start a restore yourself: it
+   discards everything written since the backup.
 
 Better still, make the push command refuse to run without a verified backup folder.
 
@@ -38,6 +40,16 @@ the classification said it would.
 
 Another source applies this to a two-way sync: before a change that can delete, back up both sides,
 an export from the service and a copy of the local data.
+
+## Notes
+
+Corrected in review (2026-12-23): the last step said to restore at once. Added in review, not in the
+source: the trial restore.
+
+## Further reading
+
+- [Google SRE book, data integrity](https://sre.google/sre-book/data-integrity/): nobody wants backups,
+  people want restores; a real backup is one that can be loaded back.
 
 ## Sources
 

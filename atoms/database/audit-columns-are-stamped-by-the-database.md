@@ -37,6 +37,11 @@ that sets `reviewed_by` alone goes through. In the source a second trigger on th
 the columns. The trigger function must run with the rights of the caller, not of its owner, where
 the identity comes from the database role.
 
+## Further reading
+
+- [PostgreSQL, trigger functions](https://www.postgresql.org/docs/current/plpgsql-trigger.html): an example trigger that stamps the user and
+  the time into the row.
+
 ## Sources
 
 ```yaml

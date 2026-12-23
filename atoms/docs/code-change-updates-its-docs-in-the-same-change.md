@@ -45,6 +45,11 @@ comfort: it compares generated text, not meaning.
 The rule first asked for the page only in direct changes, and had to be widened to planned changes and
 bug fixes.
 
+## Further reading
+
+- [Documentation Best Practices](https://google.github.io/styleguide/docguide/best_practices.html): Google
+  changes the documentation together with the code.
+
 ## Sources
 
 ```yaml

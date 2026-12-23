@@ -29,6 +29,11 @@ the day someone places it inside one.
 
 The default in the shared component was added in extraction.
 
+## Further reading
+
+- [MDN: the button element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button): in a
+  form, `submit` is the default when the attribute is missing or not valid.
+
 ## Sources
 
 ```yaml

@@ -26,6 +26,12 @@ content". It points at the `id` of the `main` element, and becomes visible when 
 Without it, a person who uses the keyboard tabs through the whole header and menu again on every
 page.
 
+## Further reading
+
+- [WCAG technique G1](https://www.w3.org/WAI/WCAG22/Techniques/general/G1): a link at the top of each page
+  to the main content is a sufficient way to meet "Bypass Blocks".
+- [WebAIM: Skip Navigation Links](https://webaim.org/techniques/skipnav/): who needs the link, and why.
+
 ## Sources
 
 ```yaml

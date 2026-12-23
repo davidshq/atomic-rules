@@ -44,6 +44,12 @@ changed. A query by role also fails when a button loses its name, which is a rea
 A second practice in this library's sources selects by a test attribute everywhere, and treats those
 attributes as part of the interface.
 
+## Further reading
+
+- [Testing Library: about queries](https://testing-library.com/docs/queries/about/): the order in which to
+  prefer the queries.
+- [Playwright: locators](https://playwright.dev/docs/locators): the same advice for browser tests.
+
 ## Sources
 
 ```yaml

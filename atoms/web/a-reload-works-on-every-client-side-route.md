@@ -39,6 +39,11 @@ Added here, not in the source: the exception for files and the API. A catch-all 
 request for a missing script with HTML, and the browser reports a syntax error instead of a missing
 file.
 
+## Further reading
+
+- [Cloudflare: Single Page Application routing](https://developers.cloudflare.com/workers/static-assets/routing/single-page-application/):
+  a request that matches no file gets `index.html` with status 200.
+
 ## Sources
 
 ```yaml

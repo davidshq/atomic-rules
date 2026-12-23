@@ -32,6 +32,11 @@ status: draft
 Each of these is a way agents write code that works in a test with three rows and is slow with
 thirty thousand: queries in loops, filtering in memory, and lazy loads in views (N+1 queries).
 
+## Further reading
+
+- [Rails Guides, Active Record queries](https://guides.rubyonrails.org/active_record_querying.html): the N + 1 queries problem, and
+  `includes` as its solution.
+
 ## Sources
 
 ```yaml

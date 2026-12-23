@@ -33,6 +33,11 @@ failure.
 
 The time of the fetch and the exception for critical data were added in extraction.
 
+## Further reading
+
+- [RFC 5861](https://www.rfc-editor.org/rfc/rfc5861): `stale-if-error`, the same idea as an HTTP header
+  for caches.
+
 ## Sources
 
 ```yaml

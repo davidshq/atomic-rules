@@ -52,6 +52,11 @@ One project hit each of these: a lost exit code, clean-up stopped by an unset va
 helper whose second trap dropped the first, and "interrupted" messages caused by the script's own
 `kill`.
 
+## Further reading
+
+- [Greg's Wiki, SignalTrap](https://mywiki.wooledge.org/SignalTrap): when an `EXIT` trap runs, and why it is the preferred place
+  for clean-up. It does not cover keeping the exit status.
+
 ## Sources
 
 ```yaml

@@ -27,6 +27,11 @@ status: draft
 A name says what the condition is for, which the condition itself does not. The named part can also
 be tested alone.
 
+## Further reading
+
+- [no-nested-ternary](https://eslint.org/docs/latest/rules/no-nested-ternary): the lint rule for the
+  second bullet, with examples.
+
 ## Sources
 
 ```yaml

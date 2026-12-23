@@ -28,6 +28,11 @@ own for something these tools report.
 Most Bash mistakes look correct to a reader, and an agent repeats them from what it has seen.
 ShellCheck finds unquoted expansions, hidden exit codes and loops that run in a subshell every time.
 
+## Further reading
+
+- [Google Shell Style Guide, ShellCheck](https://google.github.io/styleguide/shellguide.html#s6.1-shellcheck): recommends ShellCheck for all scripts,
+  large or small.
+
 ## Sources
 
 ```yaml

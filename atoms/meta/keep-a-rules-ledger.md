@@ -46,6 +46,11 @@ This conflicts with `meta/a-rule-carries-its-incident`, which keeps the incident
 body. The source is not fully consistent itself: two of its newest rules still end with a dated
 **Why** paragraph.
 
+## Further reading
+
+- [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): in this study, rules files raised cost by over
+  20% without generally raising success.
+
 ## Sources
 
 ```yaml

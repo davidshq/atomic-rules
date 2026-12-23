@@ -34,6 +34,10 @@ Markup in JavaScript strings escapes the template system's escaping, its partial
 splits one screen's markup across two languages. Keeping it on the server keeps one source for what the
 page shows.
 
+## Further reading
+
+- [MDN: the template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template): holding markup that a script uses later.
+
 ## Sources
 
 ```yaml

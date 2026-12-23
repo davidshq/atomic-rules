@@ -42,6 +42,11 @@ Desktop on macOS adds. It runs in a single match, refuses if there are several, 
 containers are running but none mounts this checkout. Only when no app container is running at all
 does it start a one-off container.
 
+## Further reading
+
+- [Specify a project name](https://docs.docker.com/compose/how-tos/project-name/): Compose keeps copies
+  of one environment apart by project name, for example one per branch.
+
 ## Sources
 
 ```yaml

@@ -31,6 +31,14 @@ meant something. Kept apart, it can be skipped: GitHub reads the file by name, a
 `git config blame.ignoreRevsFile .git-blame-ignore-revs` does the same. Mixed into a feature commit,
 it hides the feature's real lines and cannot be skipped without hiding them too.
 
+## Further reading
+
+- [GitHub Docs, ignore commits in the blame
+  view](https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files):
+  how GitHub reads `.git-blame-ignore-revs`.
+- [git blame](https://git-scm.com/docs/git-blame): `--ignore-revs-file`. The newest Git reads the file at the root of the
+  repo without any setting.
+
 ## Sources
 
 ```yaml

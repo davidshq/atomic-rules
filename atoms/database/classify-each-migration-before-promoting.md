@@ -46,6 +46,12 @@ every function body will look destructive.
 Added in review (2026-12-21), not in the source: the "can fail on existing rows" class; the source has
 three classes.
 
+## Further reading
+
+- [GitLab, avoiding downtime in
+  migrations](https://docs.gitlab.com/development/database/avoiding_downtime_in_migrations/): goes
+  through operations that may need downtime, with the impact of each.
+
 ## Sources
 
 ```yaml

@@ -34,6 +34,11 @@ The production build is a different program: minified, split into chunks, withou
 checks, and with its settings fixed at build time. A missing variable, a removed function or a chunk
 that fails to load shows up only there.
 
+## Further reading
+
+- [Vite: deploying a static site](https://vite.dev/guide/static-deploy): `vite preview` serves the built app
+  locally; it is not a production server.
+
 ## Sources
 
 ```yaml

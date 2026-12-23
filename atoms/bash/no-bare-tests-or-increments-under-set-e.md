@@ -35,6 +35,11 @@ false or the counter is zero, with no message that says why.
 Library files that ended in a short test, such as setting colors only if they were not set yet,
 stopped the scripts that sourced them.
 
+## Further reading
+
+- [Google Shell Style Guide, arithmetic](https://google.github.io/styleguide/shellguide.html#s6.9-arithmetic): warns that `(( i++ ))` ends the shell
+  under `set -e` when `i` is 0.
+
 ## Sources
 
 ```yaml

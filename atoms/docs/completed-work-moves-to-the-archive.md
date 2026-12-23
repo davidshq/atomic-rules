@@ -58,6 +58,11 @@ for leftovers at the end of a session.
 Merged in review (2026-12-22): `docs/live-text-says-the-answer-before-archiving` was folded into this
 atom.
 
+## Further reading
+
+- [Documentation Best Practices](https://google.github.io/styleguide/docguide/best_practices.html): argues
+  for going further and deleting dead documents.
+
 ## Sources
 
 ```yaml

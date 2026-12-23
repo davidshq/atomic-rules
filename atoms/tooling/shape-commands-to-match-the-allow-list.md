@@ -30,6 +30,11 @@ For example, with `docker compose exec app` approved, set environment variables 
 A command that does the same thing but does not match the approved pattern raises a permission prompt
 the user has already answered, and interrupts them for nothing.
 
+## Further reading
+
+- [Permissions](https://code.claude.com/docs/en/permissions): how Claude Code matches commands. A rule
+  for `docker exec` approves whatever runs inside, so name the inner command in it.
+
 ## Sources
 
 ```yaml

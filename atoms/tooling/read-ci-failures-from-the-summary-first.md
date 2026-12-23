@@ -35,6 +35,10 @@ report files hold the same failures in a few.
 
 Which jobs the summary covers differs by project. Write that down beside the procedure.
 
+## Further reading
+
+- [gh run view](https://cli.github.com/manual/gh_run_view): `--log-failed` shows only the failed steps.
+
 ## Sources
 
 ```yaml

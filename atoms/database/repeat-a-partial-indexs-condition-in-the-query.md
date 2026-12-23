@@ -32,6 +32,11 @@ The planner cannot look into a procedural function. Without the repeated conditi
 same and the query reads the whole table; and because the condition looks redundant, the next person
 to tidy the code removes it.
 
+## Further reading
+
+- [PostgreSQL, partial indexes](https://www.postgresql.org/docs/current/indexes-partial.html): the index is used only if the query's
+  condition is recognized as implying the index's.
+
 ## Sources
 
 ```yaml

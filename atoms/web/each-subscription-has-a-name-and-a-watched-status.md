@@ -2,7 +2,7 @@
 id: web/each-subscription-has-a-name-and-a-watched-status
 title: Give each subscription its own name and watch its status
 kind: rule
-summary: Each component instance opens its realtime channel under a unique name, reconnects when the status reports an error, and removes the channel on unmount.
+summary: Each component instance opens its realtime channel under a unique name, watches its status, and removes the channel on unmount.
 scope: stack
 applies_to: [supabase]
 tags: [realtime, hooks]
@@ -22,7 +22,10 @@ status: draft
 In the one hook that opens realtime channels:
 
 - build the channel name from the table, the event and an id for the instance (`useId`);
-- handle the status callback: on an error, a timeout or an unexpected close, log it and reconnect;
+- handle the status callback: log an error, a timeout or an unexpected close. If the client library
+  retries by itself, as Supabase's does after an error or a timeout, do not add a second retry; open a
+  new channel only after an unexpected close;
+- load the data again once the channel is back, because events sent in between are lost;
 - remove the channel when the component goes away, and do not reconnect after that.
 
 ## Why
@@ -35,6 +38,14 @@ page: the data simply stops changing.
 
 Not reconnecting after the component's own removal was added in extraction, because a removal also
 reports the channel as closed.
+
+Corrected in review (2026-12-23): the source reconnects by hand after an error or a timeout as well. The
+client's code already rejoins in those cases. Loading the data again was added.
+
+## Further reading
+
+- [Supabase: silent disconnections](https://supabase.com/docs/guides/troubleshooting/realtime-handling-silent-disconnections-in-backgrounded-applications-592794):
+  why a tab in the background loses its connection, and how to notice.
 
 ## Sources
 

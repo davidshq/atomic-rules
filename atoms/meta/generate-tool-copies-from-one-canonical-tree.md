@@ -52,6 +52,11 @@ path scoping, which a plain import cannot carry.
 Added in review (2026-12-21), not in the source: the condition for using this instead of an import and a
 symlink, and the conflicts with those atoms.
 
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): path-scoped rules, a feature that an import cannot
+  carry.
+
 ## Sources
 
 ```yaml

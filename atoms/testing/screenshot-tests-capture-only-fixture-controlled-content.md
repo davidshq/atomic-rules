@@ -40,6 +40,11 @@ that fails for no reason gets its baselines regenerated without looking, which d
 In the source's shared development database, the record with id 1 was at one time a case with ten
 queries and later a nearly empty one, so baselines regenerated against it compared different content.
 
+## Further reading
+
+- [Playwright: visual comparisons](https://playwright.dev/docs/test-snapshots): `stylePath` hides parts of the
+  page that change.
+
 ## Sources
 
 ```yaml

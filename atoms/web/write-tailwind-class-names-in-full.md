@@ -28,6 +28,11 @@ The build scans the source text for class names and generates only those it find
 together at run time is never generated, so the style is missing, without an error. It may even work
 in one place because some other file has the full name.
 
+## Further reading
+
+- [Tailwind: Detecting classes in source files](https://tailwindcss.com/docs/detecting-classes-in-source-files):
+  source files are read as plain text, so a composed name is not found.
+
 ## Sources
 
 ```yaml

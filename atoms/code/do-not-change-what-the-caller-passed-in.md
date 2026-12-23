@@ -1,8 +1,8 @@
 ---
 id: code/do-not-change-what-the-caller-passed-in
-title: Do not change what the caller passed in
+title: Prefer a new value to changing an existing one
 kind: rule
-summary: A function returns a new value and leaves its arguments as they were; if it must change one, its name says so.
+summary: Prefer making a new value to mutating one, above all one that other code can see; where changing in place is the better choice, keep it local or say so.
 scope: universal
 applies_to: []
 tags: [functions, state]
@@ -16,14 +16,34 @@ status: draft
 
 ## Rule
 
-Do not reassign a parameter, set a field on an object you were given, or add to a list you were
-given. Make a copy with the change and return it. Where changing in place is needed for speed, let
-the name and the documentation say that it does.
+Prefer making a new value to changing one that exists. This is a preference, not a ban.
+
+- It matters most for what other code can see: an object or a list you were given, a module-level
+  variable, a cached value. Return a copy with the change instead.
+- A shallow copy still shares the objects inside it, so copy each level that you change.
+- Declare a variable so that it cannot be reassigned, unless it has to be.
+- Changing in place is fine for what the function has just made itself, such as a list it is filling.
+  Copying the whole list for each item is slow.
+- Where changing a shared value in place is the better choice, for example for speed, let the name and
+  the documentation say that it does.
 
 ## Why
 
-The caller still holds the object, and so may others. A change made inside a function shows up in
-places that never called it.
+Others may hold the same object. A change made in one function shows up in places that never called it,
+and a value that can change anywhere has to be traced everywhere.
+
+## Notes
+
+Changed in review (2026-12-23), on the library owner's decision: the atom covered only parameters. The
+source is wider and stricter: do not reassign variables, change properties or push to arrays. In a test
+in Node, a list of 50,000 items took 8 seconds to build by copying, and under 1 ms with `push`.
+
+## Further reading
+
+- [Keeping components pure](https://react.dev/learn/keeping-components-pure): changing what existed
+  before the call is the problem; changing what the function just made is fine.
+- [Immutable update patterns](https://redux.js.org/usage/structuring-reducers/immutable-update-patterns):
+  how to copy each level of a nested object, and common mistakes.
 
 ## Sources
 

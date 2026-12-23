@@ -36,6 +36,10 @@ A deploy ended with a `cd` into a neighboring repo to append a log entry. The us
 answered "Already up to date" from that neighbor, and the agent reported the app repo unchanged on the
 strength of it.
 
+## Further reading
+
+- [git](https://git-scm.com/docs/git): `-C <path>` runs as if git was started in that folder.
+
 ## Sources
 
 ```yaml

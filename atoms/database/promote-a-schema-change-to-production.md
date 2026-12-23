@@ -36,7 +36,10 @@ the change looks small.
    run CI again.
 4. **Do a dry run.** `{{push_command}}` must list exactly the migrations from step 2. If it lists
    others, stop.
-5. **Apply.** Release the code that needs the change from the same commit.
+5. **Apply.** For a change that adds something, apply it first, then release the code that needs it from
+   the same commit. For one that removes or renames something, first release code that no longer uses
+   the old name, and apply the change in a later promotion: the old code keeps running until the release
+   is done.
 6. **Compare.** Count the rows in the main tables again and compare them with the backup. If there
    is a difference you cannot explain, stop, tell the user, and propose the restore.
 7. **Report** the commit, the migrations, the backup's location and the counts before and after.
@@ -57,6 +60,17 @@ The source wraps the push in a script that refuses to run without a verified bac
 
 Added here, not in the source: the user's yes at the start, and proposing the restore instead of
 starting it.
+
+Added in review (2026-12-23), not in the source: the order for a change that removes or renames
+something.
+
+## Further reading
+
+- [GitLab, avoiding downtime in
+  migrations](https://docs.gitlab.com/development/database/avoiding_downtime_in_migrations/): drops a
+  column over three releases, because running processes still expect it.
+- [Parallel Change](https://martinfowler.com/bliki/ParallelChange.html): the general pattern, also known
+  as expand and contract.
 
 ## Sources
 

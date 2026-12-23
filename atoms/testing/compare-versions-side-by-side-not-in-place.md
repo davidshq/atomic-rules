@@ -38,6 +38,10 @@ alone and lets the same steps run against both versions at once.
 The copy of the data keeps the newer schema, so an old version can fail on a migration the branch
 added. The source accepts that risk and asks to flag it, not work around it.
 
+## Further reading
+
+- [Git: git worktree](https://git-scm.com/docs/git-worktree): several working trees for one repo.
+
 ## Sources
 
 ```yaml

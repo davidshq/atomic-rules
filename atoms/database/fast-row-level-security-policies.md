@@ -22,7 +22,8 @@ status: draft
   evaluated once per query and not once per row.
 - Start with a simple inline policy. Move the check into a security definer function when it joins
   three or more tables, or when measurements show that the policy is slow. Set the function's
-  `search_path` in its definition.
+  `search_path` in its definition, and create it in a schema that the API does not expose: in an exposed
+  one, a client can call it directly, with its owner's rights.
 
 ## Why
 
@@ -33,6 +34,13 @@ with ten rows can make each request slow on a table with a million.
 
 The source gives 50 to 100 ms as the point at which to optimize. The sentence on `search_path` was
 added here; see `database/set-function-options-in-the-definition`.
+
+Added in review (2026-12-23), not in the source: keeping the function out of an exposed schema.
+
+## Further reading
+
+- [Supabase, Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): indexes for policies,
+  wrapping functions in a select, and where not to create a security definer function.
 
 ## Sources
 

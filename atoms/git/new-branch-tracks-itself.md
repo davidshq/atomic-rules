@@ -30,6 +30,12 @@ work straight to main.
 
 Added in review (2026-12-21), not in the source: the Why; the source gives no reason.
 
+## Further reading
+
+- [git switch](https://git-scm.com/docs/git-switch): `--no-track`.
+- [git config](https://git-scm.com/docs/git-config): `push.default`, and `push.autoSetupRemote`, which sets the upstream on the
+  first push.
+
 ## Sources
 
 ```yaml

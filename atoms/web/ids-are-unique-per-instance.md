@@ -30,6 +30,10 @@ label then moves to the wrong field, and a screen reader reads the wrong name.
 
 The source uses its component library's own generator; `useId` was added in extraction.
 
+## Further reading
+
+- [React: useId](https://react.dev/reference/react/useId): generating ids for accessibility attributes.
+
 ## Sources
 
 ```yaml

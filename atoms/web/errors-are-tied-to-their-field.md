@@ -28,6 +28,11 @@ When a field is invalid, set `aria-invalid="true"` on it and point its `aria-des
 A message beside the field is connected to it only for someone who sees both. A screen reader
 otherwise reads the field and says nothing about the error.
 
+## Further reading
+
+- [WCAG technique ARIA21](https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA21): marking a field that failed
+  validation with `aria-invalid`.
+
 ## Sources
 
 ```yaml

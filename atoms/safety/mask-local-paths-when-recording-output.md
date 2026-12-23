@@ -35,6 +35,11 @@ fixtures independent of where the repo is checked out.
 Keep the masking in one module that every recorder imports. A second recorder that masks on its own
 will miss a spelling.
 
+## Further reading
+
+- [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): the same problem in
+  build output, where tools record the path of the source files.
+
 ## Sources
 
 ```yaml

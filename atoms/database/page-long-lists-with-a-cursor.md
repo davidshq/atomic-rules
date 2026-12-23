@@ -28,6 +28,12 @@ A row added meanwhile also shifts the pages, and the reader sees an entry twice 
 
 The effect of rows added meanwhile was added in extraction.
 
+## Further reading
+
+- [Use The Index, Luke, no offset](https://use-the-index-luke.com/no-offset): why a big offset is slow,
+  and what a new row does to the pages.
+- [PostgreSQL, LIMIT and OFFSET](https://www.postgresql.org/docs/current/queries-limit.html): the skipped rows still have to be computed.
+
 ## Sources
 
 ```yaml

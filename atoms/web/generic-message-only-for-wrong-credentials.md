@@ -19,6 +19,9 @@ status: draft
 - When the credentials are wrong, show one message, such as "Invalid email or password". Never say
   which half was wrong or whether the account exists.
 - When sign-in fails for another reason (no network, too many attempts, a server error), say so.
+  Name a limit or a lock only if an address without an account gets the same message.
+- Password reset and sign-up do not reveal it either: answer "If this address has an account, we sent an
+  e-mail".
 - Tell the cases apart by the error's status or code, not by its text.
 
 ## Why
@@ -30,6 +33,14 @@ message for an outage sends users off to reset a password that was right.
 
 The source also accepts a match on the message. This atom asks for the status or code, because texts
 change.
+
+Added in review (2026-12-23), not in the source: when a limit may be named, and password reset and
+sign-up.
+
+## Further reading
+
+- [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html): the
+  same message for a wrong user, a wrong password and a locked account, at sign-in and password reset.
 
 ## Sources
 

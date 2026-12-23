@@ -35,6 +35,11 @@ everybody, and nobody can tell which tests are slow on purpose.
 One source counts a test as slow above 5 seconds, and has a script that times the suite and tags the
 slow tests. Another uses pytest markers: `unit`, `integration`, `e2e`, `slow` and `load`.
 
+## Further reading
+
+- [pytest: basic patterns](https://docs.pytest.org/en/stable/example/simple.html): a `slow` marker and a
+  `--runslow` option.
+
 ## Sources
 
 ```yaml

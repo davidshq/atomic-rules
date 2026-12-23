@@ -49,6 +49,11 @@ in Bash 5.3.
 Corrected in review (2026-12-23): the example ended in a bare `grep`, which stopped a script under
 `set -e` when nothing was found.
 
+## Further reading
+
+- [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): `pipefail` can report a failure that depends on timing when `head` stops
+  reading early.
+
 ## Sources
 
 ```yaml

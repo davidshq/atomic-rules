@@ -39,6 +39,13 @@ holds", add or extend a property test for it beside its example tests.
 Example tests check the cases someone thought of. A property checks the invariant against inputs
 nobody thought of, and the shrunk counterexample hands over the smallest failing case.
 
+## Further reading
+
+- [fast-check: What is Property-Based Testing?](https://fast-check.dev/docs/introduction/what-is-property-based-testing/):
+  properties next to example tests.
+- [fast-check: reading a test report](https://fast-check.dev/docs/tutorials/quick-start/read-test-reports/):
+  running a failure again from its seed.
+
 ## Sources
 
 ```yaml

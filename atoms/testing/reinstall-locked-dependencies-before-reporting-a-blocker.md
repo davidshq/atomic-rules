@@ -41,6 +41,11 @@ This is a narrow, named remedy. A project that also adopts
 `testing/environment-failure-is-not-a-product-failure` can hold both: this repair is
 tried first, and only then does the failure count as the environment's.
 
+## Further reading
+
+- [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci): it removes the installed packages, installs from the
+  lockfile, and never writes to it.
+
 ## Sources
 
 ```yaml

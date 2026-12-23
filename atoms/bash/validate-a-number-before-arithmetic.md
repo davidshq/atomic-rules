@@ -38,6 +38,13 @@ The source also advises `(( value > limit ))` as the safe way to compare a value
 number. That is wrong: in Bash 5.3 both `(( ))` and `[[ -gt ]]` ran a command hidden in the value.
 The advice on leading zeros was added in extraction.
 
+## Further reading
+
+- [NCC Group, shell arithmetic expansion and evaluation
+  abuse](https://www.nccgroup.com/research/shell-arithmetic-expansion-and-evaluation-abuse/): how an
+  array index in an arithmetic value runs a command, and why quoting does not help.
+- [BashPitfalls, number 46](https://mywiki.wooledge.org/BashPitfalls): validate input before using it in arithmetic.
+
 ## Sources
 
 ```yaml

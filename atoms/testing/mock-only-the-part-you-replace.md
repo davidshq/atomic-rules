@@ -22,6 +22,10 @@ In a module mock, spread the actual module and replace only what the test contro
 vi.importActual("mod"), request: vi.fn() }`, or `jest.requireActual` in Jest. Replace the whole
 module only when loading it has side effects or needs something the test environment lacks.
 
+The mock is seen only by code that imports the module. A function in the same module that calls `request`
+still calls the real one. If the test needs that call replaced, move `request` into a module of its own,
+or mock what it calls.
+
 ## Why
 
 A full replacement returns `undefined` for every export you did not list. The test then exercises a
@@ -30,6 +34,13 @@ module that does not exist, and breaks when the code begins to use one more expo
 ## Notes
 
 The exception for modules that cannot be loaded, and the Jest form, were added in extraction.
+
+Added in review (2026-12-23), not in the source: calls inside the module. Tested with Vitest.
+
+## Further reading
+
+- [Vitest: mocking](https://vitest.dev/guide/mocking): mocking part of a module, and what that does not reach.
+- [Jest: mock functions](https://jestjs.io/docs/mock-functions): the same with `jest.requireActual`.
 
 ## Sources
 

@@ -33,6 +33,11 @@ the code goes on with it.
 A table was limited to each user's own rows. The admin's check for "is this tag still in use" then
 counted only the admin's own rows.
 
+## Further reading
+
+- [PostgreSQL, CREATE POLICY](https://www.postgresql.org/docs/current/sql-createpolicy.html): typically no error occurs when a policy hides
+  a row.
+
 ## Sources
 
 ```yaml

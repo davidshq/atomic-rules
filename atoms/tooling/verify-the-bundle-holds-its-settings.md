@@ -44,6 +44,11 @@ The source replaced an earlier build check, which its commit calls ineffective, 
 The negative check depends on the bundler removing the dead branch. Confirm once, with a build that
 lacks the settings, that the text does appear.
 
+## Further reading
+
+- [Env variables and modes](https://vite.dev/guide/env-and-mode): Vite replaces the settings at build
+  time, which lets dead branches be removed.
+
 ## Sources
 
 ```yaml

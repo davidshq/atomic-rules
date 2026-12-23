@@ -19,9 +19,12 @@ status: draft
 ## Check
 
 A git pre-commit hook, kept in the repo (for example `.githooks/pre-commit`), lists the staged files
-(`git diff --cached --name-only --diff-filter=ACM`), sorts them by type, and runs each type's linter
+(`git diff --cached --name-only --diff-filter=ACMR`), sorts them by type, and runs each type's linter
 and formatter check only on those files. A failure blocks the commit.
 
+- The `R` in the filter matters: without it, a file that was renamed and edited is skipped. A linter
+  that reads the file on disk also sees unstaged changes; to judge exactly what is committed, set those
+  aside first, as `pre-commit` and `lint-staged` do.
 - The project's setup scripts install the hook (point `core.hooksPath` at the folder), so a fresh
   checkout gets it without a separate step.
 - Each linter runs where the project's tools are: the hook prefers the running dev container when
@@ -44,6 +47,16 @@ whenever it changes the hook.
 The source's hook runs RuboCop on Ruby, ESLint and Prettier on JavaScript and TypeScript, and Stylelint
 on CSS. A hook does not stop an agent that never commits;
 `testing/run-the-commit-hook-checks-before-handing-over` has the agent run the same checks itself.
+
+Corrected in review (2026-12-23): the source's filter was `ACM`, which left out a renamed and edited
+file in a test.
+
+## Further reading
+
+- [githooks](https://git-scm.com/docs/githooks): `core.hooksPath` moves the hooks out of `.git/hooks`.
+- [pre-commit](https://pre-commit.com/): stashes unstaged changes while the hooks run, because checking
+  them gives wrong results in both directions.
+- [lint-staged](https://github.com/lint-staged/lint-staged): its default filter is `ACMR`.
 
 ## Sources
 

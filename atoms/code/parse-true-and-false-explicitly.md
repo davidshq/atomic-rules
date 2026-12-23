@@ -33,6 +33,11 @@ switch that someone set to off is then on.
 The source turns an unknown word into `false`. Treating it as an error was added in extraction, to
 match `code/parse-numbers-strictly`.
 
+## Further reading
+
+- [configparser](https://docs.python.org/3/library/configparser.html): why Python's parser has
+  `getboolean`; `bool('False')` is true.
+
 ## Sources
 
 ```yaml

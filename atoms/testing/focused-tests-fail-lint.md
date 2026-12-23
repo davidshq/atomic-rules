@@ -27,6 +27,12 @@ Focusing a test is a normal step while debugging, by a person or an agent. Left 
 runner skip everything else and still report success, so the suite looks green while running a
 fraction of itself. Lint is the cheapest place to catch it, before the commit.
 
+## Further reading
+
+- [Vitest: allowOnly](https://vitest.dev/config/allowonly): Vitest itself refuses focused tests in CI by default.
+- [Playwright: forbidOnly](https://playwright.dev/docs/api/class-testconfig): the same, but it must be turned
+  on.
+
 ## Sources
 
 ```yaml

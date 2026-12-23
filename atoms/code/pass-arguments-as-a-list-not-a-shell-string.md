@@ -21,6 +21,8 @@ status: draft
 - Start a program with its name and a list of arguments (`execFile`, `subprocess.run([...])`),
   without a shell in between.
 - Never join a value from a user, a file or a service into a command line.
+- A value that starts with `-` can still be read as an option. Put `--` before the values if the
+  program supports it, and otherwise reject such a value.
 - Where a function of the language does the work, such as deleting or listing files, use it instead
   of a shell command.
 - Resolve a path built from outside input, and check that it is still inside the folder it belongs
@@ -29,7 +31,19 @@ status: draft
 ## Why
 
 In a shell string, `;`, `|` and `$( )` in a value start another command. In a list the value stays
-one argument, whatever it holds.
+one argument, and no shell reads it.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the bullet on `--`. In a test, the value
+`--output=<file>` passed to `git diff` in a list wrote that file.
+
+## Further reading
+
+- [OS command injection defense](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html):
+  prefer the language's own functions, then separate arguments, then checked input.
+- [CWE-88](https://cwe.mitre.org/data/definitions/88.html): argument injection, with real cases of an
+  option slipped in as a value.
 
 ## Sources
 

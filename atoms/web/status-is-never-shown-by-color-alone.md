@@ -28,6 +28,10 @@ Some users cannot tell the colors apart, and a screen reader does not read them 
 
 The check in grayscale was added in extraction.
 
+## Further reading
+
+- [WCAG: Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html): color must not be the only sign.
+
 ## Sources
 
 ```yaml

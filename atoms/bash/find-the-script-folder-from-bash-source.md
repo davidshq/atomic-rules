@@ -20,11 +20,14 @@ status: draft
 Find files that belong to a script relative to the script itself:
 
 ```bash
-script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+script_dir="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 source "$script_dir/lib/common.sh"
 ```
 
 In a sourced file, `$0` is the script that sourced it, so only `BASH_SOURCE` gives the right folder.
+If the script may be started through a symlink, resolve the link first, for example with `readlink -f`:
+this line gives the folder of the link, not of the file.
+
 When you move a script to another level, correct every `..` it uses to find the root.
 
 ## Why
@@ -36,6 +39,16 @@ somewhere else.
 ## Seen in practice
 
 Scripts moved one level deeper took the parent of the repo for its root.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: `CDPATH=` and `--`, and the symlink case. With
+`CDPATH` exported, a plain `cd` went to another folder of the same name and printed it as well.
+
+## Further reading
+
+- [BashFAQ/028](https://mywiki.wooledge.org/BashFAQ/028): how a script finds the files bundled with
+  it, and why `$0` is not an option.
 
 ## Sources
 

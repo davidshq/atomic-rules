@@ -30,6 +30,11 @@ Without a boundary, an error in one component removes the whole page. With only 
 malformed record still takes down the list, and the user sees an error page instead of 49 good
 items.
 
+## Further reading
+
+- [React: Component](https://react.dev/reference/react/Component): what an error boundary does not catch, with
+  the one exception for async code: errors inside `startTransition` from `useTransition`.
+
 ## Sources
 
 ```yaml

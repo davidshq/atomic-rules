@@ -45,6 +45,13 @@ unless `core.symlinks` is on and the user may create symlinks (Developer Mode, o
 administrator). The tool then finds no skills and reports no error. A project with contributors on Windows
 should document the setting, and how to repair a clone made without it.
 
+## Further reading
+
+- [Agent Skills specification](https://agentskills.io/specification): the portable format.
+- [Codex skills](https://developers.openai.com/codex/skills) and
+  [Cursor skills](https://cursor.com/docs/skills): both read `.agents/skills`.
+- [Skills](https://code.claude.com/docs/en/skills): a skill folder in Claude Code may be a symlink.
+
 ## Sources
 
 ```yaml

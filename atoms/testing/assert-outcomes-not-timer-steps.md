@@ -22,6 +22,16 @@ to completion (`runAllTimersAsync`), and assert what the code did in the end: th
 of attempts, the error. Do not step through exact advances that repeat the delay formula. Step only
 when the delay itself is the behavior under test, or when the timer never ends, such as an interval.
 
+If the code should fail in the end, attach the assertion before you run the timers, and await it
+afterwards. Otherwise the error arrives while nobody is waiting for it, and the run fails with an
+unhandled rejection:
+
+```ts
+const failed = expect(retry()).rejects.toThrow("gave up");
+await vi.runAllTimersAsync();
+await failed;
+```
+
 ## Why
 
 A test that advances by exact amounts holds a second copy of the timing formula. It breaks when a
@@ -35,6 +45,14 @@ formula.
 ## Notes
 
 Added here, not in the source: the two cases where stepping is right.
+
+Added in review (2026-12-23), not in the source: attaching the assertion first. Tested with Vitest 5.1.
+
+## Further reading
+
+- [Vitest: vi](https://vitest.dev/api/vi.html): `runAllTimersAsync`, and the limit that stops an endless
+  interval.
+- [Vitest: timers](https://vitest.dev/guide/mocking/timers): fake timers with examples.
 
 ## Sources
 

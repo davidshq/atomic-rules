@@ -38,6 +38,11 @@ is what a reader of the log needs.
 A message for eight staged spec files was written from the diffstat alone and came out vague. The diff
 held a list of specific measured behaviors.
 
+## Further reading
+
+- [Google, writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html): a description says what is changed and
+  why, for readers who will not read the code.
+
 ## Sources
 
 ```yaml

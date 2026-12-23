@@ -33,6 +33,11 @@ Two styles still used names from before a token rename; one left a filled shape 
 other drew labels black on black in the dark theme. Nothing threw, logged or failed a test. Only reading
 the computed style showed it.
 
+## Further reading
+
+- [Stylelint: no-unknown-custom-properties](https://stylelint.io/user-guide/rules/no-unknown-custom-properties/):
+  a ready-made check for stylesheets. It does not cover names written in scripts.
+
 ## Sources
 
 ```yaml

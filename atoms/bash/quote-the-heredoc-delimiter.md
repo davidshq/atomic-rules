@@ -27,6 +27,11 @@ status: draft
 With a plain delimiter the variables are replaced while the file is written, usually by nothing. The
 generated script looks right in the source and is broken on disk.
 
+## Further reading
+
+- [bash(1), Here Documents](https://www.man7.org/linux/man-pages/man1/bash.1.html): if any part of the delimiter is quoted, the lines are not
+  expanded.
+
 ## Sources
 
 ```yaml

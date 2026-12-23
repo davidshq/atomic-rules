@@ -30,6 +30,13 @@ escaping does not change what the address does.
 
 An allowlist that needs `mailto:` or `tel:` can add them.
 
+## Further reading
+
+- [OWASP: Cross Site Scripting Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html):
+  React 19 blocks `javascript:` addresses, but that does not replace the app's own check.
+- [MDN: javascript: URLs](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Schemes/javascript): what
+  the browser does with such an address.
+
 ## Sources
 
 ```yaml

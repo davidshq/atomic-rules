@@ -51,6 +51,11 @@ turns a small change into a large one, and much of that work prevents nothing.
 
 The source also marks weak tests with no assertions as "ignore until the behavior is implemented".
 
+## Further reading
+
+- [The Standard of Code Review](https://google.github.io/eng-practices/review/reviewer/standard.html): there is
+  no perfect code, only better code; not every finding has to be fixed.
+
 ## Sources
 
 ```yaml

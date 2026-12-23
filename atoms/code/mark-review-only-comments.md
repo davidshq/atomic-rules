@@ -40,6 +40,14 @@ The source uses `PR:`.
 Added in review (2026-12-21), not in the source: the search of the diff for the marker before saying a
 pull request is ready.
 
+Added in review (2026-12-23), not in the source: removing the comments is a new commit. Where a new
+commit dismisses an approval, remove them before asking for the final approval.
+
+## Further reading
+
+- [About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches):
+  the setting that dismisses an approval when new commits change the diff.
+
 ## Sources
 
 ```yaml

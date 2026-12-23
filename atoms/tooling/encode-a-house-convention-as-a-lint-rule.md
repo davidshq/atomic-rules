@@ -54,6 +54,12 @@ Two other projects use the restricted-syntax rule the same way: one bans SQL bui
 literals in its controllers, the other bans deprecated event types and casts to `never` in its
 mocks.
 
+## Further reading
+
+- [no-restricted-syntax](https://eslint.org/docs/latest/rules/no-restricted-syntax): bans chosen syntax
+  by configuration, without a rule of its own.
+- [Custom rules](https://eslint.org/docs/latest/extend/custom-rules): how to write one for ESLint.
+
 ## Sources
 
 ```yaml

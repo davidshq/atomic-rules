@@ -38,6 +38,11 @@ for a missing command and 6 for a state file.
 The help text and the rule about keeping a code's meaning were added in extraction. Shells use 124
 (`timeout`), 126, 127 and codes above 128 themselves, so stay below those.
 
+## Further reading
+
+- [Command line interface guidelines](https://clig.dev/): zero on success, and codes mapped to the most
+  important ways to fail.
+
 ## Sources
 
 ```yaml

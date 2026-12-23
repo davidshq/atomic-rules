@@ -19,8 +19,9 @@ status: draft
 ## Check
 
 A hook that watches something (whether a service is alive, whether data is fresh) prints its warning
-and always exits with status 0, whatever it finds and even when it fails itself. It changes nothing,
-and it does not do the work it is watching.
+and always exits with status 0, whatever it finds and even when it fails itself. It has a timeout of
+a few seconds, because a hook that hangs holds the session up as well. It changes nothing, and it does
+not do the work it is watching.
 
 This is only for hooks that report. A hook that guards an action must refuse when the check fails.
 
@@ -28,6 +29,15 @@ This is only for hooks that report. A hook that guards an action must refuse whe
 
 A monitor is less important than what it monitors. If its own bug can stop a session, it becomes the
 outage it was meant to report.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the timeout.
+
+## Further reading
+
+- [Hooks reference](https://code.claude.com/docs/en/hooks): what each exit code does in Claude Code, and
+  the default limit of 600 seconds for a command hook.
 
 ## Sources
 

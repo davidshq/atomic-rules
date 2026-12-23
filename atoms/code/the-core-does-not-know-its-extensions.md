@@ -52,6 +52,11 @@ them, so the next extension needed no change to the core.
 The source also refuses to move a feature that has shipped as core behind a switch: users have it
 already, and checks on the busiest tables are expensive.
 
+## Further reading
+
+- [Contribution points](https://code.visualstudio.com/api/references/contribution-points): an example; an
+  extension declares what it adds, and the editor offers the slots.
+
 ## Sources
 
 ```yaml

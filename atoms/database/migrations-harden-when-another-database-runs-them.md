@@ -43,6 +43,14 @@ read too loosely, it invites editing files others have run. Naming the hardening
 Added in review (2026-12-21), not in the source: the limit on comment-only edits for tools that
 checksum applied files.
 
+## Further reading
+
+- [Flyway, versioned
+  migrations](https://documentation.red-gate.com/flyway/flyway-concepts/migrations/versioned-migrations):
+  do not change a migration once it has been applied to a permanent downstream environment.
+- [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): editing a
+  migration that is already committed is not a good idea in general.
+
 ## Sources
 
 ```yaml

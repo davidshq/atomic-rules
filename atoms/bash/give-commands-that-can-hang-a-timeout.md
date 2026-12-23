@@ -2,7 +2,7 @@
 id: bash/give-commands-that-can-hang-a-timeout
 title: Give commands that can hang a timeout
 kind: rule
-summary: In a script nobody watches, run each command that can block on a lock, a device or a network under `timeout`, and treat exit code 124 as its own case.
+summary: In a script nobody watches, run each command that may block on a lock, a device or a network under `timeout`, and treat exit codes 124 and 137 as a case apart.
 scope: stack
 applies_to: [bash]
 tags: [robustness, cron]
@@ -19,10 +19,11 @@ status: draft
 
 ## Rule
 
-In a script that runs unattended, put `timeout <seconds>` before every command that can wait for
-something outside the script: the network, a kernel lock, another program's lock, a mounted share.
-Exit code 124 means that the time ran out. Log it as that, and take the fallback path. Do not read
-it as a negative answer.
+In a script that runs unattended, put `timeout -k <grace> <seconds>` before every command that can wait
+for something outside the script: the network, a kernel lock, another program's lock, a mounted share.
+`-k` sends KILL to a command that ignores the first signal. Exit code 124 means that the time ran
+out, and 137 that the command had to be killed. Log it as that, and take the fallback path. Do not
+read it as a negative answer.
 
 ## Why
 
@@ -33,6 +34,17 @@ behind it, and nothing appears in the log.
 
 A local command that lists kernel state blocked for more than 12 seconds while the system was busy,
 and stopped a monitor that ran every minute.
+
+## Notes
+
+A process that is blocked inside the kernel cannot be ended even by KILL until that call returns.
+
+Added in review (2026-12-23), not in the source: `-k` and exit code 137. Without `-k`, a command that
+ignored the first signal ran to its own end.
+
+## Further reading
+
+- [timeout(1)](https://www.man7.org/linux/man-pages/man1/timeout.1.html): `--kill-after`, and what each exit status means.
 
 ## Sources
 

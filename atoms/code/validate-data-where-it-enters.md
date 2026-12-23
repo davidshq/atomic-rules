@@ -38,6 +38,12 @@ field, or storage holds last year's format, the failure appears deep in unrelate
 
 The sources use Zod's `safeParse` on responses, and type guards on browser storage.
 
+## Further reading
+
+- [Input validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html):
+  what to check, and where.
+- [Zod basics](https://zod.dev/basics): how to check data against a schema, and `safeParse`.
+
 ## Sources
 
 ```yaml

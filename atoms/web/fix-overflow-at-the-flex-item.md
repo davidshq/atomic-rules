@@ -37,6 +37,13 @@ content off.
 In Tailwind the class is `min-w-0`. The source's browser tests have a helper that asserts no
 horizontal overflow of the document.
 
+## Further reading
+
+- [CSS Flexible Box Layout, 4.5](https://www.w3.org/TR/css-flexbox-1/): why a flex item does not shrink below
+  its content by default.
+- [WCAG: Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html): content must fit a width of 320 CSS
+  pixels without scrolling sideways, except for parts such as tables.
+
 ## Sources
 
 ```yaml

@@ -39,6 +39,10 @@ or fix the formatting by hand. The checks take seconds for the agent to run befo
 The source runs ESLint and a Prettier check for JavaScript, Stylelint for CSS and RuboCop for Ruby, all
 inside the dev container.
 
+## Further reading
+
+- [Git: hooks](https://git-scm.com/docs/githooks): when the pre-commit hook runs, and how it can be skipped.
+
 ## Sources
 
 ```yaml

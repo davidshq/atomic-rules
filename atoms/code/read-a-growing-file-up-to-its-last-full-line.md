@@ -24,8 +24,9 @@ transcript:
 - Read from the saved position, and process only up to the last newline. Leave a part line at the end
   for the next read.
 - Save the new position only after the lines are stored, and only ever at the end of a line.
-- If the file is now shorter than the saved position, it was cut or replaced: start again from the
-  beginning.
+- Save the file's identity (on Linux and macOS its device and inode) with the position. If it has
+  changed, or the file is now shorter than the position, the file was replaced or cut: start again
+  from the beginning.
 - Read a long backlog in pieces of a fixed size, not all at once.
 
 ## Why
@@ -39,6 +40,14 @@ work is stored loses lines when the program stops in between.
 If the program stops after storing the lines and before saving the position, the next run reads them
 again. Where a repeat does harm, store both in one transaction or skip lines already stored. Added
 here, not in the source.
+
+Added in review (2026-12-23), not in the source: the file's identity. In a test, a rotated log had
+already grown past the saved position, so its length showed nothing.
+
+## Further reading
+
+- [Fluent Bit, tail input](https://docs.fluentbit.io/manual/data-pipeline/inputs/tail): a log reader that
+  stores the inode and the offset of each file.
 
 ## Sources
 

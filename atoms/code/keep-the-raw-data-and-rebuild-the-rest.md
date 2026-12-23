@@ -24,6 +24,8 @@ status: draft
 - Check the raw data on its own. An index that removes duplicates hides damage in what it was built
   from.
 - Run the rebuild now and then, so that you know it works.
+- One exception to "unchanged": data that must be deleted, such as a secret or personal data that its
+  owner wants removed. Take it out of the raw files and rebuild, or the next rebuild brings it back.
 
 ## Why
 
@@ -32,7 +34,16 @@ without a migration.
 
 ## Notes
 
-The last bullet of the rule was added in extraction.
+The bullet on running the rebuild was added in extraction.
+
+Added in review (2026-12-23), not in the source: the exception for data that must be deleted.
+
+## Further reading
+
+- [Event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html): the same idea for a whole
+  application, whose state can be discarded and rebuilt from the log of events.
+- [GDPR article 17](https://gdpr-info.eu/art-17-gdpr/): when a person can demand that their data be
+  erased.
 
 ## Sources
 

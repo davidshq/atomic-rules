@@ -23,7 +23,9 @@ When the input decides how deep your code recurses (includes, links, nested grou
 - keep the chain of items that are open now, by canonical path, and report a cycle before reading an
   item that is already in it;
 - stop at a fixed maximum depth, with an error of its own;
-- show the whole chain in both errors, not only the last item.
+- also limit the total number of items or bytes. If each file includes the next one twice, 24 levels
+  make 33 million reads without a cycle;
+- show the whole chain in the errors, not only the last item.
 
 ## Why
 
@@ -39,6 +41,15 @@ The source allows 64 levels.
 The source describes its cycle check as a set of all the paths visited. If a path stays in that set
 after its file is done, a file that is included twice, without a cycle, is refused as well. This
 atom therefore compares with the open chain only.
+
+Added in review (2026-12-23), not in the source: the limit on the total.
+
+## Further reading
+
+- [CWE-674](https://cwe.mitre.org/data/definitions/674.html): uncontrolled recursion as a known
+  weakness, with its effects and remedies.
+- [CWE-776](https://cwe.mitre.org/data/definitions/776.html): nested definitions that grow
+  exponentially, also called the billion laughs attack.
 
 ## Sources
 

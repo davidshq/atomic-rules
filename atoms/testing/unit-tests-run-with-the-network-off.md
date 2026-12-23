@@ -38,6 +38,11 @@ records that no database, identity provider, search endpoint or model service is
 backend tests that call a real model skip elsewhere, and run only in the one job that starts a small
 local model server.
 
+## Further reading
+
+- [Docker: none network driver](https://docs.docker.com/engine/network/drivers/none/): inside such a container
+  only the loopback device exists.
+
 ## Sources
 
 ```yaml

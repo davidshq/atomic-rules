@@ -22,8 +22,9 @@ To look for a value from a variable, such as an address, a path or a name, write
 "$value"`. `-F` turns off patterns, and `--` keeps a value that starts with a dash from being read
 as an option.
 
-`-F` still finds the value inside a longer one. When only the exact value counts, compare the field:
-`awk -v v="$value" '$1 == v'`, or `grep -Fx` for a whole line.
+`-F` still finds the value inside a longer one. When only the exact value counts, compare the field as
+text: `awk -v v="$value" '$1"" == v""'`, or `grep -Fx` for a whole line. Without the `""`, awk compares
+two values that look like numbers as numbers, so `10` also matches `10.0`.
 
 ## Why
 
@@ -35,6 +36,15 @@ from outside can hold a pattern of its own.
 Tested in extraction: a search for `10.0.0.1` also finds `10x0y0z1` without `-F`, and still finds
 `10.0.0.10` with it. The source stops at `-F`. Note that `awk -v` interprets backslashes in the
 value.
+
+Corrected in review (2026-12-23): the awk command was `$1 == v`. A search for `10` with it also found
+`1e1`, `10.0` and `010`.
+
+## Further reading
+
+- [POSIX, awk](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/awk.html): when a value
+  counts as a numeric string, and that adding `""` forces a text comparison.
+- [grep(1)](https://www.man7.org/linux/man-pages/man1/grep.1.html): `-F` reads the patterns as fixed strings.
 
 ## Sources
 

@@ -35,6 +35,11 @@ A user without the right role pressed a button and got "Unexpected token F in JS
 server had answered "Forbidden". On another page of the same app, a redirect after the session had
 expired put the login form into the middle of the dashboard.
 
+## Further reading
+
+- [MDN: Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch): the
+  examples check `response.ok` before they call `response.json()`.
+
 ## Sources
 
 ```yaml

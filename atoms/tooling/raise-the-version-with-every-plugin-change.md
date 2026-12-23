@@ -26,6 +26,11 @@ manifest), raise the plugin's version in the same change, in every file that hol
 The host stores a plugin under its version and updates only when that differs. With the version
 unchanged, users keep the old files, and the fix appears not to work.
 
+## Further reading
+
+- [Versions and updates](https://code.claude.com/docs/en/plugins/loading): a version set in the manifest
+  keeps every user on the cached copy until it changes, however many commits are pushed.
+
 ## Sources
 
 ```yaml

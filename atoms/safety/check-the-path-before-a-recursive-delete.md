@@ -27,6 +27,9 @@ Before code deletes a folder and its contents, it checks the path, right before 
 If a check fails, stop with a message that shows both paths. Check a path that is written in the
 script too, because a setting may replace it.
 
+In a shell script, also write the variable as `"${dir:?}"` in the delete itself, so that the shell stops
+when it is empty or not set. That does not replace the other checks.
+
 ## Why
 
 With an empty variable, `rm -rf "$dir"/*` means every folder on the machine. If the folder is a
@@ -37,6 +40,13 @@ link, the same command empties the folder it points to.
 The source also resolves each item inside the folder, because it holds that deleting a link deletes
 its target. It does not: `rm -rf` on a link removes only the link. The case that does harm, where
 the folder itself is a link, was run and is what the third check covers.
+
+Added in review (2026-12-23), not in the source: the form `"${dir:?}"`.
+
+## Further reading
+
+- [ShellCheck SC2115](https://www.shellcheck.net/wiki/SC2115): use `"${var:?}"` so that the path never
+  becomes `/*`.
 
 ## Sources
 

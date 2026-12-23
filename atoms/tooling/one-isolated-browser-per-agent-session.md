@@ -39,6 +39,11 @@ session; closing someone else's destroys their work in progress.
 
 Isolated sessions start signed out and keep no cookies, so each one signs in afresh.
 
+## Further reading
+
+- [User profile](https://playwright.dev/mcp/configuration/user-profile): with `--isolated`, each session
+  starts fresh and nothing is written to disk.
+
 ## Sources
 
 ```yaml

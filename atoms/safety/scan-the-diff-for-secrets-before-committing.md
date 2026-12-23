@@ -25,6 +25,9 @@ status: draft
    lists them). Scan with {{secret_pattern}}, for
    example service keys, private key headers, live API key prefixes and `password=` assignments. Match
    on prefixes; length assertions make the regex slow and add little.
+   Print only the line numbers of the matches (`| cut -d: -f1`, or `-f1,2` where file names come first),
+   so that a secret does not end up in the transcript. If a scanner such as `gitleaks` is installed, run
+   it as well, with `--redact`: it knows many more formats than a pattern does.
 2. On a commit or pull request request, review the **staged** paths as well, not only the diff you
    wrote: what is about to land includes other sessions' staged work. Refuse `.env` and other local
    config files.
@@ -45,6 +48,15 @@ placeholders and documented seed users, and lists them so the scan does not cry 
 
 Corrected in review (2026-12-22): the source scans `git diff -U0`, which leaves out staged edits and new
 files.
+
+Added in review (2026-12-23), not in the source: hiding the match, and the scanner.
+
+## Further reading
+
+- [gitleaks](https://github.com/gitleaks/gitleaks): what it scans for, and its `--redact` option.
+- [GitHub Docs, removing sensitive
+  data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  revoke or rotate a leaked secret first.
 
 ## Sources
 

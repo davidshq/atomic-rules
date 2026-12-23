@@ -27,6 +27,13 @@ status: draft
 Joined fragments fix the word order of one language, and a translator who sees only "is" or "of"
 cannot translate it. Many languages have more than two plural forms.
 
+## Further reading
+
+- [W3C: composite messages](https://www.w3.org/International/articles/composite-messages/): what goes wrong when
+  a message is put together from parts.
+- [ICU: Formatting Messages](https://unicode-org.github.io/icu/userguide/format_parse/messages/): plural forms
+  in the message itself.
+
 ## Sources
 
 ```yaml

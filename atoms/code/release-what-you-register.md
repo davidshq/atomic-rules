@@ -26,6 +26,11 @@ return value of an effect), always use it rather than the plain call.
 What is left behind goes on running after the component is gone. After a reload there are two of it,
 each event is handled twice, and memory use grows.
 
+## Further reading
+
+- [Synchronizing with effects](https://react.dev/learn/synchronizing-with-effects): the same rule in
+  React; an effect returns the function that undoes it.
+
 ## Sources
 
 ```yaml

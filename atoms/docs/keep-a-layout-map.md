@@ -27,6 +27,11 @@ directory), list them too.
 Searching a large repo from scratch each session is slow and finds look-alikes. A maintained map is
 one read, and it holds what a listing cannot: what each thing is for.
 
+## Further reading
+
+- [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): argues against overviews in the rules file. In
+  this study they did not help agents, and rules files raised cost by over 20%.
+
 ## Sources
 
 ```yaml

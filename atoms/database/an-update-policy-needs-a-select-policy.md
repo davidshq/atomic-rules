@@ -30,6 +30,11 @@ finds none, and an update of zero rows counts as a success.
 
 The advice for the client was added in extraction.
 
+## Further reading
+
+- [PostgreSQL, CREATE POLICY](https://www.postgresql.org/docs/current/sql-createpolicy.html): an update or delete that reads columns, for
+  example in its `WHERE`, also needs the row to pass a select policy.
+
 ## Sources
 
 ```yaml

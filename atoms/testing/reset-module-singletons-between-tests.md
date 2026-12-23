@@ -38,6 +38,11 @@ A reset helper is an export that only tests use, so it stretches
 `code/no-test-hooks-in-production-code`. Where the test runner can reload modules between tests,
 that avoids the helper.
 
+## Further reading
+
+- [Vitest: resetModules](https://vitest.dev/api/vi.html): it clears the cache of modules, so that a new import
+  starts from a clean state.
+
 ## Sources
 
 ```yaml

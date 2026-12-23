@@ -24,12 +24,26 @@ status: draft
   (`expect(await el.isVisible()).toBe(true)`).
 - When the app restores a setting from the server after first paint, wait until it has settled before
   acting on it, or a click mid-restore is undone.
-- Freeze the clock for any assertion that depends on "now": today, due today, this week.
+- Freeze the clock for any assertion that depends on "now": today, due today, this week. Freeze
+  only the date, and leave the timers running: `vi.useFakeTimers({ toFake: ["Date"] })` in Vitest,
+  `page.clock.setFixedTime()` in Playwright. With the timers stopped as well, `waitFor` may never look
+  again.
 
 ## Why
 
 A fixed sleep is too short on a slow run and wasted time on a fast one, and a test that reads the real
 clock fails on the one day its boundary moves. Both look like product bugs when they fail.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: freezing only the date. Tested with Vitest and Testing
+Library: with all timers faked, `waitFor` was still waiting after 3 seconds.
+
+## Further reading
+
+- [Playwright: assertions](https://playwright.dev/docs/test-assertions): which assertions retry, and why to
+  prefer them.
+- [Playwright: clock](https://playwright.dev/docs/clock): `setFixedTime` is the recommended way to fix the time.
 
 ## Sources
 

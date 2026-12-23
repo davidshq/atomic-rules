@@ -23,15 +23,27 @@ Keep the problems that were reviewed and judged acceptable in `{{risks_file}}`. 
 
 - where the problem is, and what can go wrong;
 - why it is acceptable: how likely it is, how much harm it does, and what a fix would cost;
-- the date it was accepted.
+- the date it was accepted;
+- what would change the judgment: a date, or an event such as more users or a public release.
 
-Read the list before a review, and do not report what is on it again. When a change removes a risk,
-take the entry off the list, and note when and how it was solved.
+Read the list before a review, and do not report what is on it again unless that condition is met.
+When a change removes a risk, take the entry off the list, and note when and how it was solved.
 
 ## Why
 
 A review starts without memory of the last one, so it finds the same harmless race every time, and
 somebody has to judge it again. The written reason also shows when the judgment no longer holds.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the condition for looking again.
+
+## Further reading
+
+- [Risk Rating Methodology](https://owasp.org/www-community/OWASP_Risk_Rating_Methodology): OWASP rates a
+  risk by how likely it is times how much harm it does.
+- [Exempt resources](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource): in
+  Microsoft's scanner, an accepted risk can carry an expiry date, so that it is judged again.
 
 ## Sources
 

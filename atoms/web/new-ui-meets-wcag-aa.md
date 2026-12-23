@@ -38,6 +38,13 @@ and lighter shades replaced them.
 
 The source also keeps an automated accessibility smoke test on a dialog in its end-to-end suite.
 
+## Further reading
+
+- [WCAG: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): 4.5:1 for text,
+  3:1 for large text.
+- [WCAG: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html): why the keyboard focus
+  must be visible.
+
 ## Sources
 
 ```yaml

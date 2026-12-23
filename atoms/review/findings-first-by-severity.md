@@ -31,6 +31,11 @@ affected tests, and lists a missing test as a finding.
 The reader of a review wants to know what to fix. Findings buried under a summary of the change get
 missed, and a bare "looks good" cannot be told apart from a review that did not look.
 
+## Further reading
+
+- [How to write code review comments](https://google.github.io/eng-practices/review/reviewer/comments.html):
+  label how severe each comment is, so that the author knows what must change.
+
 ## Sources
 
 ```yaml

@@ -37,6 +37,17 @@ pointer that stays behind keeps the numbering stable and shows a reader what exi
 every file. The sentence for other agents matters because an import is silently ignored by a tool that
 does not know the syntax.
 
+## Notes
+
+Added in review (2026-12-23), not in the source: an import makes the files easier to edit, not the
+context smaller. Claude Code loads imported files in full at the start, to a depth of four. A topic
+needed only for some files belongs in a rule scoped to their paths, or in a skill.
+
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): how imports, path-scoped rules and file size work in
+  Claude Code.
+
 ## Sources
 
 ```yaml

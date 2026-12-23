@@ -36,6 +36,11 @@ only multiplies the load and prolongs the block.
 The source counts a batch as bad at 20 percent failures, stops after three of them, and waits 10
 minutes.
 
+## Further reading
+
+- [Circuit breaker](https://martinfowler.com/bliki/CircuitBreaker.html): the pattern behind this rule,
+  with an example.
+
 ## Sources
 
 ```yaml

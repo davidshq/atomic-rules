@@ -32,6 +32,10 @@ milliseconds.
 A restored flag shows the admin pages to someone whose rights were withdrawn yesterday, until the
 check answers, or for good if it fails.
 
+## Further reading
+
+- [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519): the times in a JSON Web Token are in seconds.
+
 ## Sources
 
 ```yaml

@@ -27,6 +27,13 @@ with a stable form.
 A component snapshot grows to hundreds of lines and changes with every edit. People then update it
 without reading it, and it no longer tests anything.
 
+## Further reading
+
+- [Jest: Snapshot Testing](https://jestjs.io/docs/snapshot-testing): keep snapshots short and focused, and look
+  for the cause of a failure instead of regenerating.
+- [Kent C. Dodds: Effective Snapshot Testing](https://kentcdodds.com/blog/effective-snapshot-testing): the
+  arguments against them, and the cases where they help.
+
 ## Sources
 
 ```yaml

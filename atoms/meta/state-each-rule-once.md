@@ -45,6 +45,11 @@ Merged in review (2026-12-22): `meta/plans-name-standing-rules-once` was folded 
 Merged in review (2026-12-23): `meta/a-new-rule-replaces-or-tightens-an-old-one` was folded into this
 atom.
 
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): keep the file under 200 lines, and free of rules that
+  contradict each other.
+
 ## Sources
 
 ```yaml

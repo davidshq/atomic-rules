@@ -36,6 +36,11 @@ A field named `reviews` holds the number of ratings, not of reviews. It stayed, 
 `personal`, because it weighs users against clarity. A project with few users, or one about to
 release a major version, may decide to rename.
 
+## Further reading
+
+- [AIP-180](https://google.aip.dev/180): Google's rules for its APIs; removing or renaming a field is a
+  breaking change.
+
 ## Sources
 
 ```yaml

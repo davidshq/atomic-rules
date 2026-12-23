@@ -23,7 +23,9 @@ code:
 
 - **stop:** the first failure ends the batch;
 - **continue:** each failure is logged with the item's id, the rest is done, and the job ends with a
-  summary of what failed. It does not report success when items failed.
+  summary of what failed. It does not report success when items failed. It still stops when the cause
+  is not the item, such as an expired login or a full disk, or after a set number of failures in a
+  row.
 
 An item is either done or not done. If a later step of an item fails, undo its earlier steps, so
 that the next run does not take a half-finished item for a finished one.
@@ -38,6 +40,15 @@ sees that it exists and skips it.
 
 A sync counted a record as having images as soon as one was stored. When the second insert failed,
 every later run skipped the record, and its list stayed incomplete for good.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: when a batch that carries on still stops.
+
+## Further reading
+
+- [Handling errors for an SQS event source](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html):
+  by default one failed message brings the whole batch back; a partial response names the failed ones.
 
 ## Sources
 

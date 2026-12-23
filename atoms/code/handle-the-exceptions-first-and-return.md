@@ -26,6 +26,11 @@ an `else`.
 In nested conditions the reader has to keep every open condition in mind, and the error handling
 ends up far from the check it belongs to.
 
+## Further reading
+
+- [Replace nested conditional with guard clauses](https://refactoring.guru/replace-nested-conditional-with-guard-clauses):
+  the same change as a refactoring, step by step.
+
 ## Sources
 
 ```yaml

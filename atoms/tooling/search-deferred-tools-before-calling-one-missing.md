@@ -32,6 +32,11 @@ required check, or hands work back to the user, for no reason.
 The source expects `mcp__playwright__*`, and says to start with listing the browser's tabs once the
 tools are loaded.
 
+## Further reading
+
+- [MCP](https://code.claude.com/docs/en/mcp): in Claude Code, tool search is on by default, so MCP tools
+  are deferred and found on demand.
+
 ## Sources
 
 ```yaml

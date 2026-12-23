@@ -40,6 +40,11 @@ A wait added to finish pending writes before a session ended let a new session b
 of the teardown and lose its data. A property test had found the first fault, and a code review
 found the second.
 
+## Further reading
+
+- [require-atomic-updates](https://eslint.org/docs/latest/rules/require-atomic-updates): shows how a
+  value read before an `await` and written after it loses an update.
+
 ## Sources
 
 ```yaml

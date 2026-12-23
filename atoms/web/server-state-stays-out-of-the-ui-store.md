@@ -40,6 +40,13 @@ query.
 
 The sources use TanStack Query for the cache and Zustand for the client store.
 
+## Further reading
+
+- [TanStack Query: does it replace client state?](https://tanstack.com/query/latest/docs/framework/react/guides/does-this-replace-client-state):
+  what belongs in the query cache and what is left for a store.
+- [React: Choosing the State Structure](https://react.dev/learn/choosing-the-state-structure): avoid redundant
+  and duplicated state.
+
 ## Sources
 
 ```yaml

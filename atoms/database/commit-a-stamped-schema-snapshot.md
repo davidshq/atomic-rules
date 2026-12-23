@@ -35,6 +35,11 @@ Migration history is append-only, so searching it returns every past version of 
 of which one is live. Agents copying an old body from history reintroduce removed code. A snapshot answers
 "what does the database look like now" directly, and the stamp makes it cheap to know whether to trust it.
 
+## Further reading
+
+- [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): the same
+  practice in Rails, where a generated schema file is a snapshot of the current state.
+
 ## Sources
 
 ```yaml

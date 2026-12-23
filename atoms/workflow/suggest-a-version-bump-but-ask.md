@@ -29,6 +29,10 @@ When preparing a commit, also say if the version has not changed since the last 
 A version number is a promise to users about what changed, so the choice is the user's. It is also
 easily forgotten, so the agent should raise it.
 
+## Further reading
+
+- [Semantic Versioning](https://semver.org/): what patch, minor and major mean.
+
 ## Sources
 
 ```yaml

@@ -27,6 +27,11 @@ there.
 In the source tree every file is present, so nothing fails there. The package looks complete, and
 breaks on the user's machine at the first load.
 
+## Further reading
+
+- [package.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-json): the `files` list decides
+  what is included when the package is installed.
+
 ## Sources
 
 ```yaml

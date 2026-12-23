@@ -37,9 +37,23 @@ holds the deploy secrets, so it must not build that code.
 On GitHub Actions: a `workflow_run` trigger, a condition that `conclusion` is `success` and `event` is
 `push`, a checkout of `github.event.workflow_run.head_sha`, and `cancel-in-progress: false`.
 
+GitHub keeps only one waiting run per concurrency group: a newer one replaces it. That is fine where
+each deploy ships the whole app. Set `queue: max` where every run must happen, for example because each
+applies its own migration.
+
 ## Notes
 
-Added in review (2026-12-23): the condition that a push started the CI run.
+Added in review (2026-12-23): the condition that a push started the CI run, and the note on
+waiting runs.
+
+## Further reading
+
+- [GitHub Security Lab, preventing pwn
+  requests](https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/): why a
+  `workflow_run` workflow, which has access to secrets, must not build untrusted code.
+- [GitHub Docs, workflow
+  concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency):
+  what happens to waiting runs, and the `queue` property.
 
 ## Sources
 

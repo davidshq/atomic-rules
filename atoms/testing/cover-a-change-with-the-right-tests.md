@@ -47,6 +47,11 @@ would mean something.
 
 Added here, not in the source: listing behaviors, and running the existing tests before writing.
 
+## Further reading
+
+- [Software Engineering at Google, Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html): test
+  behaviors, not methods.
+
 ## Sources
 
 ```yaml

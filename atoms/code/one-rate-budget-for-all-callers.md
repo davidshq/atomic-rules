@@ -33,6 +33,11 @@ status: draft
 The service counts per account, not per feature. Parts that each keep to a limit of their own exceed
 it together, and the background job uses up the calls that the user's click needed.
 
+## Further reading
+
+- [Rate limits for the REST API](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api):
+  an example of the headers that report the calls left and the time of reset.
+
 ## Sources
 
 ```yaml

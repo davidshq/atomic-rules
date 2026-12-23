@@ -27,6 +27,11 @@ repair. The others wait until the shared failure is over.
 Independent things rarely fail in the same minute. When they do, the cause is something they share.
 Repairs that all start at once get in each other's way and use up the limit on repairs.
 
+## Further reading
+
+- [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/): groups the alerts of a large
+  outage into one, and holds back those that another alert explains.
+
 ## Sources
 
 ```yaml

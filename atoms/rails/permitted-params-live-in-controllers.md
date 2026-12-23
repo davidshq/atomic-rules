@@ -32,6 +32,11 @@ same fields whether or not it should.
 
 Added in review (2026-12-21), not in the source: the fallback for Rails before 8.
 
+## Further reading
+
+- [Rails Guides, Action Controller](https://guides.rubyonrails.org/action_controller_overview.html): `params.expect` as a safe way
+  to require and permit parameters, shown in a private controller method.
+
 ## Sources
 
 ```yaml

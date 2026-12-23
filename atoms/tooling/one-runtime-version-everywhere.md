@@ -40,6 +40,11 @@ The source pins Node.js 26.x and lists version selectors, Docker images, CI and 
 Its dependency-update checklist does the same for Ruby: the version file, the Gemfile, both CI
 configurations and the development and production Dockerfiles, changed together.
 
+## Further reading
+
+- [Dev/prod parity](https://12factor.net/dev-prod-parity): keep development, staging and production as
+  similar as possible.
+
 ## Sources
 
 ```yaml

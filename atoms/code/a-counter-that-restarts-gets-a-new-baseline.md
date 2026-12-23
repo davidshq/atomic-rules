@@ -28,6 +28,11 @@ baseline, is treated the same way.
 A counter that went from a million to zero looks like a failure. Usually its owner was only
 replaced, which is normal operation.
 
+## Further reading
+
+- [Query functions](https://prometheus.io/docs/prometheus/latest/querying/functions/): `rate` and
+  `increase` adjust for a counter that was reset because its target restarted.
+
 ## Sources
 
 ```yaml

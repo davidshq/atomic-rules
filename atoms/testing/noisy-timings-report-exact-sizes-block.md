@@ -39,6 +39,12 @@ machine and is soon deleted.
 Merged in review (2026-12-23): `testing/performance-guards-use-medians-and-wide-limits` was folded into this
 atom.
 
+## Further reading
+
+- [web.dev: Performance budgets 101](https://web.dev/articles/performance-budgets-101): what to set limits for.
+- [Size Limit](https://github.com/ai/size-limit): a tool that fails a pull request when the size passes the
+  limit.
+
 ## Sources
 
 ```yaml

@@ -35,6 +35,11 @@ The source keeps a failure for five minutes.
 
 The exception for a refresh by the user was added in extraction.
 
+## Further reading
+
+- [RFC 2308](https://www.rfc-editor.org/rfc/rfc2308): name servers do the same; it covers answers that
+  a name does not exist and, for a shorter time, failures of the server.
+
 ## Sources
 
 ```yaml

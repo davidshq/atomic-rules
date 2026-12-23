@@ -41,6 +41,11 @@ The first source is written in Rust and uses the language's customary headings: 
 function that returns a `Result`, `# Panics` where it can panic, and `# Safety` on every `unsafe`
 function.
 
+## Further reading
+
+- [Rust API guidelines, documentation](https://rust-lang.github.io/api-guidelines/documentation.html):
+  asks for the error, panic and safety conditions of each function.
+
 ## Sources
 
 ```yaml

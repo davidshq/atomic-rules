@@ -26,6 +26,13 @@ in the base stylesheet can cover the plain cases.
 For people with a vestibular disorder, movement on the screen can cause dizziness or nausea. They
 have already said so in their system settings, and the page only has to look.
 
+## Further reading
+
+- [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion): the setting, and which movement
+  causes trouble.
+- [WCAG: Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html): how severe the
+  reactions can be.
+
 ## Sources
 
 ```yaml

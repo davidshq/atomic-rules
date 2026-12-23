@@ -35,6 +35,13 @@ The status of the combined line is the status of `local`, which is zero. The fai
 
 ShellCheck reports this as SC2155.
 
+## Further reading
+
+- [ShellCheck SC2155](https://www.shellcheck.net/wiki/SC2155): declare and assign separately, or the
+  command's return value is ignored.
+- [Google Shell Style Guide, local variables](https://google.github.io/styleguide/shellguide.html#s7.5-use-local-variables): declaration and assignment
+  must be separate statements when a command substitution gives the value.
+
 ## Sources
 
 ```yaml

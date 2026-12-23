@@ -35,6 +35,11 @@ A coverage check was written naively twice in one day and was wrong both times: 
 package file reported seven mismatches where there was one, and a filesystem walk counted 3,496 test
 files where there were 656, because a mutation-testing sandbox held six copies of the source tree.
 
+## Further reading
+
+- [Static analysis at Google](https://abseil.io/resources/swe-book/html/ch20.html): only tools with a low
+  false-positive rate are deployed, because developers do not use the others.
+
 ## Sources
 
 ```yaml

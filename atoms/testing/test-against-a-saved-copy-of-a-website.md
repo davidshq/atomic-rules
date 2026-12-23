@@ -36,6 +36,11 @@ A saved copy cannot show that the site has changed.
 `testing/live-api-tests-are-scheduled-and-do-not-block` covers a separate check for that. The second
 paragraph of the rule was added in extraction.
 
+## Further reading
+
+- [Playwright: mocking with HAR files](https://playwright.dev/docs/mock): recording a page's requests and
+  replaying them in a test.
+
 ## Sources
 
 ```yaml

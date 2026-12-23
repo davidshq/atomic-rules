@@ -37,6 +37,11 @@ release until it expires, and may ask for scripts that the deploy has removed.
 Added here, not in the source: the files with fixed names other than the page, and the check after a
 deploy.
 
+## Further reading
+
+- [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching): `no-cache` makes the
+  browser ask the server before it uses its copy.
+
 ## Sources
 
 ```yaml

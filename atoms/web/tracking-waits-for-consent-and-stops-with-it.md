@@ -35,6 +35,11 @@ something stops it. The banner then says one thing while the page does another.
 What counts as essential is a legal question for the project. The source treats sign-in and stored
 preferences as essential.
 
+## Further reading
+
+- [GDPR, article 7](https://gdpr-info.eu/art-7-gdpr/): consent can be withdrawn at any time, as easily as it
+  was given.
+
 ## Sources
 
 ```yaml

@@ -24,6 +24,13 @@ attribution to a commit message or a pull request description.
 The user is the author of record and answers for the commit. This is a preference; a project that
 wants agent work labeled will decide the other way.
 
+## Notes
+
+A project that work is contributed to may require the use of AI to be disclosed. Its rule comes before
+this preference there.
+
+Added in review (2026-12-23), not in the source: the limit above.
+
 ## Sources
 
 ```yaml

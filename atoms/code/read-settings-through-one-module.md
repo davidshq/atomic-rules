@@ -37,6 +37,11 @@ startup.
 In a frontend that is bundled, only public values may be read at all: anything the bundler exposes
 ends up in the browser.
 
+## Further reading
+
+- [The twelve-factor app, config](https://12factor.net/config): why settings belong in environment
+  variables; this atom adds where to read them.
+
 ## Sources
 
 ```yaml

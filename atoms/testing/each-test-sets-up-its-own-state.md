@@ -21,8 +21,11 @@ status: draft
 - No test needs another to have run before it.
 - Prepare what the test needs in the setup hook, and remove everything it left behind in the teardown
   hook, which runs after a failure too. Do not clean up in the test's own last line.
-- That includes anything the whole process shares: `PATH`, another environment variable, the current
-  folder, the clock, the locale. Save the original in the setup and restore it in the teardown.
+- For data that outlives the run, such as rows, files or accounts, the setup does not trust the last
+  teardown: it removes leftovers first, or uses names that are new in each run. A run that was killed
+  never reached its teardown.
+- The teardown also covers anything the whole process shares: `PATH`, another environment variable, the
+  current folder, the clock, the locale. Save the original in the setup and restore it in the teardown.
 
 ## Why
 
@@ -34,6 +37,15 @@ its last line, so a change that is undone there leaks into every later test.
 
 Merged in review (2026-12-23): `testing/restore-global-state-even-when-a-test-fails` was folded into this
 atom.
+
+Added in review (2026-12-23), not in the source: the setup that does not trust the teardown.
+
+## Further reading
+
+- [Playwright: isolation](https://playwright.dev/docs/browser-contexts): why each test starts from a clean
+  state.
+- [Cypress: best practices](https://docs.cypress.io/app/core-concepts/best-practices): tests that run
+  independently, and an opposing view on teardown: clean up before a test, not after.
 
 ## Sources
 

@@ -33,6 +33,11 @@ Hints that explain the same concept, written separately in each component, drift
 contradictory vocabulary. A single file holding every label is the opposite failure: nobody can find
 anything in it, and nothing in it needed to be shared.
 
+## Further reading
+
+- [Message declaration](https://formatjs.github.io/docs/getting-started/message-declaration/): advises
+  text next to its use in translated apps as well, with a tool that collects it.
+
 ## Sources
 
 ```yaml

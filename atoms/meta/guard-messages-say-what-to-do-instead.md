@@ -32,6 +32,11 @@ A refusal that only says "blocked" sends the agent looking for another route to 
 names the alternative turns the refusal into the next step. Asking instead of refusing keeps a
 legitimate action possible without handing the agent a way around the rule.
 
+## Further reading
+
+- [Writing tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents): an error should
+  say what to do better, not only give a code.
+
 ## Sources
 
 ```yaml

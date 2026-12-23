@@ -32,6 +32,11 @@ and what is accepted but does nothing.
 Without the list, every difference looks like a bug. Someone makes it match again, or a user reports
 it, and the reason has to be worked out each time.
 
+## Further reading
+
+- [Known Deviations from Black](https://docs.astral.sh/ruff/formatter/black/): such a list in practice, for
+  a formatter that reimplements another.
+
 ## Sources
 
 ```yaml

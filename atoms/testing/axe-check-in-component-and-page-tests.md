@@ -38,6 +38,12 @@ anything.
 A simulated DOM does not lay out the page, so axe cannot judge color contrast there. The source's
 helper turns that rule off; contrast needs a check in a real browser.
 
+## Further reading
+
+- [Playwright: accessibility testing](https://playwright.dev/docs/accessibility-testing): many problems can only
+  be found by hand, so a clean scan does not mean the page is accessible.
+- [jest-axe](https://github.com/nickcolley/jest-axe): what the scan cannot check in a simulated DOM.
+
 ## Sources
 
 ```yaml

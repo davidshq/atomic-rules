@@ -36,6 +36,11 @@ checks fail.
 The source sets `CARGO_TARGET_DIR=target/claude-<name>`, and a cleanup tool removes such a folder two
 days after it was last written unless a program in it still runs.
 
+## Further reading
+
+- [Cargo environment variables](https://doc.rust-lang.org/cargo/reference/environment-variables.html):
+  `CARGO_TARGET_DIR` sets where all generated artifacts go.
+
 ## Sources
 
 ```yaml

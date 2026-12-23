@@ -44,6 +44,11 @@ assertion wait for the right thing instead.
 A check is the record of what the code is meant to do. Edited to match the code, it records whatever
 the code now does, and the regression it caught is gone without anyone deciding to accept it.
 
+## Further reading
+
+- [Software Engineering at Google, Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html): when a
+  change to the code should change a test, and when not.
+
 ## Sources
 
 ```yaml

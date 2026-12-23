@@ -21,8 +21,11 @@ status: draft
 A long-running program that holds connections, locks or half-written files handles SIGINT and
 SIGTERM in one shared helper:
 
-- stop taking new work, close what is open, write the log, then exit with a code that is not zero;
-- exit even if the cleanup itself fails;
+- stop taking new work, close what is open, write the log, then exit. A service that was asked to stop
+  and did so exits with 0, or systemd reports it as failed. A command that was interrupted before it
+  was done exits with 128 plus the signal's number;
+- exit even if the cleanup itself fails or takes too long: give it a time limit shorter than that of
+  whatever stops the program;
 - on a second signal, exit at once.
 
 ## Why
@@ -34,6 +37,18 @@ cleanup.
 ## Notes
 
 That a handler removes the default exit was tested in Node.
+
+Corrected in review (2026-12-23): the rule asked for a code other than zero in every case. In a test,
+systemd marked a service that stopped with 1 or 143 as failed. The time limit was added as well.
+
+## Further reading
+
+- [Process, signal events](https://nodejs.org/api/process.html): in Node, a listener for a signal removes
+  its default behavior, so the program must exit by itself.
+- [Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/): Kubernetes sends
+  SIGTERM, and kills what still runs after 30 seconds by default.
+- [systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html): which
+  exit codes and signals count as a clean exit.
 
 ## Sources
 

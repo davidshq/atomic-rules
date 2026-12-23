@@ -34,6 +34,11 @@ A script rewrote a browser's bookmark file and stored a wrong checksum. On the n
 browser gave every bookmark a new id. That broke a sync that relied on the ids, which then created
 thousands of duplicates and deleted hundreds of bookmarks.
 
+## Further reading
+
+- [How to corrupt an SQLite database file](https://www.sqlite.org/howtocorrupt.html): what goes wrong when
+  another process writes to, or copies, a database file directly.
+
 ## Sources
 
 ```yaml

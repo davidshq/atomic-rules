@@ -66,8 +66,8 @@ FIELD_ORDER = (
     "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
     "requires", "conflicts", "related", "enforced_by", "status",
 )
-SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes")
-MAX_BODY_LINE = 110  # outside code blocks and tables
+SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes", "## Further reading")
+MAX_BODY_LINE = 110  # outside code blocks and tables, link addresses not counted
 
 # The house style's one word per concept: (pattern, what to write instead).
 WORDS = [
@@ -235,6 +235,7 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
         errors.append("each section appears once, in the order " + ", ".join(filter(None, allowed)))
 
     for line in prose:
+        line = re.sub(r"\]\(https?://[^)\s]*\)", "]()", line)
         if len(line) > MAX_BODY_LINE and not line.lstrip().startswith("|"):
             errors.append(f"a line is {len(line)} characters, over {MAX_BODY_LINE}: {line[:40]!r}...")
 
@@ -257,8 +258,9 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
     if odd:
         errors.append(f"non-ASCII characters: {' '.join(odd)}")
 
-    # Quoted words and code are left alone.
+    # Quoted words, code and link addresses are left alone.
     words = "\n".join([title, summary, *map(str, params.values()), *prose])
+    words = re.sub(r"\]\(https?://[^)\s]*\)", "]()", words)
     words = re.sub(r"`[^`]*`|\"[^\"]*\"", "", words)
     for pattern, instead in WORDS:
         for found in sorted(set(pattern.findall(words))):

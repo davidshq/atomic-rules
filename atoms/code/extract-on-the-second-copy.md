@@ -45,6 +45,13 @@ becomes the problem.
 
 A guide for a React codebase waits until a piece of interface appears in three places.
 
+## Further reading
+
+- [The wrong abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction): the other side;
+  prefers duplication to a shared piece that needs a flag for each caller.
+- [AHA programming](https://kentcdodds.com/blog/aha-programming): advises waiting until the common part
+  is clear.
+
 ## Sources
 
 ```yaml

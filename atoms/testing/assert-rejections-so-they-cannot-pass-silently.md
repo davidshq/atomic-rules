@@ -31,6 +31,11 @@ passes. It goes green at the moment the behavior it guards is lost.
 The API names are those of Vitest and Jest. The same trap exists in any language where the assertion
 sits in the error handler.
 
+## Further reading
+
+- [Jest: testing asynchronous code](https://jestjs.io/docs/asynchronous): `.rejects`, `expect.assertions`, and
+  why the promise must be awaited or returned.
+
 ## Sources
 
 ```yaml

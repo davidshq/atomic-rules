@@ -23,8 +23,9 @@ the defect back, and the test file that guards it. For each entry it applies the
 that test file and restores the source.
 
 - The run fails if any test passes with its defect in place.
-- The source is restored from a copy in memory, also when the run is interrupted, never from git, so
-  uncommitted work is safe.
+- The script works on a copy of the source in a scratch folder, uncommitted changes included, and never
+  edits the working tree. If that is not possible, it restores the source from a copy in memory, never
+  from git; a process that is killed outright then leaves the defect behind.
 - An edit that no longer matches the source, or a guarding test that no longer exists, is an error,
   not a skip.
 - Adding a regression test includes adding its entry.
@@ -40,6 +41,9 @@ fast to check, unlike mutation testing of a whole codebase.
 
 In the source the unit tests take about 5 seconds and this check about a minute. No code is copied
 here; the source is MIT licensed.
+
+Changed in review (2026-12-23): the source edits the files in place and restores them from memory. Working on
+a copy was added.
 
 ## Sources
 

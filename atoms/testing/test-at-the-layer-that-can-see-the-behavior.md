@@ -39,6 +39,11 @@ the counterweight was added.
 
 Added in review (2026-12-22), not in the source: the second sentence of the Why.
 
+## Further reading
+
+- [Fowler: The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html): how many
+  tests to have at each level, and why.
+
 ## Sources
 
 ```yaml

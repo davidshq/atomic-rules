@@ -32,6 +32,11 @@ is the only part of this test that checks anything.
 The source asks to regenerate only for intended changes. Reading the diff and stating the reason
 were added in extraction.
 
+## Further reading
+
+- [Jest: Snapshot Testing](https://jestjs.io/docs/snapshot-testing): commit the stored output and review it like
+  code.
+
 ## Sources
 
 ```yaml

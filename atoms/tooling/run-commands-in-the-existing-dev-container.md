@@ -38,6 +38,13 @@ A throwaway container starts from the image, so tools installed during the sessi
 it may attach to other volumes or databases. Each one also leaves debris. Working in the one running
 container keeps the environment the user knows and can see.
 
+## Further reading
+
+- [docker compose exec](https://docs.docker.com/reference/cli/docker/compose/exec/): runs a command in a
+  running container.
+- [docker compose run](https://docs.docker.com/reference/cli/docker/compose/run/): starts a new container
+  for each command.
+
 ## Sources
 
 ```yaml

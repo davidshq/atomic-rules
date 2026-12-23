@@ -27,8 +27,9 @@ render UI, navigation links, flash and validation messages):
    before/after pair; a new screen gets only an "after", labeled as new.
 2. Open and check every image before using it.
 3. Put them in the pull request's screenshots section: the template's, or a "Screenshots" heading you add
-   if there is no template. If the tooling cannot upload images, do not commit screenshots to the branch
-   or push them to another branch. Write a placeholder for each image in the body with a one-line
+   if there is no template. Recent versions of `gh` upload them with `gh pr create --attach <file>` or
+   `gh pr edit --attach <file>`. If the tooling cannot upload images, do not commit screenshots to the
+   branch or push them to another branch. Write a placeholder for each image in the body with a one-line
    caption, and give the user the absolute path of each file under {{capture_dir}} to drag into the
    description.
 4. If the diff changes nothing visible, write "No UI changes" in that section rather than leaving it
@@ -42,7 +43,15 @@ stay in the history for good.
 
 ## Variants
 
-In the source, `gh` cannot upload images; the captures live in a gitignored `.playwright-mcp/<topic>/`.
+In the source, `gh` could not yet upload images; the captures live in a gitignored `.playwright-mcp/<topic>/`.
+
+## Notes
+
+Corrected in review (2026-12-23): the source says that `gh` cannot upload images; it now can.
+
+## Further reading
+
+- [gh pr create](https://cli.github.com/manual/gh_pr_create): `--attach` uploads an image or a video.
 
 ## Sources
 

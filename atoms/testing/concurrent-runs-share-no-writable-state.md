@@ -37,6 +37,11 @@ Two runs on one database load fixtures over each other and delete each other's r
 look like flaky tests. Agents, and several agent sessions, start runs without knowing one is already
 going.
 
+## Further reading
+
+- [Playwright: parallelism](https://playwright.dev/docs/test-parallel): how one run divides its tests over
+  worker processes.
+
 ## Sources
 
 ```yaml

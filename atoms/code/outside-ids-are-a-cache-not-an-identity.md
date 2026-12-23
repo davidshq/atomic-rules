@@ -44,6 +44,11 @@ stored pair went stale, and the next import created about 5,500 duplicates.
 The source uses the bookmark's creation time, which survives a renumbering and cannot be edited, and
 then its URL.
 
+## Further reading
+
+- [chrome.bookmarks](https://developer.chrome.com/docs/extensions/reference/api/bookmarks): an example
+  of how far such a promise goes; ids are unique in one profile and survive a restart, no more.
+
 ## Sources
 
 ```yaml

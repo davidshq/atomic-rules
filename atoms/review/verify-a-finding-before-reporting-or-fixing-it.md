@@ -25,7 +25,7 @@ A review finding, your own or another reviewer's, is a hypothesis.
   early return that already handles the case. Report only what survives.
 - Before fixing it, write a test that reproduces it. If no test can, say so and do not patch.
 - Drop a finding that needs a situation the user will not realistically meet, unless the spec covers
-  it.
+  it. This does not hold for security: an attacker brings the unlikely situation about on purpose.
 - Say whether the change introduced the problem or it was there before.
 
 ## Why
@@ -43,6 +43,15 @@ checked the divisor.
 
 One source rules out, unless the spec says otherwise, races that need two actions within
 milliseconds, memory use and performance.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the exception for security.
+
+## Further reading
+
+- [Code Review](https://code.claude.com/docs/en/code-review): Claude's review has a separate step that
+  checks each finding against the code and drops false positives.
 
 ## Sources
 

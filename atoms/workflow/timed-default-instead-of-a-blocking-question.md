@@ -31,6 +31,11 @@ A blocking question holds a long procedure for hours when the user has stepped a
 they would have waved through. A default with a short window keeps things moving and still lets them
 steer. The costly fallback is different: taking it unasked spends hours of their machine.
 
+## Further reading
+
+- [Tools reference](https://code.claude.com/docs/en/tools-reference): Claude Code can also close an
+  unanswered question itself after 60 seconds, 5 or 10 minutes, if the user turns that on.
+
 ## Sources
 
 ```yaml

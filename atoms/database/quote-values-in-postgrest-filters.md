@@ -40,6 +40,13 @@ inside the double quotes too, so one that is not doubled is used up there and ne
 Added in review (2026-12-23): escaping the double quote, doubling the backslashes and handling `*`. The
 last two follow PostgREST's documentation and were not run against a server.
 
+## Further reading
+
+- [PostgREST, URL grammar](https://docs.postgrest.org/en/stable/references/api/url_grammar.html):
+  reserved characters, double quotes and backslashes in a filter value.
+- [PostgREST, operators](https://docs.postgrest.org/en/stable/references/api/tables_views.html): `*` is
+  an alias of `%` in a pattern.
+
 ## Sources
 
 ```yaml

@@ -41,6 +41,11 @@ In a second source, a database function left out three columns the interface nee
 silently null, and no test failed, because the mocked row was not checked for completeness either.
 Its linter forbids casting a mock to `never`, so that tests fail on a stale contract.
 
+## Further reading
+
+- [Software Engineering at Google, Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html): what a
+  stand-in for the real code costs, and when to prefer the real one.
+
 ## Sources
 
 ```yaml

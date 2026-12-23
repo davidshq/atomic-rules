@@ -46,6 +46,11 @@ becomes several names that do not exist, or that belong to other files.
 
 ShellCheck reports the common forms as SC2045 and SC2044.
 
+## Further reading
+
+- [Greg's Wiki, ParsingLs](https://mywiki.wooledge.org/ParsingLs): why the output of `ls` cannot be read back safely as a list of
+  files.
+
 ## Sources
 
 ```yaml

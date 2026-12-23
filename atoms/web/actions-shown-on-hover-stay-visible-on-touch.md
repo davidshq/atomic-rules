@@ -39,6 +39,14 @@ The source uses the `pointer: coarse` query alone.
 
 Added here, not in the source: `hover: none`, keyboard focus, and how to check.
 
+## Further reading
+
+- [MDN: hover media feature](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/hover): `none` means that
+  the main input device cannot hover, or not conveniently.
+- [WCAG: Target Size (Enhanced)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html): the
+  source of 44 by 44 pixels. The [minimum](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)
+  is 24 by 24, with exceptions.
+
 ## Sources
 
 ```yaml

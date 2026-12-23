@@ -37,6 +37,11 @@ the next reader unsure whether it is meant to be there.
 Logging added by an agent, with absolute paths from the machine it ran on, was still active in
 released code, between marker comments that suggested it was temporary.
 
+## Further reading
+
+- [no-console](https://eslint.org/docs/latest/rules/no-console): a lint rule that finds console output
+  left in code for the browser.
+
 ## Sources
 
 ```yaml

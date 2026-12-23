@@ -23,6 +23,10 @@ the old one. Check each step, and report a failure of any. Use the project's hel
 
 The flush may be left out only for a file that the program can rebuild.
 
+The result is a new file. Give the temporary file the permissions of the old one before you write to
+it, or a private file becomes readable by others. If the path may be a symlink, resolve it first, or
+the rename replaces the link and leaves its target as it was.
+
 ## Why
 
 Writing in place empties the file first. A crash or a full disk at that moment leaves a short or
@@ -42,6 +46,16 @@ advice on flushing was added in extraction, not in the sources.
 
 Corrected in review (2026-12-23): the flush was asked for only where losing the latest write matters,
 but without it the file itself can be left empty or short.
+
+Added in review (2026-12-23), not in the sources: the paragraph on permissions and symlinks. Both were
+seen in a test.
+
+## Further reading
+
+- [rename(2)](https://man7.org/linux/man-pages/man2/rename.2.html): an existing target is replaced
+  atomically.
+- [fsync(2)](https://man7.org/linux/man-pages/man2/fsync.2.html): what the flush covers; the entry in the
+  folder needs a flush of its own.
 
 ## Sources
 

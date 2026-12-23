@@ -36,6 +36,13 @@ This covers new text: documents, comments, commit messages and replies.
 Dense documents breed dense documents: each session copies the style it reads. The rule asks for
 specifics so that plain writing does not turn vague; clarity and precision go together.
 
+## Further reading
+
+- [Writing for a global audience](https://developers.google.com/style/translation): simple words and short
+  sentences.
+- [Top 10 tips](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice): lead with what
+  matters most.
+
 ## Sources
 
 ```yaml

@@ -29,6 +29,12 @@ for example), do not compare its timings with runs made without it.
 Machine load, thermal state and caches drift over minutes. Interleaving spreads that drift over both
 sides equally; sequential batches put all of it on one side and report it as the change's effect.
 
+## Further reading
+
+- [benchstat](https://pkg.go.dev/golang.org/x/perf/cmd/benchstat): interleave the before and after runs, and run
+  each benchmark at least 10 times.
+- [LLVM: benchmarking tips](https://llvm.org/docs/Benchmarking.html): reducing noise on the machine.
+
 ## Sources
 
 ```yaml

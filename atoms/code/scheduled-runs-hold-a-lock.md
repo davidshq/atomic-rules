@@ -44,6 +44,11 @@ A second project's lock row stayed behind after a crash and had to be deleted by
 The behavior of `flock` after a killed process and with a background process was tested in
 extraction. The advice on `9>&-` is not in the sources.
 
+## Further reading
+
+- [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html): a child process shares the lock, which
+  ends only when every copy of the descriptor is closed.
+
 ## Sources
 
 ```yaml

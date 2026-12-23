@@ -30,6 +30,10 @@ behavior, delete the mocked test that repeats it.
 A mocked database accepts any SQL. The test then only says that the code sends what it sends. It
 passes with a wrong condition or a missing transaction, and fails on every harmless rewrite.
 
+## Further reading
+
+- [Testcontainers](https://testcontainers.com/): throwaway databases for tests, in containers.
+
 ## Sources
 
 ```yaml

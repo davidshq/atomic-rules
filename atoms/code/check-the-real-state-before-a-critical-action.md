@@ -35,6 +35,11 @@ A monitor skipped its repair because the stored state said that the network was 
 network had come back. A stop command failed whenever the process ended between the check and the
 signal.
 
+## Further reading
+
+- [CWE-367](https://cwe.mitre.org/data/definitions/367.html): the weakness in which the state changes
+  between the check and the use.
+
 ## Sources
 
 ```yaml

@@ -26,6 +26,13 @@ keep the stored data and set its fetch time to now.
 
 Most refreshes find nothing new. A 304 has no body, so the refresh costs almost nothing.
 
+## Further reading
+
+- [If-None-Match](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/If-None-Match):
+  the header, and what a server answers when nothing changed.
+- [Best practices for using the REST API](https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api):
+  at GitHub, a 304 to an authenticated request does not count against the rate limit.
+
 ## Sources
 
 ```yaml

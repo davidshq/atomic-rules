@@ -38,6 +38,12 @@ glance or by a linter.
 The source enforces it with its linter: a template literal with expressions, or any argument that is
 not a literal, is an error when passed to the calls that prepare or run SQL.
 
+## Further reading
+
+- [OWASP, SQL Injection
+  Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html):
+  bind values as parameters, and map table and column names to a fixed allowlist.
+
 ## Sources
 
 ```yaml

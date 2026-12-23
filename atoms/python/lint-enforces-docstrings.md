@@ -39,6 +39,11 @@ flags each one in the quick checks.
 Ruff's D1xx checks cover public names only. `python/docstrings-on-everything` also asks for them on private
 names and nested helpers, which stays a written rule.
 
+## Further reading
+
+- [Ruff, undocumented-public-function (D103)](https://docs.astral.sh/ruff/rules/undocumented-public-function/):
+  what the check reports, and why public functions should be documented.
+
 ## Sources
 
 ```yaml

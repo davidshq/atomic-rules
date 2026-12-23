@@ -35,6 +35,13 @@ that only the rule takes up context in every session.
 
 Added in review (2026-12-22), not in the source: the split into a rule and a procedure, and the Why.
 
+## Further reading
+
+- [GitHub Docs, removing sensitive
+  data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  if the data is a secret, first revoke or rotate it. Once that is done, rewriting the history
+  is generally not needed.
+
 ## Sources
 
 ```yaml

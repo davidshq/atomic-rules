@@ -32,6 +32,11 @@ Symlinks and similar names are exactly what that assumption leaves out.
 
 The absolute path and the sibling folder were added in extraction.
 
+## Further reading
+
+- [OWASP: Path Traversal](https://owasp.org/www-community/attacks/Path_Traversal): the forms such an attack
+  takes, encoded ones included.
+
 ## Sources
 
 ```yaml

@@ -24,12 +24,13 @@ Before treating a test failure as a fault in the code, get a second data point:
 1. Rerun the failing test alone, on freshly reset data.
 2. If it passes alone, run it again among the tests it failed with.
 
-A failure that passes alone and did not crash points to load or test order, not a product bug. Report
-it in one line with the run's result. Do not write up a mechanism you have not reproduced, list it as
-flaky, propose troubleshooting it, or add it to a known-failures list.
+A failure that passes alone and did not crash points to load or test order first, not to a product
+bug. Report it in one line with the run's result. Do not write up a mechanism you have not reproduced,
+list it as flaky, propose troubleshooting it, or add it to a known-failures list.
 
 What still needs attention: a failure that also fails alone, a crash (even one that passes alone), and
-a failure that makes the run as a whole fail.
+a failure that makes the run as a whole fail. So does the same test failing this way again in later runs:
+it may be a race in the product, or state shared between tests.
 
 ## Why
 
@@ -55,6 +56,15 @@ machine is the cause; a real regression fails the same tests every time.
 
 The one-line report fits a suite whose runner retries, on a machine where timing varies. A project that
 treats every intermittent failure as a bug to hunt will decide the other way.
+
+Added in review (2026-12-23), not in the source: a failure that returns in later runs needs attention.
+
+## Further reading
+
+- [Fowler: Eradicating Non-Determinism in Tests](https://martinfowler.com/articles/nonDeterminism.html): an
+  opposing view: quarantine such a test and fix its cause soon.
+- [Google: Flaky Tests](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html): how often
+  they occur in a large code base, and why.
 
 ## Sources
 

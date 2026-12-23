@@ -37,6 +37,11 @@ rule, and nobody finds out until the rule is broken.
 The source has a script that follows the imports from the root file, then starts a throwaway session and
 compares what it loaded with what the manifest lists. A hook runs it when a session starts.
 
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): Claude Code follows imports to a depth of four and
+  ignores one inside a code span.
+
 ## Sources
 
 ```yaml

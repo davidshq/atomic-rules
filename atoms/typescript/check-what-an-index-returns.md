@@ -37,6 +37,11 @@ one of the few places where strict code still fails at run time with "undefined 
 In an existing codebase the option can report hundreds of places at once. Introduce it as a change
 of its own.
 
+## Further reading
+
+- [TSConfig, noUncheckedIndexedAccess](https://www.typescriptlang.org/tsconfig/noUncheckedIndexedAccess.html): what the option
+  adds to the type.
+
 ## Sources
 
 ```yaml

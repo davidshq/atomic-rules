@@ -41,6 +41,11 @@ This is `personal`: many setups rely on subagents for parallel work.
 
 Added in review (2026-12-22), not in the source: the Why; the source gives no reason.
 
+## Further reading
+
+- [A multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system): argues
+  for subagents in broad research, and measures about 15 times the tokens of a chat.
+
 ## Sources
 
 ```yaml

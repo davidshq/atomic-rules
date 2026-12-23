@@ -27,7 +27,8 @@ When the user asks to file some text as a GitHub issue:
 3. Take the title from the first line of the text, without heading marks. If that line is no title,
    write a one-line summary.
 4. Check the text for secrets and private paths, then use all of it as the body, with its markdown
-   kept.
+   kept. If it describes a security hole and the repo is public, stop and suggest the repo's private
+   reporting instead.
 5. Create the issue with `gh issue create --title ... --body-file ...`, so that nothing prompts. Add
    labels only if the user asked for them; you may suggest some.
 6. Report the issue's link from the command's output.
@@ -42,7 +43,14 @@ is created.
 
 ## Notes
 
-Added here, not in the source: the check for private text in step 4.
+Added here, not in the source: the check for private text in step 4, and (2026-12-23) the one for a
+security hole.
+
+## Further reading
+
+- [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-a-vulnerability/privately-reporting-a-security-vulnerability):
+  how to reach a public repo's maintainers without a public issue.
+- [gh issue create](https://cli.github.com/manual/gh_issue_create): the command and its `--body-file`.
 
 ## Sources
 

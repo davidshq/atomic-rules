@@ -21,10 +21,25 @@ status: draft
 A session read from local storage is good for drawing the page quickly. Before a sensitive action,
 ask the auth server (`getUser()` in Supabase, not `getSession()`), and act on its answer.
 
+For ordinary checks, such as protecting a page on the server, verifying the token's signature is enough
+(`getClaims()` in Supabase). That proves the token is genuine and has not expired, but not that the user
+still exists or is still signed in.
+
 ## Why
 
 Nobody has checked the stored session. It may have expired or been changed, or belong to a user who
 has been removed since.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: `getClaims()` and when it is enough.
+
+## Further reading
+
+- [Supabase: getUser](https://supabase.com/docs/reference/javascript/auth-getuser): it asks the auth server, so
+  the answer can be used to decide what a user may do.
+- [Supabase: getClaims](https://supabase.com/docs/reference/javascript/auth-getclaims): it verifies the token
+  locally if the project uses asymmetric signing keys, and asks the server otherwise.
 
 ## Sources
 

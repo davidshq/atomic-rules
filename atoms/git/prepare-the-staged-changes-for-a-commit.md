@@ -47,6 +47,12 @@ missing in a refactor.
 
 Added here, not in the sources: the closing list of unstaged files.
 
+## Further reading
+
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): a changelog is for humans, with an entry for
+  every version.
+- [Semantic Versioning](https://semver.org/): when to raise the patch, minor or major number.
+
 ## Sources
 
 ```yaml

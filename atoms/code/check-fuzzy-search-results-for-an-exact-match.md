@@ -26,6 +26,11 @@ looser comparison is all you have, act only when it leaves exactly one candidate
 A search is built to return something. Taking the first hit works in tests and then links or changes
 the wrong record.
 
+## Further reading
+
+- [Search](https://docs.stripe.com/search): an example of a search that also lags; a record made just
+  now may be missing from it.
+
 ## Sources
 
 ```yaml

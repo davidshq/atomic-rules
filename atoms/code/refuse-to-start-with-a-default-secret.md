@@ -28,6 +28,11 @@ too short.
 Anyone who can read the source knows the default and can sign a session of their own. A warning in
 the log of a program that otherwise works is not read.
 
+## Further reading
+
+- [CWE-1392](https://cwe.mitre.org/data/definitions/1392.html): use of default credentials, with
+  examples of products that shipped them.
+
 ## Sources
 
 ```yaml

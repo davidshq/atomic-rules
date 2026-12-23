@@ -38,6 +38,11 @@ not apply.
 Added in review (2026-12-21), not in the source: TypeScript, Python and Ruby in `applies_to`; the source
 is JavaScript.
 
+## Further reading
+
+- [Mocking modules](https://vitest.dev/guide/mocking/modules): how one test runner replaces a module
+  without a change to the code under test.
+
 ## Sources
 
 ```yaml

@@ -42,6 +42,11 @@ list, so users started over after every item.
 
 Added in review (2026-12-23): comparing origins.
 
+## Further reading
+
+- [OWASP: Unvalidated Redirects and Forwards](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html):
+  what an unchecked return address allows.
+
 ## Sources
 
 ```yaml

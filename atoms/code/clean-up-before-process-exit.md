@@ -36,6 +36,11 @@ log lines, which would explain the failure, are lost.
 
 Setting `process.exitCode` was added in extraction. Both behaviors were tested in Node.
 
+## Further reading
+
+- [process.exit](https://nodejs.org/api/process.html): the call ends the process even with output still
+  waiting to be written; setting `process.exitCode` is safer.
+
 ## Sources
 
 ```yaml

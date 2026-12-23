@@ -33,6 +33,11 @@ neither. On its own, a refactor is checked by one question: do the existing test
 
 Added in review (2026-12-21), not in the source: the Why.
 
+## Further reading
+
+- [Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html): advises separate
+  changes for refactorings, and lets small cleanups ride along.
+
 ## Sources
 
 ```yaml

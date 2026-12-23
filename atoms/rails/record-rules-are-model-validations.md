@@ -36,6 +36,11 @@ saves the same record skips it, and the bad data gets in anyway.
 
 Added in review (2026-12-21), not in the source: the database constraint as a backstop.
 
+## Further reading
+
+- [Rails Guides, Active Record validations](https://guides.rubyonrails.org/active_record_validations.html): model validations
+  compared with database constraints and controller checks.
+
 ## Sources
 
 ```yaml

@@ -30,6 +30,11 @@ notice that repeats itself.
 
 The number in the summary was added in extraction.
 
+## Further reading
+
+- [Issue grouping](https://docs.sentry.io/concepts/data-management/event-grouping/): how an error tracker
+  gives each event a fingerprint, so that repeats become one issue.
+
 ## Sources
 
 ```yaml

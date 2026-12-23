@@ -27,6 +27,11 @@ lists.
 A reviewer without the scope reports everything the change could have done. Stated non-goals settle
 those points once, before the work, instead of again in each review.
 
+## Further reading
+
+- [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/): non-goals are
+  things that could reasonably be goals but are left out on purpose.
+
 ## Sources
 
 ```yaml

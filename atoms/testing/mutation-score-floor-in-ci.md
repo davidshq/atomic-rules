@@ -31,6 +31,13 @@ few files are not held to it.
 Coverage only proves a line ran. A falling mutation score shows tests that no longer catch changes to
 the code, and a floor stops that from happening quietly.
 
+## Further reading
+
+- [Stryker: thresholds](https://stryker-mutator.io/docs/stryker-js/configuration/): the `break` value, which is off by
+  default.
+- [Software Engineering at Google, Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html): why
+  coverage says little about what the tests check.
+
 ## Sources
 
 ```yaml

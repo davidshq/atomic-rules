@@ -40,6 +40,12 @@ The source is a Cursor `stop` hook with `loop_limit: 1` and a 60-second timeout,
 a `followup_message`. Claude Code has a `Stop` hook that can send the agent back to work in a
 similar way, with a different output format.
 
+## Further reading
+
+- [Hooks reference](https://code.claude.com/docs/en/hooks): `stop_hook_active` tells a Claude Code `Stop`
+  hook that it already sent the agent back once.
+- [Cursor hooks](https://cursor.com/docs/agent/hooks): `followup_message` and `loop_limit`.
+
 ## Sources
 
 ```yaml

@@ -26,6 +26,10 @@ Without the declaration Bash makes an ordinary array. It evaluates each text key
 gives 0, so every entry overwrites the one before. Under `set -u` it stops with an unbound variable
 instead.
 
+## Further reading
+
+- [bash(1), Arrays](https://www.man7.org/linux/man-pages/man1/bash.1.html): associative arrays are created with `declare -A name`.
+
 ## Sources
 
 ```yaml

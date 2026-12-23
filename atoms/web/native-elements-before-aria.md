@@ -28,6 +28,13 @@ only when no element fits, and then add the keyboard behavior as well. When a pa
 A native element brings its role, focus and keys with it. A role on a `div` announces a button that
 Enter and Space do not press.
 
+## Further reading
+
+- [W3C: Using ARIA](https://www.w3.org/TR/using-aria/): the first rule is to use a native element where one
+  fits.
+- [W3C: Read Me First](https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/): a role is a promise that the
+  keyboard behavior is there as well.
+
 ## Sources
 
 ```yaml

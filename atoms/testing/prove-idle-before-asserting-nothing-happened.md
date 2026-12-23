@@ -40,6 +40,11 @@ broken code.
 File-watcher tests passed or failed at random on a machine that had run out of watch handles, where
 "idle" often meant that an event had been lost or was late.
 
+## Further reading
+
+- [Fowler: Eradicating Non-Determinism in Tests](https://martinfowler.com/articles/nonDeterminism.html): why a
+  test never uses a bare sleep to wait.
+
 ## Sources
 
 ```yaml

@@ -39,6 +39,10 @@ what to retest, why it was built this way, what is true now) lets each history s
 A fact written in two places is soon true in only one, and the reader cannot tell which. One home also
 tells an agent where to look and where to write, so a fact is not added a third time.
 
+## Further reading
+
+- [Diataxis](https://diataxis.fr/): sorts documentation into four kinds, each with its own purpose.
+
 ## Sources
 
 ```yaml

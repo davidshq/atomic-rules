@@ -38,6 +38,11 @@ An agent "tidying up" after a merge ran exactly that line in a shared environmen
 the reset ran anyway, and it moved another session's branch. Nothing was lost only because that session
 had already pushed.
 
+## Further reading
+
+- [bash(1)](https://man7.org/linux/man-pages/man1/bash.1.html): a pipeline returns the status of its last
+  command unless `pipefail` is set.
+
 ## Sources
 
 ```yaml

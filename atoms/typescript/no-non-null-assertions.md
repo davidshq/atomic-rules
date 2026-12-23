@@ -27,6 +27,11 @@ or write a type guard. Turn on `@typescript-eslint/no-non-null-assertion`.
 The assertion is a promise that nothing checks. It is often true when it is written. When a change
 in another file makes it false, the compiler has been told not to say so.
 
+## Further reading
+
+- [typescript-eslint, no-non-null-assertion](https://typescript-eslint.io/rules/no-non-null-assertion/):
+  an assertion is often a sign that the code is not fully type-safe.
+
 ## Sources
 
 ```yaml

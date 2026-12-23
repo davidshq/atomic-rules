@@ -31,6 +31,12 @@ the database. The user is told that the change was saved.
 
 The advice for several rows and for plain SQL was added in extraction.
 
+## Further reading
+
+- [Supabase, JavaScript update](https://supabase.com/docs/reference/javascript/update): updated rows are not returned unless
+  the call ends with `.select()`.
+- [PostgreSQL, returning data from modified rows](https://www.postgresql.org/docs/current/dml-returning.html): the `RETURNING` clause.
+
 ## Sources
 
 ```yaml

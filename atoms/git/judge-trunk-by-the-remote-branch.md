@@ -32,6 +32,10 @@ can be weeks behind without anyone noticing.
 A review once reported trunk as frozen since July and overstated the branch's debt, from a stale local
 `main`; `origin/main` was current.
 
+## Further reading
+
+- [git fetch](https://git-scm.com/docs/git-fetch): it updates the remote-tracking branches.
+
 ## Sources
 
 ```yaml

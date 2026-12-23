@@ -29,6 +29,11 @@ never the raw error.
 Raw errors are written for developers. They tell the user nothing to do, and they can expose
 internals. With one handler the wording and the decision to retry are made in one place.
 
+## Further reading
+
+- [Error handling](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html): shows
+  what a raw error gives away to an attacker, and how to answer instead.
+
 ## Sources
 
 ```yaml

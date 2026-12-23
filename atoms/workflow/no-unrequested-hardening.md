@@ -34,6 +34,11 @@ because the default already matched, and the setting was due to be removed weeks
 explicit key a scheduled breakage. It was reverted in review. Its rationale was also backwards: the
 safeguard it was meant to support did not depend on that default.
 
+## Further reading
+
+- [Yagni](https://martinfowler.com/bliki/Yagni.html): do not build now what is only presumed to be needed
+  later.
+
 ## Sources
 
 ```yaml

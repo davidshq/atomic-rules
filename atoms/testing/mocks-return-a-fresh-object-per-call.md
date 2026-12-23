@@ -21,6 +21,9 @@ status: draft
 A mock of a data-fetching function returns a freshly built object on each call: a factory, not a
 constant. Mock the project's API layer, not a component's internal state.
 
+In Vitest and Jest, `mockResolvedValue({ ... })` is such a constant: every call gets the same object. Write
+`mockImplementation(async () => ({ ... }))` instead.
+
 ## Why
 
 When every call returns the same object, code that edits the object in place and then refetches sees its
@@ -29,6 +32,10 @@ own edits come back, so refresh and discard tests pass whether or not the code i
 ## Seen in practice
 
 Same-reference mocks hid a bug that discarded a settings form's input, for months.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: `mockResolvedValue`. Tested with Vitest.
 
 ## Sources
 

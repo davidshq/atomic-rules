@@ -27,6 +27,11 @@ it holds every field the view uses.
 The event carries the columns of one table. The view shows that row joined with names, pictures and
 counts, which would vanish or go stale.
 
+## Further reading
+
+- [TkDodo: Using WebSockets with React Query](https://tkdodo.eu/blog/using-web-sockets-with-react-query):
+  invalidating on an event, by a maintainer of the library.
+
 ## Sources
 
 ```yaml

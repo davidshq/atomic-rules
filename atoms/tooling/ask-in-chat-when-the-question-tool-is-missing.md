@@ -32,6 +32,11 @@ fallback, the agent has to improvise one.
 
 Agents without the tool improvised badly, including opening a browser page to ask.
 
+## Further reading
+
+- [Subagents](https://code.claude.com/docs/en/sub-agents): the question tool is among the tools that
+  Claude Code does not give to a subagent.
+
 ## Sources
 
 ```yaml

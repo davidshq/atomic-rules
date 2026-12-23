@@ -39,6 +39,11 @@ else; a theme or contrast fix then has to hunt them down one by one.
 The source uses its own `--q-*` variables on one surface and Bootstrap's `--bs-*` variables elsewhere,
 and Bootstrap 5 spacing utilities.
 
+## Further reading
+
+- [Design Token-Based UI Architecture](https://martinfowler.com/articles/design-token-based-ui-architecture.html):
+  design tokens as the one source of truth, and how to order them in layers.
+
 ## Sources
 
 ```yaml

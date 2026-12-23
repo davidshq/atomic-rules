@@ -26,6 +26,12 @@ afterwards. If the project uses the React compiler, check first whether it alrea
 
 Each of them adds a dependency list that can be wrong, and most save less than they cost to read.
 
+## Further reading
+
+- [React: useMemo](https://react.dev/reference/react/useMemo): use it only as a performance optimization, and
+  how to tell whether a calculation is expensive.
+- [React Compiler](https://react.dev/learn/react-compiler/introduction): it does this work at build time.
+
 ## Sources
 
 ```yaml

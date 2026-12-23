@@ -36,6 +36,12 @@ click did anything.
 Keeping the region in the page was added in extraction: several screen readers do not announce a
 region that is inserted together with its text.
 
+## Further reading
+
+- [WCAG: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html): which changes must be announced.
+- [MDN: live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions): set up the region first, then change its
+  text.
+
 ## Sources
 
 ```yaml

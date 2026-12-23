@@ -22,12 +22,25 @@ status: draft
   not by clicking through forms.
 - Use the interface for the one flow under test.
 - Find elements by an attribute kept for tests, or by role and label, not by CSS class or position.
-- Run with one fixed time zone, UTC.
+- Run with one fixed time zone, UTC. Run the tests of pages that show or accept dates in a second zone as
+  well, one behind UTC such as `America/New_York`: in UTC, a date that is off by a day looks right.
 
 ## Why
 
 Each click in the setup is slow and can fail for a reason that has nothing to do with the test. A
 changed form then breaks fifty tests that only passed through it.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the second time zone. Tested: `new Date("2026-12-23")`
+shows as December 23 in UTC and as December 22 in New York.
+
+## Further reading
+
+- [Playwright: API testing](https://playwright.dev/docs/api-testing): preparing the server's state through the
+  API before the page opens.
+- [Cypress: best practices](https://docs.cypress.io/app/core-concepts/best-practices): sign in and set the state
+  from code, not through the interface.
 
 ## Sources
 

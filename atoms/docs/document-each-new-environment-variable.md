@@ -28,6 +28,11 @@ reads it as well: what it does, its type and its default.
 An undocumented variable is found by the next person as a failure to start, or worse, as a default
 they did not know they were using.
 
+## Further reading
+
+- [Config](https://12factor.net/config): the codebase should be fit to publish at any moment without
+  exposing a credential, so an example file holds no real ones.
+
 ## Sources
 
 ```yaml

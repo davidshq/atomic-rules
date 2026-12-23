@@ -32,6 +32,11 @@ steps after the question, such as recording what was done, never run.
 A deployment script ended by following a log and asking whether to record the deployment. Acceptance
 runs hung, and the record stayed empty.
 
+## Further reading
+
+- [Command Line Interface Guidelines](https://clig.dev/): never require a prompt, skip prompting when
+  the input is not a terminal, and offer `--no-input`.
+
 ## Sources
 
 ```yaml

@@ -26,6 +26,11 @@ declared cascade. Never chain them as separate calls from the client.
 Between two calls, the network can drop, the tab can close or the second write can be refused. The
 first one stays, and the data contradicts itself until someone notices.
 
+## Further reading
+
+- [PostgreSQL tutorial, transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html): several steps as one
+  all-or-nothing operation.
+
 ## Sources
 
 ```yaml

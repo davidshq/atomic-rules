@@ -31,6 +31,11 @@ An outside service goes down or changes on its own schedule. If its tests block 
 work waits on it. If they never run, a changed response is found by users. The scheduled run finds
 it within days and holds nobody up.
 
+## Further reading
+
+- [Fowler: Contract Test](https://martinfowler.com/bliki/ContractTest.html): run the tests against the real
+  service now and then, outside the regular pipeline.
+
 ## Sources
 
 ```yaml

@@ -32,6 +32,21 @@ Without strict mode a script carries on after a failed command or a misspelled v
 does the next step on wrong data. A library that sets it can end a caller that was handling its own
 errors.
 
+## Notes
+
+This is contested. Greg's Wiki advises against turning `pipefail` on for a whole script, and its
+authors disagree about `set -e`, because both have exceptions that are easy to miss. The rule holds
+only together with explicit checks.
+
+Added in review (2026-12-23), not in the source: the note on the dispute.
+
+## Further reading
+
+- [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): why `set -e` does not do what people expect,
+  with views for and against using it.
+- [BashPitfalls, number 60](https://mywiki.wooledge.org/BashPitfalls): argues against
+  `set -euo pipefail` as a default.
+
 ## Sources
 
 ```yaml

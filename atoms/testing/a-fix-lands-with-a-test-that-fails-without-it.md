@@ -36,6 +36,11 @@ After a run of regressions, two independent reviews found that every fix of one 
 reverted with the suite still passing. One existing regression test never changed the file between
 its two steps, so the broken code passed it too.
 
+## Further reading
+
+- [Google: what to look for in a code review](https://google.github.io/eng-practices/review/reviewer/looking-for.html):
+  tests belong in the same change, and nobody tests the tests, so a person has to check them.
+
 ## Sources
 
 ```yaml

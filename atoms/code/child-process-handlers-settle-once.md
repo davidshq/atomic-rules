@@ -41,6 +41,11 @@ five services that spawned processes left their listeners attached after each ru
 Corrected in review (2026-12-23): the source removes the listeners on `exit`. In a test, output that a
 grandchild wrote after the child's exit was lost that way.
 
+## Further reading
+
+- [Child process](https://nodejs.org/api/child_process.html): `exit` may or may not fire after `error`,
+  and `close` comes only after the output streams have closed.
+
 ## Sources
 
 ```yaml

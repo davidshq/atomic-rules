@@ -29,6 +29,11 @@ In a shell script, wrap the command in `timeout`, which returns 124 when the tim
 Many clients and commands wait without end by default. One service that does not answer then stops
 the whole program, and a scheduled job piles up behind itself.
 
+## Further reading
+
+- [Timeouts, retries and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/):
+  how to choose the limit, and why a timeout does not mean that nothing happened.
+
 ## Sources
 
 ```yaml

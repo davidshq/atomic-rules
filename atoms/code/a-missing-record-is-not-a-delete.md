@@ -47,6 +47,11 @@ deletable. A review found four separate ways to lose that record.
 The first source stops deleting at 50 items or 2 percent of the library in 24 hours, whichever is
 more, and asks the user to allow or drop the rest.
 
+## Further reading
+
+- [Bisync](https://rclone.org/bisync/): a sync tool that stops when a run would delete more than a set
+  share of the files, unless it is told to go on.
+
 ## Sources
 
 ```yaml

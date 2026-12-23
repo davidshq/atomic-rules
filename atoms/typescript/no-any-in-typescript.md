@@ -33,6 +33,11 @@ status: draft
 cause, at run time. An agent reaches for it, or for the suppression, because it is the quickest way
 past a type error.
 
+## Further reading
+
+- [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html): `any` can hide severe programming errors; the guide has a
+  section on using `unknown` instead.
+
 ## Sources
 
 ```yaml

@@ -33,6 +33,11 @@ which is slow, or guesses, which misses some.
 Not needed where the test runner can select affected tests itself, or where each test sits beside
 its source file.
 
+## Further reading
+
+- [Vitest: command line](https://vitest.dev/guide/cli.html): `vitest related` and `--changed` pick the affected
+  tests, which makes the table unnecessary there.
+
 ## Sources
 
 ```yaml

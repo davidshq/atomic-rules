@@ -24,6 +24,11 @@ other one exists, add your tests to it or choose another name. Never keep both.
 When two files differ only in extension, many TypeScript setups resolve `.ts` before `.tsx` and
 leave the other out of the program. It is then neither type-checked nor linted, and nothing says so.
 
+## Notes
+
+Confirmed in review (2026-12-23) with TypeScript 7.1 and an `include` pattern: a type error in
+`foo.test.tsx` was not reported while `foo.test.ts` existed.
+
 ## Sources
 
 ```yaml

@@ -40,6 +40,11 @@ An editor extension met both cases in its own review feature.
 Both cases were run before this was written. `--literal-pathspecs` and the form for a commit were
 added in extraction.
 
+## Further reading
+
+- [gitrevisions](https://git-scm.com/docs/gitrevisions): what `:<n>:<path>` means, and that 0 is the default stage.
+- [gitglossary, pathspec](https://git-scm.com/docs/gitglossary): the special meaning of a leading colon.
+
 ## Sources
 
 ```yaml

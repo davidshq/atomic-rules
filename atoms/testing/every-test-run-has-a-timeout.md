@@ -19,8 +19,11 @@ status: draft
 
 ## Rule
 
-Run tests with a time limit for each test, `{{test_timeout}}`, so that a hang ends by itself. When a
-test comes near the limit or passes it:
+Run tests with a time limit for each test, `{{test_timeout}}`, so that a hang ends by itself. Give the
+whole command a limit from outside as well, such as `timeout 10m <command>`: in a runner that keeps the
+limit with a timer in the same process, as Vitest does, a loop that never ends also blocks the timer.
+
+When a test comes near the limit or passes it:
 
 1. Find out why: real sleeps, a missing mock, too wide a scope, a deadlock.
 2. Tell the user whether it should be made faster, mocked, split or tagged as slow.
@@ -35,6 +38,15 @@ hides the cause, which is often a mock that is missing and a real call that is b
 ## Variants
 
 The source uses 120 seconds.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the limit on the whole command. Tested with Vitest 5.1:
+a test with an endless loop and a limit of 1 second was still running after 20.
+
+## Further reading
+
+- [Vitest: testTimeout](https://vitest.dev/config/testtimeout): the limit for one test and its default.
 
 ## Sources
 

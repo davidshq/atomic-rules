@@ -33,6 +33,11 @@ nothing, and the hidden button makes it look protected.
 
 The test was added in extraction.
 
+## Further reading
+
+- [OWASP: Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html): check
+  the permission on every request, wherever it comes from.
+
 ## Sources
 
 ```yaml

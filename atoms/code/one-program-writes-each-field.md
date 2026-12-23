@@ -29,6 +29,11 @@ The program that writes a table also holds the migrations for it.
 With two writers, nobody can say which value is right, and each undoes the other's change on its
 next run.
 
+## Further reading
+
+- [Integration database](https://martinfowler.com/bliki/IntegrationDatabase.html): what it costs when
+  several applications share one database.
+
 ## Sources
 
 ```yaml

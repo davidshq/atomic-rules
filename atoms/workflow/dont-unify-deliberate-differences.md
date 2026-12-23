@@ -38,6 +38,11 @@ Merging them is a product decision presented as a refactor.
 In the source, the surfaces are a single-page workspace and the ordinary server-rendered pages; a
 sharing dialog exists on both, with different behavior.
 
+## Further reading
+
+- [The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction): duplication is far
+  cheaper than the wrong abstraction.
+
 ## Sources
 
 ```yaml

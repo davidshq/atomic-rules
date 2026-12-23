@@ -28,8 +28,9 @@ commits being pushed, and refuses the push if it finds something.
   reachable from it.
 - It fails closed: if the scanner is not installed, the push is refused, and the message says how to
   install it.
-- The one way around it is an environment variable set for that push, and the hook prints that the
-  scan was skipped.
+- To skip it on purpose, set an environment variable for that push; the hook then prints that the scan
+  was skipped. `git push --no-verify` skips it too, without a word, so add a scan on the server where
+  the host offers one, such as GitHub's push protection.
 - The scanner redacts what it finds, so that the secret does not end up in a log as well.
 - Setup points `core.hooksPath` at the versioned folder, because git does not turn such hooks on by
   itself.
@@ -49,6 +50,18 @@ is cheap. That nothing in the repo is supposed to be a secret is an expectation,
 The source chose push over commit because a tool commits there on the user's behalf, and a failing
 pre-commit hook would stop that tool halfway with files left staged. Where people make the commits,
 a pre-commit scan finds the secret earlier, and the two can be combined.
+
+Corrected in review (2026-12-23): the check called the variable the one way around the hook. Added in
+review, not in the source: the scan on the server.
+
+## Further reading
+
+- [git push](https://git-scm.com/docs/git-push): with `--no-verify`, the pre-push hook is bypassed
+  completely.
+- [GitHub Docs, push
+  protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection): blocks a push that
+  holds a secret before it reaches the repo.
+- [gitleaks](https://github.com/gitleaks/gitleaks): the scanner, and its `--redact` option.
 
 ## Sources
 

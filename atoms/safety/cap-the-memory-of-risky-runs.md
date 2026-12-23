@@ -23,6 +23,7 @@ status: draft
 These commands can use memory without bound: {{risky_commands}}. Always start them under a hard
 limit of {{memory_cap}}, for example `( ulimit -v 4194304; <command> )` in a Unix shell, where the
 number is in kilobytes. Use the project's wrapper script if it has one.
+That limit holds for each process by itself: for a command that starts others, cap the whole group.
 
 If a run hits the limit, report it. Do not raise the limit to get through.
 
@@ -45,6 +46,19 @@ machine. In a second project, two compilers could each pass 25 GB.
 The first source caps the linter at 2 GB with a wrapper script, which also warns when the dangerous
 option is used. The second caps its compilers at 4 GB, and has the compiler itself refuse inputs
 over a set size.
+
+On Linux with systemd, `systemd-run --user --scope -p MemoryMax=4G -p MemorySwapMax=0 <command>` caps a
+command together with everything it starts.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: the limit for a whole group. A 400 MB program in a scope
+of 100 MB was killed at once.
+
+## Further reading
+
+- [systemd.resource-control](https://man7.org/linux/man-pages/man5/systemd.resource-control.5.html):
+  `MemoryMax` is the absolute limit for all processes of a unit.
 
 ## Sources
 

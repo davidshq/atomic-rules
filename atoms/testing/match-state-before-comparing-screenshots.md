@@ -35,6 +35,11 @@ Most "differences" in a careless comparison come from state, not code: a differe
 half-finished animation, another user's data. Reporting them as effects of the change sends the
 reviewer chasing nothing.
 
+## Further reading
+
+- [Playwright: visual comparisons](https://playwright.dev/docs/test-snapshots): what else changes an image, such
+  as the operating system, the hardware and the browser version.
+
 ## Sources
 
 ```yaml

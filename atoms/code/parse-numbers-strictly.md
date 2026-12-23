@@ -20,8 +20,12 @@ status: draft
 Parse numeric input from forms, query strings, command-line options and settings with one strict
 helper that rejects anything that is not entirely a number. Trim the text, match it against
 `/^-?\d+(\.\d+)?$/`, or `/^-?\d+$/` where a whole number is needed, and only then convert it with
-`Number()` and check the result with `Number.isFinite`. `Number()` alone is not enough: it reads empty
-or blank text as 0, and accepts `0x10` and `1e3`. Do not use `parseInt` or `parseFloat` for this.
+`Number()` and check the result with `Number.isFinite`, or `Number.isSafeInteger` for a whole number:
+`9007199254740993` otherwise becomes `9007199254740992` without an error. Keep an id as text, even if
+it has only digits.
+
+`Number()` alone is not enough: it reads empty or blank text as 0, and accepts `0x10` and `1e3`. Do not
+use `parseInt` or `parseFloat` for this.
 
 On invalid input, answer with an error that names the field. Do not fall back to a default silently.
 
@@ -39,6 +43,15 @@ because the input was read with `parseInt`.
 
 Corrected in review (2026-12-23): the rule relied on `Number()` and rejected only the empty string, so
 that a value of spaces was saved as 0. The patterns are not in the source.
+
+Added in review (2026-12-23), not in the source: the check for whole numbers that are too large.
+
+## Further reading
+
+- [parseInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt):
+  ignores the first character that does not fit, and everything after it.
+- [Number.isSafeInteger](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isSafeInteger):
+  which whole numbers a JavaScript number can hold exactly.
 
 ## Sources
 

@@ -46,6 +46,13 @@ Added in review (2026-12-22), not in the source: the ban on every non-ASCII char
 beyond their comments, the exceptions, and the second sentence of the Why. The source covers only
 punctuation and mathematical symbols in prose.
 
+## Further reading
+
+- [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html): argues against it; a
+  program that cannot handle other characters is broken and should be fixed.
+- [Trojan Source](https://trojansource.codes/): invisible characters can make code do something other than
+  what it shows.
+
 ## Sources
 
 ```yaml

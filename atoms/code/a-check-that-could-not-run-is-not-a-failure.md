@@ -36,6 +36,11 @@ missing tool restarts healthy services, and a local outage starts repairs that c
 A scheduled monitor ran with a short `PATH` and found neither of its two tools. It took that for a
 dead connection and began to repair one that worked.
 
+## Further reading
+
+- [Implementing health checks](https://aws.amazon.com/builders-library/implementing-health-checks/):
+  weighs thorough checks against the harm that one false alarm does when machines act on it.
+
 ## Sources
 
 ```yaml

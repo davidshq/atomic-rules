@@ -51,6 +51,13 @@ test an idea about the generator. The patch is then removed and the generator fi
 
 Merged in review (2026-12-22): `docs/generated-numbers-never-by-hand` was folded into this atom.
 
+## Further reading
+
+- [go generate](https://pkg.go.dev/cmd/go): Go's fixed notice, `Code generated ... DO NOT EDIT.`, which
+  tools can recognize.
+- [Customizing how changed files appear](https://docs.github.com/en/repositories/working-with-files/managing-files/customizing-how-changed-files-appear-on-github):
+  `linguist-generated` hides generated files in GitHub's diffs.
+
 ## Sources
 
 ```yaml

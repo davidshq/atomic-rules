@@ -21,7 +21,9 @@ A script that cron or systemd starts sets its own `PATH`, with the system folder
 `/usr/sbin`. It checks at the start, with `command -v`, that every command it uses exists, and stops
 with a message that names the missing one.
 
-Test it once in a bare environment: `env -i /bin/bash script.sh`.
+Test it once with the short environment that cron gives:
+`env -i PATH=/usr/bin:/bin /bin/bash script.sh`. Name the `PATH`: without one, Bash fills in a longer
+default of its own, and the test passes where cron fails.
 
 ## Why
 
@@ -32,6 +34,9 @@ negative answer.
 ## Notes
 
 The test with `env -i` was added in extraction.
+
+Corrected in review (2026-12-23): the test did not set `PATH`, and Bash 5.3 then used a default that
+included `/usr/sbin`.
 
 ## Sources
 

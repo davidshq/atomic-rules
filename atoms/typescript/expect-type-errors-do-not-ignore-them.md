@@ -28,6 +28,11 @@ When a type error cannot be fixed, suppress it with `// @ts-expect-error: <reaso
 `@ts-expect-error` becomes an error itself once the line is clean, so the compiler says when to
 remove it.
 
+## Further reading
+
+- [TypeScript 3.9 release notes](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-9.html): when to pick
+  `ts-expect-error`, and the cases for `ts-ignore`, such as an upgrade between two compiler versions.
+
 ## Sources
 
 ```yaml

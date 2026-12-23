@@ -44,6 +44,11 @@ from a finished diff.
 
 Added here, not in the source: the tests in step 3, and running them after each change in step 5.
 
+## Further reading
+
+- [Definition of refactoring](https://martinfowler.com/bliki/DefinitionOfRefactoring.html): a change to
+  the structure that keeps the observable behavior.
+
 ## Sources
 
 ```yaml

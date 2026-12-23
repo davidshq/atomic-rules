@@ -38,6 +38,11 @@ The source states this as the reason for refusing a lockfile in one tool. A pack
 the other choice, and its lockfile does a job this rule does not cover: it says what should be
 installed, not what is. The advice on a cache was added in extraction.
 
+## Further reading
+
+- [Purpose of Terraform state](https://developer.hashicorp.com/terraform/language/state/purpose): the
+  other side; why this tool cannot do without a record of its own.
+
 ## Sources
 
 ```yaml

@@ -37,6 +37,12 @@ to show it.
 The source loads the test file in the test config and hands the values over in Playwright's
 `webServer.env`. Vite prefers them to the values in its own env files.
 
+## Further reading
+
+- [Vite: env variables](https://vite.dev/guide/env-and-mode): a variable that is already set wins over the env
+  files.
+- [Playwright: web server](https://playwright.dev/docs/test-webserver): the `env` option.
+
 ## Sources
 
 ```yaml

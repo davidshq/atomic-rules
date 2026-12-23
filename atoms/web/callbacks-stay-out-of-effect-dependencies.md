@@ -35,6 +35,13 @@ reconnects without end, and a dialog takes the focus back while the user types.
 
 `useEffectEvent` was added in extraction.
 
+## Further reading
+
+- [React: Separating Events from Effects](https://react.dev/learn/separating-events-from-effects): why some
+  code in an effect must not restart it.
+- [React: useEffectEvent](https://react.dev/reference/react/useEffectEvent): call it only from effects, and do
+  not use it just to silence a missing dependency.
+
 ## Sources
 
 ```yaml

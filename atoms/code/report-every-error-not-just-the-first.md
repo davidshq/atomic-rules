@@ -30,6 +30,11 @@ for every round.
 
 The remark about agents was added in extraction.
 
+## Further reading
+
+- [Parsing expressions](https://craftinginterpreters.com/parsing-expressions.html): how a parser recovers
+  and goes on, without reporting false errors that follow from the first.
+
 ## Sources
 
 ```yaml

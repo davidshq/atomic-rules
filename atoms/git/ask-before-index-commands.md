@@ -37,13 +37,26 @@ user and keeps the cases where the user does want the agent to stage.
 
 The written rule alone was broken, so the decision was moved to the user.
 
+## Variants
+
+Without a script: `ask` permission rules in the Claude Code settings, such as
+`"ask": ["Bash(git add *)", "Bash(git stash *)", "Bash(git reset *)"]`. They match the command from its
+start, so they miss a form like `git -C <path> add`, which the hook catches.
+
 ## Notes
 
 Known limits: the hook reads the command's text, so a command that only mentions a staging command
 (a `grep "git add"`, an `echo`) is asked about too; and `git commit <path>`, which stages the path, is
 not caught.
 
-Added in review (2026-12-22), not in the source: the first sentence of the Why.
+Added in review (2026-12-22), not in the source: the first sentence of the Why. Added on
+2026-12-23: the variant.
+
+## Further reading
+
+- [Claude Code, hooks](https://code.claude.com/docs/en/hooks): `PreToolUse` and `permissionDecision`.
+- [Claude Code, permissions](https://code.claude.com/docs/en/permissions): `ask` rules, and how a
+  pattern for a shell command is matched.
 
 ## Sources
 

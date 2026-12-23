@@ -23,6 +23,8 @@ status: draft
 - These files are living histories: {{history_files}}. Do not delete, truncate, reword or prune them.
 - A documentation scrub, a to-do cleanup or an old date is not consent. Mark a done item in place
   instead of removing it, and add new entries the way the file's own instructions say.
+- The one exception is data that may not stay, such as a secret or personal data. Tell the user, replace
+  only that part, and say in the file that something was removed.
 
 ## Why
 
@@ -44,6 +46,15 @@ Another source corrects a wrong entry with a note in a later entry, never in the
 
 This marks an exception to the practice of archiving done to-do items (`docs/todo-files-hold-only-open-work`):
 a file declared a history keeps its ticked rows.
+
+Added in review (2026-12-23), not in the source: the exception for data that may not stay.
+
+## Further reading
+
+- [Architecture decision record](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record):
+  Microsoft keeps its decision log append-only: a changed decision gets a new record that replaces the old.
+- [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  a leaked secret is revoked or rotated first; removing the text alone does not make it safe.
 
 ## Sources
 

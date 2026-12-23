@@ -41,6 +41,11 @@ The column grant was added in extraction and tested.
 
 Corrected in review (2026-12-23): the rule did not say that the grant on the table must be revoked first.
 
+## Further reading
+
+- [PostgreSQL, REVOKE](https://www.postgresql.org/docs/current/sql-revoke.html): while a role holds a privilege on the table, revoking it
+  from single columns has no effect.
+
 ## Sources
 
 ```yaml

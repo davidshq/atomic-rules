@@ -34,6 +34,11 @@ never gets the time to come up.
 An early version stopped all monitoring for 15 minutes after a restart. Failures in that time were
 noticed late, so the pause was replaced by a limit on the repair alone.
 
+## Further reading
+
+- [Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/): Kubernetes waits
+  longer before each further restart, and resets the wait after a stretch without a failure.
+
 ## Sources
 
 ```yaml

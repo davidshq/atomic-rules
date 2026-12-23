@@ -35,6 +35,11 @@ moment its last caller goes is the only moment someone knows for sure that it is
 Added in review (2026-12-21), not in the source: the search for references by name, and the exception
 for code that callers outside the repo may use.
 
+## Further reading
+
+- [Dead code](https://refactoring.guru/smells/dead-code): why unused code collects, and how to remove
+  it.
+
 ## Sources
 
 ```yaml

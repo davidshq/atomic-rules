@@ -45,6 +45,11 @@ Some interface changes come from an indirect type and surprise the author. Then 
 whether to accept the file or to change the code; running the command without looking at the diff
 defeats the guard.
 
+## Further reading
+
+- [The API report](https://api-extractor.com/pages/overview/demo_api_report/): how API Extractor's
+  committed report shows interface changes in review.
+
 ## Sources
 
 ```yaml

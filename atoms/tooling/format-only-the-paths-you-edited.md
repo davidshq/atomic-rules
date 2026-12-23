@@ -36,6 +36,11 @@ Agents repeatedly ran the whole-repo format after small documentation edits, rew
 tables into churn. The trap was worse because `format -- <paths>` looked scoped and still formatted
 everything.
 
+## Further reading
+
+- [Prettier CLI](https://prettier.io/docs/cli): takes files, folders or patterns; `prettier . --write`
+  rewrites everything.
+
 ## Sources
 
 ```yaml

@@ -38,6 +38,12 @@ hash and each link to a removed file.
 
 A history rewrite left recorded deploy hashes pointing at commits that no longer existed.
 
+## Further reading
+
+- [GitHub Docs, removing sensitive
+  data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  the side effects of rewriting a history.
+
 ## Sources
 
 ```yaml

@@ -45,6 +45,11 @@ suppression unless it has to justify one.
 Added in review (2026-12-21), not in the source: the last sentence of the last bullet, against a
 separate list of exceptions.
 
+## Further reading
+
+- [Configure rules](https://eslint.org/docs/latest/use/configure/rules): how to write the reason into a
+  suppression, and how to have unused ones reported.
+
 ## Sources
 
 ```yaml

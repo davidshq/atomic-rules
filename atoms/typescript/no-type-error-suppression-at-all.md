@@ -26,6 +26,22 @@ error comes from, such as a wrong type further up or a missing declaration, and 
 A single compiler error is often the visible end of a larger mistake. Silencing it at the place
 where it shows leaves the mistake for the next caller.
 
+## Notes
+
+This is the stricter of two defensible rules. Google's TypeScript guide bans all three comments. The
+TypeScript team suggests `@ts-expect-error` for some cases, such as a test that passes a wrong type on
+purpose. The milder rule is `typescript/expect-type-errors-do-not-ignore-them`.
+
+Added in review (2026-12-23), not in the source: the comparison of the two rules.
+
+## Further reading
+
+- [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html): bans the three comments, because a compiler error is often
+  caused by a larger problem.
+- [TypeScript 3.9 release
+  notes](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-9.html): argues for
+  `ts-expect-error` in some cases.
+
 ## Sources
 
 ```yaml

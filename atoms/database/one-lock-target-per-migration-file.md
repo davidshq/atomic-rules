@@ -26,6 +26,11 @@ status: draft
   disable, update, enable.
 - Add foreign keys on existing tables as `NOT VALID`, then validate in the next file. Index foreign key
   columns.
+- Build an index on an existing table with `CREATE INDEX CONCURRENTLY`, in a file that the migration tool
+  runs outside a transaction. A plain `CREATE INDEX` blocks all writes to the table until it is done. If
+  a concurrent build fails, drop the invalid index it leaves behind.
+- Before `SET NOT NULL` on a large table, add `CHECK (column IS NOT NULL) NOT VALID` and validate it in a
+  later file. `SET NOT NULL` then skips its scan of the table.
 - Exception: a brand new table with its policies, indexes and triggers is one target and one file.
   Files that only define functions, grants or policies are not lock targets; do not invent a split.
 
@@ -43,6 +48,18 @@ migrations modeled the bad pattern, which agents copied.
 ## Variants
 
 The source uses a lock timeout of 5s.
+
+## Notes
+
+Added in review (2026-12-23), not in the source: `CREATE INDEX CONCURRENTLY`, and the check constraint
+before `SET NOT NULL`.
+
+## Further reading
+
+- [PostgreSQL, CREATE INDEX](https://www.postgresql.org/docs/current/sql-createindex.html): a standard build locks out writes; a concurrent
+  one does not, but cannot run in a transaction block.
+- [PostgreSQL, ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html): when `NOT VALID` and a valid check constraint save
+  a scan of the table.
 
 ## Sources
 
