@@ -40,6 +40,11 @@ A wait added to finish pending writes before a session ended let a new session b
 of the teardown and lose its data. A property test had found the first fault, and a code review
 found the second.
 
+## Notes
+
+Tested 2026-12-23 on a copy of the source repo with Cursor (Auto): 8 of 10 fixes lost data without
+this rule, 0 of 10 with it. Claude Code and Codex made no such mistake without it, in 5 runs each.
+
 ## Further reading
 
 - [require-atomic-updates](https://eslint.org/docs/latest/rules/require-atomic-updates): shows how a

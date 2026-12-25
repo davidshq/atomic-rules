@@ -2,7 +2,7 @@
 id: code/keep-the-raw-data-and-rebuild-the-rest
 title: Keep the raw data and rebuild the rest
 kind: pattern
-summary: Store input exactly as it came and never rewrite it; make every index, summary and export derivable from it with one command.
+summary: When a program collects data and builds other forms from it, keep the input exactly as it came; make every index and export rebuildable with one command.
 scope: universal
 applies_to: []
 tags: [data, recovery]
@@ -18,6 +18,9 @@ status: draft
 
 ## Rule
 
+When a program collects data and builds other forms from it, such as a log collector, a crawler or an
+importer:
+
 - Store what comes in unchanged, in files that are only added to.
 - Everything else (search index, database, reports) is built from it, and one command deletes and
   rebuilds all of that.
@@ -26,6 +29,8 @@ status: draft
 - Run the rebuild now and then, so that you know it works.
 - One exception to "unchanged": data that must be deleted, such as a secret or personal data that its
   owner wants removed. Take it out of the raw files and rebuild, or the next rebuild brings it back.
+
+This does not apply to an application whose users edit its records: there, the database is the original.
 
 ## Why
 
@@ -37,6 +42,9 @@ without a migration.
 The bullet on running the rebuild was added in extraction.
 
 Added in review (2026-12-23), not in the source: the exception for data that must be deleted.
+
+Narrowed in review (2026-12-23), on the library owner's decision: the atom read as if it covered all
+stored data.
 
 ## Further reading
 

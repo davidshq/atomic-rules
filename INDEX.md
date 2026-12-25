@@ -2,12 +2,12 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-515 atoms.
+507 atoms.
 
 
 ## bash
 
-- [A script is functions and one call to main](atoms/bash/a-script-is-functions-and-one-call-to-main.md): Put a script's work in functions and end it with `main "$@"`; move shared code to a library file rather than making a script that can also be sourced. (rule, stack, bash, 1 repo, draft)
+- [A counter that restarts gets a new baseline](atoms/bash/a-counter-that-restarts-gets-a-new-baseline.md): When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop. (rule, stack, bash, 1 repo, draft)
 - [Declare an associative array before anything uses it](atoms/bash/declare-associative-arrays-before-use.md): Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0. (rule, stack, bash, 1 repo, draft)
 - [Declare a local variable apart from the command that fills it](atoms/bash/declare-local-apart-from-the-command.md): Write `local x` and `x=$(command)` as two lines; `local x=$(command)` always succeeds and hides the command's failure. (rule, stack, bash, 1 repo, draft)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md): Save `$?` first in an EXIT trap, turn `set -e` off, tolerate unset variables, and leave with the saved status. (rule, stack, bash, 1 repo, draft)
@@ -16,12 +16,9 @@ Written by `check_library.py`. Do not edit by hand.
 - [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md): `set -e` is off inside anything used as a condition and inside `$(...)`; check failures there yourself, and catch an expected failure with `|| rc=$?`. (rule, stack, bash, 1 repo, draft)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md): Run ShellCheck and shfmt on every Bash file, in the commit hook or CI; write no style rules or checks of your own for what they cover. (rule, stack, bash, 1 repo, draft)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md): Use `grep -F --` for a value that is not a pattern, and compare whole fields when only an exact match counts: a plain grep reads dots as wildcards. (rule, stack, bash, 1 repo, draft)
-- [Prompts and messages go to standard error](atoms/bash/messages-for-people-go-to-stderr.md): Standard output carries only a function's or script's result; prompts, progress and errors go to standard error with `>&2`. (rule, stack, bash, 1 repo, draft)
 - [Never use printed file names as a list](atoms/bash/never-parse-ls-or-find-output.md): Loop over files with a glob, or with `find -print0` and `read -d ''`; never over the output of `ls` or `find`. (rule, stack, bash, 1 repo, draft)
 - [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md): Under `set -e`, use `if` rather than `[[ ... ]] && command` as a function's last line, and `n=$((n + 1))` rather than `((n++))`. (rule, stack, bash, 1 repo, draft)
-- [Prefix the names in a function that returns by variable name](atoms/bash/prefix-the-names-in-functions-that-return-by-name.md): In a function that writes to a variable named by its caller, with `local -n` or `printf -v`, give every local name a prefix no caller would use. (rule, stack, bash, 1 repo, draft)
 - [Quote every expansion and build lists in arrays](atoms/bash/quote-expansions-and-build-lists-in-arrays.md): Quote every variable and command substitution; keep lists and command lines in arrays, expanded as `"${args[@]}"`, never in a string. (rule, stack, bash, 1 repo, draft)
-- [Quote the heredoc delimiter unless you want expansion](atoms/bash/quote-the-heredoc-delimiter.md): Write `<<'EOF'` when the text must stay as it is, such as a generated script; use a plain `<<EOF` only to fill in values. (rule, stack, bash, 1 repo, draft)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md): Read lines with `while IFS= read -r line || [[ -n "$line" ]]`, and feed the loop with a redirect or `< <(command)`, not a pipe. (rule, stack, bash, 1 repo, draft)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md): When a command's failure matters, store its output and status first and filter the stored text; do not pipe it straight into `grep` or `head`. (rule, stack, bash, 1 repo, draft)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md): A script run by cron or systemd sets the PATH it needs and checks that each command exists before it starts work. (rule, stack, bash+cron+systemd, 1 repo, draft)
@@ -34,16 +31,13 @@ Written by `check_library.py`. Do not edit by hand.
 - [A cache does not decide who is locked out](atoms/code/a-cache-does-not-decide-who-is-locked-out.md): A store that spreads changes with a delay may be used to grant access, not to withdraw it; when withdrawing, remove the thing itself too. (rule, universal, 1 repo, draft)
 - [A check that could not run is not a failure](atoms/code/a-check-that-could-not-run-is-not-a-failure.md): Keep "down" apart from "could not tell"; when the check's own tool or network is missing, log it and take no action that interrupts anything. (rule, universal, 1 repo, draft)
 - [A comment that claims an invariant names its test](atoms/code/a-comment-that-claims-an-invariant-names-its-test.md): When a comment says that something always or never happens, it names the test that would fail if it were false; without one, write the test or cut the claim. (rule, universal, 1 repo, draft)
-- [A counter that restarts gets a new baseline](atoms/code/a-counter-that-restarts-gets-a-new-baseline.md): When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop. (rule, universal, 1 repo, draft)
 - [A missing record is not proof of a delete](atoms/code/a-missing-record-is-not-a-delete.md): Delete the other copy only on positive evidence that the user deleted it; a failed lookup, a 404 or an entry missing from one snapshot means unknown. (rule, universal, 2 repos, draft)
-- [A number shows where it comes from](atoms/code/a-number-shows-where-it-comes-from.md): Do not leave a number or a string whose origin a reader cannot see; give it a named constant that says what it is. (rule, universal, 2 repos, draft)
 - [Ask what can run during each await](atoms/code/ask-what-can-run-during-each-await.md): For every `await` in code that reads, waits and then writes, ask what can run in the gap; keep work on one item in order and recheck before writing. (rule, universal, 1 repo, draft)
 - [Ask whether it changed before downloading](atoms/code/ask-whether-it-changed-before-downloading.md): Store the ETag of a resource you fetch repeatedly and send it with `If-None-Match`; on a 304 answer, keep your copy and renew its time. (rule, universal, 1 repo, draft)
 - [Automatic recovery goes from narrow to wide](atoms/code/automatic-recovery-goes-from-narrow-to-wide.md): A program that repairs things by itself first logs, then fixes only the broken part, and touches everything only as a last step that can be turned off. (rule, universal, 1 repo, draft)
 - [A batch job states what one failed item does](atoms/code/batch-jobs-state-their-failure-strategy.md): Decide and document whether a batch stops at the first failure or carries on; one that carries on lists the failed items at the end. (rule, universal, 2 repos, draft)
 - [Bound recursion over user input](atoms/code/bound-recursion-over-user-input.md): Code that follows includes, imports or nesting in a user's input detects cycles by canonical path, limits the depth, and shows the chain in the error. (rule, universal, 1 repo, draft)
 - [Build the smallest thing that meets the request](atoms/code/build-the-smallest-thing-that-meets-the-request.md): No new layer, injection point, cache or fallback the request does not need; prefer a fix that removes code or restores what was there to a new mechanism. (rule, universal, 4 repos, draft)
-- [Cache a failed lookup briefly](atoms/code/cache-a-failed-lookup-briefly.md): Remember for a few minutes that a lookup failed, so that every redraw or loop does not repeat a request that has just failed. (rule, universal, 1 repo, draft)
 - [Centralize shared copy, not every label](atoms/code/centralize-shared-copy-not-every-label.md): Put user-facing text in a shared module only when it must match across surfaces, cross client and server, or teach product vocabulary; keep one-offs inline. (rule, universal, 1 repo, draft)
 - [Check fuzzy search results for an exact match](atoms/code/check-fuzzy-search-results-for-an-exact-match.md): A search endpoint returns similar things; before acting on a hit as "the" record, compare the exact field yourself, and do nothing if several match. (rule, universal, 1 repo, draft)
 - [Check the real state before a critical action](atoms/code/check-the-real-state-before-a-critical-action.md): Before an action with consequences, read the actual state, not a cached one; and when an operation fails, check whether its goal is already met. (rule, universal, 1 repo, draft)
@@ -67,12 +61,13 @@ Written by `check_library.py`. Do not edit by hand.
 - [Handle the exceptions first and return](atoms/code/handle-the-exceptions-first-and-return.md): Check for invalid input and special cases at the top of a function and return or throw there, so the main path is not nested. (rule, universal, 2 repos, draft)
 - [Hold back a suspicious update](atoms/code/hold-back-a-suspicious-update.md): When an import would change a stored record in an implausible way, put the new version aside with the reason and keep the old one until it is checked. (rule, universal, 1 repo, draft)
 - [Keep a misleading public name, and document it](atoms/code/keep-a-misleading-public-name-and-document-it.md): Do not rename a field or function that others already use because the name is poor; say in its documentation what it really means. (rule, personal, 1 repo, draft)
-- [Keep the raw data and rebuild the rest](atoms/code/keep-the-raw-data-and-rebuild-the-rest.md): Store input exactly as it came and never rewrite it; make every index, summary and export derivable from it with one command. (pattern, universal, 1 repo, draft)
-- [Limit how often automatic recovery acts](atoms/code/limit-how-often-recovery-acts.md): Cap automatic repairs per time window and set a minimum gap between them, but keep checking and logging while the repairs are held back. (rule, universal, 1 repo, draft)
-- [Many failures at once have one cause](atoms/code/many-failures-at-once-have-one-cause.md): When all or most targets fail in the same check, treat it as one shared fault: one report and one repair attempt, not one for each target. (rule, universal, 1 repo, draft)
+- [Keep the raw data and rebuild the rest](atoms/code/keep-the-raw-data-and-rebuild-the-rest.md): When a program collects data and builds other forms from it, keep the input exactly as it came; make every index and export rebuildable with one command. (pattern, universal, 1 repo, draft)
+- [Limit how often a program restarts a service by itself](atoms/code/limit-how-often-recovery-acts.md): When a program restarts or resets a service by itself, limit how often it may do so, and keep checking and logging while the limit holds a restart back. (rule, universal, 1 repo, draft)
+- [Many failures at once have one cause](atoms/code/many-failures-at-once-have-one-cause.md): When a program monitors several things and most fail in the same check, treat it as one shared fault: one report and one repair attempt, not one for each. (rule, universal, 1 repo, draft)
 - [Mark comments meant only for the reviewer, and remove them before merge](atoms/code/mark-review-only-comments.md): A comment that explains the change to the reviewer starts with a fixed marker such as "PR:" and is deleted before the pull request merges. (rule, universal, 1 repo, draft)
 - [Name a condition that is not obvious](atoms/code/name-a-condition-that-is-not-obvious.md): Put a compound condition or a regular expression in a variable or function whose name says what it means; never nest one ternary in another. (rule, universal, 1 repo, draft)
 - [No drip conversions](atoms/code/no-drip-conversions.md): Do not migrate an old pattern file by file as files are touched; convert it in one named change, or leave it. (rule, universal, 1 repo, draft)
+- [No magic numbers](atoms/code/no-magic-numbers.md): Do not leave a magic number or string, one whose origin a reader cannot see, in the code; give it a named constant that says what it is. (rule, universal, 2 repos, draft)
 - [No new uses of deprecated APIs](atoms/code/no-new-uses-of-deprecated-apis.md): Never introduce or extend an API marked deprecated; use the documented replacement. (rule, universal, 5 repos, draft)
 - [No success message after a failure](atoms/code/no-success-message-after-a-failure.md): Report success only where the operation succeeded, return a failure the caller can see, and log what this path really did, fallbacks included. (rule, universal, 2 repos, draft)
 - [No test-only hooks in production code](atoms/code/no-test-hooks-in-production-code.md): Production modules import their dependencies directly; tests replace them with module mocks or stubbed globals kept in the spec, not injection points. (rule, stack, javascript+typescript+python+ruby, 1 repo, draft)
@@ -83,7 +78,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [One word per concept, across code, UI and docs](atoms/code/one-word-per-concept.md): Before naming something new, check what the rest of the app calls the same idea, and use that word in code, interface and documentation alike. (rule, universal, 1 repo, draft)
 - [Use only what the target machine has](atoms/code/only-tools-the-target-machine-has.md): Code for a constrained machine uses only the tools installed there; do not add or suggest a runtime or utility, and check each command before planning on it. (rule, universal, 1 repo, draft)
 - [Another program's ids are a cache, not an identity](atoms/code/outside-ids-are-a-cache-not-an-identity.md): Store an outside id together with a property that does not change, compare that property before acting on the id, and find the item again if it differs. (rule, universal, 1 repo, draft)
-- [Parse quoted text with a parser, not a pattern](atoms/code/parse-quoted-text-with-a-parser.md): Read text that has quotes, escapes or comments with a real parser or one pass over the characters that tracks the quotes, never with patterns or cuts. (rule, universal, 1 repo, draft)
+- [Parse quoted text with a parser, not a pattern](atoms/code/parse-quoted-text-with-a-parser.md): Read a format with quotes or comments, such as `.env`, CSV or INI, with a parser; do not split lines at `#`, `=` or commas, which may be inside quotes. (rule, universal, 1 repo, draft)
 - [Parse true and false explicitly](atoms/code/parse-true-and-false-explicitly.md): Text from a form, an environment variable or a scraper is not a boolean: the string "false" counts as true; accept a fixed list of words. (rule, universal, 1 repo, draft)
 - [Pass arguments as a list, not as a shell string](atoms/code/pass-arguments-as-a-list-not-a-shell-string.md): Start another program with a list of arguments and no shell; never build a command line by joining text that came from outside. (rule, universal, 1 repo, draft)
 - [Read a growing file only up to its last full line](atoms/code/read-a-growing-file-up-to-its-last-full-line.md): When you follow a file that another program appends to, process only up to the last newline, and save the position after the work is stored. (rule, universal, 1 repo, draft)
@@ -95,7 +90,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Release what you register](atoms/code/release-what-you-register.md): Everything a component registers (listener, timer, connection) is released when it is unloaded, through the host's own registration helper if it has one. (rule, universal, 1 repo, draft)
 - [Remove debug code, do not comment it out](atoms/code/remove-debug-code-do-not-comment-it-out.md): Before finishing, search the diff for debug output, hard-coded log paths and commented-out code, and delete them; keep lasting debug output behind a switch. (rule, universal, 2 repos, draft)
 - [Report a repeated problem once](atoms/code/report-a-repeated-problem-once.md): The first time a problem occurs in a run, log it as a warning; log its repeats at debug level, and do not show the user the same notice again. (rule, universal, 2 repos, draft)
-- [Report every error, not just the first](atoms/code/report-every-error-not-just-the-first.md): A compiler, validator or importer collects the errors it finds and carries on, and a test asserts that one bad input yields several of them. (rule, universal, 1 repo, draft)
 - [Retries are bounded, back off, and cover only transient errors](atoms/code/retries-are-bounded-and-only-for-transient-errors.md): Retry only failures that can pass on their own, a fixed number of times with growing delays, and log the attempt, the limit and the delay. (rule, universal, 4 repos, draft)
 - [Reuse the helper that already exists](atoms/code/reuse-the-helper-that-exists.md): Before writing a parameter cast, permission check, formatting helper or similar, search the project's shared helpers for one and use it. (rule, universal, 2 repos, draft)
 - [Use the corrected value, not the one you checked](atoms/code/save-the-value-you-corrected.md): When validation fills in a default, converts or limits a value, the rest of the program must receive the corrected value, and a test must show it does. (rule, universal, 1 repo, draft)
@@ -352,7 +346,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Keep a table from code to its tests](atoms/testing/keep-a-code-to-test-table.md): Maintain one table that says which tests cover which part of the code; use it to pick the tests to run, and update it when either side moves. (rule, universal, 1 repo, draft)
 - [Keep manual test scenarios mapped to the code they exercise](atoms/testing/keep-manual-scenarios-mapped-to-code.md): Each manual scenario lists the paths it exercises and when it last ran; a script reports what is due, and the agent runs due scenarios. (rule, universal, 2 repos, draft)
 - [Large runs go once, at the end of a change](atoms/testing/large-runs-once-at-the-end-of-a-change.md): Check each step with fast targeted tests, run the large suite once at the end, size each run to the change, and do not repeat what just ran. (rule, universal, 1 repo, draft)
-- [Tests against a live outside API are scheduled and do not block](atoms/testing/live-api-tests-are-scheduled-and-do-not-block.md): Tests that call an outside service run on a schedule, and in pull requests only as a job that cannot fail the build. (guard, universal, 1 repo, draft)
+- [Tests against a live outside API are scheduled and do not block](atoms/testing/live-api-tests-are-scheduled-and-do-not-block.md): When tests call a live service that somebody else runs, run them on a schedule, and in pull requests only as a job that cannot fail the build. (guard, universal, 1 repo, draft)
 - [Look at every screenshot you cite](atoms/testing/look-at-every-screenshot-you-cite.md): Capturing a screenshot is not verifying it; open and inspect each image before claiming states match or differ, and report what you saw. (rule, universal, 1 repo, draft)
 - [Manual checklists are a regression suite](atoms/testing/manual-checklists-are-a-regression-suite.md): Never remove a manual checklist row because an automated test covers it; record that on the row. Change or remove it only when the feature changes. (rule, universal, 1 repo, draft)
 - [Mark tests that disturb the user, and skip them on the workstation](atoms/testing/mark-and-skip-tests-that-disturb-the-user.md): A test that opens a port, uses the clipboard or similar carries a marker; the runner skips it on the user's machine unless an opt-in variable is set. (guard, universal, 1 repo, draft)
@@ -369,7 +363,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Never weaken a check to make it pass](atoms/testing/never-weaken-a-check-to-make-it-pass.md): When a test, property, scenario or visual comparison fails, fix the code or report the gap; never edit, loosen or mask the check so the new behavior passes. (rule, universal, 4 repos, draft)
 - [New logic ships with its test, in the same pull request](atoms/testing/new-logic-ships-with-its-test.md): New or materially changed logic in the strict areas gets a unit test in the same pull request; elsewhere, add tests for real behavior changes only. (rule, universal, 3 repos, draft)
 - [No heavy work beside a run that has timeouts](atoms/testing/no-heavy-work-beside-a-timed-run.md): While the full suite runs, keep other runs on the same machine small, and hand files over without the quick suite, saying that it has not run. (rule, universal, 1 repo, draft)
-- [No snapshots of whole components](atoms/testing/no-snapshots-of-components.md): Do not snapshot a rendered component; assert the text, roles and behavior that matter, and keep snapshots for small data structures. (rule, stack, react+vue, 1 repo, draft)
 - [No snapshot tests of live API responses](atoms/testing/no-snapshots-of-live-responses.md): Do not snapshot responses from a service you do not control; test the parser on fixtures and check live responses against a schema. (rule, universal, 1 repo, draft)
 - [No .ts and .tsx test files of the same name side by side](atoms/testing/no-ts-and-tsx-tests-of-the-same-name.md): Never create `foo.test.tsx` beside `foo.test.ts`; the resolver takes the `.ts` file, and the other is hidden from the compiler and the linter. (rule, stack, typescript, 1 repo, draft)
 - [Noisy timings report, exact sizes block](atoms/testing/noisy-timings-report-exact-sizes-block.md): Let a benchmark that varies report without failing the build, and an exact value such as bundle size block; a timing blocks only as a median far over its limit. (rule, universal, 2 repos, draft)
@@ -416,7 +409,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [A monitoring hook never blocks the session](atoms/tooling/a-monitoring-hook-never-blocks-the-session.md): A session hook that only checks or reports always exits with success and changes nothing, so its own failure costs a warning, not the session. (guard, stack, claude-code, 1 repo, draft)
 - [A package ships the files its scripts load](atoms/tooling/a-package-ships-the-files-its-scripts-load.md): When you add or move a script in a package, add every file it loads, and run it from the unpacked package before release. (rule, universal, 1 repo, draft)
 - [Ask in chat when the question tool is missing](atoms/tooling/ask-in-chat-when-the-question-tool-is-missing.md): If the structured question tool is not in this agent's tools, ask in chat with numbered options; never use a browser tool to ask, or retry in a loop. (rule, universal, 1 repo, draft)
-- [Batch commands never wait for a person](atoms/tooling/batch-commands-never-wait-for-a-person.md): A command that works through many items, or runs in CI, asks nothing by default; questions and live views are options that must be turned on. (rule, universal, 1 repo, draft)
+- [Batch commands never wait for a person](atoms/tooling/batch-commands-never-wait-for-a-person.md): When a command may run unattended, in CI, on a schedule or in an agent's shell, it asks nothing by default; questions and live views are options to turn on. (rule, universal, 1 repo, draft)
 - [Build outputs go in one folder](atoms/tooling/build-outputs-go-in-one-folder.md): When the project compiles to a program, write it only to the output folder, with an explicit output option, never to the repo root. (rule, universal, 1 repo, draft)
 - [Derive the allowlist from the artifact it governs](atoms/tooling/derive-the-allowlist-from-the-artifact.md): Generate a lint allowlist from what ships (the CSS classes that exist) instead of a hand list; test the extractor both ways, as over-collecting is silent. (guard, universal, 1 repo, draft)
 - [Detach multi-hour jobs from the agent shell](atoms/tooling/detach-multi-hour-jobs-from-the-agent-shell.md): Start a job that runs for hours in a session of its own (setsid) with a log the user can tail; never as the agent shell's background child. (rule, universal, 1 repo, draft)
@@ -433,7 +426,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [No pipe on the left of && when the right side changes something](atoms/tooling/no-pipe-before-and-and-when-the-next-step-mutates.md): In `a | tail && b`, && sees tail's exit status, so b runs even when a failed; never chain a mutating step after a pipeline that way. (rule, universal, 2 repos, draft)
 - [One definition of what gets checked](atoms/tooling/one-definition-of-what-gets-checked.md): The linter config, the commit hook, CI and the local check command read one shared definition of which files and steps are checked, instead of copies. (rule, universal, 2 repos, draft)
 - [One isolated browser per agent session](atoms/tooling/one-isolated-browser-per-agent-session.md): Launch the browser-automation server with an isolated profile per session, close the browser when done, and never touch another session's browser. (rule, stack, playwright-mcp, 1 repo, draft)
-- [One manifest for packing and installing](atoms/tooling/one-manifest-for-packing-and-installing.md): When a product has its own installer, list its files in one manifest that the package build, installer, uninstaller and tests all read. (rule, universal, 1 repo, draft)
 - [One runtime version everywhere](atoms/tooling/one-runtime-version-everywhere.md): Use the one supported version of the language runtime, and change every place that selects it together - version files, images, CI and type definitions. (rule, universal, 3 repos, draft)
 - [One script sets the version everywhere](atoms/tooling/one-script-sets-the-version-everywhere.md): When the version stands in more than one file, a script updates them all from one argument and then checks that they agree; nobody edits one by hand. (rule, universal, 1 repo, draft)
 - [Open pull requests through the gate script](atoms/tooling/open-pull-requests-through-the-gate-script.md): Open pull requests with the project's wrapper, which runs the local integration gate first; never the bare create command. (rule, universal, 1 repo, draft)
@@ -448,7 +440,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Run the installed tool, not a bare npx](atoms/tooling/run-the-installed-tool-not-a-bare-npx.md): Run a project's tools through its scripts; a bare `npx tsc` fetches a package from the registry when the local one is missing, and it may be another one. (rule, stack, npm, 1 repo, draft)
 - [Scan tracked files for stray control bytes](atoms/tooling/scan-for-stray-control-bytes.md): A script that flags bytes 0x00 to 0x1F other than tab, LF and the CR of CRLF in tracked text files, skipping byte-exact fixtures. (guard, universal, 1 repo, draft)
 - [A scheduled audit of the dependencies](atoms/tooling/scheduled-dependency-audit.md): CI checks shipped dependencies for known vulnerabilities on every pull request and on a weekly schedule, so new advisories surface without a code change. (guard, universal, 2 repos, draft)
-- [Scratch files go only under the scratch folder](atoms/tooling/scratch-files-only-under-the-scratch-folder.md): A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or another allowed folder. (guard, stack, claude-code, 1 repo, draft)
 - [Search the deferred tools before calling a tool missing](atoms/tooling/search-deferred-tools-before-calling-one-missing.md): A tool absent from the visible list may be deferred; search the tool catalog for it before reporting that it is unavailable. (rule, stack, claude-code, 1 repo, draft)
 - [Shape commands to match the approved permission rule](atoms/tooling/shape-commands-to-match-the-allow-list.md): When a permission rule approves commands by prefix, write commands so they match it, putting options after the approved prefix rather than before it. (rule, stack, claude-code, 1 repo, draft)
 - [Each build carries its commit and build time](atoms/tooling/stamp-each-build.md): Have the build write its version, commit, dirty flag and build time into the output, and show them in the program and its log. (rule, universal, 1 repo, draft)
@@ -521,7 +512,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Render static markup on the server](atoms/web/server-render-static-markup.md): In a server-rendered app, JavaScript owns behavior, state and truly dynamic repeated content; page and dialog markup is rendered by the server. (rule, stack, server-rendered-web, 1 repo, draft)
 - [Status is never shown by color alone](atoms/web/status-is-never-shown-by-color-alone.md): Every status, error or change of state also has a text label or an icon with a name, so it reads without color. (rule, stack, web, 2 repos, draft)
 - [Status messages are announced](atoms/web/status-messages-are-announced.md): Put loading, saved and result-count messages in a `role="status"` region and urgent errors in `role="alert"`, so that a screen reader says them. (rule, stack, web, 2 repos, draft)
-- [Store formatted text as its source, not as HTML](atoms/web/store-formatted-text-as-source-not-html.md): When users can format text, save it as Markdown, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML. (rule, stack, web, 1 repo, draft)
 - [The page title names the view](atoms/web/the-page-title-names-the-view.md): Each route sets the document title to its own name followed by the product's, matching the visible heading. (rule, stack, web, 1 repo, draft)
 - [The server enforces what the interface hides](atoms/web/the-server-enforces-what-the-interface-hides.md): Hiding or disabling a control by permission is only a convenience; the same permission is checked on the server for every action it protects. (rule, stack, web, 1 repo, draft)
 - [Tracking waits for consent and stops when it is withdrawn](atoms/web/tracking-waits-for-consent-and-stops-with-it.md): Start analytics, marketing or error reporting only after consent, and switch the running client off when the user withdraws it. (rule, stack, web, 2 repos, draft)
@@ -540,7 +530,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [A design document only for a change that needs a design](atoms/workflow/design-docs-only-for-open-questions.md): Write a proposal and design for a change with an open question, wide reach or a new mechanism; build a small settled change directly, with its usual records. (rule, universal, 2 repos, draft)
 - [Do not change the dev tooling to fit the agent's mistakes](atoms/workflow/dont-change-dev-tooling-to-fit-agent-mistakes.md): When the agent misuses a developer script or the container config, it fixes how it calls them; it does not edit the scripts or config to make its call work. (rule, universal, 1 repo, draft)
 - [Do not unify parts of a product that differ on purpose](atoms/workflow/dont-unify-deliberate-differences.md): Where two surfaces deliberately behave differently, do not merge them or make one match the other without a product decision; verify each on its own. (rule, universal, 1 repo, draft)
-- [The review comes before the final long run](atoms/workflow/external-review-before-the-final-long-run.md): Wait for the pull request's review and commit its fixes before starting the long pre-merge run, so that the run tests the final code once. (rule, universal, 1 repo, draft)
+- [The review comes before the final long run](atoms/workflow/external-review-before-the-final-long-run.md): When the checks before a merge take hours, wait for the review and commit its fixes before starting them, so that they test the final code once. (rule, universal, 1 repo, draft)
 - [File the issue yourself, after searching for duplicates](atoms/workflow/file-the-issue-yourself-after-a-duplicate-search.md): Asked to file text as an issue, search open and closed issues, settle the repo, then create it with the command-line tool and report the link. (procedure, stack, github, 1 repo, draft)
 - [Files may change while you work](atoms/workflow/files-may-change-while-you-work.md): The user or another session may edit files during your work; keep going, reread before you edit, and mention it only when it affects what you are doing. (rule, universal, 1 repo, draft)
 - [Finish the requested batch, not a convenient slice of it](atoms/workflow/finish-the-batch-not-a-slice.md): When asked for the next step of a plan, do the whole next batch with its acceptance checks; do not hand back after one helper or test. (rule, universal, 1 repo, draft)
@@ -551,11 +541,10 @@ Written by `check_library.py`. Do not edit by hand.
 - [Mark code you are debugging](atoms/workflow/mark-code-you-are-debugging.md): While debugging a function that other sessions could also edit, put a comment with your session name above it, and remove it when you are done. (rule, universal, 1 repo, draft)
 - [No subagents unless the user allows it for that task](atoms/workflow/no-subagents-without-permission.md): Do the work inline and in order; spawn a subagent only when the user has allowed it for that task, and tell it not to spawn its own. (rule, personal, 3 repos, draft)
 - [No defensive changes nobody asked for](atoms/workflow/no-unrequested-hardening.md): Do not pin values, add gates or harden things outside the request; that is scope you invented. Propose it instead, with what it would prevent. (rule, universal, 2 repos, draft)
-- [Paperwork goes at the merge, not at each change](atoms/workflow/paperwork-at-merge-cadence.md): Reviews, status rewrites and questions about kept behaviors are done once per merge; open questions wait on a silent list. (rule, universal, 1 repo, draft)
 - [Preserve behavior unless the user authorizes a change](atoms/workflow/preserve-behavior-unless-authorized.md): A refactor, migration or cleanup keeps what users see and what is stored exactly as it was; improvements and old bug fixes need the user's specific yes. (rule, universal, 2 repos, draft)
 - [A proposal states its non-goals](atoms/workflow/proposals-state-their-non-goals.md): Every proposal has a section on what the change does not do, and a later review finding about something listed there is dropped. (rule, universal, 1 repo, draft)
 - [Removing a user-facing control needs a yes and a callout](atoms/workflow/removing-a-user-facing-control-needs-a-yes.md): Ask before removing any button, column, route, setting or keyboard path, unless asked this turn; list removals in a visible block, never buried. (rule, universal, 1 repo, draft)
-- [Review the upstream project's new commits at each release](atoms/workflow/review-upstream-commits-at-each-release.md): At each merge into the main branch, read every upstream commit since the last review and give each one a recorded result. (rule, universal, 1 repo, draft)
+- [Review the upstream project's new commits at each release](atoms/workflow/review-upstream-commits-at-each-release.md): When a project ports, reimplements or forks another, read every new upstream commit at each merge into main and record a result for each. (rule, universal, 1 repo, draft)
 - [Say when code is hard to work with](atoms/workflow/say-when-code-is-hard-to-work-with.md): When a piece of code is hard to understand or to change, tell the user where and why, instead of silently working around it. (rule, universal, 1 repo, draft)
 - [Settle the version before the merge starts](atoms/workflow/settle-the-version-before-the-merge.md): At the start of a merge into the main branch, ask which version it brings, then set that version everywhere at once. (rule, universal, 1 repo, draft)
 - [Start each session from the status file](atoms/workflow/start-each-session-from-the-status-file.md): Keep one status file with the current phase and next steps, and read it at the start of every session. (rule, universal, 1 repo, draft)
@@ -591,7 +580,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 ### bash
 
-- [A script is functions and one call to main](atoms/bash/a-script-is-functions-and-one-call-to-main.md) (bash)
+- [A counter that restarts gets a new baseline](atoms/bash/a-counter-that-restarts-gets-a-new-baseline.md) (bash)
 - [Declare an associative array before anything uses it](atoms/bash/declare-associative-arrays-before-use.md) (bash)
 - [Declare a local variable apart from the command that fills it](atoms/bash/declare-local-apart-from-the-command.md) (bash)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md) (bash)
@@ -600,12 +589,9 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md) (bash)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md) (bash)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md) (bash)
-- [Prompts and messages go to standard error](atoms/bash/messages-for-people-go-to-stderr.md) (bash)
 - [Never use printed file names as a list](atoms/bash/never-parse-ls-or-find-output.md) (bash)
 - [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md) (bash)
-- [Prefix the names in a function that returns by variable name](atoms/bash/prefix-the-names-in-functions-that-return-by-name.md) (bash)
 - [Quote every expansion and build lists in arrays](atoms/bash/quote-expansions-and-build-lists-in-arrays.md) (bash)
-- [Quote the heredoc delimiter unless you want expansion](atoms/bash/quote-the-heredoc-delimiter.md) (bash)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md) (bash)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md) (bash)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
@@ -632,7 +618,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [A monitoring hook never blocks the session](atoms/tooling/a-monitoring-hook-never-blocks-the-session.md) (tooling)
 - [Text with backslashes does not go through the shell](atoms/tooling/no-backslash-text-through-the-shell.md) (tooling)
 - [Refuse shell commands that pass backslash text to a writer](atoms/tooling/refuse-backslash-text-in-shell-commands.md) (tooling)
-- [Scratch files go only under the scratch folder](atoms/tooling/scratch-files-only-under-the-scratch-folder.md) (tooling)
 - [Search the deferred tools before calling a tool missing](atoms/tooling/search-deferred-tools-before-calling-one-missing.md) (tooling)
 - [Shape commands to match the approved permission rule](atoms/tooling/shape-commands-to-match-the-allow-list.md) (tooling)
 
@@ -743,7 +728,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Server data stays out of the UI store](atoms/react/server-state-stays-out-of-the-ui-store.md) (react)
 - [Subscribe to the part of the store you show](atoms/react/subscribe-to-the-part-of-the-store-you-show.md) (react)
 - [An automated accessibility check in component and page tests](atoms/testing/axe-check-in-component-and-page-tests.md) (testing)
-- [No snapshots of whole components](atoms/testing/no-snapshots-of-components.md) (testing)
 - [Element ids are unique for each instance](atoms/web/ids-are-unique-per-instance.md) (web)
 
 ### ruby
@@ -807,10 +791,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 - [Mock only the part you replace](atoms/testing/mock-only-the-part-you-replace.md) (testing)
 
-### vue
-
-- [No snapshots of whole components](atoms/testing/no-snapshots-of-components.md) (testing)
-
 ### web
 
 - [Ask the server who the user is before sensitive work](atoms/supabase/ask-the-server-who-the-user-is-before-sensitive-work.md) (supabase)
@@ -865,7 +845,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Send the basic security headers](atoms/web/send-the-basic-security-headers.md) (web)
 - [Status is never shown by color alone](atoms/web/status-is-never-shown-by-color-alone.md) (web)
 - [Status messages are announced](atoms/web/status-messages-are-announced.md) (web)
-- [Store formatted text as its source, not as HTML](atoms/web/store-formatted-text-as-source-not-html.md) (web)
 - [The page title names the view](atoms/web/the-page-title-names-the-view.md) (web)
 - [The server enforces what the interface hides](atoms/web/the-server-enforces-what-the-interface-hides.md) (web)
 - [Tracking waits for consent and stops when it is withdrawn](atoms/web/tracking-waits-for-consent-and-stops-with-it.md) (web)
@@ -874,3 +853,17 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 ### windows
 
 - [A program left running comes from a build folder of its own](atoms/tooling/long-running-builds-get-their-own-build-folder.md) (tooling)
+
+## From one repo
+
+Atoms that rest on a design decision one repo made, by that repo. They are not in the lists
+above. Look here when your project is like one of these.
+
+### davidshq/qb64rust
+
+- [Scratch files go only under the scratch folder](atoms/tooling/scratch-files-only-under-the-scratch-folder.md): A pre-tool hook that refuses a file written into the build folder unless it is under the scratch folder or another allowed folder. (guard, claude-code, draft)
+- [Paperwork goes at the merge, not at each change](atoms/workflow/paperwork-at-merge-cadence.md): Reviews, status rewrites and questions about kept behaviors are done once per merge; open questions wait on a silent list. (rule, draft)
+
+### davidshq/tasks-api
+
+- [Store formatted text as its source, not as HTML](atoms/web/store-formatted-text-as-source-not-html.md): When users can format text, save it as Markdown, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML. (rule, web, draft)

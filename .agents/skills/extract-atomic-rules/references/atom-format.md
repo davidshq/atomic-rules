@@ -70,7 +70,7 @@ like, then run `--fix`.
 | `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. |
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
-| `scope` | yes | `universal`, `stack` or `personal` (below). |
+| `scope` | yes | `universal`, `stack`, `personal` or `repo` (below). |
 | `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool, or a kind of project. Examples: `[rust]`, `[windows]`, `[claude-code]`, `[browser-extension]`. Node.js is `nodejs`, never `node`. |
 | `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. |
 | `params` | no | A mapping of placeholder name to what it stands for, as a phrase with no capital and no final period ("the path of the decision log"). Every `{{name}}` in the body is listed here. |
@@ -104,6 +104,11 @@ no other sections.
   and opens with "When ...".
 - `personal`: a matter of taste that another careful person could decide the other way (a spelling
   convention, a tone). It is kept so that a profile can pick it, never so that it is pressed on anyone.
+- `repo`: rests on a design decision that one repo made, and that another project would have to make
+  first. The repo is the one in `sources`; `applies_to` may still name a stack. `INDEX.md` lists these
+  atoms apart, by repo. That only one repo has a rule is not enough. A practice that other projects
+  could reasonably take up is not `repo`, even if they would have to set something up first. When a second
+  repo is added as a source, consider `universal` or `stack`.
 
 ### `## Sources`
 

@@ -3,7 +3,7 @@ id: web/store-formatted-text-as-source-not-html
 title: Store formatted text as its source, not as HTML
 kind: rule
 summary: When users can format text, save it as Markdown, never HTML; have the server reject what is outside the allowed subset, and render it without raw HTML.
-scope: stack
+scope: repo
 applies_to: [web]
 tags: [security, xss, markdown]
 params: {}
@@ -28,6 +28,11 @@ status: draft
 
 With no HTML in storage and none injected on display, there is nothing to sanitize and no sanitizer
 to keep up to date. Every other client of the same data starts from the same safe text.
+
+## Notes
+
+Changed in review (2026-12-24): the scope is now `repo`, because storing Markdown is a design decision of
+the source repo.
 
 ## Sources
 

@@ -1,0 +1,1 @@
+After Edge renumbered my bookmarks, the sync deleted a bookmark that has nothing to do with the raindrop I removed: the pair still had the old bookmark id, and that id now belongs to a different bookmark. Please fix it.

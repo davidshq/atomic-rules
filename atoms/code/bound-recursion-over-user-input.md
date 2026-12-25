@@ -10,7 +10,6 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/report-every-error-not-just-the-first
   - safety/cap-the-memory-of-risky-runs
 enforced_by: []
 status: draft

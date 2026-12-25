@@ -1,0 +1,1 @@
+During a review, a file can be marked 'unbaselined': we have no baseline for it and never saw it being created, so Discard keeps it. But after one Refresh the same file is marked 'created', and Discard then deletes it. Please fix it.

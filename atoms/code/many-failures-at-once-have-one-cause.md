@@ -2,7 +2,7 @@
 id: code/many-failures-at-once-have-one-cause
 title: Many failures at once have one cause
 kind: rule
-summary: 'When all or most targets fail in the same check, treat it as one shared fault: one report and one repair attempt, not one for each target.'
+summary: 'When a program monitors several things and most fail in the same check, treat it as one shared fault: one report and one repair attempt, not one for each.'
 scope: universal
 applies_to: []
 tags: [recovery, monitoring]
@@ -18,14 +18,22 @@ status: draft
 
 ## Rule
 
-A program that watches several targets compares their results before it acts. If all of them, or
-more than a set share, fail together, it records one shared failure, and one target tries the
-repair. The others wait until the shared failure is over.
+When a program monitors several things, such as servers, connections or sites, look at all the results of
+a check before acting on any:
+
+- If all of them fail, or more than a share you have set, treat it as one fault that they have in common,
+  such as the network.
+- Send one report, and make one repair attempt.
+- Hold back the repairs of the single items until the shared fault is over.
 
 ## Why
 
 Independent things rarely fail in the same minute. When they do, the cause is something they share.
 Repairs that all start at once get in each other's way and use up the limit on repairs.
+
+## Notes
+
+Reworded in review (2026-12-23), to say plainly which programs it is for.
 
 ## Further reading
 

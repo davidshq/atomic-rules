@@ -20,6 +20,7 @@ status: draft
 - Declare with `const`. Use `let` only when the variable is reassigned. Never use `var`.
 - Compare with `===` and `!==`, never with `==` or `!=`. One exception: `x == null` is true for both
   `null` and `undefined`, and may be used to check for either.
+- Do not convert existing code that the task does not change.
 - Turn on the lint rules `prefer-const`, `no-var` and `eqeqeq` (with `{ "null": "ignore" }` for the
   exception), so that nobody has to remember this.
 
@@ -33,6 +34,9 @@ status: draft
 The names of the lint rules were added in extraction.
 
 Added in review (2026-12-23), not in the source: the exception for `== null`.
+
+Added in review (2026-12-23), not in the source: the bullet on existing code. In a trial, three of three
+runs with this rule also rewrote a function that the task had only asked them to keep.
 
 ## Further reading
 

@@ -10,7 +10,6 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/cache-a-failed-lookup-briefly
   - code/no-success-message-after-a-failure
 enforced_by: []
 status: draft

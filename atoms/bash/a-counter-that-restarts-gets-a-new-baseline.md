@@ -1,10 +1,10 @@
 ---
-id: code/a-counter-that-restarts-gets-a-new-baseline
+id: bash/a-counter-that-restarts-gets-a-new-baseline
 title: A counter that restarts gets a new baseline
 kind: rule
 summary: When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop.
-scope: universal
-applies_to: []
+scope: stack
+applies_to: [bash]
 tags: [monitoring]
 params: {}
 requires: []

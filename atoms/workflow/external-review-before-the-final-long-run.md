@@ -2,7 +2,7 @@
 id: workflow/external-review-before-the-final-long-run
 title: The review comes before the final long run
 kind: rule
-summary: Wait for the pull request's review and commit its fixes before starting the long pre-merge run, so that the run tests the final code once.
+summary: When the checks before a merge take hours, wait for the review and commit its fixes before starting them, so that they test the final code once.
 scope: universal
 applies_to: []
 tags: [release, review, test-runs]
@@ -17,10 +17,10 @@ status: draft
 
 ## Rule
 
-Open the pull request, wait for its review, and fix what it finds that is real. Only when those fixes
-are committed is the code final; start the long pre-merge run then. If no review has come
-{{review_wait}} after the pull request opened, ask the user whether to wait. Do the release paperwork
-while the review is awaited.
+When the checks before a merge take hours, open the pull request, wait for its review, and fix what it
+finds that is real. Only when those fixes are committed is the code final; start the long pre-merge run
+then. If no review has come {{review_wait}} after the pull request opened, ask the user whether to wait.
+Do the release paperwork while the review is awaited.
 
 ## Why
 
@@ -34,6 +34,10 @@ every step ran again for another three and a quarter hours.
 ## Variants
 
 The source waits one hour for an automated reviewer.
+
+## Notes
+
+Narrowed in review (2026-12-24): the rule now says that it is for checks that take hours.
 
 ## Sources
 

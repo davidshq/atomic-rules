@@ -3,7 +3,7 @@ id: workflow/paperwork-at-merge-cadence
 title: Paperwork goes at the merge, not at each change
 kind: rule
 summary: Reviews, status rewrites and questions about kept behaviors are done once per merge; open questions wait on a silent list.
-scope: universal
+scope: repo
 applies_to: []
 tags: [documentation, cadence]
 params: {}
@@ -33,6 +33,11 @@ took. And a findings document that every change appends to grows past the length
 
 Every change ended with a list of rulings to request, and one section of findings had grown to about
 3,000 lines that no session read whole.
+
+## Notes
+
+Changed in review (2026-12-24): the scope is now `repo`, because it rests on the source
+repo's status file and "to review" list.
 
 ## Sources
 

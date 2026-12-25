@@ -46,13 +46,13 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| DEVELOPER_GUIDE.md, Avoid magic numbers/strings | new | code/a-number-shows-where-it-comes-from |  |
+| DEVELOPER_GUIDE.md, Avoid magic numbers/strings | new | code/no-magic-numbers |  |
 | DEVELOPER_GUIDE.md, Avoid mutability and state | new | code/do-not-change-what-the-caller-passed-in |  |
 | DEVELOPER_GUIDE.md, Return/throw early from functions | new | code/handle-the-exceptions-first-and-return | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | DEVELOPER_GUIDE.md, Use descriptive conditions; Name regular expressions; Use ternary operators only for small, simple code | new | code/name-a-condition-that-is-not-obvious |  |
 | DEVELOPER_GUIDE.md, Best practices for pull request | new | git/small-pull-requests-that-stand-alone |  |
 | TESTING.md, Functional tests, Guidelines, second bullet | new | testing/each-test-sets-up-its-own-state |  |
-| TESTING.md, Unit tests, Guidelines, first two bullets | new | testing/no-snapshots-of-components |  |
+| TESTING.md, Unit tests, Guidelines, first two bullets | skipped |  | atom deleted in review by the owner, 2026-12-24 |
 | TESTING.md, Functional tests, Guidelines, third bullet | new | testing/prepare-browser-tests-through-the-api |  |
 | DEVELOPER_GUIDE.md, Avoid using `var` to declare variables; Use strict equality checks; Prefer modern JavaScript/TypeScript syntax | new | typescript/const-and-strict-equality |  |
 | DEVELOPER_GUIDE.md, Use native ES2015 module syntax; Use named exports | new | typescript/named-exports-not-default |  |

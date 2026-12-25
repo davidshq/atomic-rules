@@ -2,7 +2,7 @@
 id: workflow/review-upstream-commits-at-each-release
 title: Review the upstream project's new commits at each release
 kind: rule
-summary: At each merge into the main branch, read every upstream commit since the last review and give each one a recorded result.
+summary: When a project ports, reimplements or forks another, read every new upstream commit at each merge into main and record a result for each.
 scope: universal
 applies_to: []
 tags: [upstream, release]
@@ -17,7 +17,8 @@ status: draft
 
 ## Rule
 
-At each merge into the main branch, review the new commits of {{upstream}}:
+When the project ports, reimplements or forks another one: at each merge into the main branch, review the
+new commits of {{upstream}}:
 
 1. Update the clone by a fast-forward pull, and change nothing else in it.
 2. Read every commit since the one the status file names as last reviewed, merges included. For a
@@ -30,6 +31,10 @@ At each merge into the main branch, review the new commits of {{upstream}}:
 
 A project that reimplements, ports or forks another drifts from it without anyone deciding so. A
 review tied to each release keeps the list of differences a set of choices.
+
+## Notes
+
+Narrowed in review (2026-12-24): the rule now says which projects it is for.
 
 ## Sources
 

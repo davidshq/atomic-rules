@@ -50,7 +50,7 @@ KINDS = {
     "guard": "## Check",
     "procedure": "## Steps",
 }
-SCOPES = {"universal", "stack", "personal"}
+SCOPES = {"universal", "stack", "personal", "repo"}
 STATUSES = {"draft", "reviewed"}
 ORIGINS = {"user", "agent", "vendored", "unknown"}
 BACKINGS = {"incident", "stated"}
@@ -321,6 +321,10 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
         if source.get("backed_by") not in BACKINGS:
             errors.append(f"source {number}: `backed_by` must be one of {sorted(BACKINGS)}")
 
+    repos = source_repos(meta)
+    if meta.get("scope") == "repo" and len(repos) > 1:
+        warnings.append(f"`scope: repo`, but {len(repos)} repos are sources; consider `universal` or `stack`")
+
     declared = set((meta.get("params") or {}).keys())
     used = set(PARAM.findall(body))
     for name in sorted(used - declared):
@@ -344,8 +348,16 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     return errors + style_errors, warnings + style_warnings
 
 
+def source_repos(meta: dict) -> set[str]:
+    """Return the repos an atom names as its sources."""
+    return {str(s["repo"]) for s in meta.get("sources") or [] if isinstance(s, dict) and s.get("repo")}
+
+
 def render_index(atoms: dict[str, dict]) -> str:
-    """Render INDEX.md: one line per atom, grouped by domain, then links grouped by stack."""
+    """Render INDEX.md: one line per atom, grouped by domain, then links grouped by stack.
+
+    Atoms with `scope: repo` are left out of both and listed last, grouped by source repo.
+    """
     out = [
         "# Index of atoms",
         "",
@@ -354,14 +366,15 @@ def render_index(atoms: dict[str, dict]) -> str:
         f"{len(atoms)} atoms.",
         "",
     ]
+    shared = [i for i in sorted(atoms) if atoms[i].get("scope") != "repo"]
     domain = None
-    for atom_id in sorted(atoms):
+    for atom_id in shared:
         meta = atoms[atom_id]
         head = atom_id.split("/")[0]
         if head != domain:
             domain = head
             out += ["", f"## {domain}", ""]
-        repos = {s.get("repo") for s in meta.get("sources") or [] if isinstance(s, dict)}
+        repos = source_repos(meta)
         facts = [str(meta.get("kind")), str(meta.get("scope"))]
         if meta.get("applies_to"):
             facts.append("+".join(map(str, meta["applies_to"])))
@@ -371,7 +384,7 @@ def render_index(atoms: dict[str, dict]) -> str:
         out.append(f"- [{meta.get('title')}](atoms/{atom_id}.md): {meta.get('summary')} ({', '.join(facts)})")
 
     stacks: dict[str, list[str]] = {}
-    for atom_id in sorted(atoms):
+    for atom_id in shared:
         for stack in atoms[atom_id].get("applies_to") or []:
             stacks.setdefault(str(stack), []).append(atom_id)
     out += ["", "## By stack", "",
@@ -380,6 +393,25 @@ def render_index(atoms: dict[str, dict]) -> str:
     for stack in sorted(stacks):
         out += ["", f"### {stack}", ""]
         out += [f"- [{atoms[i].get('title')}](atoms/{i}.md) ({i.split('/')[0]})" for i in stacks[stack]]
+
+    by_repo: dict[str, list[str]] = {}
+    for atom_id in sorted(set(atoms) - set(shared)):
+        for repo in source_repos(atoms[atom_id]):
+            by_repo.setdefault(repo, []).append(atom_id)
+    if by_repo:
+        out += ["", "## From one repo", "",
+                "Atoms that rest on a design decision one repo made, by that repo. They are not in the lists",
+                "above. Look here when your project is like one of these."]
+    for repo in sorted(by_repo):
+        out += ["", f"### {repo}", ""]
+        for atom_id in by_repo[repo]:
+            meta = atoms[atom_id]
+            facts = [str(meta.get("kind"))]
+            if meta.get("applies_to"):
+                facts.append("+".join(map(str, meta["applies_to"])))
+            if meta.get("status") == "draft":
+                facts.append("draft")
+            out.append(f"- [{meta.get('title')}](atoms/{atom_id}.md): {meta.get('summary')} ({', '.join(facts)})")
     return "\n".join(out) + "\n"
 
 

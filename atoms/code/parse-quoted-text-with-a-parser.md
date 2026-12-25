@@ -2,7 +2,7 @@
 id: code/parse-quoted-text-with-a-parser
 title: Parse quoted text with a parser, not a pattern
 kind: rule
-summary: Read text that has quotes, escapes or comments with a real parser or one pass over the characters that tracks the quotes, never with patterns or cuts.
+summary: Read a format with quotes or comments, such as `.env`, CSV or INI, with a parser; do not split lines at `#`, `=` or commas, which may be inside quotes.
 scope: universal
 applies_to: []
 tags: [parsing, configuration]
@@ -17,10 +17,16 @@ status: draft
 
 ## Rule
 
-When the input can hold quotes, escapes or comments, use an existing parser for the format. If there
-is none, go through the characters once and keep track of whether you are inside quotes and whether
-the last character was an escape. Do not cut the line at the first `#` or `=`, or match quotes with
-a regular expression, before the quotes are understood.
+When you read a format that has quotes, escapes or comments, such as `.env`, CSV, INI or a command line,
+use an existing parser for it. Do not split a line at `#`, `=` or a comma, or match the quotes with a
+regular expression: the character may be inside quotes.
+
+```
+PASSWORD="abc#123"   # the first # belongs to the value
+```
+
+If there is no parser for the format, go through the characters once, and keep track of whether you are
+inside quotes and whether the last character was an escape.
 
 ## Why
 
@@ -30,6 +36,10 @@ for, and fails on a password with a `#` in it.
 ## Seen in practice
 
 Settings whose quoted value held a `#` were cut at it, and then reported as a missing closing quote.
+
+## Notes
+
+Reworded in review (2026-12-23), with the formats and an example.
 
 ## Sources
 

@@ -1,0 +1,12 @@
+--- a/src/stateManager.ts
++++ b/src/stateManager.ts
+@@ -802,6 +802,9 @@
+       // settings instead of resetting to disk/defaults.
+       this.applySettings(g.mergeDefaultSettings(g.loadSettings()));
+     } else {
++      // Wait for queued baseline writes before tearing down. A write still in the queue
++      // when the repo is deleted fails, and its rollback puts the file back in review.
++      await this.gitQueue;
+       this.clearState();
+       this.sessionCreated.clear();
+       this._git?.destroyGit();

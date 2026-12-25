@@ -2,7 +2,7 @@
 id: tooling/batch-commands-never-wait-for-a-person
 title: Batch commands never wait for a person
 kind: rule
-summary: A command that works through many items, or runs in CI, asks nothing by default; questions and live views are options that must be turned on.
+summary: When a command may run unattended, in CI, on a schedule or in an agent's shell, it asks nothing by default; questions and live views are options to turn on.
 scope: universal
 applies_to: []
 tags: [scripts, automation]
@@ -18,9 +18,12 @@ status: draft
 
 ## Rule
 
-A command meant for many items or for automation runs to its end without a question, a pager or a
-live view. Its default for every choice is stated in its help and is the safe one. Interactive
-behavior is an option, such as `--interactive`.
+When you write a command that may run with nobody there to answer (in CI, on a schedule, in an agent's
+shell), it runs to its end without a question, a pager or a live view. Its default for every choice is
+stated in its help and is the safe one: for a destructive step, that is to stop with a message unless an
+option such as `--yes` was given. Interactive behavior is an option, such as `--interactive`.
+
+A command that only a person runs may ask.
 
 ## Why
 
@@ -31,6 +34,11 @@ steps after the question, such as recording what was done, never run.
 
 A deployment script ended by following a log and asking whether to record the deployment. Acceptance
 runs hung, and the record stayed empty.
+
+## Notes
+
+Narrowed in review (2026-12-24), on the library owner's decision: it covered every command for many
+items. The destructive step and the last paragraph of the rule are not in the source.
 
 ## Further reading
 

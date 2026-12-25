@@ -11,7 +11,6 @@ requires: []
 conflicts: []
 related:
   - testing/never-weaken-a-check-to-make-it-pass
-  - testing/no-snapshots-of-components
 enforced_by: []
 status: draft
 ---

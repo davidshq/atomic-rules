@@ -1,8 +1,8 @@
 ---
 id: code/limit-how-often-recovery-acts
-title: Limit how often automatic recovery acts
+title: Limit how often a program restarts a service by itself
 kind: rule
-summary: Cap automatic repairs per time window and set a minimum gap between them, but keep checking and logging while the repairs are held back.
+summary: When a program restarts or resets a service by itself, limit how often it may do so, and keep checking and logging while the limit holds a restart back.
 scope: universal
 applies_to: []
 tags: [recovery, monitoring, rate-limit]
@@ -17,22 +17,29 @@ status: draft
 
 ## Rule
 
-Give each kind of automatic repair (a restart, a reset) a maximum number per time window and a
-minimum time between two of them. Keep the times in a file, so that a new run of the program knows
-them.
+When a program watches a service and restarts or resets it by itself, limit how often it may do that:
 
-The limit holds back the repair only. The checks go on, and the log says that a repair was due and
-why it was not done.
+- Set a maximum number of restarts in a period and a minimum wait between two, for example three in an
+  hour, ten minutes apart.
+- Save the time of each restart in a file. A program that starts anew for each check, as from cron,
+  otherwise forgets the earlier ones.
+- When the limit is reached, skip only the restart. Go on checking the service, and log that a restart
+  was due and that the limit held it back.
 
 ## Why
 
-A repair that does not help is otherwise repeated for as long as the fault lasts, and the service
+A restart that does not help is otherwise repeated for as long as the fault lasts, and the service
 never gets the time to come up.
 
 ## Seen in practice
 
 An early version stopped all monitoring for 15 minutes after a restart. Failures in that time were
 noticed late, so the pause was replaced by a limit on the repair alone.
+
+## Notes
+
+Reworded in review (2026-12-23), on the library owner's decision: it did not say what repairs what. The
+numbers are an example, not from the source.
 
 ## Further reading
 

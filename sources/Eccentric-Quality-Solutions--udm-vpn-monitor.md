@@ -100,19 +100,19 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/reference/CODE_PATTERNS.md, Pattern: Entry Script Structure (`main()` and `BASH_SOURCE` Guard) | new | bash/a-script-is-functions-and-one-call-to-main |  |
+| docs/reference/CODE_PATTERNS.md, Pattern: Entry Script Structure (`main()` and `BASH_SOURCE` Guard) | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Pre-Declaring Associative Arrays for Sourced Files; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 33 | new | bash/declare-associative-arrays-before-use |  |
 | docs/reference/BASH_CODING_GUIDE.md, Common Strict Mode Pitfalls, pitfall 2 | new | bash/declare-local-apart-from-the-command |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lessons 20, 21 and 21a; Summary, item 38; docs/reference/BASH_CODING_GUIDE.md, Cleanup Functions and EXIT Traps; EXIT Traps Must Disable `set -e` | new | bash/exit-traps-finish-and-keep-the-exit-code |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, items 34 and 42; docs/reference/BASH_CODING_GUIDE.md, Directory Setup | new | bash/find-the-script-folder-from-bash-source |  |
 | docs/reference/BASH_CODING_GUIDE.md, Common Strict Mode Pitfalls; Capture Exit Codes to Survive `set -e` | new | bash/know-where-set-e-does-not-stop |  |
 | docs/reference/BASH_CODING_GUIDE.md, ShellCheck; shfmt; Project enforcement | new | bash/lint-with-shellcheck-and-format-with-shfmt |  |
-| docs/reference/CODE_PATTERNS.md, Pattern: Interactive User Input; Pattern: Command-Line Argument Parsing | new | bash/messages-for-people-go-to-stderr |  |
+| docs/reference/CODE_PATTERNS.md, Pattern: Interactive User Input; Pattern: Command-Line Argument Parsing | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Do Not Parse `ls`, `find`, or Command Output as Filename Lists | new | bash/never-parse-ls-or-find-output |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 49; docs/reference/BASH_CODING_GUIDE.md, Post-Increment with `set -e` Pitfall; `set -e` + `[[ condition ]] && command` in sourced libraries | new | bash/no-bare-tests-or-increments-under-set-e |  |
-| docs/reference/BASH_CODING_GUIDE.md, Passing Arrays by Reference (Namerefs); Returning Values via `printf -v` (Variable Name Parameters) | new | bash/prefix-the-names-in-functions-that-return-by-name |  |
+| docs/reference/BASH_CODING_GUIDE.md, Passing Arrays by Reference (Namerefs); Returning Values via `printf -v` (Variable Name Parameters) | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Always Quote Variables; Regular Arrays; Common Array Mistakes; docs/reference/CODE_PATTERNS.md, Pattern: Always Quote Variable Expansions | new | bash/quote-expansions-and-build-lists-in-arrays |  |
-| docs/reference/CODE_PATTERNS.md, Pattern: Quote Heredoc Delimiters Appropriately | new | bash/quote-the-heredoc-delimiter |  |
+| docs/reference/CODE_PATTERNS.md, Pattern: Quote Heredoc Delimiters Appropriately | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Reading Files Line by Line; Process Substitution; docs/reference/CODE_PATTERNS.md, Pattern: Read File Line by Line; Pattern: Process Substitution for Reading Function Output | new | bash/read-every-line-and-keep-the-loop-in-this-shell |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Avoid Masking Command Failures in Pipelines; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 41 | new | bash/run-a-critical-command-before-filtering-its-output |  |
 | docs/reference/BASH_CODING_GUIDE.md, Platform-Specific Considerations; docs/reference/CODE_PATTERNS.md, Pattern: Check Command Availability Before Use | new | bash/scheduled-scripts-do-not-rely-on-path |  |
@@ -149,7 +149,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | bash/give-commands-that-can-hang-a-timeout |  |
 | docs/adr/0011-security-measures-ip-validation-fixed-string-matching.md, Context; Decision | new | bash/match-literal-text-as-literal-text |  |
 | docs/adr/0026-detection-reliability-safeguard.md, Decision; docs/adr/0025-network-partition-detection.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, False positives — environment | new | code/a-check-that-could-not-run-is-not-a-failure |  |
-| docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | code/a-counter-that-restarts-gets-a-new-baseline |  |
+| docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | bash/a-counter-that-restarts-gets-a-new-baseline |  |
 | docs/adr/0003-tiered-recovery-system.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/automatic-recovery-goes-from-narrow-to-wide |  |
 | docs/adr/0008-rate-limiting-and-cooldown-periods.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/limit-how-often-recovery-acts |  |
 | docs/adr/0031-system-wide-failure-detection-and-coordination.md, Decision | new | code/many-failures-at-once-have-one-cause |  |
@@ -157,10 +157,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0002-lockfile-protection-mechanism.md, Context; Decision; docs/ISSUES_AND_TECH_DECISIONS.md, State, locking, and persistence | new | code/scheduled-runs-hold-a-lock | also from davidshq/mac-store-crawler |
 | docs/testing/TEST_PATTERNS.md, 6. Mock Setup and Cleanup; 19. Mock All Commands Used by Recovery Verification; 24. Mock Counter Design: Account for All Phases When Testing Specific Behavior; docs/testing/TEST_MAINTENANCE.md, Common Mock Pattern Issues | new | testing/a-fake-command-answers-every-call |  |
 | docs/reference/VERSIONING.md, Version Number Locations; Automated Version Update | new | tooling/one-script-sets-the-version-everywhere |  |
-| docs/reference/DRY_OPPORTUNITIES.md, 2. Install file manifest in two places; Highest-ROI Next Step | new | tooling/one-manifest-for-packing-and-installing |  |
+| docs/reference/DRY_OPPORTUNITIES.md, 2. Install file manifest in two places; Highest-ROI Next Step | skipped |  | atom deleted in review by the owner, 2026-12-24 |
 | DEVELOPER.md, Error Code Constants | new | code/exit-codes-say-what-failed |  |
 | DEVELOPER.md, 8. Git Pre-commit Hook; docs/reference/VERSIONING.md, Best Practices | new | tooling/release-packages-are-built-by-ci-not-committed |  |
-| docs/testing/TEST_PATTERNS.md, 22. Test Setup: Heredoc Variable Expansion | merged | bash/quote-the-heredoc-delimiter |  |
+| docs/testing/TEST_PATTERNS.md, 22. Test Setup: Heredoc Variable Expansion | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adr/0027-enhanced-command-availability-checking.md, Decision | merged | bash/scheduled-scripts-do-not-rely-on-path |  |
 | docs/ISSUES_AND_TECH_DECISIONS.md, Recovery failures | merged | code/deduplicate-on-every-identifying-attribute |  |
 | docs/adr/0010-configuration-schema-validation.md, Decision | merged | code/read-settings-through-one-module |  |

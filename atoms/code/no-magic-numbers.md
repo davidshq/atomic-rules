@@ -1,8 +1,8 @@
 ---
-id: code/a-number-shows-where-it-comes-from
-title: A number shows where it comes from
+id: code/no-magic-numbers
+title: No magic numbers
 kind: rule
-summary: Do not leave a number or a string whose origin a reader cannot see; give it a named constant that says what it is.
+summary: Do not leave a magic number or string, one whose origin a reader cannot see, in the code; give it a named constant that says what it is.
 scope: universal
 applies_to: []
 tags: [constants, readability]
@@ -17,7 +17,7 @@ status: draft
 
 ## Rule
 
-Do not leave a number or a string in the code whose origin a reader cannot see. Give it a
+Do not leave a magic number or string in the code: one whose origin a reader cannot see. Give it a
 named constant that says what it is.
 
 ## Why

@@ -22,6 +22,16 @@ Before you save a value that is compared with the previous run's, find everythin
 that reads the old one. Save the new value after all of them, in one place. Do not save it early in
 the branch where the first check passed.
 
+For example, a job stores how many rows it saw last time:
+
+```
+if rows > load(): save(rows)             # too early
+...
+if rows == load(): warn("no new rows")   # now also true when there are new rows
+```
+
+The second check needs the old number, so the save belongs after it.
+
 ## Why
 
 A reader that runs after the write compares the new value with itself. It finds no change, and draws
@@ -31,6 +41,10 @@ a conclusion that looks reasonable and is wrong.
 
 A monitor saved a traffic counter as soon as its first check passed. A later check in the same run
 then saw "no new traffic", and reported a routing fault on a healthy connection.
+
+## Notes
+
+The example was added in review (2026-12-24), not in the source.
 
 ## Sources
 

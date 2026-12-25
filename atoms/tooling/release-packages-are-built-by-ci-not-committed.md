@@ -10,7 +10,6 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/one-manifest-for-packing-and-installing
   - tooling/stamp-each-build
   - tooling/build-outputs-go-in-one-folder
 enforced_by: []

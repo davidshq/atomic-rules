@@ -119,7 +119,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | docs/dev/TESTING.md, Pragmatic Approach; Disabling Mutants | new | testing/fix-only-mutants-that-show-a-real-gap |  |
 | docs/dev/TESTING.md, Regression Guards | new | testing/noisy-timings-report-exact-sizes-block | folded in from performance-guards-use-medians-and-wide-limits 2026-12-23 |
 | docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-each-side-of-a-compound-condition |  |
-| docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/a-number-shows-where-it-comes-from |  |
+| docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/no-magic-numbers |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/one-rate-budget-for-all-callers |  |
 | docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | typescript/parse-numbers-strictly |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retries-are-bounded-and-only-for-transient-errors |  |

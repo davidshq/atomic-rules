@@ -70,7 +70,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/pass-arguments-as-a-list-not-a-shell-string |  |
-| docs/TESTING.md, Error Recovery Tests | new | code/report-every-error-not-just-the-first |  |
+| docs/TESTING.md, Error Recovery Tests | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/TESTING.md, Golden Tests | new | testing/golden-files-change-only-on-purpose |  |
 | docs/TESTING.md, Property-Based Tests | merged | testing/property-tests-for-crisp-invariants |  |
 | docs/DEVELOPMENT.md, setup and tools; docs/KEY_LEARNINGS.md | skipped | | setup steps, and facts about one codebase |
@@ -83,7 +83,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adrs/ADR-0010-parser-modularization.md, Decision | new | code/group-modules-by-feature-not-by-kind |  |
 | docs/adrs/ADR-0016-intentional-behavioral-differences.md, Policy; docs/adrs/ADR-0014-scope-and-excluded-features.md, Context; Positive | new | docs/list-the-intentional-differences |  |
 | docs/adrs/ADR-0006-graphics-system.md, Rationale; Backend Selection via Feature Flags; docs/adrs/ADR-0007-audio-system.md, Decision | new | testing/test-device-output-through-a-recording-backend |  |
-| docs/adrs/ADR-0011-error-handling.md, Error Recovery; Rationale | merged | code/report-every-error-not-just-the-first |  |
+| docs/adrs/ADR-0011-error-handling.md, Error Recovery; Rationale | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adrs/ADR-0014-scope-and-excluded-features.md, Decision | merged | docs/keep-a-not-doing-list |  |
 | docs/adrs/ADR-0017-generated-code-is-ephemeral.md, Rule | merged | docs/never-hand-edit-generated-files |  |
 | docs/adrs/ADR-0018-compiler-execution-resource-limits.md, Policy | merged | safety/cap-the-memory-of-risky-runs |  |

@@ -1,0 +1,1 @@
+File names with special characters go wrong in the baseline repo. I renamed x[1].txt and the baseline of x1.txt, a different file, moved with it. Please make src/baselineGit.ts work for any file name.

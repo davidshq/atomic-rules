@@ -137,7 +137,7 @@ The reason and the incident are worth more than the rule's wording. A rule with 
 behind it ("a 24-minute run was proposed after a step that only moved code") tells an adopter
 whether their situation is the same. Carry it over, retold plainly.
 
-Then classify: `kind` (rule, guard, procedure, pattern) and `scope` (universal, stack, personal),
+Then classify: `kind` (rule, guard, procedure, pattern) and `scope` (universal, stack, personal, repo),
 as `references/atom-format.md` defines them.
 
 Last, look across the candidates for **patterns**: habits of arranging rules that no single rule
