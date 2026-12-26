@@ -86,7 +86,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | any; as unknown as with runtime validation | new | typescript/no-any-in-typescript |  |
 | Validate localStorage; sort fields per table | new | code/validate-at-the-boundary |  |
 | Narrowing in async, dynamic select, discriminated unions, cause lib option | skipped |  | compiler details |
-| @ts-expect-error | new | typescript/expect-type-errors-do-not-ignore-them |  |
+| @ts-expect-error | merged | typescript/eslint-and-prettier |  |
 | Form submit typing | merged | code/no-new-uses-of-deprecated-apis | through mac-ai |
 | Form fields, app shell, search sync, useWatch | skipped |  | one app's components |
 | E2E: never copy env files | new | testing/test-setup-never-writes-env-files | incident |

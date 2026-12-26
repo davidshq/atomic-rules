@@ -248,7 +248,7 @@ Written by `check_library.py`. Do not edit by hand.
 ## python
 
 - [Every Python definition gets a docstring](atoms/python/docstrings-on-everything.md): Each module, class, function and method the agent writes or edits gets a docstring, including tests, nested helpers and private names. (193, rule, personal, python, 1 repo, draft)
-- [The linter enforces docstrings](atoms/python/lint-enforces-docstrings.md): Turn on the linter's missing-docstring checks in the project's config, and turn off the duplicate checks of any second linter. (194, guard, stack, python, 1 repo, draft)
+- [Ruff settles Python style](atoms/python/ruff.md): Run the Ruff linter and formatter on every Python file, in the commit hook or CI; write no style rules or checks of your own for what they cover. (510, rule, stack, python, 2 repos, draft)
 - [Run Python in the project's environment](atoms/python/run-python-in-the-projects-environment.md): Run every Python command inside the project's virtual environment, and declare dependencies in pyproject.toml, never by installing into the system. (195, rule, stack, python, 1 repo, draft)
 
 ## rails
@@ -257,6 +257,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Permitted parameters belong to controllers](atoms/rails/permitted-params-live-in-controllers.md): Keep the list of permitted attributes in the controller with params.expect; share it between controllers through a controller concern, not a model constant. (197, rule, stack, rails, 1 repo, draft)
 - [Let the database do the querying](atoms/rails/query-through-active-record.md): Query through associations and scopes, fetch related rows with one subquery instead of a loop, preload what views render, and keep fixed queries out of loops. (198, rule, stack, rails, 1 repo, draft)
 - [Rules about what a record may hold are model validations](atoms/rails/record-rules-are-model-validations.md): Put rules about valid data in the model, as validations, enums or concerns, so every save path obeys them; keep controllers thin. (199, rule, stack, rails, 1 repo, draft)
+- [RuboCop settles Ruby style](atoms/rails/rubocop.md): Run RuboCop with the rubocop-rails plugin on every Ruby file, in the commit hook or CI; write no style rules or checks of your own for what it covers. (511, rule, stack, rails, 1 repo, draft)
 
 ## react
 
@@ -283,6 +284,10 @@ Written by `check_library.py`. Do not edit by hand.
 - [A named panel of reviewers, role-played inline](atoms/review/role-played-review-panel.md): Define "the panel" as a fixed set of reviewer roles the agent plays itself, and give its view and recommendation with every decision put to the user. (217, rule, personal, 4 repos, draft)
 - [Triage a list of findings before fixing any](atoms/review/triage-findings-before-fixing-them.md): Check each review finding against the code, decide fix now, skip or backlog with a one-line reason, and end with the smallest useful follow-up. (218, procedure, universal, 1 repo, draft)
 - [Verify a finding before reporting or fixing it](atoms/review/verify-a-finding-before-reporting-or-fixing-it.md): Treat a review finding as a hypothesis: read the code around it, look for a guard that already handles it, and reproduce it with a test before fixing it. (219, rule, universal, 3 repos, draft)
+
+## rust
+
+- [Clippy and rustfmt settle Rust style](atoms/rust/clippy-and-rustfmt.md): Run Clippy with warnings as errors, and rustfmt, in the commit hook or CI; write no style rules or checks of your own for what they cover. (512, rule, stack, rust, 1 repo, draft)
 
 ## safety
 
@@ -528,13 +533,10 @@ Written by `check_library.py`. Do not edit by hand.
 ## typescript
 
 - [Check what an index returns](atoms/typescript/check-what-an-index-returns.md): Turn on noUncheckedIndexedAccess, treat every array or map lookup as possibly missing, and do not weaken the shared config to silence an error. (401, rule, stack, typescript, 1 repo, draft)
-- [const by default, strict equality always](atoms/typescript/const-and-strict-equality.md): Declare with `const`, with `let` only for a value that is reassigned, never `var`; compare with `===`, except `== null`; let the linter enforce both. (402, rule, stack, typescript+javascript, 1 repo, draft)
 - [Discriminated unions: one tag field tells the variants apart](atoms/typescript/discriminated-unions.md): Model a value that takes several forms as a union with one shared literal field, and switch on it, instead of one type full of optional fields. (403, rule, stack, typescript, 1 repo, draft)
-- [Use `@ts-expect-error`, never `@ts-ignore`](atoms/typescript/expect-type-errors-do-not-ignore-them.md): Where a type error must be suppressed, use `@ts-expect-error` with a reason; it fails when the error is gone, so the workaround is removed. (404, rule, stack, typescript, 1 repo, draft)
+- [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md): Run ESLint with typescript-eslint, and Prettier, on every file in the commit hook or CI; write no rules of your own for what they cover. (513, rule, stack, typescript+javascript, 3 repos, draft)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md): Export by name, and import only from a module's public entry file, never from a file inside it. (405, rule, stack, typescript+javascript, 1 repo, draft)
 - [No `any` in new TypeScript](atoms/typescript/no-any-in-typescript.md): Do not write `any`, or disable the lint rule against it; use `unknown` with a type guard, a generic or a real interface. (406, rule, stack, typescript, 4 repos, draft)
-- [No non-null assertions](atoms/typescript/no-non-null-assertions.md): Do not write `value!` to silence the compiler; rearrange the check so the type narrows, or use a type guard, and turn the lint rule on. (407, rule, stack, typescript, 1 repo, draft)
-- [No suppression of type errors at all](atoms/typescript/no-type-error-suppression-at-all.md): Use neither `@ts-ignore`, `@ts-expect-error` nor `@ts-nocheck`; a type error usually points at a larger problem, and that is what to fix. (408, rule, stack, typescript, 1 repo, draft)
 - [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md): Reject input that is not entirely a number; `parseInt` turns "250abc" into 250, so a typo is saved as a value nobody entered. (409, rule, stack, javascript+typescript, 2 repos, draft)
 
 ## web
@@ -564,6 +566,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [No @apply in Tailwind](atoms/web/css/no-apply-in-tailwind.md): Reuse a component, not a class made with `@apply`; keep the utilities in the markup, and use `@apply` only to restyle a third-party library. (440, rule, stack, tailwind, 1 repo, draft)
 - [Panes respond to their own width](atoms/web/css/panes-respond-to-their-own-width.md): Content in a pane the user can resize, or that is reused in places of different width, reflows by container query, not by the width of the window. (446, rule, stack, web, 1 repo, draft)
 - [Plugins use the host's style variables](atoms/web/css/plugins-use-the-hosts-style-variables.md): In a plugin, take colors and spacing from the host's CSS variables and put styles in classes with your own prefix, not inline. (447, rule, stack, css+plugins, 1 repo, draft)
+- [Stylelint and Prettier settle CSS style](atoms/web/css/stylelint-and-prettier.md): Run Stylelint with its standard config, and Prettier, on every stylesheet in the commit hook or CI; write no rules of your own for what they cover. (514, rule, stack, web, 1 repo, draft)
 - [Undefined CSS variables fail the check](atoms/web/css/undefined-css-variables-fail-the-check.md): A script fails when code writes var(--name) for a custom property no stylesheet defines; the browser drops such a declaration without any error. (461, guard, stack, web, 1 repo, draft)
 - [Write Tailwind class names in full](atoms/web/css/write-tailwind-class-names-in-full.md): Never assemble a class name from parts, such as `text-${size}`; choose between complete names, because the build keeps only names it finds in the source. (462, rule, stack, tailwind, 2 repos, draft)
 
@@ -745,7 +748,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [No test-only hooks in production code](atoms/code/design/no-test-hooks-in-production-code.md) (code)
 - [Run fake timers to the end and assert the outcome](atoms/testing/writing-tests/assert-outcomes-not-timer-steps.md) (testing)
 - [Assert async errors so that the test cannot pass silently](atoms/testing/writing-tests/assert-rejections-so-they-cannot-pass-silently.md) (testing)
-- [const by default, strict equality always](atoms/typescript/const-and-strict-equality.md) (typescript)
+- [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md) (typescript)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
 - [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
 
@@ -799,7 +802,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 - [No test-only hooks in production code](atoms/code/design/no-test-hooks-in-production-code.md) (code)
 - [Every Python definition gets a docstring](atoms/python/docstrings-on-everything.md) (python)
-- [The linter enforces docstrings](atoms/python/lint-enforces-docstrings.md) (python)
+- [Ruff settles Python style](atoms/python/ruff.md) (python)
 - [Run Python in the project's environment](atoms/python/run-python-in-the-projects-environment.md) (python)
 
 ### rails
@@ -808,6 +811,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Permitted parameters belong to controllers](atoms/rails/permitted-params-live-in-controllers.md) (rails)
 - [Let the database do the querying](atoms/rails/query-through-active-record.md) (rails)
 - [Rules about what a record may hold are model validations](atoms/rails/record-rules-are-model-validations.md) (rails)
+- [RuboCop settles Ruby style](atoms/rails/rubocop.md) (rails)
 
 ### react
 
@@ -823,6 +827,10 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 ### ruby
 
 - [No test-only hooks in production code](atoms/code/design/no-test-hooks-in-production-code.md) (code)
+
+### rust
+
+- [Clippy and rustfmt settle Rust style](atoms/rust/clippy-and-rustfmt.md) (rust)
 
 ### server-rendered-web
 
@@ -868,13 +876,10 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [No .ts and .tsx test files of the same name side by side](atoms/testing/writing-tests/no-ts-and-tsx-tests-of-the-same-name.md) (testing)
 - [Changes to a public interface show up in review](atoms/tooling/lint-and-gates/public-interface-changes-show-up-in-review.md) (tooling)
 - [Check what an index returns](atoms/typescript/check-what-an-index-returns.md) (typescript)
-- [const by default, strict equality always](atoms/typescript/const-and-strict-equality.md) (typescript)
 - [Discriminated unions: one tag field tells the variants apart](atoms/typescript/discriminated-unions.md) (typescript)
-- [Use `@ts-expect-error`, never `@ts-ignore`](atoms/typescript/expect-type-errors-do-not-ignore-them.md) (typescript)
+- [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md) (typescript)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
 - [No `any` in new TypeScript](atoms/typescript/no-any-in-typescript.md) (typescript)
-- [No non-null assertions](atoms/typescript/no-non-null-assertions.md) (typescript)
-- [No suppression of type errors at all](atoms/typescript/no-type-error-suppression-at-all.md) (typescript)
 - [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
 
 ### vitest
@@ -936,6 +941,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [SPA fallback: answer unknown page paths with the app, not a 404](atoms/web/serving/spa-fallback.md) (web)
 - [Status is never shown by color alone](atoms/web/accessibility/status-is-never-shown-by-color-alone.md) (web)
 - [Status messages are announced](atoms/web/accessibility/status-messages-are-announced.md) (web)
+- [Stylelint and Prettier settle CSS style](atoms/web/css/stylelint-and-prettier.md) (web)
 - [The page title names the view](atoms/web/accessibility/the-page-title-names-the-view.md) (web)
 - [Tracking waits for consent and stops when it is withdrawn](atoms/web/security/tracking-waits-for-consent-and-stops-with-it.md) (web)
 - [Undefined CSS variables fail the check](atoms/web/css/undefined-css-variables-fail-the-check.md) (web)

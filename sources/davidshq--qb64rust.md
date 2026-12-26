@@ -220,7 +220,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | tools/legacy_tests/mask.py | new | safety/mask-local-paths-when-recording-output | guard |
 | tools/check/fetch_merge.py; macos-suites.yml header | new | safety/scan-ci-output-before-it-enters-the-repo | guard |
 | run_legacy_tests.py host_skip (network, clipboard) | new | testing/mark-and-skip-tests-that-disturb-the-user | guard; the clipboard case also added to safety/no-runs-that-interrupt-the-user |
-| ruff.toml, .pylintrc.toml | new | python/lint-enforces-docstrings | guard |
+| ruff.toml, .pylintrc.toml | merged | python/ruff | guard |
 | deny.toml | new | sourcing/dependency-license-policy-in-ci | guard |
 | tools/linux/build_qb64pe.sh: reference clone cloned with --no-checkout | skipped | | a technique for one script, covered by safety/reference-clones-are-read-only |
 | tools/winvm/suites.ps1: refuses without the SDK folder | skipped | | project tooling |

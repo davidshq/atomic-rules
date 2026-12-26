@@ -10,9 +10,9 @@ tags: [docstrings, lint]
 params: {}
 requires: []
 conflicts: []
-related: []
-enforced_by:
-  - python/lint-enforces-docstrings
+related:
+  - python/ruff
+enforced_by: []
 status: draft
 ---
 

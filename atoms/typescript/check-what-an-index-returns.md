@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - typescript/no-non-null-assertions
+  - typescript/eslint-and-prettier
   - typescript/no-any-in-typescript
   - tooling/lint-ratchet-with-a-per-file-baseline
   - testing/never-weaken-a-check-to-make-it-pass

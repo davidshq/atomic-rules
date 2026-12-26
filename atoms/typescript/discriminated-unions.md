@@ -13,7 +13,7 @@ conflicts: []
 related:
   - typescript/no-any-in-typescript
   - code/validate-at-the-boundary
-  - typescript/expect-type-errors-do-not-ignore-them
+  - typescript/eslint-and-prettier
 enforced_by: []
 status: draft
 ---

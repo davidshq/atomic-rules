@@ -29,6 +29,16 @@ own for something these tools report.
 Most Bash mistakes look correct to a reader, and an agent repeats them from what it has seen.
 ShellCheck finds unquoted expansions, hidden exit codes and loops that run in a subshell every time.
 
+## Notes
+
+These rules have no atom of their own, because ShellCheck reports them:
+
+- declare a local variable apart from the command that fills it (SC2155; was atom 3);
+- do not loop over the output of `ls` or `find` (SC2045, SC2044; was atom 10);
+- quote every expansion, and keep lists in arrays (SC2086; was atom 12).
+
+Added in review (2026-12-25), not in the source: this list.
+
 ## Further reading
 
 - [Google Shell Style Guide, ShellCheck](https://google.github.io/styleguide/shellguide.html#s6.1-shellcheck): recommends ShellCheck for all scripts,

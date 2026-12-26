@@ -205,6 +205,18 @@ the checker if it checks it, then in every atom, all in one change.
 Param names are not restyled once published, because adopters' manifests name them. An id may change: a
 manifest that gives the atom's `number` still finds it.
 
+## What a linter or formatter covers
+
+Each stack has one atom that names the linter and formatter every project on it uses, such as
+`bash/lint-with-shellcheck-and-format-with-shfmt`. A rule those tools report or fix gets no atom of its
+own:
+
+- If the check is off by default, the stack's atom says to turn it on.
+- The stack's atom lists the covered rules in `## Notes`, each with the tool's name for the check, and
+  the number of the atom it replaces, if there was one.
+- A rule the tool catches only in part keeps its atom. Before deciding, run the tool on an example that
+  breaks the rule.
+
 ## Deleting an atom
 
 Only the library's owner decides to delete one. Add a row to `DELETED.md` in the library's root with the

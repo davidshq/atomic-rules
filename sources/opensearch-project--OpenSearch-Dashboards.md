@@ -54,10 +54,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | TESTING.md, Functional tests, Guidelines, second bullet | new | testing/test-isolation |  |
 | TESTING.md, Unit tests, Guidelines, first two bullets | skipped |  | atom deleted in review by the owner, 2026-12-24 |
 | TESTING.md, Functional tests, Guidelines, third bullet | new | testing/prepare-browser-tests-through-the-api |  |
-| DEVELOPER_GUIDE.md, Avoid using `var` to declare variables; Use strict equality checks; Prefer modern JavaScript/TypeScript syntax | new | typescript/const-and-strict-equality |  |
+| DEVELOPER_GUIDE.md, Avoid using `var` to declare variables; Use strict equality checks; Prefer modern JavaScript/TypeScript syntax | merged | typescript/eslint-and-prettier |  |
 | DEVELOPER_GUIDE.md, Use native ES2015 module syntax; Use named exports | new | typescript/named-exports-not-default |  |
-| DEVELOPER_GUIDE.md, Avoid non-null assertions | new | typescript/no-non-null-assertions |  |
-| DEVELOPER_GUIDE.md, Avoid using `@ts-ignore` | new | typescript/no-type-error-suppression-at-all |  |
+| DEVELOPER_GUIDE.md, Avoid non-null assertions | merged | typescript/eslint-and-prettier |  |
+| DEVELOPER_GUIDE.md, Avoid using `@ts-ignore` | merged | typescript/eslint-and-prettier |  |
 | DEVELOPER_GUIDE.md, How to generate ids? | new | web/ids-are-unique-per-instance |  |
 | packages/osd-i18n/GUIDELINE.md, Splitting; Text with plurals | new | web/never-build-a-sentence-from-pieces |  |
 | DEVELOPER_GUIDE.md, Do not comment out code | merged | code/remove-debug-code-do-not-comment-it-out |  |
