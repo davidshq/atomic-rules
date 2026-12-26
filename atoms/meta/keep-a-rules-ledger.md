@@ -1,4 +1,5 @@
 ---
+number: 168
 id: meta/keep-a-rules-ledger
 title: Keep rules short and their reasons in a ledger
 kind: pattern

@@ -1,4 +1,5 @@
 ---
+number: 193
 id: python/docstrings-on-everything
 title: Every Python definition gets a docstring
 kind: rule

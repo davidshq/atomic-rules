@@ -1,4 +1,5 @@
 ---
+number: 87
 id: code/single-responsibility
 title: 'Single responsibility: propose a split when a file has two reasons to change'
 kind: rule

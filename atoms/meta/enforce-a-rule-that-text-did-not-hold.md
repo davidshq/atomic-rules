@@ -1,4 +1,5 @@
 ---
+number: 163
 id: meta/enforce-a-rule-that-text-did-not-hold
 title: Enforce by a check what a program can check
 kind: pattern

@@ -1,4 +1,5 @@
 ---
+number: 160
 id: meta/carry-standing-rules-when-retiring-a-doc
 title: Carry standing rules over when retiring a doc or skill
 kind: rule

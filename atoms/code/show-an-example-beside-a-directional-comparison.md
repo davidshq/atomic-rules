@@ -1,4 +1,5 @@
 ---
+number: 86
 id: code/show-an-example-beside-a-directional-comparison
 title: Put a worked example beside a comparison that can be read backwards
 kind: rule

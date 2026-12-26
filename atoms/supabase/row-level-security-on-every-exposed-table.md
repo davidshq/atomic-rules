@@ -1,4 +1,5 @@
 ---
+number: 263
 id: supabase/row-level-security-on-every-exposed-table
 title: Row-level security on every exposed table
 kind: rule

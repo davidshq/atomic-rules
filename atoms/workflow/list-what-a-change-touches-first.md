@@ -1,4 +1,5 @@
 ---
+number: 479
 id: workflow/list-what-a-change-touches-first
 title: List what a change touches before making it
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 129
 id: docs/never-hand-edit-generated-files
 title: Change the source of a generated file, never the file
 kind: rule

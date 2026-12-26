@@ -1,4 +1,5 @@
 ---
+number: 461
 id: web/undefined-css-variables-fail-the-check
 title: Undefined CSS variables fail the check
 kind: guard

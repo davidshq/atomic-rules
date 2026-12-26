@@ -1,4 +1,5 @@
 ---
+number: 35
 id: code/derive-the-state-do-not-keep-a-second-ledger
 title: Derive what is installed from the files, not from a ledger
 kind: rule

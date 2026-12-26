@@ -1,4 +1,5 @@
 ---
+number: 34
 id: code/deduplicate-on-every-identifying-attribute
 title: Deduplicate on everything that identifies the item
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 134
 id: docs/restructuring-moves-facts-never-drops-them
 title: Restructuring a document moves facts, never drops them
 kind: rule

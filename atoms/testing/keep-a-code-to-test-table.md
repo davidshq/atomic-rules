@@ -1,4 +1,5 @@
 ---
+number: 293
 id: testing/keep-a-code-to-test-table
 title: Keep a table from code to its tests
 kind: rule

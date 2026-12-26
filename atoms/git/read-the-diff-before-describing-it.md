@@ -1,4 +1,5 @@
 ---
+number: 153
 id: git/read-the-diff-before-describing-it
 title: Read the diff before describing it
 kind: rule

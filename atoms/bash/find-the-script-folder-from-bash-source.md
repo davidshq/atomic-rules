@@ -1,4 +1,5 @@
 ---
+number: 5
 id: bash/find-the-script-folder-from-bash-source
 title: Find a file's own folder from BASH_SOURCE
 kind: rule

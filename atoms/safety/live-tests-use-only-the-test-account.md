@@ -1,4 +1,5 @@
 ---
+number: 232
 id: safety/live-tests-use-only-the-test-account
 title: Live tests write only to the test account
 kind: rule

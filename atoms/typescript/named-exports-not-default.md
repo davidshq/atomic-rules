@@ -1,4 +1,5 @@
 ---
+number: 405
 id: typescript/named-exports-not-default
 title: Named exports, not default ones
 kind: rule

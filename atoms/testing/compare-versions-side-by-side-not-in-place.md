@@ -1,4 +1,5 @@
 ---
+number: 274
 id: testing/compare-versions-side-by-side-not-in-place
 title: Compare versions side by side, not by switching files in place
 kind: rule

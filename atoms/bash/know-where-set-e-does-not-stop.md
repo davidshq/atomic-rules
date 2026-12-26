@@ -1,4 +1,5 @@
 ---
+number: 7
 id: bash/know-where-set-e-does-not-stop
 title: Know where set -e does not stop
 kind: rule

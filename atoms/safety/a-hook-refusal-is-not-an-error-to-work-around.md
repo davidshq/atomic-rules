@@ -1,4 +1,5 @@
 ---
+number: 221
 id: safety/a-hook-refusal-is-not-an-error-to-work-around
 title: A hook's refusal is not an error to work around
 kind: rule

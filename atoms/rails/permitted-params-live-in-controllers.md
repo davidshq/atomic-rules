@@ -1,4 +1,5 @@
 ---
+number: 197
 id: rails/permitted-params-live-in-controllers
 title: Permitted parameters belong to controllers
 kind: rule

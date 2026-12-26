@@ -1,4 +1,5 @@
 ---
+number: 205
 id: react/subscribe-to-the-part-of-the-store-you-show
 title: Subscribe to the part of the store you show
 kind: rule

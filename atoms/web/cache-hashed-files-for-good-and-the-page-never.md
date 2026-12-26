@@ -1,4 +1,5 @@
 ---
+number: 415
 id: web/cache-hashed-files-for-good-and-the-page-never
 title: Cache hashed files for good, and the page never
 kind: rule

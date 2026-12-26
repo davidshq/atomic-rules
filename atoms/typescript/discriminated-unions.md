@@ -1,4 +1,5 @@
 ---
+number: 403
 id: typescript/discriminated-unions
 title: 'Discriminated unions: one tag field tells the variants apart'
 kind: rule

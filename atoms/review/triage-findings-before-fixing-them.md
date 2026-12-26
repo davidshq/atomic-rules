@@ -1,4 +1,5 @@
 ---
+number: 218
 id: review/triage-findings-before-fixing-them
 title: Triage a list of findings before fixing any
 kind: procedure

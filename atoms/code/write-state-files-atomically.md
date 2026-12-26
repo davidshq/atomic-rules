@@ -1,4 +1,5 @@
 ---
+number: 95
 id: code/write-state-files-atomically
 title: Write state files atomically
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 483
 id: workflow/paperwork-at-merge-cadence
 title: Paperwork goes at the merge, not at each change
 kind: rule

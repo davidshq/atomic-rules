@@ -1,4 +1,5 @@
 ---
+number: 266
 id: testing/a-test-that-cannot-load-its-code-fails
 title: A test that cannot load its code fails
 kind: rule

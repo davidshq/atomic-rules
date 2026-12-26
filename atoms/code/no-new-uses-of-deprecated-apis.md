@@ -1,4 +1,5 @@
 ---
+number: 58
 id: code/no-new-uses-of-deprecated-apis
 title: No new uses of deprecated APIs
 kind: rule

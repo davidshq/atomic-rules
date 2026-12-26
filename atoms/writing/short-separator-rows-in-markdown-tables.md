@@ -1,4 +1,5 @@
 ---
+number: 504
 id: writing/short-separator-rows-in-markdown-tables
 title: Short separator rows in Markdown tables
 kind: rule

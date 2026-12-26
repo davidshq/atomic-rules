@@ -1,4 +1,5 @@
 ---
+number: 378
 id: tooling/pick-the-instance-that-belongs-to-this-checkout
 title: Pick the running instance that belongs to this checkout
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 246
 id: safety/scan-the-diff-for-secrets-before-committing
 title: Scan the diff and the staged paths for secrets before finishing
 kind: procedure

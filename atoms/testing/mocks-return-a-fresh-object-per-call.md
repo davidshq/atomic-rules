@@ -1,4 +1,5 @@
 ---
+number: 305
 id: testing/mocks-return-a-fresh-object-per-call
 title: Mocks return a fresh object per call
 kind: rule

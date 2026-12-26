@@ -1,4 +1,5 @@
 ---
+number: 202
 id: react/memoize-only-after-measuring
 title: Memoize only after measuring
 kind: rule

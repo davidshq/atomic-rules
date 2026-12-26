@@ -1,4 +1,5 @@
 ---
+number: 505
 id: writing/smallest-diff-no-churn
 title: Keep diffs small; do not churn
 kind: rule

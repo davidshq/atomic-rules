@@ -1,4 +1,5 @@
 ---
+number: 431
 id: web/headings-do-not-skip-levels
 title: Headings do not skip levels
 kind: rule

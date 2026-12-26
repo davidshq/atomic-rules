@@ -1,4 +1,5 @@
 ---
+number: 361
 id: tooling/detach-multi-hour-jobs-from-the-agent-shell
 title: Detach multi-hour jobs from the agent shell
 kind: rule

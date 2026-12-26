@@ -1,4 +1,5 @@
 ---
+number: 319
 id: testing/prove-a-new-check-can-fail
 title: Prove a new check can fail
 kind: rule

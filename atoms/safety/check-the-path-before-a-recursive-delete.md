@@ -1,4 +1,5 @@
 ---
+number: 228
 id: safety/check-the-path-before-a-recursive-delete
 title: Check the path before a recursive delete
 kind: rule

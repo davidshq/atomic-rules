@@ -1,4 +1,5 @@
 ---
+number: 62
 id: code/one-program-writes-each-field
 title: One program writes each field
 kind: rule

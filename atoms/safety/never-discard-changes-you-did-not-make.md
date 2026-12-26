@@ -1,4 +1,5 @@
 ---
+number: 235
 id: safety/never-discard-changes-you-did-not-make
 title: Never discard working-tree changes you did not make
 kind: rule

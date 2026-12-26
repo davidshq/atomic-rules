@@ -1,4 +1,5 @@
 ---
+number: 231
 id: safety/helper-scripts-bounded-retries
 title: A helper script is tried alone first and never retries without a limit
 kind: rule

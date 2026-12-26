@@ -1,4 +1,5 @@
 ---
+number: 123
 id: docs/keep-a-lessons-file
 title: Keep a lessons file, and read it before working in its area
 kind: pattern

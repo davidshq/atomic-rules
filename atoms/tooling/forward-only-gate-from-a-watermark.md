@@ -1,4 +1,5 @@
 ---
+number: 365
 id: tooling/forward-only-gate-from-a-watermark
 title: A gate on history starts at a watermark
 kind: guard

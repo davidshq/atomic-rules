@@ -1,4 +1,5 @@
 ---
+number: 401
 id: typescript/check-what-an-index-returns
 title: Check what an index returns
 kind: rule

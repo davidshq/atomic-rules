@@ -1,4 +1,5 @@
 ---
+number: 25
 id: code/avoid-race-conditions
 title: 'Avoid race conditions: ask what can run during each await'
 kind: rule

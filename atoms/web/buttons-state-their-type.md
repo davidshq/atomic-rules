@@ -1,4 +1,5 @@
 ---
+number: 414
 id: web/buttons-state-their-type
 title: Buttons state their type
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 196
 id: rails/partials-declare-their-locals
 title: Partials declare their locals
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 108
 id: database/parameterized-queries
 title: 'Parameterized queries: keep SQL text static and bind the values'
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 76
 id: code/refuse-to-start-with-a-default-secret
 title: Refuse to start with a default secret
 kind: rule

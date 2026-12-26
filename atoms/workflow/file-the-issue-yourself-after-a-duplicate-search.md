@@ -1,4 +1,5 @@
 ---
+number: 473
 id: workflow/file-the-issue-yourself-after-a-duplicate-search
 title: File the issue yourself, after searching for duplicates
 kind: procedure

@@ -1,4 +1,5 @@
 ---
+number: 226
 id: safety/change-one-production-setting-not-the-whole-config
 title: Change one production setting, not the whole configuration
 kind: rule

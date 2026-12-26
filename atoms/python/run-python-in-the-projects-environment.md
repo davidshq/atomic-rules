@@ -1,4 +1,5 @@
 ---
+number: 195
 id: python/run-python-in-the-projects-environment
 title: Run Python in the project's environment
 kind: rule

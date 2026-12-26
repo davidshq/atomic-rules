@@ -1,4 +1,5 @@
 ---
+number: 433
 id: web/images-get-a-reserved-slot
 title: Images get a reserved slot
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 167
 id: meta/human-guides-own-shared-conventions
 title: Human guides own shared conventions; agent files hold agent rules
 kind: pattern

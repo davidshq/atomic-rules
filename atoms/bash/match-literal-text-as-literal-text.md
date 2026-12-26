@@ -1,4 +1,5 @@
 ---
+number: 9
 id: bash/match-literal-text-as-literal-text
 title: Match literal text as literal text
 kind: rule

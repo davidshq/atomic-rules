@@ -1,4 +1,5 @@
 ---
+number: 29
 id: code/check-fuzzy-search-results-for-an-exact-match
 title: Check fuzzy search results for an exact match
 kind: rule

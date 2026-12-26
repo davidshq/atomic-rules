@@ -1,4 +1,5 @@
 ---
+number: 97
 id: code/written-to-be-read-once
 title: Write code a reviewer understands on one reading
 kind: rule

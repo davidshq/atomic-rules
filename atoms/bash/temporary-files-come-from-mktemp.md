@@ -1,4 +1,5 @@
 ---
+number: 17
 id: bash/temporary-files-come-from-mktemp
 title: Temporary files come from mktemp
 kind: rule

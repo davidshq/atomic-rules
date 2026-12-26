@@ -1,4 +1,5 @@
 ---
+number: 335
 id: testing/shared-fixture-for-cross-language-contracts
 title: A shared fixture pins a contract between two languages
 kind: rule

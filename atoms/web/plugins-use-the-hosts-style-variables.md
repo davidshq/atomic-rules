@@ -1,4 +1,5 @@
 ---
+number: 447
 id: web/plugins-use-the-hosts-style-variables
 title: Plugins use the host's style variables
 kind: rule

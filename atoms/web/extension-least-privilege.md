@@ -1,4 +1,5 @@
 ---
+number: 426
 id: web/extension-least-privilege
 title: 'Least privilege: extensions ask for the fewest permissions'
 kind: rule

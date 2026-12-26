@@ -1,4 +1,5 @@
 ---
+number: 49
 id: code/keep-a-misleading-public-name-and-document-it
 title: Keep a misleading public name, and document it
 kind: rule

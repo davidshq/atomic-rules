@@ -1,4 +1,5 @@
 ---
+number: 284
 id: testing/find-elements-the-way-a-user-does
 title: Find elements the way a user does
 kind: rule

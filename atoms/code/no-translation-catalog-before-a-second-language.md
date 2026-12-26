@@ -1,4 +1,5 @@
 ---
+number: 61
 id: code/no-translation-catalog-before-a-second-language
 title: No translation catalog before a second language ships
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 455
 id: web/status-is-never-shown-by-color-alone
 title: Status is never shown by color alone
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 393
 id: tooling/start-a-new-check-report-only
 title: Start a new check report-only and earn strict mode
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 268
 id: testing/assert-rejections-so-they-cannot-pass-silently
 title: Assert async errors so that the test cannot pass silently
 kind: rule

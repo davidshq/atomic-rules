@@ -1,4 +1,5 @@
 ---
+number: 43
 id: code/fix-the-fault-not-the-mechanism
 title: Fix the fault, not the mechanism around it
 kind: rule

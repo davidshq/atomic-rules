@@ -1,4 +1,5 @@
 ---
+number: 23
 id: code/ask-whether-it-changed-before-downloading
 title: Ask whether it changed before downloading
 kind: rule

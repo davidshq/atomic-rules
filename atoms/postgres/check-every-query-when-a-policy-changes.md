@@ -1,4 +1,5 @@
 ---
+number: 184
 id: postgres/check-every-query-when-a-policy-changes
 title: Check every query when a policy changes
 kind: rule

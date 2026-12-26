@@ -1,4 +1,5 @@
 ---
+number: 89
 id: code/style-from-config-then-guidelines-then-code
 title: Style configs first, then written guidelines, then the code
 kind: rule

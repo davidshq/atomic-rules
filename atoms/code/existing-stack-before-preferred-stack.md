@@ -1,4 +1,5 @@
 ---
+number: 41
 id: code/existing-stack-before-preferred-stack
 title: Keep an existing project's stack; preferences are for new ones
 kind: rule

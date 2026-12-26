@@ -1,4 +1,5 @@
 ---
+number: 233
 id: safety/mask-local-paths-when-recording-output
 title: Mask local paths at the moment output is recorded
 kind: guard

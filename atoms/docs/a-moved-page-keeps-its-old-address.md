@@ -1,4 +1,5 @@
 ---
+number: 111
 id: docs/a-moved-page-keeps-its-old-address
 title: A moved page keeps its old address
 kind: rule

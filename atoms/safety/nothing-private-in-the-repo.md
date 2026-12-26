@@ -1,4 +1,5 @@
 ---
+number: 238
 id: safety/nothing-private-in-the-repo
 title: Nothing private, personal or secret goes into the repo
 kind: rule

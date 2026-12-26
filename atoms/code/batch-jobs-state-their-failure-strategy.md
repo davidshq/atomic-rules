@@ -1,4 +1,5 @@
 ---
+number: 26
 id: code/batch-jobs-state-their-failure-strategy
 title: A batch job states what one failed item does
 kind: rule

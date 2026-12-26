@@ -1,4 +1,5 @@
 ---
+number: 325
 id: testing/reinstall-locked-dependencies-before-reporting-a-blocker
 title: Reinstall locked dependencies before reporting a blocker
 kind: rule

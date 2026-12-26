@@ -1,4 +1,5 @@
 ---
+number: 183
 id: postgres/audit-columns-are-stamped-by-the-database
 title: Audit columns are stamped by the database
 kind: rule

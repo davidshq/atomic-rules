@@ -1,4 +1,5 @@
 ---
+number: 379
 id: tooling/public-interface-changes-show-up-in-review
 title: Changes to a public interface show up in review
 kind: guard

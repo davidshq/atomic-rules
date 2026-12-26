@@ -1,4 +1,5 @@
 ---
+number: 99
 id: database/aggregate-in-the-database
 title: Aggregate in the database
 kind: rule

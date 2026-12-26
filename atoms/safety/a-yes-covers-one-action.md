@@ -1,4 +1,5 @@
 ---
+number: 223
 id: safety/a-yes-covers-one-action
 title: A yes covers one action
 kind: rule

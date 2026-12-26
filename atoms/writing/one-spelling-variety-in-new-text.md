@@ -1,4 +1,5 @@
 ---
+number: 503
 id: writing/one-spelling-variety-in-new-text
 title: One spelling variety in new text
 kind: rule

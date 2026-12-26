@@ -1,4 +1,5 @@
 ---
+number: 96
 id: code/write-the-new-value-after-its-readers-are-done
 title: Write the new value after the readers of the old one
 kind: rule

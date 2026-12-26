@@ -1,4 +1,5 @@
 ---
+number: 459
 id: web/tracking-waits-for-consent-and-stops-with-it
 title: Tracking waits for consent and stops when it is withdrawn
 kind: rule

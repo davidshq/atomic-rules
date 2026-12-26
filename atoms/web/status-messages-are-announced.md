@@ -1,4 +1,5 @@
 ---
+number: 456
 id: web/status-messages-are-announced
 title: Status messages are announced
 kind: rule

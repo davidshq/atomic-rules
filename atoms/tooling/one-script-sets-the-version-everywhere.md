@@ -1,4 +1,5 @@
 ---
+number: 376
 id: tooling/one-script-sets-the-version-everywhere
 title: One script sets the version everywhere
 kind: rule

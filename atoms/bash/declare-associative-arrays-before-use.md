@@ -1,4 +1,5 @@
 ---
+number: 2
 id: bash/declare-associative-arrays-before-use
 title: Declare an associative array before anything uses it
 kind: rule

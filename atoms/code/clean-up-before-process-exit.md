@@ -1,4 +1,5 @@
 ---
+number: 33
 id: code/clean-up-before-process-exit
 title: Clean up before process.exit
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 287
 id: testing/fix-only-mutants-that-show-a-real-gap
 title: Fix only the mutants that show a real gap
 kind: rule

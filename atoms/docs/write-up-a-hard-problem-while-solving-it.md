@@ -1,4 +1,5 @@
 ---
+number: 138
 id: docs/write-up-a-hard-problem-while-solving-it
 title: Write up a hard problem while solving it
 kind: rule

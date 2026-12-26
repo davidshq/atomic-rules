@@ -1,4 +1,5 @@
 ---
+number: 454
 id: web/server-render-static-markup
 title: Render static markup on the server
 kind: rule

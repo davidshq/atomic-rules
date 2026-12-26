@@ -1,4 +1,5 @@
 ---
+number: 125
 id: docs/keep-a-not-doing-list
 title: Keep a list of what was decided not to change
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 71
 id: code/read-a-growing-file-up-to-its-last-full-line
 title: Read a growing file only up to its last full line
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 187
 id: postgres/limit-which-columns-a-role-may-change
 title: Limit which columns a role may change
 kind: rule

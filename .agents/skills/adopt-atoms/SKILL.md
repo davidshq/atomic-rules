@@ -38,13 +38,15 @@ AGENTS.md            points at .agents/atoms.md
 library: https://github.com/davidshq/atomic-rules   # a git URL, or a local path
 ref: main            # optional: a branch, tag or commit; omitted means the default branch's latest
 atoms:
-  - git/user-owns-the-index
-  - id: meta/one-skills-folder-for-every-tool
+  - 157 git/user-owns-the-index
+  - id: 171 meta/one-skills-folder-for-every-tool
     params:
       skills_dir: .agents/skills
 ```
 
-An entry is either an atom id, or an `id` with `params` for an atom that has placeholders.
+An entry is either an atom's number and id, or an `id` with `params` for an atom that has placeholders.
+The number decides which atom is meant, because an id can change and a number cannot. A person may write
+the id alone; step 3 adds the number. Everywhere below, `<id>` is the id without the number.
 
 ## Steps
 
@@ -72,10 +74,21 @@ the full commit you rendered from: `git -C <scratch>/library rev-parse HEAD`.
 
 ### 3. Check every entry before writing anything
 
-For each entry, read `atoms/<id>.md` in the library. Stop and ask the user when:
+For each entry, find its atom in the library:
 
-- **the atom does not exist**: it may have been renamed. Search the library's `INDEX.md` for its
-  title and offer what you find;
+- **with a number**: find the file with `grep -rlx 'number: <number>' <scratch>/library/atoms`. If its id
+  is not the one in the entry, the atom was renamed or the number is mistyped: show the user both and ask
+  which is meant, then correct the entry. After a rename, the file or skill rendered under the old id is
+  stale (step 4);
+- **with an id alone**: read `atoms/<id>.md`, and put the atom's `number` before the id in the manifest.
+  If the library version has no numbers yet, leave the entry as it is.
+
+Stop and ask the user when:
+
+- **the atom does not exist**: a number that is not found belongs to an atom that was deleted or merged
+  into another. An id that is not found may have been renamed: find the commit that removed it with
+  `git log -1 --format=%H -- atoms/<id>.md`, then the new name among the renames that
+  `git show -M --diff-filter=R --name-status <commit>` lists. Offer what you find;
 - **a placeholder has no value**: every name in the atom's `params` needs one in the manifest. Ask
   for each missing value, giving the atom's own description of it, and add the answers to the
   manifest;

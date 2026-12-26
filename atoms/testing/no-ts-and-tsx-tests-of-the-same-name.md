@@ -1,4 +1,5 @@
 ---
+number: 314
 id: testing/no-ts-and-tsx-tests-of-the-same-name
 title: No .ts and .tsx test files of the same name side by side
 kind: rule

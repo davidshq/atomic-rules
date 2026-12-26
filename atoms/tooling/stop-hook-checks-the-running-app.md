@@ -1,4 +1,5 @@
 ---
+number: 394
 id: tooling/stop-hook-checks-the-running-app
 title: A stop hook checks that the app still loads
 kind: guard

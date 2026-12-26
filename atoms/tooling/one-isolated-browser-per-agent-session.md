@@ -1,4 +1,5 @@
 ---
+number: 374
 id: tooling/one-isolated-browser-per-agent-session
 title: One isolated browser per agent session
 kind: rule

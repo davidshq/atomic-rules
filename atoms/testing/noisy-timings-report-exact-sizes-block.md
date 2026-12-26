@@ -1,4 +1,5 @@
 ---
+number: 315
 id: testing/noisy-timings-report-exact-sizes-block
 title: Noisy timings report, exact sizes block
 kind: rule

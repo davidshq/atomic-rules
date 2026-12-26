@@ -1,4 +1,5 @@
 ---
+number: 157
 id: git/user-owns-the-index
 title: The user owns the index
 kind: rule

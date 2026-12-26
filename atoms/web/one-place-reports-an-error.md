@@ -1,4 +1,5 @@
 ---
+number: 442
 id: web/one-place-reports-an-error
 title: One place reports an error
 kind: rule

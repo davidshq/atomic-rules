@@ -1,4 +1,5 @@
 ---
+number: 475
 id: workflow/finish-the-batch-not-a-slice
 title: Finish the requested batch, not a convenient slice of it
 kind: rule

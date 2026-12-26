@@ -1,4 +1,5 @@
 ---
+number: 486
 id: workflow/removing-a-user-facing-control-needs-a-yes
 title: Removing a user-facing control needs a yes and a callout
 kind: rule

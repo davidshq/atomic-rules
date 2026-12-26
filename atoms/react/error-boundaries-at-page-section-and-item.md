@@ -1,4 +1,5 @@
 ---
+number: 201
 id: react/error-boundaries-at-page-section-and-item
 title: Error boundaries at the page, the section and the list item
 kind: rule

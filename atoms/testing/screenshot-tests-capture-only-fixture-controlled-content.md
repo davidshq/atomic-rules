@@ -1,4 +1,5 @@
 ---
+number: 333
 id: testing/screenshot-tests-capture-only-fixture-controlled-content
 title: Screenshot tests capture only what the fixture controls
 kind: rule

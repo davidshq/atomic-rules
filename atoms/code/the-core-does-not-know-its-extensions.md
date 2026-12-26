@@ -1,4 +1,5 @@
 ---
+number: 91
 id: code/the-core-does-not-know-its-extensions
 title: The core does not know its extensions
 kind: rule

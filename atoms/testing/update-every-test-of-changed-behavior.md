@@ -1,4 +1,5 @@
 ---
+number: 353
 id: testing/update-every-test-of-changed-behavior
 title: Update every test of changed behavior
 kind: rule

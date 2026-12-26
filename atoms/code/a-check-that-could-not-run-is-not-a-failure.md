@@ -1,4 +1,5 @@
 ---
+number: 20
 id: code/a-check-that-could-not-run-is-not-a-failure
 title: A check that could not run is not a failure
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 386
 id: tooling/run-the-installed-tool-not-a-bare-npx
 title: Run the installed tool, not a bare npx
 kind: rule

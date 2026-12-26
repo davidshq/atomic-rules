@@ -1,4 +1,5 @@
 ---
+number: 46
 id: code/group-modules-by-feature-not-by-kind
 title: Group modules by feature, not by kind
 kind: rule

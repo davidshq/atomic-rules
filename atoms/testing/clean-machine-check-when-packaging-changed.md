@@ -1,4 +1,5 @@
 ---
+number: 272
 id: testing/clean-machine-check-when-packaging-changed
 title: A clean-machine check when packaging changed
 kind: rule

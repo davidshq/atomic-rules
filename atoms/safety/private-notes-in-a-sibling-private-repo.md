@@ -1,4 +1,5 @@
 ---
+number: 240
 id: safety/private-notes-in-a-sibling-private-repo
 title: Keep private project notes in a private repo beside the public one
 kind: pattern

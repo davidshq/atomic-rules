@@ -1,4 +1,5 @@
 ---
+number: 462
 id: web/write-tailwind-class-names-in-full
 title: Write Tailwind class names in full
 kind: rule

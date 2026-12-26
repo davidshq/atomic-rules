@@ -1,4 +1,5 @@
 ---
+number: 469
 id: workflow/design-docs-only-for-open-questions
 title: A design document only for a change that needs a design
 kind: rule

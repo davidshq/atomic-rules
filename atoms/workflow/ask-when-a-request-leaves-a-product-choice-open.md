@@ -1,4 +1,5 @@
 ---
+number: 465
 id: workflow/ask-when-a-request-leaves-a-product-choice-open
 title: Ask when a request leaves a product choice open
 kind: rule

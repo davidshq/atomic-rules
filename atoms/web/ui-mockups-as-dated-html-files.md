@@ -1,4 +1,5 @@
 ---
+number: 460
 id: web/ui-mockups-as-dated-html-files
 title: UI mockups are dated HTML files opened for the user
 kind: procedure

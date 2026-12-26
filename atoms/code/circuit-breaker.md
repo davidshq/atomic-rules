@@ -1,4 +1,5 @@
 ---
+number: 32
 id: code/circuit-breaker
 title: 'Circuit breaker: stop calling a service that keeps failing'
 kind: rule

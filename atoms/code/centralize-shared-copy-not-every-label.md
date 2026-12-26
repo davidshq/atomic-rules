@@ -1,4 +1,5 @@
 ---
+number: 28
 id: code/centralize-shared-copy-not-every-label
 title: Centralize shared copy, not every label
 kind: rule

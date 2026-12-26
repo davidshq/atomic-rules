@@ -1,4 +1,5 @@
 ---
+number: 73
 id: code/read-shared-state-once-per-run
 title: Read shared state once per run
 kind: rule

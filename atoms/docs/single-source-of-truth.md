@@ -1,4 +1,5 @@
 ---
+number: 135
 id: docs/single-source-of-truth
 title: 'Single source of truth: one home per kind of information'
 kind: rule

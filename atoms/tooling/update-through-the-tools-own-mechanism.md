@@ -1,4 +1,5 @@
 ---
+number: 397
 id: tooling/update-through-the-tools-own-mechanism
 title: Update through the tool's own mechanism
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 74
 id: code/read-the-definition-before-using-it
 title: Read the definition before using it
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 349
 id: testing/tests-on-shared-data-clean-up-after-themselves
 title: Tests and checks on shared data clean up after themselves
 kind: rule

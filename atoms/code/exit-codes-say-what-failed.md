@@ -1,4 +1,5 @@
 ---
+number: 42
 id: code/exit-codes-say-what-failed
 title: Exit codes say what failed
 kind: rule

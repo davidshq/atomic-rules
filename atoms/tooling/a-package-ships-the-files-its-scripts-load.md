@@ -1,4 +1,5 @@
 ---
+number: 356
 id: tooling/a-package-ships-the-files-its-scripts-load
 title: A package ships the files its scripts load
 kind: rule

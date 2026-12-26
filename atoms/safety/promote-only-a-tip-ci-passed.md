@@ -1,4 +1,5 @@
 ---
+number: 241
 id: safety/promote-only-a-tip-ci-passed
 title: Promote only a commit that CI passed
 kind: rule

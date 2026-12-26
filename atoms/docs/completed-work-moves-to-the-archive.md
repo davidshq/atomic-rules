@@ -1,4 +1,5 @@
 ---
+number: 117
 id: docs/completed-work-moves-to-the-archive
 title: What is completed moves to the archive when it is completed
 kind: rule

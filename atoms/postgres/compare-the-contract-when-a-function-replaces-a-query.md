@@ -1,4 +1,5 @@
 ---
+number: 185
 id: postgres/compare-the-contract-when-a-function-replaces-a-query
 title: Compare the whole contract when a function replaces a query
 kind: rule

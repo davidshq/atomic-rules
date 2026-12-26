@@ -1,4 +1,5 @@
 ---
+number: 343
 id: testing/test-ids-change-with-the-interface
 title: Test ids change with the interface
 kind: rule

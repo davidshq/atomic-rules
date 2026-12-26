@@ -1,4 +1,5 @@
 ---
+number: 12
 id: bash/quote-expansions-and-build-lists-in-arrays
 title: Quote every expansion and build lists in arrays
 kind: rule

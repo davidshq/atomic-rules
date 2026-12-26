@@ -1,4 +1,5 @@
 ---
+number: 44
 id: code/follow-an-existing-pattern-and-name-it
 title: Follow an existing pattern, and name it
 kind: rule

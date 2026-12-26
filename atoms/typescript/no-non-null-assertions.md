@@ -1,4 +1,5 @@
 ---
+number: 407
 id: typescript/no-non-null-assertions
 title: No non-null assertions
 kind: rule

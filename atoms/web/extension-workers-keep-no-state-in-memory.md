@@ -1,4 +1,5 @@
 ---
+number: 427
 id: web/extension-workers-keep-no-state-in-memory
 title: An extension's service worker keeps no state in memory
 kind: rule

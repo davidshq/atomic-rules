@@ -1,4 +1,5 @@
 ---
+number: 24
 id: code/automatic-recovery-goes-from-narrow-to-wide
 title: Automatic recovery goes from narrow to wide
 kind: rule

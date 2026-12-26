@@ -1,4 +1,5 @@
 ---
+number: 496
 id: workflow/update-the-plan-when-the-request-changes
 title: When the request changes, change the plan first
 kind: rule

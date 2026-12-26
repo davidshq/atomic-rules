@@ -1,4 +1,5 @@
 ---
+number: 229
 id: safety/deploy-only-the-commit-ci-passed
 title: The deploy job builds only the commit CI passed
 kind: guard

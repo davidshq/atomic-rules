@@ -1,4 +1,5 @@
 ---
+number: 358
 id: tooling/batch-commands-never-wait-for-a-person
 title: Batch commands never wait for a person
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 182
 id: postgres/an-update-policy-needs-a-select-policy
 title: An update policy needs a select policy
 kind: rule

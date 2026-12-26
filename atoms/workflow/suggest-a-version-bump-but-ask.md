@@ -1,4 +1,5 @@
 ---
+number: 491
 id: workflow/suggest-a-version-bump-but-ask
 title: Suggest a version bump, but do not make one unasked
 kind: rule

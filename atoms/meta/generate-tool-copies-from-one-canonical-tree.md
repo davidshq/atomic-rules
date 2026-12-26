@@ -1,4 +1,5 @@
 ---
+number: 165
 id: meta/generate-tool-copies-from-one-canonical-tree
 title: Generate each tool's copy from one canonical tree
 kind: pattern

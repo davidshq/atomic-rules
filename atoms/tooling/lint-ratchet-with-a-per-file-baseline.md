@@ -1,4 +1,5 @@
 ---
+number: 368
 id: tooling/lint-ratchet-with-a-per-file-baseline
 title: Ratchet a new convention with a per-file baseline
 kind: guard

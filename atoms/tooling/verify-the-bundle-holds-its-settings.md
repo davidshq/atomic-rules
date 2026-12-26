@@ -1,4 +1,5 @@
 ---
+number: 399
 id: tooling/verify-the-bundle-holds-its-settings
 title: Verify that the built bundle holds its settings
 kind: guard

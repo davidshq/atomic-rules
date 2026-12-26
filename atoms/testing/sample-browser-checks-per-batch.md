@@ -1,4 +1,5 @@
 ---
+number: 332
 id: testing/sample-browser-checks-per-batch
 title: Sample browser checks per batch; sweep only before claiming full coverage
 kind: rule

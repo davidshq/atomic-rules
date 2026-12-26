@@ -1,4 +1,5 @@
 ---
+number: 492
 id: workflow/timed-default-instead-of-a-blocking-question
 title: A timed default instead of a question that blocks
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 363
 id: tooling/encode-a-house-convention-as-a-lint-rule
 title: Encode a house convention as a lint rule
 kind: rule

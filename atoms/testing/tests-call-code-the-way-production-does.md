@@ -1,4 +1,5 @@
 ---
+number: 348
 id: testing/tests-call-code-the-way-production-does
 title: Tests call code the way production does
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 417
 id: web/check-a-links-protocol-before-rendering-it
 title: Check a link's protocol before rendering it
 kind: rule

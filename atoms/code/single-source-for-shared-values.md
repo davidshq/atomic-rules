@@ -1,4 +1,5 @@
 ---
+number: 88
 id: code/single-source-for-shared-values
 title: 'Single source of truth for shared values: one constant that both layers read'
 kind: rule

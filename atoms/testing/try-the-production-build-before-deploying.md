@@ -1,4 +1,5 @@
 ---
+number: 351
 id: testing/try-the-production-build-before-deploying
 title: Try the production build before deploying
 kind: rule

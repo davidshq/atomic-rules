@@ -1,4 +1,5 @@
 ---
+number: 406
 id: typescript/no-any-in-typescript
 title: No `any` in new TypeScript
 kind: rule

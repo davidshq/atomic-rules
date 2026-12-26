@@ -1,4 +1,5 @@
 ---
+number: 30
 id: code/check-the-real-state-before-a-critical-action
 title: Check the real state before a critical action
 kind: rule

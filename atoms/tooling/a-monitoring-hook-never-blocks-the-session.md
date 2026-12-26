@@ -1,4 +1,5 @@
 ---
+number: 355
 id: tooling/a-monitoring-hook-never-blocks-the-session
 title: A monitoring hook never blocks the session
 kind: guard

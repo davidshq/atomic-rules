@@ -1,4 +1,5 @@
 ---
+number: 484
 id: workflow/preserve-behavior-unless-authorized
 title: Preserve behavior unless the user authorizes a change
 kind: rule

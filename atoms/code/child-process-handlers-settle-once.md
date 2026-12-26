@@ -1,4 +1,5 @@
 ---
+number: 31
 id: code/child-process-handlers-settle-once
 title: Child-process handlers act once and clean up
 kind: rule

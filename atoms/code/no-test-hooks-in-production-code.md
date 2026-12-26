@@ -1,4 +1,5 @@
 ---
+number: 60
 id: code/no-test-hooks-in-production-code
 title: No test-only hooks in production code
 kind: rule

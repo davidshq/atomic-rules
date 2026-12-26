@@ -1,4 +1,5 @@
 ---
+number: 199
 id: rails/record-rules-are-model-validations
 title: Rules about what a record may hold are model validations
 kind: rule

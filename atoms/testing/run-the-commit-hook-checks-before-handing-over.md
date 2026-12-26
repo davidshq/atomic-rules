@@ -1,4 +1,5 @@
 ---
+number: 330
 id: testing/run-the-commit-hook-checks-before-handing-over
 title: Run the commit hook's checks yourself before handing over
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 219
 id: review/verify-a-finding-before-reporting-or-fixing-it
 title: Verify a finding before reporting or fixing it
 kind: rule

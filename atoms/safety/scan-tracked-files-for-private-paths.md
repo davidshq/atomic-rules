@@ -1,4 +1,5 @@
 ---
+number: 247
 id: safety/scan-tracked-files-for-private-paths
 title: Scan tracked files for private paths
 kind: guard

@@ -1,4 +1,5 @@
 ---
+number: 236
 id: safety/no-runs-that-interrupt-the-user
 title: No run on the user's machine that can interrupt the user
 kind: rule

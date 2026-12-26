@@ -1,4 +1,5 @@
 ---
+number: 243
 id: safety/refuse-writes-to-read-only-paths
 title: Refuse writes into a read-only folder
 kind: guard

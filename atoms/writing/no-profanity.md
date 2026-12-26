@@ -1,4 +1,5 @@
 ---
+number: 502
 id: writing/no-profanity
 title: No profanity
 kind: rule

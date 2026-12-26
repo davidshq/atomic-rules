@@ -1,4 +1,5 @@
 ---
+number: 481
 id: workflow/no-subagents-without-permission
 title: No subagents unless the user allows it for that task
 kind: rule

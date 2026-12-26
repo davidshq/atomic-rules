@@ -1,4 +1,5 @@
 ---
+number: 471
 id: workflow/dont-unify-deliberate-differences
 title: Do not unify parts of a product that differ on purpose
 kind: rule

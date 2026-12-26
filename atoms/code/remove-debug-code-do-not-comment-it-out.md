@@ -1,4 +1,5 @@
 ---
+number: 78
 id: code/remove-debug-code-do-not-comment-it-out
 title: Remove debug code, do not comment it out
 kind: rule

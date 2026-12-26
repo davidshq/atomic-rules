@@ -1,4 +1,5 @@
 ---
+number: 225
 id: safety/cap-the-memory-of-risky-runs
 title: Cap the memory of a run that can exhaust the machine
 kind: rule

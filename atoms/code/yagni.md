@@ -1,4 +1,5 @@
 ---
+number: 98
 id: code/yagni
 title: 'YAGNI: build only what the request needs'
 kind: rule

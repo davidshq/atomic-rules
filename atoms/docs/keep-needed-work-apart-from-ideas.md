@@ -1,4 +1,5 @@
 ---
+number: 126
 id: docs/keep-needed-work-apart-from-ideas
 title: Keep needed work apart from ideas
 kind: rule

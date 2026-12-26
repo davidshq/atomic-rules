@@ -1,4 +1,5 @@
 ---
+number: 39
 id: code/every-exception-carries-its-reason
 title: Every exception to a convention carries its reason
 kind: rule

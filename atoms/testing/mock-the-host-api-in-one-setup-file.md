@@ -1,4 +1,5 @@
 ---
+number: 303
 id: testing/mock-the-host-api-in-one-setup-file
 title: Mock the host API in one setup file
 kind: rule

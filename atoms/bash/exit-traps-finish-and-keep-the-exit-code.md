@@ -1,4 +1,5 @@
 ---
+number: 4
 id: bash/exit-traps-finish-and-keep-the-exit-code
 title: An exit trap finishes its clean-up and keeps the exit code
 kind: rule

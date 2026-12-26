@@ -1,4 +1,5 @@
 ---
+number: 432
 id: web/ids-are-unique-per-instance
 title: Element ids are unique for each instance
 kind: rule

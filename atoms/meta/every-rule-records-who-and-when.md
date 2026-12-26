@@ -1,4 +1,5 @@
 ---
+number: 164
 id: meta/every-rule-records-who-and-when
 title: Every rule records who made it and when
 kind: pattern

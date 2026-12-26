@@ -1,4 +1,5 @@
 ---
+number: 81
 id: code/reuse-the-helper-that-exists
 title: Reuse the helper that already exists
 kind: rule

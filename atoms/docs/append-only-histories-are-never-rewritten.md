@@ -1,4 +1,5 @@
 ---
+number: 112
 id: docs/append-only-histories-are-never-rewritten
 title: Append-only histories are never rewritten
 kind: rule

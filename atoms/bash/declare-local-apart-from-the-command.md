@@ -1,4 +1,5 @@
 ---
+number: 3
 id: bash/declare-local-apart-from-the-command
 title: Declare a local variable apart from the command that fills it
 kind: rule

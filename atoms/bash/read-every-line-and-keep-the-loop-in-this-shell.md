@@ -1,4 +1,5 @@
 ---
+number: 13
 id: bash/read-every-line-and-keep-the-loop-in-this-shell
 title: Read every line, in a loop that runs in this shell
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 190
 id: postgres/repeat-a-partial-indexs-condition-in-the-query
 title: Repeat a partial index's condition in the query
 kind: rule

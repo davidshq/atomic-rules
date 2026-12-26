@@ -1,4 +1,5 @@
 ---
+number: 21
 id: code/a-comment-that-claims-an-invariant-names-its-test
 title: A comment that claims an invariant names its test
 kind: rule

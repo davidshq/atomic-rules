@@ -1,4 +1,5 @@
 ---
+number: 267
 id: testing/assert-outcomes-not-timer-steps
 title: Run fake timers to the end and assert the outcome
 kind: rule

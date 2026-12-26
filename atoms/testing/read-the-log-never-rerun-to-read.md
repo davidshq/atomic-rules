@@ -1,4 +1,5 @@
 ---
+number: 322
 id: testing/read-the-log-never-rerun-to-read
 title: Read a run's output from its log
 kind: rule

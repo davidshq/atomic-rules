@@ -1,4 +1,5 @@
 ---
+number: 476
 id: workflow/fix-forward-ask-before-rollback
 title: Fix a regression forward; ask before a broad rollback
 kind: rule

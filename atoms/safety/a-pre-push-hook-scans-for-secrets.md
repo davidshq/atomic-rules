@@ -1,4 +1,5 @@
 ---
+number: 222
 id: safety/a-pre-push-hook-scans-for-secrets
 title: A pre-push hook scans for secrets
 kind: guard

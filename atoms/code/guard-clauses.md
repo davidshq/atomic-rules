@@ -1,4 +1,5 @@
 ---
+number: 47
 id: code/guard-clauses
 title: 'Guard clauses: handle special cases first and return early'
 kind: rule

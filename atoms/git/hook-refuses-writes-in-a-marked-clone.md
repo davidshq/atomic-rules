@@ -1,4 +1,5 @@
 ---
+number: 146
 id: git/hook-refuses-writes-in-a-marked-clone
 title: A tracked hook refuses commits in a clone marked read-only
 kind: guard

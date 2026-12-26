@@ -1,4 +1,5 @@
 ---
+number: 191
 id: postgres/roles-that-act-can-write-the-audit-log
 title: Roles that act can write the audit log
 kind: rule

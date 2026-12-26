@@ -1,4 +1,5 @@
 ---
+number: 93
 id: code/users-see-a-plain-message-not-the-raw-error
 title: Users see a plain message, not the raw error
 kind: rule

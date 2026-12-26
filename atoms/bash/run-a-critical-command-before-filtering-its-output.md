@@ -1,4 +1,5 @@
 ---
+number: 14
 id: bash/run-a-critical-command-before-filtering-its-output
 title: Run a critical command first, then filter its output
 kind: rule

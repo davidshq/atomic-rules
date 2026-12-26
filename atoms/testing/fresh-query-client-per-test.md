@@ -1,4 +1,5 @@
 ---
+number: 289
 id: testing/fresh-query-client-per-test
 title: A fresh query client for each test
 kind: rule

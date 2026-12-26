@@ -1,4 +1,5 @@
 ---
+number: 449
 id: web/query-keys-hold-every-input
 title: A query key holds every input that changes the result
 kind: rule

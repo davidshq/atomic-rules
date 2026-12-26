@@ -1,4 +1,5 @@
 ---
+number: 438
 id: web/never-trust-the-client
 title: 'Never trust the client: the server enforces what the interface hides'
 kind: rule

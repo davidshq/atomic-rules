@@ -1,4 +1,5 @@
 ---
+number: 464
 id: workflow/ask-before-structural-churn
 title: Ask before renames, moves and broad rewrites
 kind: rule

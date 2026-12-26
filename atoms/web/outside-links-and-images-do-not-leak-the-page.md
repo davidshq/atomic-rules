@@ -1,4 +1,5 @@
 ---
+number: 445
 id: web/outside-links-and-images-do-not-leak-the-page
 title: Outside links and images do not leak the page
 kind: rule

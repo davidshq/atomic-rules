@@ -1,4 +1,5 @@
 ---
+number: 389
 id: tooling/scratch-files-only-under-the-scratch-folder
 title: Scratch files go only under the scratch folder
 kind: guard

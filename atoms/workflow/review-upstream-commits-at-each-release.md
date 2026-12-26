@@ -1,4 +1,5 @@
 ---
+number: 487
 id: workflow/review-upstream-commits-at-each-release
 title: Review the upstream project's new commits at each release
 kind: rule

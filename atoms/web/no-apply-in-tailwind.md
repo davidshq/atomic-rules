@@ -1,4 +1,5 @@
 ---
+number: 440
 id: web/no-apply-in-tailwind
 title: No @apply in Tailwind
 kind: rule

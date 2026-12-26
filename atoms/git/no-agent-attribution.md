@@ -1,4 +1,5 @@
 ---
+number: 150
 id: git/no-agent-attribution
 title: No agent attribution in commits or pull requests
 kind: rule

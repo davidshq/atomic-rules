@@ -1,4 +1,5 @@
 ---
+number: 377
 id: tooling/open-pull-requests-through-the-gate-script
 title: Open pull requests through the gate script
 kind: rule

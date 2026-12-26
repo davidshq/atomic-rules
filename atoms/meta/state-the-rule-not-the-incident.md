@@ -1,4 +1,5 @@
 ---
+number: 180
 id: meta/state-the-rule-not-the-incident
 title: State the rule, not the incident
 kind: pattern

@@ -24,9 +24,12 @@ The body is checked against the part of the "House style" in atom-format.md that
 can check: section order, ASCII punctuation, line length (errors) and word choice (warnings).
 Those are fixed by hand.
 
+Every atom has a `number` that no other atom has or had. --fix gives one to each atom without it,
+taken from atoms/next-number, which holds the first number never used.
+
 Every link to an atom in START-HERE.md, the hand-written short list, must lead to a file.
 
-Exit code 1 when an atom or START-HERE.md has an error. Warnings do not fail the run. Under GitHub
+Exit code 1 when an atom, atoms/next-number or START-HERE.md has an error. Warnings do not fail the run. Under GitHub
 Actions, errors and warnings are also printed as annotations on the files.
 
 The canonical style is what PyYAML 6.0 writes, so the checker needs PyYAML 6.0.x
@@ -54,19 +57,20 @@ SCOPES = {"universal", "stack", "personal", "repo"}
 STATUSES = {"draft", "reviewed"}
 ORIGINS = {"user", "agent", "vendored", "unknown"}
 BACKINGS = {"incident", "stated"}
-REQUIRED = ("id", "title", "kind", "summary", "scope", "status", "sources")
+REQUIRED = ("number", "id", "title", "kind", "summary", "scope", "status", "sources")
 LINK_FIELDS = ("requires", "conflicts", "related", "enforced_by")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 ATOM_LINK = re.compile(r"\]\((atoms/[^)#\s]+)")
 PARAM = re.compile(r"\{\{\s*([a-z0-9_]+)\s*\}\}")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+NEXT_NUMBER = "atoms/next-number"  # the first number never given to an atom
 SOURCES_HEADING = "\n## Sources\n"
 SOURCES_BLOCK = re.compile(r"\s*```yaml\n(.*\n)```\s*", re.S)
 
 # The canonical order of the fields, as atom-format.md lists them. A field not
 # listed here keeps its place after these.
 FIELD_ORDER = (
-    "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
+    "number", "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
     "requires", "conflicts", "related", "enforced_by", "status",
 )
 SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes", "## Further reading")
@@ -277,7 +281,9 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     warnings: list[str] = []
     for field in REQUIRED:
         if not meta.get(field):
-            errors.append(f"missing `{field}`")
+            errors.append(f"missing `{field}`" + ("; run with --fix" if field == "number" else ""))
+    if meta.get("number") and not valid_number(meta["number"]):
+        errors.append(f"`number` is {meta['number']!r}, not a whole number above 0")
     expected_id = rel[len("atoms/"):-len(".md")]
     if meta.get("id") != expected_id:
         errors.append(f"`id` is {meta.get('id')!r}, but the path says {expected_id!r}")
@@ -348,6 +354,49 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     return errors + style_errors, warnings + style_warnings
 
 
+def valid_number(value) -> bool:
+    """Say whether a value can be an atom's number."""
+    return type(value) is int and value > 0
+
+
+def read_next_number(root: Path) -> int | None:
+    """Return the first number never given to an atom, or None when the file does not say."""
+    path = root / NEXT_NUMBER
+    text = path.read_text(encoding="utf-8").strip() if path.is_file() else ""
+    return int(text) if re.fullmatch(r"[1-9][0-9]*", text) else None
+
+
+def assign_numbers(root: Path, metas: list[dict]) -> None:
+    """Number the atoms that have no number, and move atoms/next-number past every number in use."""
+    used = [meta["number"] for meta in metas if valid_number(meta.get("number"))]
+    before = read_next_number(root)
+    following = max([before or 1, *(number + 1 for number in used)])
+    for meta in metas:
+        if meta.get("number") is None:
+            meta["number"] = following
+            following += 1
+    if following != before:
+        (root / NEXT_NUMBER).write_text(f"{following}\n", encoding="utf-8")
+
+
+def check_numbers(root: Path, atoms: dict[str, dict]) -> list[tuple[str, str]]:
+    """Return (file, message) for each number used twice, and for a wrong atoms/next-number."""
+    owners: dict[int, list[str]] = {}
+    for atom_id, meta in atoms.items():
+        if valid_number(meta.get("number")):
+            owners.setdefault(meta["number"], []).append(atom_id)
+    found = [(f"atoms/{atom_id}.md", f"`number` {number} is also used by "
+              f"{', '.join(i for i in ids if i != atom_id)}; delete the line from the newer atom and "
+              "run with --fix")
+             for number, ids in owners.items() if len(ids) > 1 for atom_id in ids]
+    following = read_next_number(root)
+    if following is None:
+        found.append((NEXT_NUMBER, "missing, or not a whole number above 0; restore it from git"))
+    elif owners and following <= max(owners):
+        found.append((NEXT_NUMBER, f"is {following}, but {max(owners)} is in use; run with --fix"))
+    return found
+
+
 def source_repos(meta: dict) -> set[str]:
     """Return the repos an atom names as its sources."""
     return {str(s["repo"]) for s in meta.get("sources") or [] if isinstance(s, dict) and s.get("repo")}
@@ -363,7 +412,7 @@ def render_index(atoms: dict[str, dict]) -> str:
         "",
         "Written by `check_library.py`. Do not edit by hand.",
         "",
-        f"{len(atoms)} atoms.",
+        f"{len(atoms)} atoms. The number in parentheses after a summary is the atom's own, and never changes.",
         "",
     ]
     shared = [i for i in sorted(atoms) if atoms[i].get("scope") != "repo"]
@@ -375,7 +424,7 @@ def render_index(atoms: dict[str, dict]) -> str:
             domain = head
             out += ["", f"## {domain}", ""]
         repos = source_repos(meta)
-        facts = [str(meta.get("kind")), str(meta.get("scope"))]
+        facts = [str(meta.get("number")), str(meta.get("kind")), str(meta.get("scope"))]
         if meta.get("applies_to"):
             facts.append("+".join(map(str, meta["applies_to"])))
         facts.append(f"{len(repos)} repo{'s' if len(repos) != 1 else ''}")
@@ -406,7 +455,7 @@ def render_index(atoms: dict[str, dict]) -> str:
         out += ["", f"### {repo}", ""]
         for atom_id in by_repo[repo]:
             meta = atoms[atom_id]
-            facts = [str(meta.get("kind"))]
+            facts = [str(meta.get("number")), str(meta.get("kind"))]
             if meta.get("applies_to"):
                 facts.append("+".join(map(str, meta["applies_to"])))
             if meta.get("status") == "draft":
@@ -446,9 +495,11 @@ def main() -> int:
     atoms: dict[str, dict] = {}
     bad: set[str] = set()
     problems: list[tuple[str, str, str]] = []  # (level, file, message)
-    for path in sorted(folder.rglob("*.md")):
+    loaded = [(path, *load(path)) for path in sorted(folder.rglob("*.md"))]
+    if args.fix:
+        assign_numbers(args.root, [meta for _, meta, _, _ in loaded if meta is not None])
+    for path, meta, body, error in loaded:
         rel = path.relative_to(args.root).as_posix()
-        meta, body, error = load(path)
         if meta is None:
             problems.append(("error", rel, error))
             bad.add(rel)
@@ -479,6 +530,10 @@ def main() -> int:
                     problems.append(("error", f"atoms/{atom_id}.md",
                                      f"`{field}` names {target!r}, which does not exist"))
                     bad.add(f"atoms/{atom_id}.md")
+
+    for rel, message in check_numbers(args.root, atoms):
+        problems.append(("error", rel, message))
+        bad.add(rel)
 
     for message in check_start_here(args.root):
         problems.append(("error", "START-HERE.md", message))

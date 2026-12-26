@@ -1,4 +1,5 @@
 ---
+number: 350
 id: testing/three-tiers-of-checks
 title: Three tiers of checks, each at its own moment
 kind: rule

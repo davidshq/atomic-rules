@@ -1,4 +1,5 @@
 ---
+number: 169
 id: meta/load-key-definitions-at-session-start
 title: Load key definitions at the start of a session
 kind: pattern

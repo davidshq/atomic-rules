@@ -1,4 +1,5 @@
 ---
+number: 45
 id: code/graceful-shutdown
 title: 'Graceful shutdown: on a signal, clean up and then exit'
 kind: rule

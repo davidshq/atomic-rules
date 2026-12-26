@@ -1,4 +1,5 @@
 ---
+number: 278
 id: testing/cover-a-change-with-the-right-tests
 title: Cover a change with the right tests
 kind: procedure

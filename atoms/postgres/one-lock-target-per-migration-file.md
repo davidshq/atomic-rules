@@ -1,4 +1,5 @@
 ---
+number: 189
 id: postgres/one-lock-target-per-migration-file
 title: One lock target per migration file
 kind: rule

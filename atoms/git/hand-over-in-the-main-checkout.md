@@ -1,4 +1,5 @@
 ---
+number: 145
 id: git/hand-over-in-the-main-checkout
 title: Hand work over in the repo's own checkout, one piece at a time
 kind: rule

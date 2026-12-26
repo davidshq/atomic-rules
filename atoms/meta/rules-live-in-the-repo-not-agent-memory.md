@@ -1,4 +1,5 @@
 ---
+number: 176
 id: meta/rules-live-in-the-repo-not-agent-memory
 title: Rules live in the repo, not in the agent's memory
 kind: rule

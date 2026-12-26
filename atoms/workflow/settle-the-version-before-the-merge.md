@@ -1,4 +1,5 @@
 ---
+number: 489
 id: workflow/settle-the-version-before-the-merge
 title: Settle the version before the merge starts
 kind: rule

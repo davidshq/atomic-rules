@@ -1,4 +1,5 @@
 ---
+number: 420
 id: web/clear-stored-auth-on-sign-out
 title: Clear stored auth state on sign-out and failed refresh
 kind: rule

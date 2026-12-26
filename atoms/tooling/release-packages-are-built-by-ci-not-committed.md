@@ -1,4 +1,5 @@
 ---
+number: 384
 id: tooling/release-packages-are-built-by-ci-not-committed
 title: Release packages are built by CI, not committed
 kind: rule

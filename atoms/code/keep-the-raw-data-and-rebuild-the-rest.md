@@ -1,4 +1,5 @@
 ---
+number: 50
 id: code/keep-the-raw-data-and-rebuild-the-rest
 title: Keep the raw data and rebuild the rest
 kind: pattern

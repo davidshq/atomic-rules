@@ -1,4 +1,5 @@
 ---
+number: 300
 id: testing/mark-slow-tests-and-leave-them-out-of-quick-runs
 title: Mark slow tests and leave them out of quick runs
 kind: rule

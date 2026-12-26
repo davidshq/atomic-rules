@@ -1,4 +1,5 @@
 ---
+number: 320
 id: testing/prove-idle-before-asserting-nothing-happened
 title: Prove the system is idle before asserting that nothing happened
 kind: rule

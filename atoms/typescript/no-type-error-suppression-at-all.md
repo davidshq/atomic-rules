@@ -1,4 +1,5 @@
 ---
+number: 408
 id: typescript/no-type-error-suppression-at-all
 title: No suppression of type errors at all
 kind: rule

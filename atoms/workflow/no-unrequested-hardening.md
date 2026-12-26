@@ -1,4 +1,5 @@
 ---
+number: 482
 id: workflow/no-unrequested-hardening
 title: No defensive changes nobody asked for
 kind: rule

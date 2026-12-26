@@ -1,4 +1,5 @@
 ---
+number: 178
 id: meta/state-each-rule-once
 title: 'Single source of truth for rules: state each once, and link to it elsewhere'
 kind: rule

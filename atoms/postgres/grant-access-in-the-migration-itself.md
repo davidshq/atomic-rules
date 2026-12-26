@@ -1,4 +1,5 @@
 ---
+number: 186
 id: postgres/grant-access-in-the-migration-itself
 title: Grant access in the migration itself
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 140
 id: git/bulk-reformat-in-its-own-commit
 title: A bulk reformat is its own commit, listed for blame to skip
 kind: rule

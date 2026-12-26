@@ -1,4 +1,5 @@
 ---
+number: 55
 id: code/no-dead-code
 title: 'Leave no dead code: delete what your change leaves unused'
 kind: rule

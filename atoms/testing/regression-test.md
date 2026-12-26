@@ -1,4 +1,5 @@
 ---
+number: 324
 id: testing/regression-test
 title: 'Regression test: a fix lands with a test that fails without it'
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 288
 id: testing/focused-tests-fail-lint
 title: Focused tests fail lint
 kind: guard

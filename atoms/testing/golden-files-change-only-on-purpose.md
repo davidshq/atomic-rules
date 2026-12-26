@@ -1,4 +1,5 @@
 ---
+number: 290
 id: testing/golden-files-change-only-on-purpose
 title: Golden files change only on purpose
 kind: rule

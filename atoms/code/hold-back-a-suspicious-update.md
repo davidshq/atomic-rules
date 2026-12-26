@@ -1,4 +1,5 @@
 ---
+number: 48
 id: code/hold-back-a-suspicious-update
 title: Hold back a suspicious update
 kind: rule

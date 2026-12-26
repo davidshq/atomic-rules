@@ -1,4 +1,5 @@
 ---
+number: 435
 id: web/native-elements-before-aria
 title: Native elements before ARIA
 kind: rule

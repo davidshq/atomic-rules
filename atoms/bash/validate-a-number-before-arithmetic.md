@@ -1,4 +1,5 @@
 ---
+number: 18
 id: bash/validate-a-number-before-arithmetic
 title: Check that a value is a number before doing arithmetic with it
 kind: rule

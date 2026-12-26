@@ -1,4 +1,5 @@
 ---
+number: 38
 id: code/errors-keep-their-cause-and-are-never-swallowed
 title: Errors keep their cause and are never swallowed
 kind: rule

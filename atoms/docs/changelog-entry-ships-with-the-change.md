@@ -1,4 +1,5 @@
 ---
+number: 115
 id: docs/changelog-entry-ships-with-the-change
 title: The changelog entry ships with the change
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 11
 id: bash/no-bare-tests-or-increments-under-set-e
 title: No bare tests or increments under set -e
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 15
 id: bash/scheduled-scripts-do-not-rely-on-path
 title: Scheduled scripts do not rely on the login PATH
 kind: rule

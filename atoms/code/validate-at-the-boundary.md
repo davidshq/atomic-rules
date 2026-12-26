@@ -1,4 +1,5 @@
 ---
+number: 94
 id: code/validate-at-the-boundary
 title: 'Validate at the boundary: check outside data where it enters the program'
 kind: rule

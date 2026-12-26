@@ -1,4 +1,5 @@
 ---
+number: 132
 id: docs/records-live-in-the-repo-they-describe
 title: Records live in the repo they describe
 kind: rule

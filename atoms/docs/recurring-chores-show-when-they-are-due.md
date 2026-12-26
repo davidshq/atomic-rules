@@ -1,4 +1,5 @@
 ---
+number: 133
 id: docs/recurring-chores-show-when-they-are-due
 title: Recurring chores show when they are due
 kind: rule

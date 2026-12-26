@@ -1,4 +1,5 @@
 ---
+number: 392
 id: tooling/stamp-each-build
 title: Each build carries its commit and build time
 kind: rule

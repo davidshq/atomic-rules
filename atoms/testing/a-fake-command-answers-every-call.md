@@ -1,4 +1,5 @@
 ---
+number: 265
 id: testing/a-fake-command-answers-every-call
 title: A fake command answers every call
 kind: rule

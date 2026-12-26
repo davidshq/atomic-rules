@@ -1,4 +1,5 @@
 ---
+number: 371
 id: tooling/no-backslash-text-through-the-shell
 title: Text with backslashes does not go through the shell
 kind: rule

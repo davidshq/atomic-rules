@@ -1,4 +1,5 @@
 ---
+number: 154
 id: git/refuse-plain-move-or-delete-of-tracked-files
 title: Refuse a plain move or delete of a tracked file
 kind: guard

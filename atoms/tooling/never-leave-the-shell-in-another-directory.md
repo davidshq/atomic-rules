@@ -1,4 +1,5 @@
 ---
+number: 370
 id: tooling/never-leave-the-shell-in-another-directory
 title: Never leave the shell parked in another directory
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 318
 id: testing/property-tests-for-crisp-invariants
 title: Property-based tests for pure code with a crisp invariant
 kind: rule

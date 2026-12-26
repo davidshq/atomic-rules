@@ -1,4 +1,5 @@
 ---
+number: 162
 id: meta/each-style-rule-names-an-example
 title: Each style rule names an example in the code
 kind: pattern

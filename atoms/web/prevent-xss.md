@@ -1,4 +1,5 @@
 ---
+number: 448
 id: web/prevent-xss
 title: 'Prevent XSS: never put untrusted text into HTML'
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 338
 id: testing/smoke-test-the-app-after-a-dependency-bump
 title: Smoke-test the running app after a dependency bump
 kind: rule

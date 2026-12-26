@@ -8,6 +8,7 @@ check, and writes `INDEX.md`. The rest of the house style is for whoever writes 
 
 ````markdown
 ---
+number: 153
 id: git/read-the-diff-before-describing-it
 title: Read the diff before describing it
 kind: rule
@@ -66,6 +67,7 @@ like, then run `--fix`.
 
 | field | required | meaning |
 |---|---|---|
+| `number` | yes | The atom's permanent number. Leave it out of a new atom: `--fix` fills in the next one from `atoms/next-number`. Never change it or give it to another atom, not even after its atom is deleted. |
 | `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). |
 | `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. When the rule is a well-known principle, start with its popular name and a colon ("YAGNI: build only what the request needs"). If the name is broader than the rule, use a tag instead. |
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
@@ -199,8 +201,8 @@ the checker if it checks it, then in every atom, all in one change.
 - A review finishes one atom at a time: write its decided changes and links into the file before
   starting on the next atom.
 
-Ids and param names are not restyled once published, because adopters' manifests name them. Only the
-library's owner decides an exception.
+Param names are not restyled once published, because adopters' manifests name them. An id may change: a
+manifest that gives the atom's `number` still finds it.
 
 ## A guard that carries code
 
@@ -225,5 +227,5 @@ When an atom fits both a topic and a stack that has a domain:
   client is in `supabase`.
 
 `INDEX.md` also lists the atoms by each value of `applies_to`, so a stack's atoms can be found whatever
-their domain. Moving an atom changes its `id` and breaks the manifests that list it, so move one only for
-a good reason, and update every reference to it.
+their domain. Moving an atom changes its `id`, so move one only for a good reason, and update every
+reference to it. Its `number` stays.

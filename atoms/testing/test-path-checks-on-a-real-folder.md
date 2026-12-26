@@ -1,4 +1,5 @@
 ---
+number: 345
 id: testing/test-path-checks-on-a-real-folder
 title: Test path checks on a real folder
 kind: rule

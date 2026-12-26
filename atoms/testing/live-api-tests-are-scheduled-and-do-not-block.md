@@ -1,4 +1,5 @@
 ---
+number: 296
 id: testing/live-api-tests-are-scheduled-and-do-not-block
 title: Tests against a live outside API are scheduled and do not block
 kind: guard

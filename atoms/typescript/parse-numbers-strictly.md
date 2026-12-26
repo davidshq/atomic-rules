@@ -1,4 +1,5 @@
 ---
+number: 409
 id: typescript/parse-numbers-strictly
 title: Parse numbers from users strictly
 kind: rule

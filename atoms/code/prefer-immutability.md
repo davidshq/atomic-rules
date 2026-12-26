@@ -1,4 +1,5 @@
 ---
+number: 70
 id: code/prefer-immutability
 title: 'Prefer immutability: make a new value instead of changing an existing one'
 kind: rule

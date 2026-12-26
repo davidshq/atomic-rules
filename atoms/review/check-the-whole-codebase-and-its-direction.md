@@ -1,4 +1,5 @@
 ---
+number: 210
 id: review/check-the-whole-codebase-and-its-direction
 title: Review the whole codebase and its direction
 kind: procedure

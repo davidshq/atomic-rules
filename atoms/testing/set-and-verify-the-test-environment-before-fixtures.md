@@ -1,4 +1,5 @@
 ---
+number: 334
 id: testing/set-and-verify-the-test-environment-before-fixtures
 title: Set and verify the test environment before loading fixtures
 kind: rule

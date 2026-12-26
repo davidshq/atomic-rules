@@ -1,4 +1,5 @@
 ---
+number: 387
 id: tooling/scan-for-stray-control-bytes
 title: Scan tracked files for stray control bytes
 kind: guard

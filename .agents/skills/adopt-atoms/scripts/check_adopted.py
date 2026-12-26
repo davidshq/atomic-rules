@@ -60,7 +60,8 @@ def check_files(root: Path) -> tuple[list[str], set[Path], set[str]]:
     index_text = index.read_text(encoding="utf-8") if index.is_file() else ""
 
     manifest = yaml.safe_load((agents / "atoms.yaml").read_text(encoding="utf-8"))
-    ids = [entry["id"] if isinstance(entry, dict) else entry for entry in manifest["atoms"]]
+    # An entry is "<number> <id>", or the id alone.
+    ids = [(entry["id"] if isinstance(entry, dict) else entry).split()[-1] for entry in manifest["atoms"]]
     for atom in ids:
         rule = agents / "atoms" / f"{atom}.md"
         skill = agents / "skills" / atom.split("/")[-1] / "SKILL.md"

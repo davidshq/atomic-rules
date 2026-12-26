@@ -1,4 +1,5 @@
 ---
+number: 1
 id: bash/a-counter-that-restarts-gets-a-new-baseline
 title: A counter that restarts gets a new baseline
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 396
 id: tooling/throwaway-screenshots-go-in-an-ignored-folder
 title: Throwaway screenshots go in an ignored folder
 kind: rule

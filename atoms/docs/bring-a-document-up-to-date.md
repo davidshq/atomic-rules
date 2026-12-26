@@ -1,4 +1,5 @@
 ---
+number: 114
 id: docs/bring-a-document-up-to-date
 title: Bring a document up to date with the code
 kind: procedure

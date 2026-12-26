@@ -1,4 +1,5 @@
 ---
+number: 110
 id: database/write-and-check-a-migration
 title: Write a migration and check it from an empty database
 kind: procedure

@@ -1,4 +1,5 @@
 ---
+number: 207
 id: review/ask-for-premises-before-judging
 title: Ask for the premises a verdict rests on; do not assume them
 kind: rule

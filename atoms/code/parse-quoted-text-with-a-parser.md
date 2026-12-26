@@ -1,4 +1,5 @@
 ---
+number: 67
 id: code/parse-quoted-text-with-a-parser
 title: Parse quoted text with a parser, not a pattern
 kind: rule

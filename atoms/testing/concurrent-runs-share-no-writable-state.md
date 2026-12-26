@@ -1,4 +1,5 @@
 ---
+number: 276
 id: testing/concurrent-runs-share-no-writable-state
 title: Concurrent test runs share no writable state
 kind: rule

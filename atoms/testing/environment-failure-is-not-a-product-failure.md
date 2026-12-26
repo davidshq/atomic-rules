@@ -1,4 +1,5 @@
 ---
+number: 282
 id: testing/environment-failure-is-not-a-product-failure
 title: A known environment fault is reported as "not tested"
 kind: rule

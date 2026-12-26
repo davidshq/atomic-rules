@@ -1,4 +1,5 @@
 ---
+number: 341
 id: testing/test-device-output-through-a-recording-backend
 title: Test device output through a recording backend
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 239
 id: safety/one-writable-checkout-per-branch
 title: One writable checkout per branch
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 443
 id: web/only-the-data-layer-calls-the-backend
 title: Only the data layer calls the backend
 kind: rule

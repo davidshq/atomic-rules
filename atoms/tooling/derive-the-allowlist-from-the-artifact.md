@@ -1,4 +1,5 @@
 ---
+number: 360
 id: tooling/derive-the-allowlist-from-the-artifact
 title: Derive the allowlist from the artifact it governs
 kind: guard

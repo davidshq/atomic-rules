@@ -1,4 +1,5 @@
 ---
+number: 434
 id: web/list-state-survives-the-detail-page
 title: A list keeps its state when the user comes back from a detail page
 kind: rule

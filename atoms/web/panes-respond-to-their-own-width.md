@@ -1,4 +1,5 @@
 ---
+number: 446
 id: web/panes-respond-to-their-own-width
 title: Panes respond to their own width
 kind: rule

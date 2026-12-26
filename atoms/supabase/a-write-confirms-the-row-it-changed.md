@@ -1,4 +1,5 @@
 ---
+number: 257
 id: supabase/a-write-confirms-the-row-it-changed
 title: A write confirms the row it changed
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 109
 id: database/promote-a-schema-change-to-production
 title: Promote a schema change to production
 kind: procedure

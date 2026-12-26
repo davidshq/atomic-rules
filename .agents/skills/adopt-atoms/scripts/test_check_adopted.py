@@ -39,6 +39,10 @@ class CheckFiles(unittest.TestCase):
         self.assertEqual(len(rules), 4)
         self.assertEqual(skills, {"steps"})
 
+    def test_entries_may_give_the_number(self):
+        self.write(".agents/atoms.yaml", "atoms:\n  - 12 git/one\n  - id: 7 git/steps\n")
+        self.assertEqual(check_files(self.root)[0], [])
+
     def test_rule_file_missing(self):
         (self.root / ".agents/atoms/git/one.md").unlink()
         self.assert_problem("git/one is in the manifest but is not rendered")

@@ -1,4 +1,5 @@
 ---
+number: 211
 id: review/findings-first-by-severity
 title: A review leads with its findings, most severe first
 kind: rule

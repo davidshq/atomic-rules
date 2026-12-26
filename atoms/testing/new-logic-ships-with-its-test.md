@@ -1,4 +1,5 @@
 ---
+number: 311
 id: testing/new-logic-ships-with-its-test
 title: New logic ships with its test, in the same pull request
 kind: rule

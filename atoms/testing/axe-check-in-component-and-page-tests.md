@@ -1,4 +1,5 @@
 ---
+number: 269
 id: testing/axe-check-in-component-and-page-tests
 title: An automated accessibility check in component and page tests
 kind: guard

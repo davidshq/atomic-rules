@@ -1,4 +1,5 @@
 ---
+number: 286
 id: testing/fix-failing-tests-one-at-a-time
 title: Fix failing tests one at a time
 kind: rule

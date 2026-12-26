@@ -1,4 +1,5 @@
 ---
+number: 170
 id: meta/one-rules-file-imported-per-tool
 title: One rules file, imported by each tool's own file
 kind: pattern

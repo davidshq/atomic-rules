@@ -1,4 +1,5 @@
 ---
+number: 500
 id: writing/ascii-only
 title: Use only ASCII characters
 kind: rule

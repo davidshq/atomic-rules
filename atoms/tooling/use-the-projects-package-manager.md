@@ -1,4 +1,5 @@
 ---
+number: 398
 id: tooling/use-the-projects-package-manager
 title: Use the project's package manager, and only that one
 kind: rule

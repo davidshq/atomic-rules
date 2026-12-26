@@ -1,4 +1,5 @@
 ---
+number: 453
 id: web/send-the-basic-security-headers
 title: Send the basic security headers
 kind: rule

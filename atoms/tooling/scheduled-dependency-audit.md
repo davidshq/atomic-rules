@@ -1,4 +1,5 @@
 ---
+number: 388
 id: tooling/scheduled-dependency-audit
 title: A scheduled audit of the dependencies
 kind: guard

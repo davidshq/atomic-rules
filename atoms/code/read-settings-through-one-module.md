@@ -1,4 +1,5 @@
 ---
+number: 72
 id: code/read-settings-through-one-module
 title: Read settings through one module
 kind: rule

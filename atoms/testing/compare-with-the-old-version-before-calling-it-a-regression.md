@@ -1,4 +1,5 @@
 ---
+number: 275
 id: testing/compare-with-the-old-version-before-calling-it-a-regression
 title: Compare with the old version before calling it a regression
 kind: rule

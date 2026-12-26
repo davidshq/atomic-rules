@@ -1,4 +1,5 @@
 ---
+number: 494
 id: workflow/two-fix-rounds-then-rethink
 title: After two rounds of fixes, stop patching
 kind: rule

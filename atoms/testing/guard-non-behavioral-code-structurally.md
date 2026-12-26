@@ -1,4 +1,5 @@
 ---
+number: 291
 id: testing/guard-non-behavioral-code-structurally
 title: Guard code that changes no result with a structural check
 kind: rule

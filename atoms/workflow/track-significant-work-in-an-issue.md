@@ -1,4 +1,5 @@
 ---
+number: 493
 id: workflow/track-significant-work-in-an-issue
 title: Track significant work in an issue
 kind: rule

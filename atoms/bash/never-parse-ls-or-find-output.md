@@ -1,4 +1,5 @@
 ---
+number: 10
 id: bash/never-parse-ls-or-find-output
 title: Never use printed file names as a list
 kind: rule

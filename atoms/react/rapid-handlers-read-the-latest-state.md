@@ -1,4 +1,5 @@
 ---
+number: 203
 id: react/rapid-handlers-read-the-latest-state
 title: Rapid handlers read the latest state
 kind: rule

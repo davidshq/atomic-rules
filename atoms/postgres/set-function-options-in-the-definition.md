@@ -1,4 +1,5 @@
 ---
+number: 192
 id: postgres/set-function-options-in-the-definition
 title: Set function options in the definition, never by ALTER
 kind: rule

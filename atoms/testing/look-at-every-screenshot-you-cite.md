@@ -1,4 +1,5 @@
 ---
+number: 297
 id: testing/look-at-every-screenshot-you-cite
 title: Look at every screenshot you cite
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 382
 id: tooling/read-ci-failures-from-the-summary-first
 title: Read CI failures from the summary first
 kind: procedure

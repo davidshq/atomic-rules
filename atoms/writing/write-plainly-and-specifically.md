@@ -1,4 +1,5 @@
 ---
+number: 507
 id: writing/write-plainly-and-specifically
 title: Write plainly and specifically
 kind: rule

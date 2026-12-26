@@ -1,4 +1,5 @@
 ---
+number: 337
 id: testing/skip-and-say-so-when-the-test-service-is-missing
 title: Skip and say so when the test service is missing
 kind: rule

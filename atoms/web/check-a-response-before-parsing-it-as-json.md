@@ -1,4 +1,5 @@
 ---
+number: 418
 id: web/check-a-response-before-parsing-it-as-json
 title: Check a response before parsing it as JSON
 kind: rule

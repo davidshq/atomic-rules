@@ -1,4 +1,5 @@
 ---
+number: 277
 id: testing/confirm-a-red-before-blaming-the-code
 title: Confirm a red before blaming the code
 kind: rule

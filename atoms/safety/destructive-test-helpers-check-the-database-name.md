@@ -1,4 +1,5 @@
 ---
+number: 230
 id: safety/destructive-test-helpers-check-the-database-name
 title: Destructive test helpers check the database name first
 kind: guard

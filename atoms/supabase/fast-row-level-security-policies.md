@@ -1,4 +1,5 @@
 ---
+number: 260
 id: supabase/fast-row-level-security-policies
 title: Write row-level security policies that stay fast
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 249
 id: safety/verify-the-backup-on-disk-before-a-production-change
 title: Verify the backup on disk before a production change
 kind: procedure

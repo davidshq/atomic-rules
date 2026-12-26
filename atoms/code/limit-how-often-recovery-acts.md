@@ -1,4 +1,5 @@
 ---
+number: 51
 id: code/limit-how-often-recovery-acts
 title: Limit how often a program restarts a service by itself
 kind: rule

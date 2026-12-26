@@ -1,4 +1,5 @@
 ---
+number: 79
 id: code/report-a-repeated-problem-once
 title: Report a repeated problem once
 kind: rule

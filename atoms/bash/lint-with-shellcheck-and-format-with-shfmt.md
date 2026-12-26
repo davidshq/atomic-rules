@@ -1,4 +1,5 @@
 ---
+number: 8
 id: bash/lint-with-shellcheck-and-format-with-shfmt
 title: ShellCheck and shfmt settle Bash style
 kind: rule

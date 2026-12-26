@@ -1,4 +1,5 @@
 ---
+number: 485
 id: workflow/proposals-state-their-non-goals
 title: A proposal states its non-goals
 kind: rule

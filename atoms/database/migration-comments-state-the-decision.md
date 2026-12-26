@@ -1,4 +1,5 @@
 ---
+number: 104
 id: database/migration-comments-state-the-decision
 title: Migration comments state the decision, not the story
 kind: rule

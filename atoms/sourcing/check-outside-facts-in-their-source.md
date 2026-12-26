@@ -1,4 +1,5 @@
 ---
+number: 252
 id: sourcing/check-outside-facts-in-their-source
 title: Check outside facts that a recommendation rests on
 kind: rule

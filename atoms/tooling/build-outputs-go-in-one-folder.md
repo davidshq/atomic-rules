@@ -1,4 +1,5 @@
 ---
+number: 359
 id: tooling/build-outputs-go-in-one-folder
 title: Build outputs go in one folder
 kind: rule

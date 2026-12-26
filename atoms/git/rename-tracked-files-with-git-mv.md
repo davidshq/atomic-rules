@@ -1,4 +1,5 @@
 ---
+number: 155
 id: git/rename-tracked-files-with-git-mv
 title: Move tracked files with git mv
 kind: rule

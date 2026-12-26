@@ -1,4 +1,5 @@
 ---
+number: 310
 id: testing/never-weaken-a-check-to-make-it-pass
 title: Never weaken a check to make it pass
 kind: rule

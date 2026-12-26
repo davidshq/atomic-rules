@@ -1,4 +1,5 @@
 ---
+number: 53
 id: code/mark-review-only-comments
 title: Mark comments meant only for the reviewer, and remove them before merge
 kind: rule

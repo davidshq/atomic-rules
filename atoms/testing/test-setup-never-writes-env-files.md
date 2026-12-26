@@ -1,4 +1,5 @@
 ---
+number: 346
 id: testing/test-setup-never-writes-env-files
 title: Test setup never writes environment files
 kind: rule

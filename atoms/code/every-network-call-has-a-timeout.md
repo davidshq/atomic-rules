@@ -1,4 +1,5 @@
 ---
+number: 40
 id: code/every-network-call-has-a-timeout
 title: Every network call has a timeout
 kind: rule

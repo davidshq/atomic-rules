@@ -1,4 +1,5 @@
 ---
+number: 501
 id: writing/commit-messages-say-what-and-why
 title: A commit message says what changed and why
 kind: rule

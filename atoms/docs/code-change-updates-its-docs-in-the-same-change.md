@@ -1,4 +1,5 @@
 ---
+number: 116
 id: docs/code-change-updates-its-docs-in-the-same-change
 title: A code change updates the reference documentation in the same change
 kind: rule

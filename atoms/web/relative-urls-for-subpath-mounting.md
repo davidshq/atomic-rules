@@ -1,4 +1,5 @@
 ---
+number: 451
 id: web/relative-urls-for-subpath-mounting
 title: Generated URLs keep working when the app lives under a subpath
 kind: rule

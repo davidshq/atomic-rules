@@ -1,4 +1,5 @@
 ---
+number: 227
 id: safety/check-other-sessions-before-resetting-shared-state
 title: Check for other sessions before resetting shared state
 kind: rule

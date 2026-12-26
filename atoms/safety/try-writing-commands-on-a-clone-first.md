@@ -1,4 +1,5 @@
 ---
+number: 248
 id: safety/try-writing-commands-on-a-clone-first
 title: Try writing commands on a clone of the live data first
 kind: rule

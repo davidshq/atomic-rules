@@ -1,4 +1,5 @@
 ---
+number: 450
 id: web/refetch-when-a-live-event-arrives
 title: Refetch when a live event arrives
 kind: rule

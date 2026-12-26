@@ -1,4 +1,5 @@
 ---
+number: 234
 id: safety/name-the-production-database-even-when-it-is-local
 title: Name the production database, even when it is local
 kind: rule

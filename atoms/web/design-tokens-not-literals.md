@@ -1,4 +1,5 @@
 ---
+number: 422
 id: web/design-tokens-not-literals
 title: Use the design's variables and utilities, not literal values
 kind: rule

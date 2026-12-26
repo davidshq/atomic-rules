@@ -1,4 +1,5 @@
 ---
+number: 354
 id: testing/wait-on-state-and-freeze-the-clock
 title: Wait on state, and freeze the clock
 kind: rule

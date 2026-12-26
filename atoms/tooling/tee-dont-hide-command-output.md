@@ -1,4 +1,5 @@
 ---
+number: 395
 id: tooling/tee-dont-hide-command-output
 title: Keep command output where the user can see it
 kind: rule

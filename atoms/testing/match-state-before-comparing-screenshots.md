@@ -1,4 +1,5 @@
 ---
+number: 301
 id: testing/match-state-before-comparing-screenshots
 title: Match the state before comparing screenshots
 kind: rule

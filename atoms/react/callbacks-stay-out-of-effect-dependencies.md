@@ -1,4 +1,5 @@
 ---
+number: 200
 id: react/callbacks-stay-out-of-effect-dependencies
 title: Callbacks stay out of effect dependencies
 kind: rule

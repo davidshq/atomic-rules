@@ -1,4 +1,5 @@
 ---
+number: 316
 id: testing/offer-a-signed-in-view-of-the-change
 title: Offer the user a signed-in view of the change
 kind: rule

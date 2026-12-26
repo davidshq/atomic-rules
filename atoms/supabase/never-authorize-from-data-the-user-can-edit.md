@@ -1,4 +1,5 @@
 ---
+number: 261
 id: supabase/never-authorize-from-data-the-user-can-edit
 title: Never authorize from data the user can edit
 kind: rule

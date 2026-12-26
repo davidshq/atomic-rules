@@ -1,4 +1,5 @@
 ---
+number: 258
 id: supabase/ask-the-server-who-the-user-is-before-sensitive-work
 title: Ask the server who the user is before sensitive work
 kind: rule

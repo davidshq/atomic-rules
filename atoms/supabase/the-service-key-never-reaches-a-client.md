@@ -1,4 +1,5 @@
 ---
+number: 264
 id: supabase/the-service-key-never-reaches-a-client
 title: The service key never reaches a client
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 66
 id: code/outside-ids-are-a-cache-not-an-identity
 title: Another program's ids are a cache, not an identity
 kind: rule

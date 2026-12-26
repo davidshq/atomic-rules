@@ -1,4 +1,5 @@
 ---
+number: 106
 id: database/migrations-harden-when-another-database-runs-them
 title: A migration hardens once another database has run it
 kind: rule

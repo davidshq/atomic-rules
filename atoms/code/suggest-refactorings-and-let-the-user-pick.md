@@ -1,4 +1,5 @@
 ---
+number: 90
 id: code/suggest-refactorings-and-let-the-user-pick
 title: Suggest refactorings and let the user pick
 kind: procedure

@@ -1,4 +1,5 @@
 ---
+number: 391
 id: tooling/shape-commands-to-match-the-allow-list
 title: Shape commands to match the approved permission rule
 kind: rule

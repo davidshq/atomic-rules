@@ -1,4 +1,5 @@
 ---
+number: 105
 id: database/migrations-are-immutable-once-created
 title: A migration file is immutable once it exists
 kind: rule

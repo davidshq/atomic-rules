@@ -1,4 +1,5 @@
 ---
+number: 506
 id: writing/use-todays-date-from-the-system
 title: Take today's date from the system
 kind: rule

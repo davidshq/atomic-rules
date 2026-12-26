@@ -1,4 +1,5 @@
 ---
+number: 36
 id: code/doc-comments-say-what-the-name-does-not
 title: A doc comment says what the name does not
 kind: rule

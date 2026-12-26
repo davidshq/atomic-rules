@@ -1,4 +1,5 @@
 ---
+number: 298
 id: testing/manual-checklists-are-a-regression-suite
 title: Manual checklists are a regression suite
 kind: rule

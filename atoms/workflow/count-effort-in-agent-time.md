@@ -1,4 +1,5 @@
 ---
+number: 468
 id: workflow/count-effort-in-agent-time
 title: Count effort in the agent's time, not a person's
 kind: rule

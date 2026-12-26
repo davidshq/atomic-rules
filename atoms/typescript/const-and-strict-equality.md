@@ -1,4 +1,5 @@
 ---
+number: 402
 id: typescript/const-and-strict-equality
 title: const by default, strict equality always
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 323
 id: testing/record-only-the-coverage-actually-run
 title: Record only the coverage actually run
 kind: rule

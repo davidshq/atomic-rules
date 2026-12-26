@@ -1,4 +1,5 @@
 ---
+number: 279
 id: testing/development-runs-use-a-scratch-store
 title: Development runs use a scratch store
 kind: rule

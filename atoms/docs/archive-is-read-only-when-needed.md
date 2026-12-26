@@ -1,4 +1,5 @@
 ---
+number: 113
 id: docs/archive-is-read-only-when-needed
 title: The archive is read only when needed, and edited only with a yes
 kind: rule

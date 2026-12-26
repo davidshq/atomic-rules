@@ -1,4 +1,5 @@
 ---
+number: 490
 id: workflow/start-each-session-from-the-status-file
 title: Start each session from the status file
 kind: rule

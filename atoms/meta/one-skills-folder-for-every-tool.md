@@ -1,4 +1,5 @@
 ---
+number: 171
 id: meta/one-skills-folder-for-every-tool
 title: One skills folder, shared by every tool
 kind: pattern

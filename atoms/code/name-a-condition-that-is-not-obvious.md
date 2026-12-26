@@ -1,4 +1,5 @@
 ---
+number: 54
 id: code/name-a-condition-that-is-not-obvious
 title: Name a condition that is not obvious
 kind: rule

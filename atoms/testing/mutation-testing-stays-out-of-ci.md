@@ -1,4 +1,5 @@
 ---
+number: 308
 id: testing/mutation-testing-stays-out-of-ci
 title: Mutation testing stays on the local machine
 kind: rule

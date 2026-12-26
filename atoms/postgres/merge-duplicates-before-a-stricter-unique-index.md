@@ -1,4 +1,5 @@
 ---
+number: 188
 id: postgres/merge-duplicates-before-a-stricter-unique-index
 title: Merge duplicates before a stricter unique index
 kind: rule

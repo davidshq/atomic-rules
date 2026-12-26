@@ -1,4 +1,5 @@
 ---
+number: 194
 id: python/lint-enforces-docstrings
 title: The linter enforces docstrings
 kind: guard

@@ -1,4 +1,5 @@
 ---
+number: 159
 id: meta/a-rule-carries-its-incident
 title: A rule carries the incident that prompted it
 kind: pattern

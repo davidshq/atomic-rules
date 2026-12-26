@@ -1,4 +1,5 @@
 ---
+number: 27
 id: code/bound-recursion-over-user-input
 title: Bound recursion over user input
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 69
 id: code/pass-arguments-as-a-list-not-a-shell-string
 title: Pass arguments as a list, not as a shell string
 kind: rule

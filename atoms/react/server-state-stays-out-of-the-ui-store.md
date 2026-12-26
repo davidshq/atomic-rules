@@ -1,4 +1,5 @@
 ---
+number: 204
 id: react/server-state-stays-out-of-the-ui-store
 title: Server data stays out of the UI store
 kind: rule

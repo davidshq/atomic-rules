@@ -1,4 +1,5 @@
 ---
+number: 321
 id: testing/prove-ui-changes-with-screenshots
 title: Prove a user-visible change with screenshots
 kind: rule

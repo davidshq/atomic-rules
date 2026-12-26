@@ -1,4 +1,5 @@
 ---
+number: 381
 id: tooling/raise-the-version-with-every-plugin-change
 title: Raise the version with every plugin change
 kind: rule

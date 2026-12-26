@@ -1,4 +1,5 @@
 ---
+number: 497
 id: workflow/use-openspec-for-significant-work
 title: Use OpenSpec for work that needs a design
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 328
 id: testing/reset-module-singletons-between-tests
 title: Reset module-level singletons between tests
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 198
 id: rails/query-through-active-record
 title: Let the database do the querying
 kind: rule

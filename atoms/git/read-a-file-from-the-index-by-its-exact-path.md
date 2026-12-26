@@ -1,4 +1,5 @@
 ---
+number: 152
 id: git/read-a-file-from-the-index-by-its-exact-path
 title: Read a stored file by its exact path
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 121
 id: docs/keep-a-dated-decision-log
 title: Keep a dated decision log, and read it before changing direction
 kind: rule

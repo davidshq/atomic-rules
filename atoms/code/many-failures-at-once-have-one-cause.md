@@ -1,4 +1,5 @@
 ---
+number: 52
 id: code/many-failures-at-once-have-one-cause
 title: Many failures at once have one cause
 kind: rule

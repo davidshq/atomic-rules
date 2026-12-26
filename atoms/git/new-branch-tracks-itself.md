@@ -1,4 +1,5 @@
 ---
+number: 149
 id: git/new-branch-tracks-itself
 title: A new branch tracks itself, never the main branch
 kind: rule

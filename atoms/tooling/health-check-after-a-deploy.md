@@ -1,4 +1,5 @@
 ---
+number: 367
 id: tooling/health-check-after-a-deploy
 title: A health check after each deploy
 kind: guard

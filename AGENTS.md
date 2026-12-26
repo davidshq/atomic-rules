@@ -5,6 +5,7 @@ one adoptable alone, each with its reason and the repo it came from.
 
 ```
 atoms/<domain>/<slug>.md      one atom each
+atoms/next-number             the number the next new atom gets, kept by the checker
 sources/<owner>--<repo>.md    one report per source repo: what was read, what became of each rule
 tests/                        do atoms change what an agent does? See tests/README.md
 START-HERE.md                 short list of the atoms to look at first, kept by hand

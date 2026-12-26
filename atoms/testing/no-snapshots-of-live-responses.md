@@ -1,4 +1,5 @@
 ---
+number: 313
 id: testing/no-snapshots-of-live-responses
 title: No snapshot tests of live API responses
 kind: rule

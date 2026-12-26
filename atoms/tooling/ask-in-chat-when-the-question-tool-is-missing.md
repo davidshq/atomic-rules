@@ -1,4 +1,5 @@
 ---
+number: 357
 id: tooling/ask-in-chat-when-the-question-tool-is-missing
 title: Ask in chat when the question tool is missing
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 342
 id: testing/test-each-side-of-a-compound-condition
 title: Test each side of a compound condition
 kind: rule

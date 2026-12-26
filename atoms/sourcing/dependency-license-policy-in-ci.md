@@ -1,4 +1,5 @@
 ---
+number: 254
 id: sourcing/dependency-license-policy-in-ci
 title: Check dependency licenses in CI
 kind: guard

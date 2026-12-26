@@ -1,4 +1,5 @@
 ---
+number: 437
 id: web/never-restore-permissions-from-storage
 title: Never restore permissions from storage
 kind: rule

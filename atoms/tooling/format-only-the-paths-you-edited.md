@@ -1,4 +1,5 @@
 ---
+number: 364
 id: tooling/format-only-the-paths-you-edited
 title: Format only the paths you edited
 kind: rule

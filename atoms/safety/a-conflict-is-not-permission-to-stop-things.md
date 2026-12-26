@@ -1,4 +1,5 @@
 ---
+number: 220
 id: safety/a-conflict-is-not-permission-to-stop-things
 title: A taken port is not permission to stop things
 kind: rule

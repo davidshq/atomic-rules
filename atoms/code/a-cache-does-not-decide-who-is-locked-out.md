@@ -1,4 +1,5 @@
 ---
+number: 19
 id: code/a-cache-does-not-decide-who-is-locked-out
 title: A cache does not decide who is locked out
 kind: rule

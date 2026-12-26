@@ -1,4 +1,5 @@
 ---
+number: 306
 id: testing/mutation-score-floor-in-ci
 title: A mutation-score floor in CI
 kind: guard

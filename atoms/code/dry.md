@@ -1,4 +1,5 @@
 ---
+number: 37
 id: code/dry
 title: 'DRY: extract shared logic on the second copy'
 kind: rule

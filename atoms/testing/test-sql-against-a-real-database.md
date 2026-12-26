@@ -1,4 +1,5 @@
 ---
+number: 347
 id: testing/test-sql-against-a-real-database
 title: Test SQL against a real database
 kind: rule

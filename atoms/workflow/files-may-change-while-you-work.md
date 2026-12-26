@@ -1,4 +1,5 @@
 ---
+number: 474
 id: workflow/files-may-change-while-you-work
 title: Files may change while you work
 kind: rule

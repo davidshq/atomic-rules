@@ -1,4 +1,5 @@
 ---
+number: 65
 id: code/only-tools-the-target-machine-has
 title: Use only what the target machine has
 kind: rule

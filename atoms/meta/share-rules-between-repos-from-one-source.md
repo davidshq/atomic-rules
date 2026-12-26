@@ -1,4 +1,5 @@
 ---
+number: 177
 id: meta/share-rules-between-repos-from-one-source
 title: Share rules between repos from one source
 kind: pattern

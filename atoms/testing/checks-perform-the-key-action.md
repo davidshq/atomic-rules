@@ -1,4 +1,5 @@
 ---
+number: 271
 id: testing/checks-perform-the-key-action
 title: A check of a flow performs its key action
 kind: rule

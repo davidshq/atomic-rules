@@ -1,4 +1,5 @@
 ---
+number: 281
 id: testing/drift-checks-read-both-sides
 title: A drift check reads both sides
 kind: guard

@@ -1,4 +1,5 @@
 ---
+number: 390
 id: tooling/search-deferred-tools-before-calling-one-missing
 title: Search the deferred tools before calling a tool missing
 kind: rule

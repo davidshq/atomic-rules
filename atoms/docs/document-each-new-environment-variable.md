@@ -1,4 +1,5 @@
 ---
+number: 120
 id: docs/document-each-new-environment-variable
 title: Document each new environment variable where it is set
 kind: rule

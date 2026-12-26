@@ -1,4 +1,5 @@
 ---
+number: 166
 id: meta/guard-messages-say-what-to-do-instead
 title: A guard's message says what to do instead
 kind: pattern

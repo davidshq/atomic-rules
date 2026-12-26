@@ -1,4 +1,5 @@
 ---
+number: 419
 id: web/check-rendered-visibility-not-presence
 title: Check that UI is visible, not only present
 kind: rule

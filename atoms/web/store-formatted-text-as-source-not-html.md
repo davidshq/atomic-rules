@@ -1,4 +1,5 @@
 ---
+number: 457
 id: web/store-formatted-text-as-source-not-html
 title: Store formatted text as its source, not as HTML
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 103
 id: database/find-every-function-that-checks-a-rule
 title: Find every function that checks a rule before changing it
 kind: procedure

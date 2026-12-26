@@ -1,4 +1,5 @@
 ---
+number: 383
 id: tooling/refuse-backslash-text-in-shell-commands
 title: Refuse shell commands that pass backslash text to a writer
 kind: guard

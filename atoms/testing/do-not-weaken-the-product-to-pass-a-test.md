@@ -1,4 +1,5 @@
 ---
+number: 280
 id: testing/do-not-weaken-the-product-to-pass-a-test
 title: Do not weaken the product to make a test pass
 kind: rule

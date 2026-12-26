@@ -1,4 +1,5 @@
 ---
+number: 429
 id: web/generic-message-only-for-wrong-credentials
 title: A generic sign-in error only for wrong credentials
 kind: rule

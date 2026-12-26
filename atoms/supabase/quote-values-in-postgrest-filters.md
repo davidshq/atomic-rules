@@ -1,4 +1,5 @@
 ---
+number: 262
 id: supabase/quote-values-in-postgrest-filters
 title: Escape and quote user input in PostgREST filters
 kind: rule

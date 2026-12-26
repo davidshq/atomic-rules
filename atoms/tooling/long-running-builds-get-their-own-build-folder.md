@@ -1,4 +1,5 @@
 ---
+number: 369
 id: tooling/long-running-builds-get-their-own-build-folder
 title: A program left running comes from a build folder of its own
 kind: rule

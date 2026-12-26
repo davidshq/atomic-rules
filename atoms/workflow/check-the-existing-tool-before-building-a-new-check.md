@@ -1,4 +1,5 @@
 ---
+number: 466
 id: workflow/check-the-existing-tool-before-building-a-new-check
 title: Check the existing tools before proposing a new check
 kind: rule

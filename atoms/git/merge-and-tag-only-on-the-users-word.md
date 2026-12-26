@@ -1,4 +1,5 @@
 ---
+number: 148
 id: git/merge-and-tag-only-on-the-users-word
 title: Merge and tag only on the user's word
 kind: rule

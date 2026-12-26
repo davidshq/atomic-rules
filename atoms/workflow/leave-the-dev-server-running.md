@@ -1,4 +1,5 @@
 ---
+number: 478
 id: workflow/leave-the-dev-server-running
 title: Leave the dev server running
 kind: rule

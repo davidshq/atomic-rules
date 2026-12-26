@@ -1,4 +1,5 @@
 ---
+number: 253
 id: sourcing/classify-outside-code-by-what-may-be-taken
 title: Say for each outside project what may be taken from it
 kind: rule

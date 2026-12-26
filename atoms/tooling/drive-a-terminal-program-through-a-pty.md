@@ -1,4 +1,5 @@
 ---
+number: 362
 id: tooling/drive-a-terminal-program-through-a-pty
 title: Drive an interactive terminal program through a pseudo-terminal
 kind: procedure

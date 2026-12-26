@@ -1,4 +1,5 @@
 ---
+number: 366
 id: tooling/gate-on-an-allowlist-of-expected-findings
 title: Gate on an allowlist of expected findings
 kind: guard

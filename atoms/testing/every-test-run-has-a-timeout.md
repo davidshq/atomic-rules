@@ -1,4 +1,5 @@
 ---
+number: 283
 id: testing/every-test-run-has-a-timeout
 title: Every test run has a timeout
 kind: rule

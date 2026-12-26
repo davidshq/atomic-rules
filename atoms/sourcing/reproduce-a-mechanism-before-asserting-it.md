@@ -1,4 +1,5 @@
 ---
+number: 256
 id: sourcing/reproduce-a-mechanism-before-asserting-it
 title: Reproduce a mechanism before asserting it
 kind: rule

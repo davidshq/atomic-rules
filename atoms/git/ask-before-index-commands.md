@@ -1,4 +1,5 @@
 ---
+number: 139
 id: git/ask-before-index-commands
 title: Ask the user before a command that touches the index
 kind: guard

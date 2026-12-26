@@ -1,4 +1,5 @@
 ---
+number: 215
 id: review/review-the-repo-in-session-not-the-open-file
 title: '"Review changes" means the repo the session is working in'
 kind: rule

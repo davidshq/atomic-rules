@@ -1,4 +1,5 @@
 ---
+number: 245
 id: safety/scan-release-artifacts-before-publishing
 title: Scan release artifacts before publishing them
 kind: rule

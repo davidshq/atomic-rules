@@ -1,4 +1,5 @@
 ---
+number: 156
 id: git/small-pull-requests-that-stand-alone
 title: Small pull requests that stand alone
 kind: rule

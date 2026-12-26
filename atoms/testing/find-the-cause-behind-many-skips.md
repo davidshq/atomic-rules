@@ -1,4 +1,5 @@
 ---
+number: 285
 id: testing/find-the-cause-behind-many-skips
 title: Find the cause behind many skips
 kind: rule

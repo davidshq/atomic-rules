@@ -1,4 +1,5 @@
 ---
+number: 82
 id: code/save-the-value-you-corrected
 title: Use the corrected value, not the one you checked
 kind: rule

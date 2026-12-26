@@ -1,4 +1,5 @@
 ---
+number: 151
 id: git/prepare-the-staged-changes-for-a-commit
 title: Prepare the staged changes for a commit
 kind: procedure

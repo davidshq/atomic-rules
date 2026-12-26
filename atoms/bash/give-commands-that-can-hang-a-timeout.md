@@ -1,4 +1,5 @@
 ---
+number: 6
 id: bash/give-commands-that-can-hang-a-timeout
 title: Give commands that can hang a timeout
 kind: rule

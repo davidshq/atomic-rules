@@ -1,4 +1,5 @@
 ---
+number: 173
 id: meta/planning-tool-config-carries-artifact-rules
 title: The planning tool's config carries the rules for its artifacts
 kind: pattern

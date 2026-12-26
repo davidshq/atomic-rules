@@ -1,4 +1,5 @@
 ---
+number: 294
 id: testing/keep-manual-scenarios-mapped-to-code
 title: Keep manual test scenarios mapped to the code they exercise
 kind: rule

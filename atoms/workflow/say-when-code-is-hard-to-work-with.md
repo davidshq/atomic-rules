@@ -1,4 +1,5 @@
 ---
+number: 488
 id: workflow/say-when-code-is-hard-to-work-with
 title: Say when code is hard to work with
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 119
 id: docs/dev-log-only-what-changes-a-later-decision
 title: A dev log holds only what would change a later decision
 kind: rule

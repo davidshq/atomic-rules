@@ -1,4 +1,5 @@
 ---
+number: 101
 id: database/classify-each-migration-before-promoting
 title: Classify each migration before promoting it
 kind: procedure

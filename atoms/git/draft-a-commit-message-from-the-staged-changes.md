@@ -1,4 +1,5 @@
 ---
+number: 143
 id: git/draft-a-commit-message-from-the-staged-changes
 title: Draft a commit message from the staged changes
 kind: procedure

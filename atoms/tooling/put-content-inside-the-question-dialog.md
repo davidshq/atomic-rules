@@ -1,4 +1,5 @@
 ---
+number: 380
 id: tooling/put-content-inside-the-question-dialog
 title: Put the content to decide on inside the question dialog
 kind: rule

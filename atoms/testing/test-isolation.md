@@ -1,4 +1,5 @@
 ---
+number: 344
 id: testing/test-isolation
 title: 'Test isolation: each test sets up and cleans up its own state'
 kind: rule

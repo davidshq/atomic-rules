@@ -1,4 +1,5 @@
 ---
+number: 179
 id: meta/state-how-rules-limit-each-other
 title: State how rules limit each other
 kind: pattern

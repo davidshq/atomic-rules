@@ -1,4 +1,5 @@
 ---
+number: 251
 id: sourcing/check-maintenance-before-adding-a-dependency
 title: Check that a dependency is maintained before adding it
 kind: rule

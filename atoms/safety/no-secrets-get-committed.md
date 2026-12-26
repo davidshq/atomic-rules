@@ -1,4 +1,5 @@
 ---
+number: 237
 id: safety/no-secrets-get-committed
 title: Scan for secrets before finishing or committing
 kind: rule

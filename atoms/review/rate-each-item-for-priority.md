@@ -1,4 +1,5 @@
 ---
+number: 214
 id: review/rate-each-item-for-priority
 title: Rate each item of a document for priority
 kind: procedure

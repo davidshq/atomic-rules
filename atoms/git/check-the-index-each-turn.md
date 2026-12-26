@@ -1,4 +1,5 @@
 ---
+number: 141
 id: git/check-the-index-each-turn
 title: Check what is staged each time
 kind: rule

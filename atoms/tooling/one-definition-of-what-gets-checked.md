@@ -1,4 +1,5 @@
 ---
+number: 373
 id: tooling/one-definition-of-what-gets-checked
 title: One definition of what gets checked
 kind: rule

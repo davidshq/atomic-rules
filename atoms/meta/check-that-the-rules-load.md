@@ -1,4 +1,5 @@
 ---
+number: 161
 id: meta/check-that-the-rules-load
 title: Check that the rules still load after changing them
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 102
 id: database/commit-a-stamped-schema-snapshot
 title: Commit a stamped snapshot of the effective schema
 kind: rule

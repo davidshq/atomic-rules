@@ -1,4 +1,5 @@
 ---
+number: 122
 id: docs/keep-a-layout-map
 title: Keep a map of where things are
 kind: rule

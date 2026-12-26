@@ -1,4 +1,5 @@
 ---
+number: 326
 id: testing/reintroduce-each-fixed-bug-in-ci
 title: Put each fixed bug back and require its test to fail
 kind: guard

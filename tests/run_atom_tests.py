@@ -103,6 +103,8 @@ def rule_text(atom, params):
     """The atom's title and Rule, with its placeholders filled in."""
     text = (LIBRARY / "atoms" / f"{atom}.md").read_text()
     title = re.search(r"^title: (.*)$", text, re.M)[1]
+    if title.startswith("'"):  # YAML quotes a title that holds a colon
+        title = title[1:-1].replace("''", "'")
     rule = re.search(r"^## (?:Rule|Steps)\n(.*?)(?=^## )", text, re.S | re.M)[1].strip()
     for name, value in params.items():
         rule = rule.replace("{{" + name + "}}", value)

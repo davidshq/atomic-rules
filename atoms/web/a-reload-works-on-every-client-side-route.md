@@ -1,4 +1,5 @@
 ---
+number: 410
 id: web/a-reload-works-on-every-client-side-route
 title: A reload works on every client-side route
 kind: rule

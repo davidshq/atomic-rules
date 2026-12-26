@@ -1,4 +1,5 @@
 ---
+number: 302
 id: testing/mock-only-the-part-you-replace
 title: Mock only the part you replace
 kind: rule

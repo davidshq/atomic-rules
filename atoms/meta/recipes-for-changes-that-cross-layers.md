@@ -1,4 +1,5 @@
 ---
+number: 174
 id: meta/recipes-for-changes-that-cross-layers
 title: Keep a recipe for each change that crosses layers
 kind: pattern

@@ -1,4 +1,5 @@
 ---
+number: 100
 id: database/atomic-writes
 title: 'Atomic writes: changes that belong together succeed or fail together'
 kind: rule

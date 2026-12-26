@@ -1,4 +1,5 @@
 ---
+number: 212
 id: review/keep-a-list-of-accepted-risks
 title: Keep a list of accepted risks and leave them out of reviews
 kind: rule

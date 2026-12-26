@@ -1,4 +1,5 @@
 ---
+number: 411
 id: web/a-route-guard-waits-for-the-sign-in-check
 title: A route guard waits for the sign-in check
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 77
 id: code/release-what-you-register
 title: Release what you register
 kind: rule

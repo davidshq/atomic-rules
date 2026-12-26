@@ -1,4 +1,5 @@
 ---
+number: 424
 id: web/e2e-asserts-real-visibility
 title: End-to-end tests assert real visibility
 kind: guard

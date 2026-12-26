@@ -1,4 +1,5 @@
 ---
+number: 206
 id: review/a-review-request-means-report-and-stop
 title: A review request means report and stop
 kind: rule

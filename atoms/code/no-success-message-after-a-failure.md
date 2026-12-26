@@ -1,4 +1,5 @@
 ---
+number: 59
 id: code/no-success-message-after-a-failure
 title: No success message after a failure
 kind: rule

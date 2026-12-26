@@ -1,4 +1,5 @@
 ---
+number: 16
 id: bash/strict-mode-in-scripts-explicit-checks-in-libraries
 title: Strict mode in scripts, explicit checks in libraries
 kind: rule

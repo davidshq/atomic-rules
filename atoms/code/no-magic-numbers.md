@@ -1,4 +1,5 @@
 ---
+number: 57
 id: code/no-magic-numbers
 title: No magic numbers
 kind: rule

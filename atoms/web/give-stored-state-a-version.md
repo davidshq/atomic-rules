@@ -1,4 +1,5 @@
 ---
+number: 430
 id: web/give-stored-state-a-version
 title: Give stored state a version
 kind: rule

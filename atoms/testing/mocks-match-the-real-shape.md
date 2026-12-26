@@ -1,4 +1,5 @@
 ---
+number: 304
 id: testing/mocks-match-the-real-shape
 title: Mocks match the shape of what they replace
 kind: rule

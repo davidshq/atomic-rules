@@ -1,4 +1,5 @@
 ---
+number: 273
 id: testing/compare-a-branch-with-its-base-on-screen
 title: Compare a branch with its base on screen
 kind: procedure

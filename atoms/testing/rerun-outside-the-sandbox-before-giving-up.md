@@ -1,4 +1,5 @@
 ---
+number: 327
 id: testing/rerun-outside-the-sandbox-before-giving-up
 title: Rerun outside the sandbox before saying tests could not run
 kind: rule

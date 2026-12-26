@@ -1,4 +1,5 @@
 ---
+number: 22
 id: code/a-missing-record-is-not-a-delete
 title: A missing record is not proof of a delete
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 336
 id: testing/signup-tests-use-inboxes-that-exist
 title: Sign-up tests use inboxes that exist
 kind: rule

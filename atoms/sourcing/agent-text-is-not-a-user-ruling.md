@@ -1,4 +1,5 @@
 ---
+number: 250
 id: sourcing/agent-text-is-not-a-user-ruling
 title: What the agent wrote is not the user's ruling
 kind: rule

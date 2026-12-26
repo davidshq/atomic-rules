@@ -1,4 +1,5 @@
 ---
+number: 400
 id: tooling/versioned-pre-commit-hook-installed-by-setup
 title: A versioned pre-commit hook, installed by the setup script
 kind: guard

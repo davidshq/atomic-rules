@@ -1,4 +1,5 @@
 ---
+number: 340
 id: testing/test-at-the-layer-that-can-see-the-behavior
 title: Test at the layer that can see the behavior
 kind: rule

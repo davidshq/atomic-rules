@@ -1,4 +1,5 @@
 ---
+number: 404
 id: typescript/expect-type-errors-do-not-ignore-them
 title: Use `@ts-expect-error`, never `@ts-ignore`
 kind: rule

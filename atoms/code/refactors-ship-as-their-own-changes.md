@@ -1,4 +1,5 @@
 ---
+number: 75
 id: code/refactors-ship-as-their-own-changes
 title: Refactors ship as their own changes
 kind: rule

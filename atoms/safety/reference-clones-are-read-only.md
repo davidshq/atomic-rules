@@ -1,4 +1,5 @@
 ---
+number: 242
 id: safety/reference-clones-are-read-only
 title: A reference clone is read-only
 kind: rule

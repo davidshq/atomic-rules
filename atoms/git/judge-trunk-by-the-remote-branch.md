@@ -1,4 +1,5 @@
 ---
+number: 147
 id: git/judge-trunk-by-the-remote-branch
 title: Judge the trunk by the remote branch, not local main
 kind: rule

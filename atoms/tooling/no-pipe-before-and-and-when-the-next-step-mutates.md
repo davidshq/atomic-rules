@@ -1,4 +1,5 @@
 ---
+number: 372
 id: tooling/no-pipe-before-and-and-when-the-next-step-mutates
 title: No pipe on the left of && when the right side changes something
 kind: rule
