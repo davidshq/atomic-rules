@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-505 atoms. The number in parentheses after a summary is the atom's own, and never changes.
+506 atoms. The number in parentheses after a summary is the atom's own, and never changes.
 
 
 ## bash
@@ -633,6 +633,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Fix a regression forward; ask before a broad rollback](atoms/workflow/fix-forward-ask-before-rollback.md): When an authorized change causes a regression, fix it while keeping the new implementation; ask before reverting large parts of the change. (476, rule, universal, 1 repo, draft)
 - [A run does not stop the work beside it](atoms/workflow/keep-working-while-a-run-goes.md): While a run goes on, keep working on what does not depend on it; wait only for what reads its result and for the files it still reads or writes. (477, rule, universal, 1 repo, draft)
 - [Leave the dev server running](atoms/workflow/leave-the-dev-server-running.md): Check whether the dev server is up and reuse it; start it without asking when needed; never stop it unless the user asks, and restart it only when idle. (478, rule, universal, 2 repos, draft)
+- [Let a tool check what a tool can check](atoms/workflow/let-tools-check-what-tools-can.md): When a linter, formatter, test or script can settle a question reliably and cheaply, run it instead of judging by reading; a default, not an absolute rule. (515, rule, universal, 1 repo, draft)
 - [List what a change touches before making it](atoms/workflow/list-what-a-change-touches-first.md): Before a source change, go through the known places where changes here cause side effects, check each, and name what was checked and what was not. (479, rule, universal, 1 repo, draft)
 - [Mark code you are debugging](atoms/workflow/mark-code-you-are-debugging.md): While debugging a function that other sessions could also edit, put a comment with your session name above it, and remove it when you are done. (480, rule, universal, 1 repo, draft)
 - [No subagents unless the user allows it for that task](atoms/workflow/no-subagents-without-permission.md): Do the work inline and in order; spawn a subagent only when the user has allowed it for that task, and tell it not to spawn its own. (481, rule, personal, 3 repos, draft)
