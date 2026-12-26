@@ -53,7 +53,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | CLAUDE.md, Building, "At most two review-and-fix rounds per change"; docs/test-strategy.md, Lessons from the defects, "Fixes regress too" | new | workflow/two-fix-rounds-then-rethink |  |
 | CLAUDE.md, Building, first bullet; openspec/config.yaml, rules.specs | new | workflow/update-the-plan-when-the-request-changes |  |
 | docs/test-strategy.md, Deliberately not building | merged | docs/keep-a-not-doing-list |  |
-| CLAUDE.md, Writing in the repo, "todo.md holds open items only" | merged | docs/todo-files-hold-only-open-work |  |
+| CLAUDE.md, Writing in the repo, "todo.md holds open items only" | merged | docs/completed-work-moves-to-the-archive |  |
 | CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/commit-only-on-an-explicit-request |  |
 | CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/user-owns-the-index |  |
 | openspec/config.yaml, rules | merged | meta/planning-tool-config-carries-artifact-rules |  |

@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-503 atoms. The number in parentheses after a summary is the atom's own, and never changes.
+496 atoms. The number in parentheses after a summary is the atom's own, and never changes.
 
 
 ## bash
@@ -90,7 +90,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Parse quoted text with a parser, not a pattern](atoms/code/input-and-config/parse-quoted-text-with-a-parser.md): Read a format with quotes or comments, such as `.env`, CSV or INI, with a parser; do not split lines at `#`, `=` or commas, which may be inside quotes. (67, rule, universal, 1 repo, draft)
 - [Parse true and false explicitly](atoms/code/input-and-config/parse-true-and-false-explicitly.md): Text from a form, an environment variable or a scraper is not a boolean: the string "false" counts as true; accept a fixed list of words. (68, rule, universal, 1 repo, draft)
 - [Prevent command injection: pass arguments as a list, not as a shell string](atoms/code/input-and-config/prevent-command-injection.md): Start another program with a list of arguments and no shell; never build a command line by joining text that came from outside. (69, rule, universal, 1 repo, draft)
-- [Read settings through one module](atoms/code/input-and-config/read-settings-through-one-module.md): Only the config module reads environment variables; it parses, defaults and validates them at startup, and everything else takes its values from there. (72, rule, universal, 4 repos, draft)
+- [Read settings through one module](atoms/code/input-and-config/read-settings-through-one-module.md): Only the config module reads environment variables, and it parses and validates them at startup; a new one is also added to the example file. (72, rule, universal, 4 repos, draft)
 - [Refuse to start with a default secret](atoms/code/input-and-config/refuse-to-start-with-a-default-secret.md): In production, or whenever sign-in is on, the program does not start while a secret still has its development default; a warning is not enough. (76, rule, universal, 1 repo, draft)
 - [Validate at the boundary: check outside data where it enters the program](atoms/code/input-and-config/validate-at-the-boundary.md): Check API responses, parsed JSON, browser storage and user options against a schema or type guard on arrival; never cast them to the expected type. (94, rule, universal, 3 repos, draft)
 
@@ -138,7 +138,6 @@ Written by `check_library.py`. Do not edit by hand.
 ## database
 
 - [Aggregate in the database](atoms/database/aggregate-in-the-database.md): Compute counts, sums and averages in a query or a database function; never fetch the rows and add them up in the client. (99, rule, universal, 1 repo, draft)
-- [Classify each migration before promoting it](atoms/database/classify-each-migration-before-promoting.md): Before a production push, label each pending migration expand-only, data-transform, can-fail or destructive in chat, with production row counts. (101, procedure, universal, 1 repo, draft)
 - [Commit a stamped snapshot of the effective schema](atoms/database/commit-a-stamped-schema-snapshot.md): Commit a generated dump of the current schema, stamped with the migrations it was built from, so agents read what is live and staleness is cheap to detect. (102, rule, universal, 1 repo, draft)
 - [Find every function that checks a rule before changing it](atoms/database/find-every-function-that-checks-a-rule.md): When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose. (103, procedure, universal, 1 repo, draft)
 - [Migration comments state the decision, not the story](atoms/database/migration-comments-state-the-decision.md): A comment in an immutable migration says why the statement is there and what breaks if changed; the discovery story goes in the dev log. (104, rule, universal, 1 repo, draft)
@@ -158,10 +157,9 @@ Written by `check_library.py`. Do not edit by hand.
 - [Bring a document up to date with the code](atoms/docs/bring-a-document-up-to-date.md): Given a document, check each claim in it against the code, fix what is wrong or missing, keep the facts that still hold, and report the changes. (114, procedure, universal, 3 repos, draft)
 - [The changelog entry ships with the change](atoms/docs/changelog-entry-ships-with-the-change.md): Add the changelog entry in the step that finishes the change, when it is archived or committed; never claim unfinished work shipped. (115, rule, universal, 6 repos, draft)
 - [A code change updates the reference documentation in the same change](atoms/docs/code-change-updates-its-docs-in-the-same-change.md): A change that alters what the reference says edits the hand-written page in the same change; a staleness check cannot find wrong prose. (116, rule, universal, 6 repos, draft)
-- [What is completed moves to the archive when it is completed](atoms/docs/completed-work-moves-to-the-archive.md): Finished work moves to an archive once the live document says what it decided; only what is open or still in use stays live. (117, rule, universal, 3 repos, draft)
+- [What is completed moves to the archive when it is completed](atoms/docs/completed-work-moves-to-the-archive.md): Finished work moves to an archive once the live document says what it decided; only what is open or still in use stays live. (117, rule, universal, 4 repos, draft)
 - [A document describes things as they are now](atoms/docs/describe-the-present-not-the-history.md): When a fact changes, rewrite the sentence that states it; do not leave the old text and append "since then" or "as of" notes. (118, rule, universal, 2 repos, draft)
 - [A dev log holds only what would change a later decision](atoms/docs/dev-log-only-what-changes-a-later-decision.md): The dev log is selective; write an entry only when someone months later would decide worse without it, such as a hazard or a costly mistake. (119, rule, universal, 1 repo, draft)
-- [Document each new environment variable where it is set](atoms/docs/document-each-new-environment-variable.md): A change that adds an environment variable also adds it to the example file, with its default and what it does, and describes it where the code reads it. (120, rule, universal, 1 repo, draft)
 - [Keep a dated decision log, and read it before changing direction](atoms/docs/keep-a-dated-decision-log.md): Record each of the user's decisions as one dated row in a log, and read the log before changing direction, design or scope. (121, rule, universal, 3 repos, draft)
 - [Keep a map of where things are](atoms/docs/keep-a-layout-map.md): Maintain one document with a row per file or folder; read it when looking for something and update its row when something is added, moved or repurposed. (122, rule, universal, 1 repo, draft)
 - [Keep a lessons file, and read it before working in its area](atoms/docs/keep-a-lessons-file.md): Record corrected mistakes and non-obvious pitfalls in one lessons file, as lesson, context, pattern and when it applies; read it before work there. (123, pattern, universal, 7 repos, draft)
@@ -178,14 +176,12 @@ Written by `check_library.py`. Do not edit by hand.
 - [Restructuring a document moves facts, never drops them](atoms/docs/restructuring-moves-facts-never-drops-them.md): When condensing or reorganizing a document, move every route, setting, limit and caveat to its new place; check the old text against the new before finishing. (134, rule, universal, 1 repo, draft)
 - [Single source of truth: one home per kind of information](atoms/docs/single-source-of-truth.md): Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there. (135, rule, universal, 2 repos, draft)
 - [Spell out names that are easily confused](atoms/docs/spell-out-names-that-are-easily-confused.md): When two resources have misleading names, put a table in the rules file: each name, what it holds, where it is defined, and the trap in words. (136, pattern, universal, 1 repo, draft)
-- [To-do files hold what is still to do](atoms/docs/todo-files-hold-only-open-work.md): A done to-do item moves to the archive, not ticked in place; what later work needs from it goes into the permanent document it belongs to. (137, rule, universal, 3 repos, draft)
 - [Write up a hard problem while solving it](atoms/docs/write-up-a-hard-problem-while-solving-it.md): Once a problem has taken three attempts, open a document for it and record each attempt, what it showed, and finally the cause and the fix. (138, rule, universal, 1 repo, draft)
 
 ## git
 
 - [Ask the user before a command that touches the index](atoms/git/ask-before-index-commands.md): A pre-tool hook on shell tools that raises the permission prompt for commands that stage, stash or reset. (139, guard, stack, claude-code, 1 repo, draft)
 - [A bulk reformat is its own commit, listed for blame to skip](atoms/git/bulk-reformat-in-its-own-commit.md): Running a formatter across many files is a commit with no other change, and its hash as it lands on main goes into .git-blame-ignore-revs. (140, rule, universal, 1 repo, draft)
-- [Check what is staged each time](atoms/git/check-the-index-each-turn.md): Before any review, commit message or statement about staged changes, run the status commands in that same turn and read the result. (141, rule, universal, 2 repos, draft)
 - [Commit only on an explicit request this turn](atoms/git/commit-only-on-an-explicit-request.md): Never stage, commit, push or open a pull request unless the user asked for that in this turn; a request for a commit message gets text only. (142, rule, universal, 3 repos, draft)
 - [Draft a commit message from the staged changes](atoms/git/draft-a-commit-message-from-the-staged-changes.md): On request, read the staged diff and the recent log, stop at anything secret, and hand over a commit message as text without committing. (143, procedure, universal, 2 repos, draft)
 - [Work on a fork goes on a branch, and is pushed only when asked](atoms/git/fork-work-on-a-branch-push-only-when-asked.md): Changes to a fork of someone else's project go on a branch, never its main branch, in that project's style; push and open pull requests only when the user asks. (144, rule, universal, 1 repo, draft)
@@ -197,7 +193,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [No agent attribution in commits or pull requests](atoms/git/no-agent-attribution.md): Never add a co-author trailer or any other line that credits the agent to a commit message or a pull request. (150, rule, personal, 1 repo, draft)
 - [Prepare the staged changes for a commit](atoms/git/prepare-the-staged-changes-for-a-commit.md): Before a commit, check the staged changes for lost functionality, bring the changelog and docs up to date, and suggest a version and a message. (151, procedure, universal, 3 repos, draft)
 - [Read a stored file by its exact path](atoms/git/read-a-file-from-the-index-by-its-exact-path.md): In code, read a file from the index with `git cat-file blob ":0:<path>"`, not `git show ":<path>"`, and test with names like `x[1].txt`. (152, rule, universal, 1 repo, draft)
-- [Read the diff before describing it](atoms/git/read-the-diff-before-describing-it.md): Write a commit message or a review from the diff's content, never from file names, a diffstat or recent commit titles. (153, rule, universal, 3 repos, draft)
+- [Read the diff before describing it](atoms/git/read-the-diff-before-describing-it.md): Check what is staged in the same turn, and write a commit message or a review from the diff itself, never from file names, a diffstat or memory. (153, rule, universal, 3 repos, draft)
 - [Refuse a plain move or delete of a tracked file](atoms/git/refuse-plain-move-or-delete-of-tracked-files.md): A pre-tool hook that refuses `mv`, `rm` and their PowerShell forms when the first path is tracked by git. (154, guard, stack, claude-code, 1 repo, draft)
 - [Move tracked files with git mv](atoms/git/rename-tracked-files-with-git-mv.md): Move or rename a tracked file with `git mv`, never a plain `mv`, so that its history follows it. (155, rule, universal, 1 repo, draft)
 - [Small pull requests that stand alone](atoms/git/small-pull-requests-that-stand-alone.md): Split a large change into pull requests that are each useful and correct alone, and mark one that is not finished as a draft. (156, rule, universal, 1 repo, draft)
@@ -399,10 +395,9 @@ Written by `check_library.py`. Do not edit by hand.
 - [Mock the host API in one setup file](atoms/testing/mocks-and-fixtures/mock-the-host-api-in-one-setup-file.md): Mock the whole host API your code uses (`chrome.*`, an editor's API) in one shared setup file, and reset it before each test. (303, rule, stack, browser-extension+plugins, 2 repos, draft)
 - [Mocks match the shape of what they replace](atoms/testing/mocks-and-fixtures/mocks-match-the-real-shape.md): Before mocking a query, hook or module, read the real one and return the same names and fields; complete it from a typed factory, not a partial guess. (304, rule, universal, 2 repos, draft)
 - [Mocks return a fresh object per call](atoms/testing/mocks-and-fixtures/mocks-return-a-fresh-object-per-call.md): A mocked fetch returns a new object on every call, never one shared reference, so a test cannot pass because the code mutated what it read. (305, rule, universal, 1 repo, draft)
-- [No snapshot tests of live API responses](atoms/testing/mocks-and-fixtures/no-snapshots-of-live-responses.md): Do not snapshot responses from a service you do not control; test the parser on fixtures and check live responses against a schema. (313, rule, universal, 1 repo, draft)
+- [Test outside services and websites on saved copies, not live](atoms/testing/mocks-and-fixtures/no-snapshots-of-live-responses.md): Test against saved copies of outside responses and web pages; never snapshot a live response, and check it only against a schema. (313, rule, universal, 2 repos, draft)
 - [Contract test: one shared fixture for a format two languages share](atoms/testing/mocks-and-fixtures/shared-fixture-for-cross-language-contracts.md): When code in two languages must agree on a format, check in one fixture that both test suites read; changing either side then fails one of them. (335, rule, universal, 1 repo, draft)
 - [Sign-up tests use inboxes that exist](atoms/testing/mocks-and-fixtures/signup-tests-use-inboxes-that-exist.md): Test e-mail goes to a local mail catcher or to an inbox that can receive it; without either the test skips, and never uses a made-up address. (336, rule, universal, 1 repo, draft)
-- [Test against a saved copy of a website](atoms/testing/mocks-and-fixtures/test-against-a-saved-copy-of-a-website.md): When a test needs a real web page, save a copy of the page and serve it from a local address; do not load the live site. (339, rule, universal, 1 repo, draft)
 - [Test device output through a recording backend](atoms/testing/mocks-and-fixtures/test-device-output-through-a-recording-backend.md): Put drawing, sound or other device output behind a narrow interface with a second implementation that only records the calls, and test against that. (341, rule, universal, 1 repo, draft)
 
 ### testing/mutation
@@ -583,13 +578,11 @@ Written by `check_library.py`. Do not edit by hand.
 ### web/security
 
 - [A route guard waits for the sign-in check](atoms/web/security/a-route-guard-waits-for-the-sign-in-check.md): A protected page has three states: checking, signed in, signed out; show a loading state while checking, and redirect only once the answer is known. (411, rule, stack, web, 2 repos, draft)
-- [Check a link's protocol before rendering it](atoms/web/security/check-a-links-protocol-before-rendering-it.md): Pass any URL from the database or a user through a helper that allows only http and https before it becomes an `href`; otherwise render no link. (417, rule, stack, web, 2 repos, draft)
-- [Clear stored auth state on sign-out and failed refresh](atoms/web/security/clear-stored-auth-on-sign-out.md): If the app keeps its own copy of the session, remove it on sign-out, in a `finally`, and whenever a refresh returns no session. (420, rule, stack, web, 3 repos, draft)
+- [Clear stored sign-in state on sign-out, and never trust it on load](atoms/web/security/clear-stored-auth-on-sign-out.md): Remove the app's own copy of the session on sign-out and failed refresh; never save signed-in or admin flags, and confirm the session on each load. (420, rule, stack, web, 3 repos, draft)
 - [A generic sign-in error only for wrong credentials](atoms/web/security/generic-message-only-for-wrong-credentials.md): Answer a wrong user name or password with one generic message, but report network failures, rate limits and outages as what they are. (429, rule, stack, web, 2 repos, draft)
-- [Never restore permissions from storage](atoms/web/security/never-restore-permissions-from-storage.md): Leave signed-in, admin and loading flags out of the state saved in the browser; they start as "no" and are set after the session check. (437, rule, stack, web, 1 repo, draft)
 - [Never trust the client: the server enforces what the interface hides](atoms/web/security/never-trust-the-client.md): Hiding or disabling a control by permission is only a convenience; the same permission is checked on the server for every action it protects. (438, rule, stack, web, 1 repo, draft)
 - [Outside links and images do not leak the page](atoms/web/security/outside-links-and-images-do-not-leak-the-page.md): Give links users add `rel="noopener noreferrer"`, and load images from other sites with `referrerPolicy="no-referrer"`. (445, rule, stack, web, 1 repo, draft)
-- [Prevent XSS: never put untrusted text into HTML](atoms/web/security/prevent-xss.md): Show text you did not write with `textContent` or the framework's normal output, never `innerHTML` or `dangerouslySetInnerHTML`; never use `eval`. (448, rule, stack, web+browser-extension, 3 repos, draft)
+- [Prevent XSS: never put untrusted text into HTML, or an unchecked address into a link](atoms/web/security/prevent-xss.md): Show text you did not write with `textContent` or the framework's normal output, never `innerHTML`; let only http and https addresses into an `href`. (448, rule, stack, web+browser-extension, 4 repos, draft)
 - [Send the basic security headers](atoms/web/security/send-the-basic-security-headers.md): Every response of a site requires HTTPS and states that types are not guessed, who may frame it, what the referrer reveals, and where scripts may come from. (453, rule, stack, web, 1 repo, draft)
 - [Tracking waits for consent and stops when it is withdrawn](atoms/web/security/tracking-waits-for-consent-and-stops-with-it.md): Start analytics, marketing or error reporting only after consent, and switch the running client off when the user withdraws it. (459, rule, stack, web, 2 repos, draft)
 
@@ -695,7 +688,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Least privilege: extensions ask for the fewest permissions](atoms/web/extensions/extension-least-privilege.md) (web)
 - [An extension's service worker keeps no state in memory](atoms/web/extensions/extension-workers-keep-no-state-in-memory.md) (web)
 - [No folder that starts with an underscore in an extension](atoms/web/extensions/no-underscore-folders-in-an-extension.md) (web)
-- [Prevent XSS: never put untrusted text into HTML](atoms/web/security/prevent-xss.md) (web)
+- [Prevent XSS: never put untrusted text into HTML, or an unchecked address into a link](atoms/web/security/prevent-xss.md) (web)
 
 ### claude-code
 
@@ -898,10 +891,9 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Buttons state their type](atoms/web/interface/buttons-state-their-type.md) (web)
 - [Cache hashed files for good, and the page never](atoms/web/serving/cache-hashed-files-for-good-and-the-page-never.md) (web)
 - [Cancel the request that was overtaken](atoms/web/state/cancel-the-request-that-was-overtaken.md) (web)
-- [Check a link's protocol before rendering it](atoms/web/security/check-a-links-protocol-before-rendering-it.md) (web)
 - [Check a response before parsing it as JSON](atoms/web/state/check-a-response-before-parsing-it-as-json.md) (web)
 - [Check that UI is visible, not only present](atoms/web/css/check-rendered-visibility-not-presence.md) (web)
-- [Clear stored auth state on sign-out and failed refresh](atoms/web/security/clear-stored-auth-on-sign-out.md) (web)
+- [Clear stored sign-in state on sign-out, and never trust it on load](atoms/web/security/clear-stored-auth-on-sign-out.md) (web)
 - [Use the design's variables and utilities, not literal values](atoms/web/css/design-tokens-not-literals.md) (web)
 - [Dialogs trap the focus and give it back](atoms/web/accessibility/dialogs-hold-the-focus-and-give-it-back.md) (web)
 - [Errors are tied to their field](atoms/web/accessibility/errors-are-tied-to-their-field.md) (web)
@@ -914,7 +906,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [A list keeps its state when the user comes back from a detail page](atoms/web/state/list-state-survives-the-detail-page.md) (web)
 - [Native elements before ARIA](atoms/web/accessibility/native-elements-before-aria.md) (web)
 - [Never build a sentence from translated pieces](atoms/web/interface/never-build-a-sentence-from-pieces.md) (web)
-- [Never restore permissions from storage](atoms/web/security/never-restore-permissions-from-storage.md) (web)
 - [Never trust the client: the server enforces what the interface hides](atoms/web/security/never-trust-the-client.md) (web)
 - [New UI meets WCAG AA and works by keyboard](atoms/web/accessibility/new-ui-meets-wcag-aa.md) (web)
 - [One place reports an error](atoms/web/state/one-place-reports-an-error.md) (web)
@@ -922,7 +913,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Optimistic updates roll back on failure](atoms/web/state/optimistic-updates-roll-back.md) (web)
 - [Outside links and images do not leak the page](atoms/web/security/outside-links-and-images-do-not-leak-the-page.md) (web)
 - [Panes respond to their own width](atoms/web/css/panes-respond-to-their-own-width.md) (web)
-- [Prevent XSS: never put untrusted text into HTML](atoms/web/security/prevent-xss.md) (web)
+- [Prevent XSS: never put untrusted text into HTML, or an unchecked address into a link](atoms/web/security/prevent-xss.md) (web)
 - [Refetch when a live event arrives](atoms/web/state/refetch-when-a-live-event-arrives.md) (web)
 - [Generated URLs keep working when the app lives under a subpath](atoms/web/serving/relative-urls-for-subpath-mounting.md) (web)
 - [Respect the reduced-motion setting](atoms/web/accessibility/respect-reduced-motion.md) (web)

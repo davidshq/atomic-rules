@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - web/never-trust-the-client
-  - web/never-restore-permissions-from-storage
+  - web/clear-stored-auth-on-sign-out
   - web/list-state-survives-the-detail-page
   - supabase/ask-the-server-who-the-user-is-before-sensitive-work
 enforced_by: []

@@ -18,10 +18,10 @@ scope: universal
 applies_to: []
 tags: [commit-messages, review]
 params: {}
-requires:
-  - git/check-the-index-each-turn
+requires: []
 conflicts: []
-related: []
+related:
+  - writing/commit-messages-say-what-and-why
 enforced_by: []
 status: draft
 ---

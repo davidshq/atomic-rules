@@ -60,7 +60,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | documentation-local | skipped |  | where one dashboard's patterns are documented |
 | error-handling-local | new | code/errors-keep-their-cause-and-are-never-swallowed | with mac-ai |
 | configuration | new | code/read-settings-through-one-module |  |
-| configuration, Adding New Configuration | new | docs/document-each-new-environment-variable |  |
+| configuration, Adding New Configuration | new | code/read-settings-through-one-module | first filed as an atom of its own, merged 2026-12-26 |
 | configuration, dependency injection | skipped |  | one codebase's design |
 | test.mdc, do not remove failing tests | merged | testing/never-weaken-a-check-to-make-it-pass |  |
 | test.mdc, one at a time | new | testing/fix-failing-tests-one-at-a-time |  |

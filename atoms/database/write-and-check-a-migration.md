@@ -19,7 +19,6 @@ related:
   - postgres/one-lock-target-per-migration-file
   - database/commit-a-stamped-schema-snapshot
   - database/find-every-function-that-checks-a-rule
-  - database/classify-each-migration-before-promoting
   - database/promote-a-schema-change-to-production
   - docs/never-hand-edit-generated-files
 enforced_by: []

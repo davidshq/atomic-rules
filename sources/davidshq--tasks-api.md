@@ -85,7 +85,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R guidance-in-repo-not-memory (first paragraph) | merged | meta/rules-live-in-the-repo-not-agent-memory | |
 | R monitor-for-worth; MONITOR-FOR-WORTH.md | new | docs/keep-a-monitor-for-worth-list | pattern |
 | R not-doing | merged | docs/keep-a-not-doing-list | near-miss clause |
-| R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/todo-files-hold-only-open-work |
+| R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/completed-work-moves-to-the-archive |
 | R living-histories, Ran / Excluded | merged | testing/record-only-the-coverage-actually-run | |
 | R changelogs; changelog README | split | docs/changelog-entry-ships-with-the-change, docs/dev-log-only-what-changes-a-later-decision, docs/one-changelog-per-audience | the last split out in review |
 | changelog README, related histories | merged | docs/single-source-of-truth | |
@@ -119,7 +119,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R pragmatic-refactoring, first paragraphs | new | code/single-responsibility | qualifies writing/smallest-diff-no-churn |
 | R pragmatic-refactoring, feature folders | skipped | | project layout |
 | R pr-creation-gate | new | tooling/open-pull-requests-through-the-gate-script | |
-| R production-cloud-promotion; production skill, phase 2 | new | database/classify-each-migration-before-promoting | |
+| R production-cloud-promotion; production skill, phase 2 | new | database/promote-a-schema-change-to-production | first filed as an atom of its own, merged 2026-12-26 |
 | production skill, phases 1 and 4; backup command | new | safety/verify-the-backup-on-disk-before-a-production-change | |
 | R production-cloud-promotion, CI clause | new | safety/promote-only-a-tip-ci-passed | |
 | production skill, advisors; Ledger, public-table-grant-shapes | new | tooling/gate-on-an-allowlist-of-expected-findings | guard |
@@ -223,7 +223,7 @@ whole. They had been missed; the skills and commands had not.
 | docs/design-system/accessibility.md, Color and non-text cues; Forms and labels | new | web/status-is-never-shown-by-color-alone |  |
 | docs/security-input-xss.md, Summary; Allowed task Markdown (description + comment body) | new | web/store-formatted-text-as-source-not-html |  |
 | docs/design-system/accessibility.md, Document defaults | new | web/the-page-title-names-the-view |  |
-| docs/security-input-xss.md, Default web client: XSS-safe rendering, item 4 | merged | web/check-a-links-protocol-before-rendering-it |  |
+| docs/security-input-xss.md, Default web client: XSS-safe rendering, item 4 | merged | web/prevent-xss |  |
 | docs/design-system/accessibility.md, Color and non-text cues; Focus visible; Verification checklist | merged | web/new-ui-meets-wcag-aa |  |
 | docs/design-system/accessibility.md, Motion (2.3.3) | merged | web/respect-reduced-motion |  |
 | docs/design-system, colors, components, spacing, responsive layout | skipped | | values and components of one product |

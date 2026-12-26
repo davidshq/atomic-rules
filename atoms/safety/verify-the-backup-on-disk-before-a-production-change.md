@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/classify-each-migration-before-promoting
+  - database/promote-a-schema-change-to-production
   - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft

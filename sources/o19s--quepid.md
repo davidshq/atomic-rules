@@ -105,7 +105,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Code Style, checklist opening ("do not reformat older lines") | merged | writing/smallest-diff-no-churn | |
 | A, Execution, "Complete requested batches" | new | workflow/finish-the-batch-not-a-slice | |
 | A, Execution, "Do not stage or unstage…" | merged | git/user-owns-the-index | adds cherry-pick/merge approval and the merge-tree incident |
-| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-before-describing-it, git/check-the-index-each-turn | |
+| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-before-describing-it | |
 | A, Execution, last bullet; Code reviews, first paragraph | merged | workflow/no-subagents-without-permission | milder variant recorded |
 | A, Execution, Docker run first bullet; Docker, exec/run bullets | new | tooling/run-commands-in-the-existing-dev-container | `stack: docker` |
 | A, Execution, start/stop bullets; Docker, "Check before starting"; branch-ui-diff steps 1, 7 | new | workflow/leave-the-dev-server-running | |
@@ -143,7 +143,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | manual-testing skill, the AngularJS source commit | skipped | | project history |
 | A, Documentation, docs folder, data model and structure pointers | skipped | | project layout |
 | A, Documentation, backlog items rated P I C | skipped | | project's backlog format |
-| A, Documentation, remove done entries | merged | docs/todo-files-hold-only-open-work | |
+| A, Documentation, remove done entries | merged | docs/completed-work-moves-to-the-archive | |
 | A, Documentation, archive plans after acceptance criteria | merged | docs/completed-work-moves-to-the-archive | |
 | A, Documentation, NOT-DOING; openspec rules.proposal | new | docs/keep-a-not-doing-list | |
 | A, Documentation, "State the rule, not the incident" | new | meta/state-the-rule-not-the-incident | `personal`; conflicts with meta/a-rule-carries-its-incident |

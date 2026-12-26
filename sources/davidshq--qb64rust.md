@@ -93,7 +93,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | archive: when a study is archived, numbering | skipped | | project procedure |
 | what is completed moves to the archive | new | docs/completed-work-moves-to-the-archive | one-file archive kept as a variant |
 | an answer moves only after the live text says it | new | docs/completed-work-moves-to-the-archive | folded in from live-text-says-the-answer-before-archiving 2026-12-22 |
-| todo files hold what is still to do; a done item is removed | new | docs/todo-files-hold-only-open-work | two bullets, one atom |
+| todo files hold what is still to do; a done item is removed | new | docs/completed-work-moves-to-the-archive | two bullets; first filed as an atom of its own, merged 2026-12-26 |
 | a document describes things as they are now | new | docs/describe-the-present-not-the-history | |
 | paperwork at the merge cadence | new | workflow/paperwork-at-merge-cadence | |
 | QB64pe's new commits reviewed at each merge | new | workflow/review-upstream-commits-at-each-release | with release skill section 2 |
@@ -103,7 +103,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | source | disposition | atom | note |
 |---|---|---|---|
 | rule 12 | new | git/new-branch-tracks-itself | source gives no reason; the atom's reason is inferred and says so |
-| rule 13 | split | git/check-the-index-each-turn, git/read-the-diff-before-describing-it, writing/commit-messages-say-what-and-why | |
+| rule 13 | split | git/read-the-diff-before-describing-it, writing/commit-messages-say-what-and-why | the status check was first filed as an atom of its own, merged 2026-12-26 |
 | rule 18 | new | git/hand-over-in-the-main-checkout | |
 
 ### docs/rules/openspec.md

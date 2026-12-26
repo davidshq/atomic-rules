@@ -1,17 +1,17 @@
 ---
 number: 448
 id: web/prevent-xss
-title: 'Prevent XSS: never put untrusted text into HTML'
+title: 'Prevent XSS: never put untrusted text into HTML, or an unchecked address into a link'
 kind: rule
-summary: Show text you did not write with `textContent` or the framework's normal output, never `innerHTML` or `dangerouslySetInnerHTML`; never use `eval`.
+summary: Show text you did not write with `textContent` or the framework's normal output, never `innerHTML`; let only http and https addresses into an `href`.
 scope: stack
 applies_to: [web, browser-extension]
-tags: [security, xss]
+tags: [security, xss, urls, validation]
 params: {}
 requires: []
 conflicts: []
 related:
-  - web/check-a-links-protocol-before-rendering-it
+  - code/validate-at-the-boundary
   - web/store-formatted-text-as-source-not-html
 enforced_by: []
 status: draft
@@ -28,19 +28,31 @@ If the feature must show formatted HTML from outside, such as an imported articl
 maintained sanitizer (for example DOMPurify) right before it is inserted, and change nothing in it
 afterwards. Never write the filter yourself.
 
+Before an address from a user, the database or an outside service becomes an `href`, pass it through one
+helper that parses it and returns it only if the protocol is `http:` or `https:`. If the helper returns
+nothing, render the text without a link. Add `mailto:` or `tel:` to the allowed list only if the feature
+needs them.
+
 ## Why
 
 Any markup in the text runs as part of your page, with the user's session. In a browser extension it
-runs with the extension's permissions.
+runs with the extension's permissions. A `javascript:` address in an `href` runs as code when it is clicked,
+and escaping the text does not change that.
 
 ## Notes
 
 Added in review (2026-12-23), not in the source: the sanitizer, for HTML that must be shown.
 
+Merged in review (2026-12-26): `web/check-a-links-protocol-before-rendering-it` was folded into this
+atom.
+
 ## Further reading
 
 - [OWASP: Cross Site Scripting Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html):
   the safe way to output text in each place, and the gaps that frameworks leave.
+  React 19 blocks `javascript:` addresses, but that does not replace the app's own check.
+- [MDN: javascript: URLs](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Schemes/javascript): what
+  the browser does with such an address.
 
 ## In other rule sets
 
@@ -69,6 +81,18 @@ Added in review (2026-12-23), not in the source: the sanitizer, for HTML that mu
   commit: e0bd83ff0bc8
   path: docs/security-input-xss.md
   locator: 'Default web client: XSS-safe rendering'
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: docs/best-practices/LESSONS_LEARNED.md
+  locator: URL Protocol Validation for href (XSS Prevention)
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: docs/security-input-xss.md
+  locator: 'Default web client: XSS-safe rendering, item 4'
   origin: unknown
   backed_by: stated
 ```

@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/check-a-links-protocol-before-rendering-it
+  - web/prevent-xss
 enforced_by: []
 status: draft
 ---

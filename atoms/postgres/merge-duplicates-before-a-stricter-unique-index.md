@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/classify-each-migration-before-promoting
+  - database/promote-a-schema-change-to-production
   - postgres/one-lock-target-per-migration-file
 enforced_by: []
 status: draft

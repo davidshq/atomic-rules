@@ -100,7 +100,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | Other mocking, coverage and typing notes for Vitest | skipped |  | details of one test runner's version |
 | Auth sign-in messages | new | web/generic-message-only-for-wrong-credentials |  |
 | Error wrapper, duplicate notifications, null results, mutation factory | skipped |  | one app's helpers |
-| URL protocol for href | new | web/check-a-links-protocol-before-rendering-it |  |
+| URL protocol for href | new | web/prevent-xss | first filed as an atom of its own, merged 2026-12-26 |
 | Sentry on withdrawal; marketing preferences | new | web/tracking-waits-for-consent-and-stops-with-it |  |
 | ESLint with Prettier; underscore parameters | skipped |  | tool configuration |
 | prefers-reduced-motion | new | web/respect-reduced-motion |  |
@@ -144,7 +144,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Use Fixed Aspect-Ratio Containers and object-fit | new | web/images-get-a-reserved-slot |  |
 | docs/best-practices/REACT_BEST_PRACTICES.md, React.memo, useCallback, and useMemo | new | code/measure-before-optimizing | first filed as a React atom, merged into the general one 2026-12-26 |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Always Use Semantic HTML First; Landmark Regions with aria-labelledby | new | web/native-elements-before-aria | also from davidshq/obsidian-plugins-advanced |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Exclude Sensitive Auth Fields from Persistence Hydration; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Session Expiration in Type Guards | new | web/never-restore-permissions-from-storage |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Exclude Sensitive Auth Fields from Persistence Hydration; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Session Expiration in Type Guards | new | web/clear-stored-auth-on-sign-out | first filed as an atom of its own, merged 2026-12-26 |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Prefer Utilities in Markup Over @apply | new | web/no-apply-in-tailwind |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Avoid duplicate error toasts (`withErrorHandling` + `onError`); docs/best-practices/SUPABASE_BEST_PRACTICES.md, Avoid Duplicate Error Notifications | new | web/one-place-reports-an-error |  |
 | docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Stale Closures in Rapid State Updates | new | react/rapid-handlers-read-the-latest-state |  |
