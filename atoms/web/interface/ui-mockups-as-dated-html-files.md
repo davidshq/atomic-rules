@@ -43,6 +43,12 @@ app.
 Five mockups each passed a layout check and were all rejected by the maintainer as cluttered, because
 nothing in the procedure asked whether they looked right. The critique step was added after that session.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/ui-canvas/SKILL.md#L12) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/plan-design-review/SKILL.md#L330) (part)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/visual-companion.md#L11) (part)
+
 ## Sources
 
 ```yaml

@@ -41,6 +41,10 @@ Reworded in review (2026-12-23), to say plainly which programs it is for.
 - [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/): groups the alerts of a large
   outage into one, and holds back those that another alert explains.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/afg/references/motions.md#L11) (part)
+
 ## Sources
 
 ```yaml

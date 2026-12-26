@@ -52,6 +52,11 @@ sources from a repo are those of the atom it replaces.
 - [Ruff, undocumented-public-function (D103)](https://docs.astral.sh/ruff/rules/undocumented-public-function/):
   what the check reports, and why public functions should be documented.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L35) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/docs/how-to/local-development.md#L63) (part)
+
 ## Sources
 
 ```yaml

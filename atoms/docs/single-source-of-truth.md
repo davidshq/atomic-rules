@@ -44,6 +44,10 @@ tells an agent where to look and where to write, so a fact is not added a third 
 
 - [Diataxis](https://diataxis.fr/): sorts documentation into four kinds, each with its own purpose.
 
+## In other rule sets
+
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/perfect-docs/SKILL.md#L22)
+
 ## Sources
 
 ```yaml

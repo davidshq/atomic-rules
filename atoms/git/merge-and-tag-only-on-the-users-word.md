@@ -27,6 +27,13 @@ passed on that code.
 Both actions are seen by others and are hard to take back. Where pushing a tag starts the release
 workflow, the tag is the publication, and the release workflow may not repeat every check.
 
+## In other rule sets
+
+- [antfu/skills](../../research/6173--antfu--skills--2026-12-23.md)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/release-openspec/SKILL.md#L140)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-fix.md#L289) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/issue-driven-orchestration.md#L117) (part)
+
 ## Sources
 
 ```yaml

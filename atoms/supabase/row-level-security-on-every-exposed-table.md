@@ -46,6 +46,10 @@ PostgreSQL 18 a plain view returned every row of a table whose policy allowed ha
   table in an exposed schema, and why views pass over it by default.
 - [PostgreSQL, CREATE VIEW](https://www.postgresql.org/docs/current/sql-createview.html): what `security_invoker` changes.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/database-reviewer.md#L25)
+
 ## Sources
 
 ```yaml

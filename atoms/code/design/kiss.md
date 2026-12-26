@@ -27,6 +27,13 @@ is, add a one-line comment saying why. Comments use plain words and explain why,
 Code is read many more times than it is written, and agents produce compact, clever code easily. A
 reviewer who has to work out what a line does has less attention left for whether it is right.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L43)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/python-patterns/SKILL.md#L23)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/autoplan/shadow-decider.md#L38)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-simplifier/agents/code-simplifier.md#L35) (part)
+
 ## Sources
 
 ```yaml

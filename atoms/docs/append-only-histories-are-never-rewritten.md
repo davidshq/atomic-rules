@@ -57,6 +57,13 @@ Added in review (2026-12-23), not in the source: the exception for data that may
 - [Removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
   a leaked secret is revoked or rotated first; removing the text alone does not make it safe.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/agentic-os/SKILL.md#L383)
+- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/templates/DEBUG.md#L86) (part)
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice/blob/dbe0183e0a6aedd34db44ec1bcd9a458644e6b62/.claude/commands/workflows/best-practice/workflow-claude-commands.md#L95) (part)
+
 ## Sources
 
 ```yaml

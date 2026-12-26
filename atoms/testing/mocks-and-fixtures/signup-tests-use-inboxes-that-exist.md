@@ -47,6 +47,10 @@ test addresses were added.
   bounce harms the sender's reputation, and one provider's test addresses.
 - [Mailpit](https://mailpit.axllent.org/): a local mail catcher with an API for tests.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/mailtrap-email-integration/SKILL.md#L63) (part)
+
 ## Sources
 
 ```yaml

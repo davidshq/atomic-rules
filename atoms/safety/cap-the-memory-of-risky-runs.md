@@ -61,6 +61,11 @@ of 100 MB was killed at once.
 - [systemd.resource-control](https://man7.org/linux/man-pages/man5/systemd.resource-control.5.html):
   `MemoryMax` is the absolute limit for all processes of a unit.
 
+## In other rule sets
+
+- [unclebob/swarm-forge](../../research/4134--unclebob--swarm-forge--2026-12-23.md)
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice/blob/dbe0183e0a6aedd34db44ec1bcd9a458644e6b62/best-practice/claude-settings.md#L1287) (part)
+
 ## Sources
 
 ```yaml

@@ -44,6 +44,13 @@ held a list of specific measured behaviors.
 - [Google, writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html): a description says what is changed and
   why, for readers who will not read the code.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/commit-reviewer.md#L52)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L17)
+- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
+- [simonwillison/agentic-engineering-patterns](../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -38,6 +38,11 @@ The absolute path and the sibling folder were added in extraction.
 - [OWASP: Path Traversal](https://owasp.org/www-community/attacks/Path_Traversal): the forms such an attack
   takes, encoded ones included.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/TEST-EXAMPLES.md#L173)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/agent-security-hardening/SKILL.md#L146) (part)
+
 ## Sources
 
 ```yaml

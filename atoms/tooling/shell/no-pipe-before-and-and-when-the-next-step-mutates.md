@@ -44,6 +44,11 @@ had already pushed.
 - [bash(1)](https://man7.org/linux/man-pages/man1/bash.1.html): a pipeline returns the status of its last
   command unless `pipefail` is set.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/capy-install.md#L501)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L244) (part)
+
 ## Sources
 
 ```yaml

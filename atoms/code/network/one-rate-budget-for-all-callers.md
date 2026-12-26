@@ -39,6 +39,11 @@ it together, and the background job uses up the calls that the user's click need
 - [Rate limits for the REST API](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api):
   an example of the headers that report the calls left and the time of reset.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/references/hardening-patterns.md#L285)
+- [steipete/agent-scripts](../../../research/7740--steipete--agent-scripts--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -47,6 +47,15 @@ attempts in view, and they are the part that a finished diff does not show.
 
 The sources are a paragraph and a pointer. Steps 1, 3 and 5 were spelled out here.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md)
+- [mattpocock/skills](../../research/356190--mattpocock--skills--2026-12-23.md)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/the-longform-guide.md#L84) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-toolsmith/shapes/memory-agent/assets/HOW-I-REMEMBER-template.md#L36) (part)
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-emil/SKILL.md#L33) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/CONTRIBUTING.md#L53) (part)
+
 ## Sources
 
 ```yaml

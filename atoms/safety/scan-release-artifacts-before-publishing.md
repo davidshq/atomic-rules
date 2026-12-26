@@ -34,6 +34,10 @@ look at the files that will be published.
 - [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): most compilers
   write the path of the source into the debug information, and some flags prevent it.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/releases/2.0.0-rc.1/publication-readiness.md#L134) (part)
+
 ## Sources
 
 ```yaml

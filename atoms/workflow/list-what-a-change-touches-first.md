@@ -40,6 +40,10 @@ state in memory, and the timing of asynchronous code.
 - [Chesterton's Fence](https://fs.blog/chestertons-fence/): do not remove a thing until you know why it
   is there.
 
+## In other rule sets
+
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md#L7)
+
 ## Sources
 
 ```yaml

@@ -50,6 +50,11 @@ agent's.
 - [React: composition vs inheritance](https://legacy.reactjs.org/docs/composition-vs-inheritance.html): advises
   composition for reuse between components, and a plain module for shared logic that is not interface.
 
+## In other rule sets
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/write-swift/SKILL.md#L199)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react/patterns.md#L145) (part)
+
 ## Sources
 
 ```yaml

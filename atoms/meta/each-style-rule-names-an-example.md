@@ -31,6 +31,10 @@ followed and not only wished for.
 Added in review (2026-12-21), not in the source: that a rule with no example yet is a proposal, and the
 Why.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md#L106) (part)
+
 ## Sources
 
 ```yaml

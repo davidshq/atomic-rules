@@ -40,6 +40,11 @@ Added in review (2026-12-23), not in the source: the timeout.
 - [Hooks reference](https://code.claude.com/docs/en/hooks): what each exit code does in Claude Code, and
   the default limit of 600 seconds for a command hook.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/FEATURES.md#L686)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/skills-hooks-and-plugins.md#L176)
+
 ## Sources
 
 ```yaml

@@ -35,6 +35,10 @@ second file to open, and styles nobody dares to delete.
 - [Tailwind 3: Reusing Styles](https://v3.tailwindcss.com/docs/reusing-styles): an opposing view for small parts
   such as a button in template languages, where a partial is too much.
 
+## In other rule sets
+
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/skills/ui-styling/SKILL.md#L242) (part)
+
 ## Sources
 
 ```yaml

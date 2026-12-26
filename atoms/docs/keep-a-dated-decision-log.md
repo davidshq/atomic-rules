@@ -42,6 +42,14 @@ that the main log stays readable.
 - [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions):
   the article that made such records common; a reversed decision stays, marked as superseded.
 
+## In other rule sets
+
+- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md#L287) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/captain/templates/AGENTS.md#L41) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/contributor-standards.md#L63) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/improve-codebase-architecture/SKILL.md#L14) (part)
+
 ## Sources
 
 ```yaml

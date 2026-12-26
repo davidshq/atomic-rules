@@ -41,6 +41,10 @@ preferences as essential.
 - [GDPR, article 7](https://gdpr-info.eu/art-7-gdpr/): consent can be withdrawn at any time, as easily as it
   was given.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/cookie-consent/SKILL.md#L32)
+
 ## Sources
 
 ```yaml

@@ -35,6 +35,11 @@ The source uses its component library's own generator; `useId` was added in extr
 
 - [React: useId](https://react.dev/reference/react/useId): generating ids for accessibility attributes.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/vue-patterns/SKILL.md#L419)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/duplicate-id-active/references/rule.md#L33)
+
 ## Sources
 
 ```yaml

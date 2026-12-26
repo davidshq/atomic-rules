@@ -46,6 +46,12 @@ Another source is a tool that reads many repos, so its output can name private w
 the names of real repos, keeps the measurements and replaces only the identifiers, and says near the
 top of a document that the names in it are placeholders.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/legacy-artifact-inventory.md#L78)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/AGENTS.md#L38)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-riffrec-feedback-analysis.md#L82) (part)
+
 ## Sources
 
 ```yaml

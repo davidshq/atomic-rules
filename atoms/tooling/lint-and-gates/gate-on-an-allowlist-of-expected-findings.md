@@ -46,6 +46,10 @@ A failure can have more than one shape. The source checks effective privileges i
 privileges) and, separately, that each new migration writes its grants out (missing declaration),
 because a platform change could strip defaults that made local checks pass.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/security/evidence/skill-run-tracker-plugin-namespace.md#L58) (part)
+
 ## Sources
 
 ```yaml

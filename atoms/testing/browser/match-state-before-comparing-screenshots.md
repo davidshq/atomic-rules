@@ -41,6 +41,10 @@ reviewer chasing nothing.
 - [Playwright: visual comparisons](https://playwright.dev/docs/test-snapshots): what else changes an image, such
   as the operating system, the hardware and the browser version.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-commit-push-pr/references/visual-evidence.md#L35)
+
 ## Sources
 
 ```yaml

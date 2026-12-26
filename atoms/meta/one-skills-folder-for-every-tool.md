@@ -53,6 +53,10 @@ should document the setting, and how to repair a clone made without it.
   [Cursor skills](https://cursor.com/docs/skills): both read `.agents/skills`.
 - [Skills](https://code.claude.com/docs/en/skills): a skill folder in Claude Code may be a symlink.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/AGENTS.md#L110)
+
 ## Sources
 
 ```yaml

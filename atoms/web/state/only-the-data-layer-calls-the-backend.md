@@ -37,6 +37,10 @@ dealt with once.
 A linter can enforce it by banning the client's import outside that folder;
 `tooling/encode-a-house-convention-as-a-lint-rule` shows a project that does.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/flutter-reviewer.md#L87) (part)
+
 ## Sources
 
 ```yaml

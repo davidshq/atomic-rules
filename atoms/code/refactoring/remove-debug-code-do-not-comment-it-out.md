@@ -43,6 +43,14 @@ released code, between marker comments that suggested it was temporary.
 - [no-console](https://eslint.org/docs/latest/rules/no-console): a lint rule that finds console output
   left in code for the browser.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/references/definition-of-done.md#L31)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/clean-up-comments/references/rule.md#L3)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.github/prompts/refactor.prompt.md#L19) (part)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/elm.md#L33) (part)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-simplify-code/references/personas/comment-reviewer.md#L16) (part)
+
 ## Sources
 
 ```yaml

@@ -35,6 +35,10 @@ packages that changed, and frontend packages often fail only at runtime in a rea
 export loaded by an import map, a stylesheet that moved. A few minutes in the running app catch what
 the suite cannot see.
 
+## In other rule sets
+
+- [antfu/skills](../../../research/6173--antfu--skills--2026-12-23.md)
+
 ## Sources
 
 ```yaml

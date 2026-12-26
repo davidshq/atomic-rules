@@ -55,6 +55,10 @@ and leave a table that nobody may read. Each step checks something the one befor
 One source allows edits to a migration that has run only on the author's own machine, followed by a
 rebuild. Another forbids any edit once the file exists.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md#L192) (part)
+
 ## Sources
 
 ```yaml

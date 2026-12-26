@@ -33,6 +33,13 @@ An agent naming in isolation picks a reasonable word that happens to differ from
 - [Ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html): one shared language
   for developers and users, used in the code as well.
 
+## In other rule sets
+
+- [anthropics/skills](../../../research/211291--anthropics--skills--2026-12-23.md)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/write-openspec-docs/writing.md#L188)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/clarify.md#L78)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/skills/plugin-structure/SKILL.md#L377) (part)
+
 ## Sources
 
 ```yaml

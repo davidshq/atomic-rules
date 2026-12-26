@@ -46,6 +46,10 @@ was not tested.
   `sandbox.filesystem.denyWrite`, to which `Edit` deny rules are added.
 - [Claude Code, hooks](https://code.claude.com/docs/en/hooks): what exit code 2 does for each event.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/freeze/SKILL.md#L62) (part)
+
 ## Sources
 
 ```yaml

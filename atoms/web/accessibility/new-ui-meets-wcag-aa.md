@@ -46,6 +46,15 @@ The source also keeps an automated accessibility smoke test on a dialog in its e
 - [WCAG: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html): why the keyboard focus
   must be visible.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md#L55)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react-native/accessibility.md#L43)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-ux-designer/assets/experience-example-shadcn.md#L87)
+- [Nutlope/hallmark](../../../research/72350--Nutlope--hallmark--2026-12-23.md)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/templates/base/quick-reference.md#L75) (part)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/audit.md#L22) (part)
+
 ## Sources
 
 ```yaml

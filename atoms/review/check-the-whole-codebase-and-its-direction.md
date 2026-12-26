@@ -51,6 +51,11 @@ Two sources also have the agent update the strategic documents during the review
 review as five roles, among them an expert in the platform and an experienced tester, and give each
 item both a general and a pragmatic priority.
 
+## In other rule sets
+
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-audit/SKILL.md#L11)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/improve-codebase-architecture/SKILL.md#L3) (part)
+
 ## Sources
 
 ```yaml

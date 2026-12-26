@@ -48,6 +48,13 @@ Added in review (2026-12-23), not in the source: the setup that does not trust t
 - [Cypress: best practices](https://docs.cypress.io/app/core-concepts/best-practices): tests that run
   independently, and an opposing view on teardown: clean up before a test, not after.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md#L311)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.opencode/commands/e2e.md#L62)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/powershell.md#L80)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/node/rules/testing.md#L145)
+
 ## Sources
 
 ```yaml

@@ -44,6 +44,12 @@ is JavaScript.
 - [Mocking modules](https://vitest.dev/guide/mocking/modules): how one test runner replaces a module
   without a change to the code under test.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](../../../research/50509--anthropics--claude-plugins-official--2026-12-23.md)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/testing-reviewer.md#L12)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md#L219)
+
 ## Sources
 
 ```yaml

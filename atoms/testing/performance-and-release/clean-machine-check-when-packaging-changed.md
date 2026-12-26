@@ -37,6 +37,13 @@ The check is slow, which is why it is tied to the files that can break it.
 For a compiler with an editor, the source builds, runs and debugs a program on the clean machine, the
 editor part included.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/releases/2.0.0-rc.1/publication-readiness.md#L131) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/skills/plugin-structure/references/manifest-reference.md#L549) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/docs/extensions/publishing.md#L119) (part)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/PACKAGE_RELEASES.md#L337) (part)
+
 ## Sources
 
 ```yaml

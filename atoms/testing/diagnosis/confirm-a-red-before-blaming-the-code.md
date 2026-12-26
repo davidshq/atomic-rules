@@ -67,6 +67,11 @@ Added in review (2026-12-23), not in the source: a failure that returns in later
 - [Google: Flaky Tests](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html): how often
   they occur in a large code base, and why.
 
+## In other rule sets
+
+- [t3dotgg/tstack](../../../research/5397--t3dotgg--tstack--2026-12-23.md)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/SKILL.md#L102) (part)
+
 ## Sources
 
 ```yaml

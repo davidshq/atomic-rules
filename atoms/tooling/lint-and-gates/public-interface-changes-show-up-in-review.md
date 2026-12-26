@@ -51,6 +51,10 @@ defeats the guard.
 - [The API report](https://api-extractor.com/pages/overview/demo_api_report/): how API Extractor's
   committed report shows interface changes in review.
 
+## In other rule sets
+
+- [alibaba/open-code-review](../../../research/60339--alibaba--open-code-review--2026-12-23.md)
+
 ## Sources
 
 ```yaml

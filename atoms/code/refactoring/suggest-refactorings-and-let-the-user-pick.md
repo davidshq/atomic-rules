@@ -50,6 +50,10 @@ Added here, not in the source: the tests in step 3, and running them after each 
 - [Definition of refactoring](https://martinfowler.com/bliki/DefinitionOfRefactoring.html): a change to
   the structure that keeps the observable behavior.
 
+## In other rule sets
+
+- [twostraws/SwiftUI-Agent-Skill](../../../research/6818--twostraws--SwiftUI-Agent-Skill--2026-12-23.md)
+
 ## Sources
 
 ```yaml

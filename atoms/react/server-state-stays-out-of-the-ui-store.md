@@ -48,6 +48,11 @@ The sources use TanStack Query for the cache and Zustand for the client store.
 - [React: Choosing the State Structure](https://react.dev/learn/choosing-the-state-structure): avoid redundant
   and duplicated state.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/react-native-patterns/SKILL.md#L72)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/references/flow.md#L60) (part)
+
 ## Sources
 
 ```yaml

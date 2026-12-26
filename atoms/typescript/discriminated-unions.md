@@ -48,6 +48,12 @@ Added here, not in the source: the `never` check.
 - [TypeScript Handbook, narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html): discriminated unions, and how
   the compiler narrows them.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/typescript-patterns/references/type-design.md#L21)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L20)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/typescript-magician/rules/type-narrowing.md#L1) (part)
+
 ## Sources
 
 ```yaml

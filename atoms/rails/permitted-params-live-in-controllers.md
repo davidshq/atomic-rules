@@ -38,6 +38,11 @@ Added in review (2026-12-21), not in the source: the fallback for Rails before 8
 - [Rails Guides, Action Controller](https://guides.rubyonrails.org/action_controller_overview.html): `params.expect` as a safe way
   to require and permit parameters, shown in a private controller method.
 
+## In other rule sets
+
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/layered-rails/skills/layered-rails/workflows/review.md#L83)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/steering/ruby-patterns.md#L28) (part)
+
 ## Sources
 
 ```yaml

@@ -53,6 +53,12 @@ security hole.
   how to reach a public repo's maintainers without a public issue.
 - [gh issue create](https://cli.github.com/manual/gh_issue_create): the command and its `--body-file`.
 
+## In other rule sets
+
+- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/CONTRIBUTING.md#L39) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/SUPPORT.md#L5) (part)
+
 ## Sources
 
 ```yaml

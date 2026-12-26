@@ -47,6 +47,10 @@ similar way, with a different output format.
   hook that it already sent the agent back once.
 - [Cursor hooks](https://cursor.com/docs/agent/hooks): `followup_message` and `loop_limit`.
 
+## In other rule sets
+
+- [Leonxlnx/taste-skill](../../../research/132901--Leonxlnx--taste-skill--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -42,6 +42,13 @@ step that announces the view was added.
 - [Next.js: Accessibility](https://nextjs.org/docs/architecture/accessibility): its route announcer reads the
   title of the new view.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/angular-developer/references/define-routes.md#L43)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/accessibility-auditor.md#L48) (part)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/references/system.md#L237) (part)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/title-unique/SKILL.md#L30) (part)
+
 ## Sources
 
 ```yaml

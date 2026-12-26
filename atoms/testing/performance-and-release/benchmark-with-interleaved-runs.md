@@ -36,6 +36,13 @@ sides equally; sequential batches put all of it on one side and report it as the
   each benchmark at least 10 times.
 - [LLVM: benchmarking tips](https://llvm.org/docs/Benchmarking.html): reducing noise on the machine.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/latency-optimization/measuring.md#L62)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-retune/references/noise-floor.md#L23)
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty/blob/3b9972e41e7644502d808d324c3ba61697d490cd/src/terminal/compress/AGENTS.md#L63) (part)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/commit-and-pr-guideline.md#L292) (part)
+
 ## Sources
 
 ```yaml

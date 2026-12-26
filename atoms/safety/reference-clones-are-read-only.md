@@ -29,6 +29,11 @@ by pulling, and changed in no other way.
 A comparison target is only useful while it stays exactly at the commit that was agreed. One stray
 edit or checkout, and every later comparison is against something nobody chose.
 
+## In other rule sets
+
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/docs/cli.md#L382) (part)
+
 ## Sources
 
 ```yaml

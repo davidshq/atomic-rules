@@ -37,6 +37,11 @@ sits in the error handler.
 - [Jest: testing asynchronous code](https://jestjs.io/docs/asynchronous): `.rejects`, `expect.assertions`, and
   why the promise must be awaited or returned.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitest/references/core-expect.md#L315) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/templates/codebase/testing.md#L413) (part)
+
 ## Sources
 
 ```yaml

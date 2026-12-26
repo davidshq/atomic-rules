@@ -43,6 +43,10 @@ reconnects without end, and a dialog takes the focus back while the user types.
 - [React: useEffectEvent](https://react.dev/reference/react/useEffectEvent): call it only from effects, and do
   not use it just to silence a missing dependency.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/react-performance/SKILL.md#L393) (part)
+
 ## Sources
 
 ```yaml

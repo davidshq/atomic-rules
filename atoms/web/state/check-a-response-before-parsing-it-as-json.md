@@ -41,6 +41,11 @@ expired put the login form into the middle of the dashboard.
 - [MDN: Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch): the
   examples check `response.ok` before they call `response.json()`.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/json-safety/references/rule.md#L114)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/scientific-db-pubmed-database/SKILL.md#L167) (part)
+
 ## Sources
 
 ```yaml

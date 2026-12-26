@@ -48,6 +48,10 @@ does it start a one-off container.
 - [Specify a project name](https://docs.docker.com/compose/how-tos/project-name/): Compose keeps copies
   of one environment apart by project name, for example one per branch.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-polish.md#L54)
+
 ## Sources
 
 ```yaml

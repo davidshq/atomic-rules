@@ -39,6 +39,15 @@ Added in review (2026-12-21), not in the source: the Why.
 - [Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html): advises separate
   changes for refactorings, and lets small cleanups ride along.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md#L307)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/docs/workflows.md#L466)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/CLAUDE.md#L310)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/skills/safe-refactor/SKILL.md#L10)
+- [KentBeck/BPlusTree3](../../../research/415--KentBeck--BPlusTree3--2026-12-23.md)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/AGENTS.md#L32)
+
 ## Sources
 
 ```yaml

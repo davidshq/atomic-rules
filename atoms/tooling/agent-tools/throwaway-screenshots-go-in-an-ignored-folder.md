@@ -39,6 +39,10 @@ The source uses `tmp/screenshots/`.
 - [Visual comparisons](https://playwright.dev/docs/test-snapshots): the baselines, unlike these, are
   committed and their changes reviewed.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-ui-auditor.md#L101)
+
 ## Sources
 
 ```yaml

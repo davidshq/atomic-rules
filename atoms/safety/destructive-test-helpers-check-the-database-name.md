@@ -47,6 +47,10 @@ A substring pattern has gaps: a name such as `latest_orders` contains `test_` an
 a search for it. Anchor the marker to the start or the end of the name where you can. A database
 role without the TRUNCATE privilege on production is a stronger layer.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L39) (part)
+
 ## Sources
 
 ```yaml

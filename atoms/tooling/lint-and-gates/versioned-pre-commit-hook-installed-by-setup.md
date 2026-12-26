@@ -59,6 +59,14 @@ file in a test.
   them gives wrong results in both directions.
 - [lint-staged](https://github.com/lint-staged/lint-staged): its default filter is `ACMR`.
 
+## In other rule sets
+
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L82)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md#L237) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/git-workflow/SKILL.md#L654) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/CONTRIBUTING.md#L144) (part)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/linting-neostandard-eslint9/rules/ci-and-editor-integration.md#L21) (part)
+
 ## Sources
 
 ```yaml

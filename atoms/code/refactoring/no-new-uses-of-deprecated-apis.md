@@ -52,6 +52,12 @@ Added in review (2026-12-21), not in the source: the last bullet, which leaves e
 - [no-deprecated](https://typescript-eslint.io/rules/no-deprecated/): a lint rule that reports each use
   of code marked `@deprecated`.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md#L229)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-compound/references/agents/best-practices-researcher.md#L50) (part)
+- [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill/blob/f2920b63995263f57b3e198674e89a602efba6d2/swiftui-pro/SKILL.md#L112) (part)
+
 ## Sources
 
 ```yaml

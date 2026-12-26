@@ -46,6 +46,10 @@ items. The destructive step and the last paragraph of the rule are not in the so
 - [Command Line Interface Guidelines](https://clig.dev/): never require a prompt, skip prompting when
   the input is not a terminal, and offer `--no-input`.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/feature-assess.md#L109)
+
 ## Sources
 
 ```yaml

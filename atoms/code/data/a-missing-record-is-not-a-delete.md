@@ -53,6 +53,10 @@ more, and asks the user to allow or drop the rest.
 - [Bisync](https://rclone.org/bisync/): a sync tool that stops when a run would delete more than a set
   share of the files, unless it is told to go on.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/skills/supplier-quote-request/SKILL.md#L295) (part)
+
 ## Sources
 
 ```yaml

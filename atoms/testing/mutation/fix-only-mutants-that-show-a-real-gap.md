@@ -37,6 +37,12 @@ the implementation and find no bugs.
 - [Google: State of Mutation Testing](https://research.google/pubs/state-of-mutation-testing-at-google/): showing
   people only the mutants worth their time.
 
+## In other rule sets
+
+- [unclebob/swarm-forge](../../../research/4134--unclebob--swarm-forge--2026-12-23.md)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/writing-good-tests.md#L168) (part)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/mutation-testing/references/rule.md#L130) (part)
+
 ## Sources
 
 ```yaml

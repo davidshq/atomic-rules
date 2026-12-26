@@ -41,6 +41,11 @@ strength of it.
 
 - [git](https://git-scm.com/docs/git): `-C <path>` runs as if git was started in that folder.
 
+## In other rule sets
+
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/RELEASE-NOTES.md#L179) (part)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/nano-banana-pro/SKILL.md#L12) (part)
+
 ## Sources
 
 ```yaml

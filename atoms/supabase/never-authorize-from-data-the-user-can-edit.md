@@ -40,6 +40,10 @@ Added in review (2026-12-23), not in the source: the delay before a change to `a
 - [Supabase, Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): which metadata a user can
   change, and that a change shows only after the token is refreshed.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/security-review/SKILL.md#L230)
+
 ## Sources
 
 ```yaml

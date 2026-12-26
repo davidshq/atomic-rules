@@ -43,6 +43,10 @@ Added in review (2026-12-23), not in the source: keeping the function out of an 
 - [Supabase, Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): indexes for policies,
   wrapping functions in a select, and where not to create a security definer function.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/database-reviewer.md#L78)
+
 ## Sources
 
 ```yaml

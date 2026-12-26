@@ -43,6 +43,11 @@ ends up in the browser.
 - [The twelve-factor app, config](https://12factor.net/config): why settings belong in environment
   variables; this atom adds where to read them.
 
+## In other rule sets
+
+- [mcollina/skills](../../../research/2005--mcollina--skills--2026-12-23.md)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/runtime-validation/references/rule.md#L118) (part)
+
 ## Sources
 
 ```yaml

@@ -39,6 +39,10 @@ the code, and a floor stops that from happening quietly.
 - [Software Engineering at Google, Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html): why
   coverage says little about what the tests check.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/mutation-testing/SKILL.md#L21) (part)
+
 ## Sources
 
 ```yaml

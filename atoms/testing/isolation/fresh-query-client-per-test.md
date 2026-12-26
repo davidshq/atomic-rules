@@ -42,6 +42,10 @@ cache was gone after 20 ms, and stayed with `Infinity`. The new client is what i
 - [TanStack Query: Testing](https://tanstack.com/query/latest/docs/framework/react/guides/testing): the same
   advice in the official guide.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react-native/testing.md#L42)
+
 ## Sources
 
 ```yaml

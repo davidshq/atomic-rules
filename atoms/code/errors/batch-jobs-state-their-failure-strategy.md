@@ -51,6 +51,10 @@ Added in review (2026-12-23), not in the source: when a batch that carries on st
 - [Handling errors for an SQS event source](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html):
   by default one failed message brings the whole batch back; a partial response names the failed ones.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/netmiko-ssh-automation/SKILL.md#L166) (part)
+
 ## Sources
 
 ```yaml

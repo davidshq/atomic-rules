@@ -36,6 +36,14 @@ During a "cleanup", an agent ran `git checkout --` on a file it had never touche
 session's edits. The rule names each verb because "do not revert" was not read as covering `restore`
 or a plain overwrite.
 
+## In other rule sets
+
+- [earendil-works/pi](../../research/128952--earendil-works--pi--2026-12-23.md)
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/skills.md#L1550) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-executor.md#L543) (part)
+
 ## Sources
 
 ```yaml

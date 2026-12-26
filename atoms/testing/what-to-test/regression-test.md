@@ -42,6 +42,21 @@ its two steps, so the broken code passed it too.
 - [Google: what to look for in a code review](https://google.github.io/eng-practices/review/reviewer/looking-for.html):
   tests belong in the same change, and nobody tests the tests, so a person has to check them.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md#L299)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/COMMANDS-QUICK-REF.md#L79)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-po/assets/bug-template.md#L39)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-dogfood/references/phases.md#L142)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/design-review/sections/test-bootstrap.md#L192)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/CONTRIBUTING.md#L249)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/CONTRIBUTING.md#L739)
+- [KentBeck/BPlusTree3](../../../research/415--KentBeck--BPlusTree3--2026-12-23.md)
+- [mattpocock/skills](../../../research/356190--mattpocock--skills--2026-12-23.md)
+- [multica-ai/andrej-karpathy-skills](../../../research/242874--multica-ai--andrej-karpathy-skills--2026-12-23.md)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/CONTRIBUTING.md#L60)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md#L319)
+
 ## Sources
 
 ```yaml

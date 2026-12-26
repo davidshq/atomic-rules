@@ -47,6 +47,10 @@ ignored the first signal ran to its own end.
 
 - [timeout(1)](https://www.man7.org/linux/man-pages/man1/timeout.1.html): `--kill-after`, and what each exit status means.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L239) (part)
+
 ## Sources
 
 ```yaml

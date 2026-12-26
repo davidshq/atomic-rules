@@ -55,6 +55,12 @@ of the name.
 - [We Have a Package for You!](https://arxiv.org/abs/2406.10279): a study of package names made up by
   code-generating models.
 
+## In other rule sets
+
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L294) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/laravel-plugin-discovery/SKILL.md#L16) (part)
+
 ## Sources
 
 ```yaml

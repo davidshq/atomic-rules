@@ -34,6 +34,11 @@ a value the server accepts that the form can never send.
 
 Added in review (2026-12-21), not in the source: the sentence on layers in different languages.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/references/common-bug-patterns.md#L34) (part)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/typescript-magician/rules/as-const-typeof.md#L12) (part)
+
 ## Sources
 
 ```yaml

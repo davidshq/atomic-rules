@@ -51,6 +51,12 @@ this rule, 0 of 10 with it. Claude Code and Codex made no such mistake without i
 - [require-atomic-updates](https://eslint.org/docs/latest/rules/require-atomic-updates): shows how a
   value read before an `await` and written after it loses an update.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/FRAMEWORK-DEFAULTS.md#L177)
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/write-swift/SKILL.md#L114)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/references/common-bug-patterns.md#L24) (part)
+
 ## Sources
 
 ```yaml

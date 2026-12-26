@@ -34,6 +34,11 @@ the log of a program that otherwise works is not read.
 - [CWE-1392](https://cwe.mitre.org/data/definitions/1392.html): use of default credentials, with
   examples of products that shipped them.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/rust/security.md#L13) (part)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/FRAMEWORK-DEFAULTS.md#L11) (part)
+
 ## Sources
 
 ```yaml

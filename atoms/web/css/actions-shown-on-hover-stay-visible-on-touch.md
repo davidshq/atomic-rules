@@ -48,6 +48,13 @@ Added here, not in the source: `hover: none`, keyboard focus, and how to check.
   source of 44 by 44 pixels. The [minimum](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)
   is 24 by 24, with exceptions.
 
+## In other rule sets
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/CATALOG.md#L135)
+- [nextlevelbuilder/ui-ux-pro-max-skill](../../../research/168473--nextlevelbuilder--ui-ux-pro-max-skill--2026-12-23.md)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-ux-designer/assets/experience-example-shadcn.md#L79) (part)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/skills/p2-ui.md#L82) (part)
+
 ## Sources
 
 ```yaml

@@ -38,6 +38,11 @@ legitimate action possible without handing the agent a way around the rule.
 - [Writing tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents): an error should
   say what to do better, not only give a code.
 
+## In other rule sets
+
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/managed-agents-client-patterns.md#L110) (part)
+
 ## Sources
 
 ```yaml

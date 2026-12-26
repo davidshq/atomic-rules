@@ -37,6 +37,10 @@ check answers, or for good if it fails.
 
 - [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519): the times in a JSON Web Token are in seconds.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/CLIENT-SIDE.md#L55) (part)
+
 ## Sources
 
 ```yaml

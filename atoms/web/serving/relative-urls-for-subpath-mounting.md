@@ -42,6 +42,10 @@ also covers what the helpers return.
   combines a relative address with the page's own.
 - [Vite: Public Base Path](https://vite.dev/guide/build): one framework's setting for a nested path.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitepress/references/recipes-deploy.md#L35) (part)
+
 ## Sources
 
 ```yaml

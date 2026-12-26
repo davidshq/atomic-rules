@@ -38,6 +38,10 @@ tools are loaded.
 - [MCP](https://code.claude.com/docs/en/mcp): in Claude Code, tool search is on by default, so MCP tools
   are deferred and found on demand.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-brainstorm/references/synthesis-summary.md#L113)
+
 ## Sources
 
 ```yaml

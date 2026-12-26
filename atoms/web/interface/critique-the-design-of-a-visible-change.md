@@ -36,6 +36,12 @@ The source runs a `design-critique` skill on the screenshot.
 
 Added in review (2026-12-22), not in the source: the Why.
 
+## In other rule sets
+
+- [anthropics/skills](../../../research/211291--anthropics--skills--2026-12-23.md)
+- [Leonxlnx/taste-skill](../../../research/132901--Leonxlnx--taste-skill--2026-12-23.md)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/stack/CLAUDE.md#L41)
+
 ## Sources
 
 ```yaml

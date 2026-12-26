@@ -31,6 +31,10 @@ Do not hide it behind a confident summary, and do not start to rewrite it unaske
 The user cannot see the agent struggle; they see only a change that looks like any other. Knowing
 where it struggled tells them what to review closely, and which code is worth cleaning up.
 
+## In other rule sets
+
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/CLAUDE.md#L9) (part)
+
 ## Sources
 
 ```yaml

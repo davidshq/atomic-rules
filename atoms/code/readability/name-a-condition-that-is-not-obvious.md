@@ -33,6 +33,12 @@ be tested alone.
 - [no-nested-ternary](https://eslint.org/docs/latest/rules/no-nested-ternary): the lint rule for the
   second bullet, with examples.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-simplifier/agents/code-simplifier.md#L29)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md#L302) (part)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/ts_js_tsx_jsx.md#L18) (part)
+
 ## Sources
 
 ```yaml

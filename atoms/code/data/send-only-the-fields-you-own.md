@@ -37,6 +37,11 @@ The test was added in extraction.
 - [RFC 7396](https://www.rfc-editor.org/rfc/rfc7396): JSON merge patch; a field that is left out stays,
   and one sent as null is removed.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/agents/django-reviewer.md#L65) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/add-community-extension.md#L332) (part)
+
 ## Sources
 
 ```yaml

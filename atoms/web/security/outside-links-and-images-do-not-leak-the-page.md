@@ -38,6 +38,12 @@ Corrected in review (2026-12-23): the Why said that the other site always learns
 - [MDN: noreferrer](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/noreferrer): it
   leaves the referrer out, and acts as `noopener` as well.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/new-tab/references/rule.md#L55)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react/security.md#L64) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/mcp-server-dev/skills/build-mcp-app/references/iframe-sandbox.md#L120) (part)
+
 ## Sources
 
 ```yaml

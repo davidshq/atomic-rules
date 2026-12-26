@@ -46,6 +46,14 @@ in Node, a list of 50,000 items took 8 seconds to build by copying, and under 1 
 - [Immutable update patterns](https://redux.js.org/usage/structuring-reducers/immutable-update-patterns):
   how to copy each level of a nested object, and common mistakes.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/rust/coding-style.md#L21)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/immutable-patterns/references/rule.md#L7)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/kotlin.md#L133) (part)
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/layered-rails/skills/layered-rails/references/patterns/value-objects.md#L33) (part)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/swift-concurrency-expert/SKILL.md#L31) (part)
+
 ## Sources
 
 ```yaml

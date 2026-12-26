@@ -49,6 +49,10 @@ Added here, not in the source: dropping the old state as the alternative to conv
 - [Zustand: persist](https://zustand.docs.pmnd.rs/reference/middlewares/persist): one library's options for
   choosing the stored fields and converting an old version.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/react-performance/SKILL.md#L294)
+
 ## Sources
 
 ```yaml

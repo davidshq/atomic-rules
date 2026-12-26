@@ -41,6 +41,10 @@ will miss a spelling.
 - [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): the same problem in
   build output, where tools record the path of the source files.
 
+## In other rule sets
+
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/specs/cli-feedback/spec.md#L185) (part)
+
 ## Sources
 
 ```yaml

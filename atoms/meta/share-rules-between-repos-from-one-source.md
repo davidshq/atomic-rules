@@ -56,6 +56,10 @@ re-render to update; this library's `adopt-atoms` skill does that.
 - [Memory](https://code.claude.com/docs/en/memory): Claude Code does not load rules linked from outside
   the working folder until the user approves it.
 
+## In other rule sets
+
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -33,6 +33,10 @@ one read, and it holds what a listing cannot: what each thing is for.
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): argues against overviews in the rules file. In
   this study they did not help agents, and rules files raised cost by over 20%.
 
+## In other rule sets
+
+- [ghostty-org/ghostty](../../research/65428--ghostty-org--ghostty--2026-12-23.md)
+
 ## Sources
 
 ```yaml

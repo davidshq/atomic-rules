@@ -37,6 +37,10 @@ The agent advised against a change because a port "changes as little as possible
 keep" a certain file. Both were its own words, from a README sentence and a study's recommendation,
 and it had read a three-day-old copy of a repo that was by then being modernized.
 
+## In other rule sets
+
+- [garrytan/gstack](../../research/145557--garrytan--gstack--2026-12-23.md)
+
 ## Sources
 
 ```yaml

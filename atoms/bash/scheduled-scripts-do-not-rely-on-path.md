@@ -39,6 +39,10 @@ The test with `env -i` was added in extraction.
 Corrected in review (2026-12-23): the test did not set `PATH`, and Bash 5.3 then used a default that
 included `/usr/sbin`.
 
+## In other rule sets
+
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/docs/windows/polyglot-hooks.md#L154) (part)
+
 ## Sources
 
 ```yaml

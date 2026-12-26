@@ -48,6 +48,10 @@ last two follow PostgREST's documentation and were not run against a server.
 - [PostgREST, operators](https://docs.postgrest.org/en/stable/references/api/tables_views.html): `*` is
   an alias of `%` in a pattern.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/rails-security/SKILL.md#L221) (part)
+
 ## Sources
 
 ```yaml

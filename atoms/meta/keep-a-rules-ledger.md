@@ -52,6 +52,10 @@ body. The source is not fully consistent itself: two of its newest rules still e
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): in this study, rules files raised cost by over
   20% without generally raising success.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/write-skill/references/diet.md#L35) (part)
+
 ## Sources
 
 ```yaml

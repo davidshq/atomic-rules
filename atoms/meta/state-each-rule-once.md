@@ -51,6 +51,12 @@ atom.
 - [Memory](https://code.claude.com/docs/en/memory): keep the file under 200 lines, and free of rules that
   contradict each other.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/living-docs-governance/SKILL.md#L50)
+- [mattpocock/skills](../../research/356190--mattpocock--skills--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/AGENTS.md#L93) (part)
+
 ## Sources
 
 ```yaml

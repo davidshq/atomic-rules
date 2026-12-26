@@ -48,6 +48,12 @@ reloaded all of them.
 Merged in review (2026-12-23): `code/a-log-line-says-what-was-done` was folded into this
 atom.
 
+## In other rule sets
+
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/swift.md#L19)
+- [anthropics/claude-plugins-official](../../../research/50509--anthropics--claude-plugins-official--2026-12-23.md)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/architecture.md#L120) (part)
+
 ## Sources
 
 ```yaml

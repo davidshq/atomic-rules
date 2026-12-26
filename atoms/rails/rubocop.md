@@ -34,6 +34,10 @@ when whoever writes the code remembers it.
 It replaces no other atom. Written at the library owner's request, not extracted from a repo. The
 wording is the agent's.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/ruby/coding-style.md#L22)
+
 ## Sources
 
 ```yaml

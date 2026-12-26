@@ -58,6 +58,13 @@ seen in a test.
 - [fsync(2)](https://man7.org/linux/man-pages/man2/fsync.2.html): what the flush covers; the entry in the
   folder needs a flush of its own.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/swift-actor-persistence/SKILL.md#L121)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/skills/command-development/references/advanced-workflows.md#L624) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/RELEASE-v1.39.0-rc.4.md#L52) (part)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/skills-hooks-and-plugins.md#L177) (part)
+
 ## Sources
 
 ```yaml

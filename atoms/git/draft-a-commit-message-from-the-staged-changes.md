@@ -52,6 +52,12 @@ Added here, not in the sources: step 4.
 - [Google, writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html): say what changes and why, with the
   first line written as an order.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/conventional-commit-review/SKILL.md#L1)
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty/blob/3b9972e41e7644502d808d324c3ba61697d490cd/.agents/skills/writing-commit-messages/SKILL.md#L1)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/src/plugins/opencode/commands/caveman-commit.md#L1)
+
 ## Sources
 
 ```yaml

@@ -35,6 +35,10 @@ that production never takes. The path that production does take stays untested.
 All tests of one function passed an empty location name. A production call that left the name out
 was therefore never noticed, and neither was the separate state kept for each location.
 
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-review/references/lens-verification-gap.md#L57) (part)
+
 ## Sources
 
 ```yaml

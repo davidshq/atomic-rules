@@ -47,6 +47,10 @@ Corrected in review (2026-12-23): the rule did not say that the grant on the tab
 - [PostgreSQL, REVOKE](https://www.postgresql.org/docs/current/sql-revoke.html): while a role holds a privilege on the table, revoking it
   from single columns has no effect.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/security-review/SKILL.md#L219)
+
 ## Sources
 
 ```yaml

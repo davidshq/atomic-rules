@@ -45,6 +45,13 @@ horizontal overflow of the document.
 - [WCAG: Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html): content must fit a width of 320 CSS
   pixels without scrolling sideways, except for parts such as tables.
 
+## In other rule sets
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/SKILL.md#L100)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qa/references/worst-case-values.md#L108)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/references/craft.md#L35)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/flexbox-patterns/SKILL.md#L34)
+
 ## Sources
 
 ```yaml

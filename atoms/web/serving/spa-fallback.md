@@ -45,6 +45,12 @@ file.
 - [Cloudflare: Single Page Application routing](https://developers.cloudflare.com/workers/static-assets/routing/single-page-application/):
   a request that matches no file gets `index.html` with status 200.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nuxt/references/rendering-modes.md#L166) (part)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/404-page/SKILL.md#L23) (opposite): answer an unknown page with a real 404, because
+  search engines treat a 200 there as a mistake.
+
 ## Sources
 
 ```yaml

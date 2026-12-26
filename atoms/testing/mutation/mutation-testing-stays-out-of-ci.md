@@ -33,6 +33,11 @@ be a full one, paid for by the minute.
 `personal`, because it is a decision about cost: `testing/mutation-score-floor-in-ci` pays for a
 scheduled run and gets a floor that holds. The source gives 2 to 3 hours for a full run.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/mutation-testing/references/rule.md#L173) (opposite): run it in CI, on a part of the code small enough
+  to keep the job short.
+
 ## Sources
 
 ```yaml

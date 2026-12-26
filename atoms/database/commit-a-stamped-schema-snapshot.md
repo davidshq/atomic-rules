@@ -41,6 +41,10 @@ of which one is live. Agents copying an old body from history reintroduce remove
 - [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): the same
   practice in Rails, where a generated schema file is a snapshot of the current state.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/data-migration-reviewer.md#L29) (part)
+
 ## Sources
 
 ```yaml

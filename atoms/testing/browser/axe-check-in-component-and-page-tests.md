@@ -45,6 +45,13 @@ helper turns that rule off; contrast needs a check in a real browser.
   be found by hand, so a clean scan does not mean the page is accessible.
 - [jest-axe](https://github.com/nickcolley/jest-axe): what the scan cannot check in a simulated DOM.
 
+## In other rule sets
+
+- [pbakaus/impeccable](../../../research/130167--pbakaus--impeccable--2026-12-23.md)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/accessibility-testing/SKILL.md#L38)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/accessibility-auditor.md#L128) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/skills/react-testing/SKILL.md#L1) (part)
+
 ## Sources
 
 ```yaml

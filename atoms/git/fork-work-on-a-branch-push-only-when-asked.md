@@ -41,6 +41,10 @@ Added in review (2026-12-23), not in the source: looking for the project's rules
 - [Linux kernel, AI coding assistants](https://docs.kernel.org/process/coding-assistants.html): an example of such rules. An agent must not add
   `Signed-off-by`, and the human who submits is responsible for the review.
 
+## In other rule sets
+
+- [snarktank/ai-dev-tasks](../../research/7796--snarktank--ai-dev-tasks--2026-12-23.md)
+
 ## Sources
 
 ```yaml

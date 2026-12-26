@@ -51,6 +51,11 @@ attributes as part of the interface.
   prefer the queries.
 - [Playwright: locators](https://playwright.dev/docs/locators): the same advice for browser tests.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/react-testing/SKILL.md#L53)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/review-policy.md#L1331) (part)
+
 ## Sources
 
 ```yaml

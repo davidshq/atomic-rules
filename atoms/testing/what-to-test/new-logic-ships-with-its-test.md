@@ -43,6 +43,14 @@ A renamed function and a drifted allowlist each failed at push time, after the a
 The source's strict areas are its API client and utility modules; UI controllers need tests only for
 behavior changes. Its mutation-testing scope is set to the same areas.
 
+## In other rule sets
+
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/CONTRIBUTING.md#L278)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/testing-reviewer.md#L17)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/CONTRIBUTING.md#L54)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/.github/PULL_REQUEST_TEMPLATE/feature.md#L61)
+- [KentBeck/BPlusTree3](../../../research/415--KentBeck--BPlusTree3--2026-12-23.md)
+
 ## Sources
 
 ```yaml

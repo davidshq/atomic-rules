@@ -37,6 +37,13 @@ This is `personal`: it conflicts with `meta/a-rule-carries-its-incident`, which 
 maintainer chooses so that the rule's purpose and edges stay visible. The two agree that a non-obvious
 reason belongs with the rule; they differ on whether the story of what happened does.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/prompt-audit.md#L229)
+- [bmad-code-org/BMAD-METHOD](../../research/57262--bmad-code-org--BMAD-METHOD--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/write-skill/SKILL.md#L92)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/.agents/skills/ce-skill-work/SKILL.md#L24) (part)
+
 ## Sources
 
 ```yaml

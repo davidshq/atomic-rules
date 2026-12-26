@@ -64,6 +64,10 @@ where two languages disagree (trailing commas required in one and forbidden in t
 Added in review (2026-12-21), not in the source: the narrowing to how code looks, so structure is left
 to `code/follow-an-existing-pattern-and-name-it`.
 
+## In other rule sets
+
+- [multica-ai/andrej-karpathy-skills](../../../research/242874--multica-ai--andrej-karpathy-skills--2026-12-23.md)
+
 ## Sources
 
 ```yaml

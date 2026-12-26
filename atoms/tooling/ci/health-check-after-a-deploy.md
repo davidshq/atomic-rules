@@ -42,6 +42,11 @@ The check does not run the script, so an error at run time gets past it. A brows
 against the live site covers that. The source only warns when it cannot find the script; failing is
 safer.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/canary-watch/SKILL.md#L1)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/setup-deploy/SKILL.md#L97) (part)
+
 ## Sources
 
 ```yaml

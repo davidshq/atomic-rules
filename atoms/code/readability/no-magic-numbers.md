@@ -31,6 +31,11 @@ is also changed in only some of them.
 - [no-magic-numbers](https://eslint.org/docs/latest/rules/no-magic-numbers): the lint rule, with the
   values that it can be told to ignore.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.github/prompts/refactor.prompt.md#L36)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-code-reviewer.md#L248)
+
 ## Sources
 
 ```yaml

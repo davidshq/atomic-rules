@@ -35,6 +35,10 @@ The default in the shared component was added in extraction.
 - [MDN: the button element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button): in a
   form, `submit` is the default when the attribute is missing or not valid.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/frontend-checklist-global/SKILL.md#L43) (part)
+
 ## Sources
 
 ```yaml

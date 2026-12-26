@@ -52,6 +52,10 @@ checksum applied files.
 - [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): editing a
   migration that is already committed is not a good idea in general.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md#L26)
+
 ## Sources
 
 ```yaml

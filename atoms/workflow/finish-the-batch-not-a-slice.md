@@ -37,6 +37,10 @@ An agent that stops after the first piece makes the user drive every step, and o
 first piece "done" leaves a plan that says a batch is finished when its checks have never run. Either
 way the user ends up checking the state by hand.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](../../research/64007--gsd-build--get-shit-done--2026-12-23.md)
+
 ## Sources
 
 ```yaml

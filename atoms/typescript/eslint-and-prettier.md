@@ -70,6 +70,10 @@ sources are those of the atoms it replaces.
 - [typescript-eslint, no-non-null-assertion](https://typescript-eslint.io/rules/no-non-null-assertion/):
   an assertion is often a sign that the code is not fully type-safe.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/vue/hooks.md#L24) (part)
+
 ## Sources
 
 ```yaml

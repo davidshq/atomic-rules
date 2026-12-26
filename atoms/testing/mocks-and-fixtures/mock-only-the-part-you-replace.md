@@ -43,6 +43,11 @@ Added in review (2026-12-23), not in the source: calls inside the module. Tested
 - [Vitest: mocking](https://vitest.dev/guide/mocking): mocking part of a module, and what that does not reach.
 - [Jest: mock functions](https://jestjs.io/docs/mock-functions): the same with `jest.requireActual`.
 
+## In other rule sets
+
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/writing-good-tests.md#L99)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md#L246) (part)
+
 ## Sources
 
 ```yaml

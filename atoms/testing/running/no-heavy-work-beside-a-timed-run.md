@@ -32,6 +32,10 @@ those timeouts, and the run fails for a reason that has nothing to do with the c
 Two runs of the quick suite beside a merge run doubled one suite's time, from 1,421 to 2,870 seconds,
 and failed it and another suite on timeouts.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/afg/references/run.md#L54) (part)
+
 ## Sources
 
 ```yaml

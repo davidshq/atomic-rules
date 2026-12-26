@@ -34,6 +34,11 @@ Before claiming that two states match or differ, or using an image as evidence, 
 A screenshot nobody opened may show a loading spinner, an error page or the wrong screen. Citing it as
 proof turns a check that was never made into one that looks made.
 
+## In other rule sets
+
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/cursor-plugin/skills/impeccable/reference/new-work.md#L128)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qa/sections/qa-patterns.md#L102) (part)
+
 ## Sources
 
 ```yaml

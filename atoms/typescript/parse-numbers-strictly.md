@@ -54,6 +54,10 @@ Added in review (2026-12-23), not in the source: the check for whole numbers tha
 - [Number.isSafeInteger](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isSafeInteger):
   which whole numbers a JavaScript number can hold exactly.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/settings-advanced.md#L95) (part)
+
 ## Sources
 
 ```yaml

@@ -47,6 +47,11 @@ function.
 - [Rust API guidelines, documentation](https://rust-lang.github.io/api-guidelines/documentation.html):
   asks for the error, panic and safety conditions of each function.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md#L21)
+- [anthropics/claude-plugins-official](../../../research/50509--anthropics--claude-plugins-official--2026-12-23.md)
+
 ## Sources
 
 ```yaml

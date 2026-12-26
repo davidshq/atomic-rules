@@ -48,6 +48,15 @@ program could not work anyway. All of it was removed.
 - [Yagni](https://martinfowler.com/bliki/Yagni.html): what a feature built for a need that is only
   presumed costs, even when the guess turns out right.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/common/coding-style.md#L31)
+- [DietrichGebert/ponytail](../../../research/218829--DietrichGebert--ponytail--2026-12-23.md)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-brainstorm/references/interaction-rules.md#L12)
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/CLAUDE.md#L19)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md#L118)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L503) (part)
+
 ## Sources
 
 ```yaml

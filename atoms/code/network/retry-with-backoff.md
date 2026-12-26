@@ -56,6 +56,15 @@ Added in review (2026-12-23), not in the source: the bullet on repeating a write
 - [Idempotent requests](https://docs.stripe.com/api/idempotent_requests): an example of a service that
   accepts a key for this.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/cost-aware-llm-pipeline/SKILL.md#L173)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/swift.md#L75)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/reliability-reviewer.md#L12)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/skills/mcp-integration/references/server-types.md#L284) (part)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md#L102) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/references/checkpoints.md#L496) (part)
+
 ## Sources
 
 ```yaml

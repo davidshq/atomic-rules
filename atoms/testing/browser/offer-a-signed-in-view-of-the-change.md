@@ -38,6 +38,10 @@ the URL through the editor) each left the user on the sign-in screen or the orga
 because a forwarded port carried no session. The user then asked to be offered a signed-in review after
 every change.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](../../../research/64007--gsd-build--get-shit-done--2026-12-23.md)
+
 ## Sources
 
 ```yaml

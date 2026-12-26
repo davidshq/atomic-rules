@@ -44,6 +44,13 @@ The source keeps its JavaScript lint and format scope in one config module. The 
 pre-commit filter scripts and the format commands import it. Its CI lint job is a copy of the style
 and security steps in the Rails local-CI file, and says so in a comment. It is kept in step by hand.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/php/coding-style.md#L26)
+- [kentcdodds/kcd-skills](../../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md#L136) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/setup-ts-deep-modules/SKILL.md#L62) (part)
+
 ## Sources
 
 ```yaml

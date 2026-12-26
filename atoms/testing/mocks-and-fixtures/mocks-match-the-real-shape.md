@@ -47,6 +47,12 @@ Its linter forbids casting a mock to `never`, so that tests fail on a stale cont
 - [Software Engineering at Google, Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html): what a
   stand-in for the real code costs, and when to prefer the real one.
 
+## In other rule sets
+
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/tdd/SKILL.md#L32)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/writing-good-tests.md#L119)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitest/references/features-mocking.md#L119) (part)
+
 ## Sources
 
 ```yaml

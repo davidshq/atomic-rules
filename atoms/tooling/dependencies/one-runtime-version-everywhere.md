@@ -46,6 +46,11 @@ configurations and the development and production Dockerfiles, changed together.
 - [Dev/prod parity](https://12factor.net/dev-prod-parity): keep development, staging and production as
   similar as possible.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/docs/launch-readiness-checklist.md#L90)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/capy-install.md#L340) (part)
+
 ## Sources
 
 ```yaml

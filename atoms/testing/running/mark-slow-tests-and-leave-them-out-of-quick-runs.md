@@ -41,6 +41,10 @@ slow tests. Another uses pytest markers: `unit`, `integration`, `e2e`, `slow` an
 - [pytest: basic patterns](https://docs.pytest.org/en/stable/example/simple.html): a `slow` marker and a
   `--runslow` option.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/python-testing/SKILL.md#L657) (part)
+
 ## Sources
 
 ```yaml

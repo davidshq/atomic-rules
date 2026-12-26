@@ -47,6 +47,10 @@ not caught, nor is a `sed` script that writes with its own `w` command.
 
 Added in review (2026-12-22), not in the source: the general reason in the Why.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-debug-session-manager.md#L20) (part)
+
 ## Sources
 
 ```yaml

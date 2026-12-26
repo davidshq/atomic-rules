@@ -35,6 +35,17 @@ needs pickers, permissions and a mutation path.
 
 A new list column shipped display-only and then needed an editable follow-up.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-dispatcher/SKILL.md#L31)
+- [bmad-code-org/BMAD-METHOD](../../research/57262--bmad-code-org--BMAD-METHOD--2026-12-23.md)
+- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md)
+- [multica-ai/andrej-karpathy-skills](../../research/242874--multica-ai--andrej-karpathy-skills--2026-12-23.md)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md#L100)
+- [snarktank/ai-dev-tasks](../../research/7796--snarktank--ai-dev-tasks--2026-12-23.md)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/aside.md#L125) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/agents/agent-creator.md#L168) (part)
+
 ## Sources
 
 ```yaml

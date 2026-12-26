@@ -38,6 +38,12 @@ A parser was written on the assumption that a token type borrowed its data. It o
 first build gave more than 34 errors. In a shell project, a call that left out one argument ran
 without any error.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md#L98)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-review/references/lens-edge-case-hunter.md#L22)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L24)
+
 ## Sources
 
 ```yaml

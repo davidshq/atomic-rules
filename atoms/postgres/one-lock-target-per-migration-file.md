@@ -62,6 +62,11 @@ before `SET NOT NULL`.
 - [PostgreSQL, ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html): when `NOT VALID` and a valid check constraint save
   a scan of the table.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md#L191) (part)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/sql.md#L12) (part)
+
 ## Sources
 
 ```yaml

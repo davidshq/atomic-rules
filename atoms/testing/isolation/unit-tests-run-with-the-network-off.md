@@ -44,6 +44,10 @@ local model server.
 - [Docker: none network driver](https://docs.docker.com/engine/network/drivers/none/): inside such a container
   only the loopback device exists.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/cpp-testing/SKILL.md#L271) (part)
+
 ## Sources
 
 ```yaml

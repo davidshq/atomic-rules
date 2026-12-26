@@ -40,6 +40,15 @@ safeguard it was meant to support did not depend on that default.
 - [Yagni](https://martinfowler.com/bliki/Yagni.html): do not build now what is only presumed to be needed
   later.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L1504)
+- [DietrichGebert/ponytail](../../research/218829--DietrichGebert--ponytail--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/plan-ceo-review/sections/review-sections.md#L548)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md#L166)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/.github/PULL_REQUEST_TEMPLATE/feature.md#L84) (part)
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/council/SKILL.md#L25) (part)
+
 ## Sources
 
 ```yaml

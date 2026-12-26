@@ -46,6 +46,10 @@ here; the source is MIT licensed.
 Changed in review (2026-12-23): the source edits the files in place and restores them from memory. Working on
 a copy was added.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/afg/references/upstream.md#L28) (part)
+
 ## Sources
 
 ```yaml

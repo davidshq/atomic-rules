@@ -36,6 +36,12 @@ items.
 - [React: Component](https://react.dev/reference/react/Component): what an error boundary does not catch, with
   the one exception for async code: errors inside `startTransition` from `useTransition`.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/typescript-reviewer.md#L63)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md#L260) (part)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/error-handling/references/rule.md#L3) (part)
+
 ## Sources
 
 ```yaml

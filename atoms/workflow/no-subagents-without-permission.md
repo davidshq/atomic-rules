@@ -47,6 +47,11 @@ Added in review (2026-12-22), not in the source: the Why; the source gives no re
 - [A multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system): argues
   for subagents in broad research, and measures about 15 times the tokens of a chat.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L795) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/fast.md#L93) (part)
+
 ## Sources
 
 ```yaml

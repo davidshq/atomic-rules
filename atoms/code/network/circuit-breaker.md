@@ -42,6 +42,10 @@ minutes.
 - [Circuit breaker](https://martinfowler.com/bliki/CircuitBreaker.html): the pattern behind this rule,
   with an example.
 
+## In other rule sets
+
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/middleware-protocol.md#L501)
+
 ## Sources
 
 ```yaml

@@ -43,6 +43,11 @@ added. The source accepts that risk and asks to flag it, not work around it.
 
 - [Git: git worktree](https://git-scm.com/docs/git-worktree): several working trees for one repo.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/latency-optimization/measuring.md#L62) (part)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/.agents/skills/ce-skill-work/references/evaluate.md#L21) (part)
+
 ## Sources
 
 ```yaml

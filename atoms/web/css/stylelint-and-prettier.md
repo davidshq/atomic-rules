@@ -38,6 +38,10 @@ read scripts.
 
 Written at the library owner's request, not extracted from a repo. The wording is the agent's.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/docs/generated/rules-catalog.md#L70)
+
 ## Sources
 
 ```yaml

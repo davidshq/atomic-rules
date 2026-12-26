@@ -33,6 +33,11 @@ A version set by hand is missed in one file, and the program then reports a vers
 
 The advice to prefer a single file was added in extraction.
 
+## In other rule sets
+
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/docs/releasing.md#L50)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/CONTRIBUTING.md#L529) (part)
+
 ## Sources
 
 ```yaml

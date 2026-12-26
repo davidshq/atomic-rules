@@ -41,6 +41,11 @@ A quoted heredoc (`<<'EOF'`) passes backslashes through unchanged; this was test
 Corrected in review (2026-12-22): the source blamed the shell tool for the collapse; it is bash's own
 quoting.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/benchmark-models/SKILL.md#L103) (part)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/critique.md#L181) (part)
+
 ## Sources
 
 ```yaml

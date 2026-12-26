@@ -43,6 +43,14 @@ says to build form actions with the framework's path helpers, and to make the re
 the original protocol. It forbids bringing back the blanket opt-out to cover a wrong action URL or
 proxy setting.
 
+## In other rule sets
+
+- [JuliusBrussee/caveman](../../../research/128438--JuliusBrussee--caveman--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md#L121) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/cpp-build-resolver.md#L78) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/agents-digest/gstack-AGENTS.md#L23) (part)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md#L10) (part)
+
 ## Sources
 
 ```yaml

@@ -61,6 +61,10 @@ mocks.
   by configuration, without a rule of its own.
 - [Custom rules](https://eslint.org/docs/latest/extend/custom-rules): how to write one for ESLint.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-compound/references/form.md#L12)
+
 ## Sources
 
 ```yaml

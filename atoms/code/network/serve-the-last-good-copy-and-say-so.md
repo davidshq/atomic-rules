@@ -38,6 +38,10 @@ The time of the fetch and the exception for critical data were added in extracti
 - [RFC 5861](https://www.rfc-editor.org/rfc/rfc5861): `stale-if-error`, the same idea as an HTTP header
   for caches.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/skills/quote-build/reference/date-and-load.md#L89) (part)
+
 ## Sources
 
 ```yaml

@@ -34,6 +34,10 @@ A script picks up whichever credentials it finds. Relying on the right token bei
 the user's data only until the first mix-up, and a sync or delete script can do its damage in
 seconds.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L39) (part)
+
 ## Sources
 
 ```yaml

@@ -41,6 +41,10 @@ Added in review (2026-12-23), not in the source: the CI job that fails instead o
 - [GitHub: PostgreSQL service containers](https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers):
   giving a CI job a database of its own.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/add-tests.md#L273) (part)
+
 ## Sources
 
 ```yaml

@@ -27,6 +27,11 @@ output. Never rely on an earlier listing, a snapshot or your memory of it.
 The user may commit, stage or unstage between turns. What was staged five minutes ago is not what is
 staged now.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/code-reviewer.md#L23) (part)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L93) (part)
+
 ## Sources
 
 ```yaml

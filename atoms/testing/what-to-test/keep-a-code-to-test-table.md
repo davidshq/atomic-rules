@@ -39,6 +39,10 @@ its source file.
 - [Vitest: command line](https://vitest.dev/guide/cli.html): `vitest related` and `--changed` pick the affected
   tests, which makes the table unnecessary there.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/CONTRIBUTING.md#L594) (part)
+
 ## Sources
 
 ```yaml

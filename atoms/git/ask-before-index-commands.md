@@ -59,6 +59,11 @@ Added in review (2026-12-22), not in the source: the first sentence of the Why. 
 - [Claude Code, permissions](https://code.claude.com/docs/en/permissions): `ask` rules, and how a
   pattern for a shell command is matched.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/careful/SKILL.md#L30) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/misc/git-guardrails-claude-code/SKILL.md#L1) (part)
+
 ## Sources
 
 ```yaml

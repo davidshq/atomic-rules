@@ -22,7 +22,8 @@ any other style is an error; --fix rewrites it, moves `sources` out of the front
 there, and never touches the rest of the body.
 
 The body is checked against the part of the "House style" in atom-format.md that a program
-can check: section order, ASCII punctuation, line length (errors) and word choice (warnings).
+can check: section order, ASCII punctuation, line length, the list in `## In other rule sets`
+(errors) and word choice (warnings).
 Those are fixed by hand.
 
 Every atom has a `number` that no other atom has or had. --fix gives one to each atom without it,
@@ -74,7 +75,11 @@ FIELD_ORDER = (
     "number", "id", "title", "kind", "summary", "scope", "applies_to", "tags", "params",
     "requires", "conflicts", "related", "enforced_by", "status",
 )
-SECTIONS_AFTER_PAYLOAD = ("## Why", "## Seen in practice", "## Variants", "## Notes", "## Further reading")
+OTHER_SETS_HEADING = "## In other rule sets"
+SECTIONS_AFTER_PAYLOAD = (
+    "## Why", "## Seen in practice", "## Variants", "## Notes", "## Further reading", OTHER_SETS_HEADING,
+)
+OTHER_SET = re.compile(r"- \[([\w.-]+/[\w.-]+)\]\(([^)\s]+)\)(?: (\(part\))| (\(opposite\)): (?s:.+)\.)?")
 MAX_BODY_LINE = 110  # outside code blocks and tables, link addresses not counted
 
 # The house style's one word per concept: (pattern, what to write instead).
@@ -227,6 +232,31 @@ def prose_lines(body: str) -> list[str]:
     return lines
 
 
+def check_other_sets(rel: str, body: str, sources: set[str], root: Path) -> list[str]:
+    """Check the list in `## In other rule sets`: its form, its order, and its links to files."""
+    if f"\n{OTHER_SETS_HEADING}\n" not in body:
+        return []
+    section = re.split(r"\n## ", body.split(f"\n{OTHER_SETS_HEADING}\n", 1)[1])[0].strip()
+    errors: list[str] = []
+    order: list[tuple[int, str]] = []
+    for item in re.split(r"\n(?=\S)", section):
+        match = OTHER_SET.fullmatch(item)
+        if not match:
+            errors.append(f"`{OTHER_SETS_HEADING}`: not in the form atom-format.md gives: {item[:60]!r}")
+            continue
+        name, link, part, opposite = match.groups()
+        order.append((2 if opposite else 1 if part else 0, name.lower()))
+        if name in sources:
+            errors.append(f"`{OTHER_SETS_HEADING}`: {name} is already in `## Sources`")
+        if not link.startswith("https://") and not (root / rel).parent.joinpath(link).is_file():
+            errors.append(f"`{OTHER_SETS_HEADING}`: no such file: {link}")
+    if len({name for _, name in order}) != len(order):
+        errors.append(f"`{OTHER_SETS_HEADING}`: a rule set is listed twice")
+    if order != sorted(order):
+        errors.append(f"`{OTHER_SETS_HEADING}`: list the same rule first, then parts, then opposites, by name")
+    return errors
+
+
 def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
     """Check the mechanical part of the house style in atom-format.md."""
     errors: list[str] = []
@@ -243,7 +273,7 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
         errors.append("each section appears once, in the order " + ", ".join(filter(None, allowed)))
 
     for line in prose:
-        line = re.sub(r"\]\(https?://[^)\s]*\)", "]()", line)
+        line = re.sub(r"\]\([^)\s]*\)", "]()", line)
         if len(line) > MAX_BODY_LINE and not line.lstrip().startswith("|"):
             errors.append(f"a line is {len(line)} characters, over {MAX_BODY_LINE}: {line[:40]!r}...")
 
@@ -266,8 +296,9 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
     if odd:
         errors.append(f"non-ASCII characters: {' '.join(odd)}")
 
-    # Quoted words, code and link addresses are left alone.
+    # Quoted words, code, link addresses and linked repo names are left alone.
     words = "\n".join([title, summary, *map(str, params.values()), *prose])
+    words = re.sub(r"\[[\w.-]+/[\w.-]+\]\([^)\s]*\)", "", words)
     words = re.sub(r"\]\(https?://[^)\s]*\)", "]()", words)
     words = re.sub(r"`[^`]*`|\"[^\"]*\"", "", words)
     for pattern, instead in WORDS:
@@ -531,6 +562,7 @@ def main() -> int:
             bad.add(rel)
             continue
         errors, warnings = check_atom(rel, meta, body)
+        errors += check_other_sets(rel, body, source_repos(meta), args.root)
         canonical = canonical_text(meta, body)
         if canonical != path.read_text(encoding="utf-8"):
             # Refuse a rewrite that would change what the atom says.

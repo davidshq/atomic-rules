@@ -41,6 +41,10 @@ files where there were 656, because a mutation-testing sandbox held six copies o
 - [Static analysis at Google](https://abseil.io/resources/swe-book/html/ch20.html): only tools with a low
   false-positive rate are deployed, because developers do not use the others.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/content-security-policy/references/rule.md#L339) (part)
+
 ## Sources
 
 ```yaml

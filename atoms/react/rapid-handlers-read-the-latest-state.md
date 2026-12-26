@@ -34,6 +34,10 @@ the same old value, so one is lost or the wrong vote is sent.
 - [React: Queueing a Series of State Updates](https://react.dev/learn/queueing-a-series-of-state-updates): how
   an updater function receives the latest value.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react/hooks.md#L127)
+
 ## Sources
 
 ```yaml

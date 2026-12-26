@@ -40,6 +40,12 @@ the source: leaving a large change of content for a later commit.
 - [Pro Git, moving files](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository): Git stores no metadata about a rename, and `git mv` is the same as
   moving the file, removing the old path and adding the new one.
 
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/start/upgrade-from-v6.md#L89)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-compound/references/refresh/per-action-flows.md#L40)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/misc/scaffold-exercises/SKILL.md#L69)
+
 ## Sources
 
 ```yaml

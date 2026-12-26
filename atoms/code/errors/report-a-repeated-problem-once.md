@@ -36,6 +36,10 @@ The number in the summary was added in extraction.
 - [Issue grouping](https://docs.sentry.io/concepts/data-management/event-grouping/): how an error tracker
   gives each event a fingerprint, so that repeats become one issue.
 
+## In other rule sets
+
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/middleware-protocol.md#L377) (part)
+
 ## Sources
 
 ```yaml

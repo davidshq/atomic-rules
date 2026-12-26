@@ -58,6 +58,10 @@ already, and checks on the busiest tables are expensive.
 - [Contribution points](https://code.visualstudio.com/api/references/contribution-points): an example; an
   extension declares what it adds, and the editor offers the slots.
 
+## In other rule sets
+
+- [palkan/layered-rails-skills](../../../research/488--palkan--layered-rails-skills--2026-12-23.md)
+
 ## Sources
 
 ```yaml

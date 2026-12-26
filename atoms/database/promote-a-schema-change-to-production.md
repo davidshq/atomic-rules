@@ -78,6 +78,10 @@ Added in review (2026-12-25), not in the source: "can fail on existing rows" in 
 - [Parallel Change](https://martinfowler.com/bliki/ParallelChange.html): the general pattern, also known
   as expand and contract.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](../../research/126488--addyosmani--agent-skills--2026-12-23.md)
+
 ## Sources
 
 ```yaml

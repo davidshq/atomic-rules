@@ -38,6 +38,10 @@ A rewrite of a full-text search function dropped the predicate that reached its 
 permission scenarios and contract tests all still passed, and only the query plan changed. Nothing
 noticed for six weeks.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/CONTRIBUTING.md#L502) (part)
+
 ## Sources
 
 ```yaml

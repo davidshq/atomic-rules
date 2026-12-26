@@ -46,6 +46,13 @@ Added in review (2026-12-23), not in the source: the condition for looking again
 - [Exempt resources](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource): in
   Microsoft's scanner, an accepted risk can carry an expiry date, so that it is judged again.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](../../research/89867--cloudflare--security-audit-skill--2026-12-23.md)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/templates/SECURITY.md#L37)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-code-review/references/present-act.md#L38) (part)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-task-to-pr/SKILL.md#L65) (part)
+
 ## Sources
 
 ```yaml

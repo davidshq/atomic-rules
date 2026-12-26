@@ -93,8 +93,8 @@ like, then run `--fix`.
 | `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
 
 Every atom also has `## Why` and, as its last section, `## Sources`. `## Seen in practice`, `## Variants`,
-`## Notes` and `## Further reading` are optional and come between them, in that order. There are
-no other sections.
+`## Notes`, `## Further reading` and `## In other rule sets` are optional and come between them, in that
+order. There are no other sections.
 
 ### `scope`
 
@@ -156,6 +156,15 @@ The other sections each hold one thing:
   against it: official documentation, a standard, a well-known style guide. One list item per page:
   `- [title](https://...): what the page says about the rule.` Link only a page that was read and
   that supports what the item says. Leave the section out when there is none.
+- `## In other rule sets`: other people's published rule sets, compared in `research/`, that hold the same
+  rule. They are not sources: the atom was not taken from them, and the index does not count them. One list
+  item per set, the same rule first, then parts, then opposites, each in alphabetical order:
+  - `- [owner/repo](https://...)`: the same rule, perhaps narrower or for another reason;
+  - `- [owner/repo](https://...) (part)`: only one piece of the rule, or the rule for one tool;
+  - `- [owner/repo](https://...) (opposite): what it says instead.`
+
+  Link the line at a fixed commit. Where only the comparison names the match, link the comparison file.
+  Leave the section out when no match is known, which does not show that nobody else has the rule.
 
 ## House style
 

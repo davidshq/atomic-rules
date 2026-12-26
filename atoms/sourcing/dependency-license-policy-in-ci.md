@@ -36,6 +36,11 @@ The source uses `cargo deny check` in its Rust CI, with no GPL code by way of a 
 - [cargo-deny licenses](https://embarkstudios.github.io/cargo-deny/checks/licenses/index.html): checks that
   every crate has license terms you accept.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L294) (part)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-pov/references/agents/project-grounding-scout.md#L13) (part)
+
 ## Sources
 
 ```yaml

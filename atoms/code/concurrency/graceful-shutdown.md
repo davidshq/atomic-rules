@@ -51,6 +51,13 @@ systemd marked a service that stopped with 1 or 143 as failed. The time limit wa
 - [systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html): which
   exit codes and signals count as a clean exit.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docker/context-profiles/complex-eval/cases3/production-ready/files/docs/production-bar.md#L17)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/managed-agents-self-hosted-sandboxes.md#L106)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/node/SKILL.md#L43)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-preview-a-frontend.md#L49) (part)
+
 ## Sources
 
 ```yaml

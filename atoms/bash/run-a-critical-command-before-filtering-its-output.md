@@ -55,6 +55,10 @@ Corrected in review (2026-12-23): the example ended in a bare `grep`, which stop
 - [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): `pipefail` can report a failure that depends on timing when `head` stops
   reading early.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L241)
+
 ## Sources
 
 ```yaml

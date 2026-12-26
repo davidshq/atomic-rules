@@ -41,6 +41,11 @@ middle way: it stops new uses without forcing a sweep.
 Changed in review (2026-12-23), on the library owner's decision: the exception for a line that is
 being changed anyway, as in `code/no-new-uses-of-deprecated-apis`. It is not in the source.
 
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/existing-codebases/start-in-an-existing-codebase.md#L54)
+- [shanraisshan/claude-code-best-practice](../../../research/75431--shanraisshan--claude-code-best-practice--2026-12-23.md)
+
 ## Sources
 
 ```yaml

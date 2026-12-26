@@ -55,6 +55,13 @@ agent's.
 - [Program optimization](https://en.wikipedia.org/wiki/Program_optimization): Knuth's "premature optimization"
   quotation, and how it is misused to reject all optimization.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/SKILL.md#L10)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/optimize.md#L238)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/swiftui-performance-audit/references/demystify-swiftui-performance-wwdc23.md#L7)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/architect.md#L188) (part)
+
 ## Sources
 
 ```yaml

@@ -40,6 +40,12 @@ Which jobs the summary covers differs by project. Write that down beside the pro
 
 - [gh run view](https://cli.github.com/manual/gh_run_view): `--log-failed` shows only the failed steps.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/SKILL.md#L101) (part)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/release-openspec/SKILL.md#L167) (part)
+- [mitsuhiko/agent-stuff](https://github.com/mitsuhiko/agent-stuff/blob/0865c849befd2021490679f96a8dee58c84ac857/skills/github/SKILL.md#L27) (part)
+
 ## Sources
 
 ```yaml

@@ -45,6 +45,11 @@ Added in review (2026-12-22), not in the source: the second sentence of the Why.
 - [Fowler: The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html): how many
   tests to have at each level, and why.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md#L289)
+- [unclebob/swarm-forge](../../../research/4134--unclebob--swarm-forge--2026-12-23.md)
+
 ## Sources
 
 ```yaml

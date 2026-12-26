@@ -50,6 +50,10 @@ rest. Check the size, or use one hook per file.
 - [Hooks reference](https://code.claude.com/docs/en/hooks): the limit on output, and the `SessionStart`
   hook, which can also run after the context was compacted.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/gemini-cli-setup.md#L96) (part)
+
 ## Sources
 
 ```yaml

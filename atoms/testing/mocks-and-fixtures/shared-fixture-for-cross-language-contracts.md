@@ -37,6 +37,10 @@ library to the second language.
 In the source, a JSON file of CSV cases is read by the Ruby exporter's tests and the JavaScript
 importer's tests.
 
+## In other rule sets
+
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/sdks-and-packages.md#L45) (part)
+
 ## Sources
 
 ```yaml

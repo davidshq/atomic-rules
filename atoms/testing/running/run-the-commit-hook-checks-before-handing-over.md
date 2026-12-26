@@ -44,6 +44,14 @@ inside the dev container.
 
 - [Git: hooks](https://git-scm.com/docs/githooks): when the pre-commit hook runs, and how it can be skipped.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md#L151)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/contributing.md#L130)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-land-a-fix-in-someone-elses-repo.md#L27) (part)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/CONTRIBUTING.md#L44) (part)
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/CLAUDE.md#L39) (part)
+
 ## Sources
 
 ```yaml

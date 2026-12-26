@@ -46,6 +46,10 @@ package `tsc` from its own cache in a test.
 - [npx](https://docs.npmjs.com/cli/v11/commands/npx): a package missing from the project is installed
   into npm's cache and run from there.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/vue-review.md#L13)
+
 ## Sources
 
 ```yaml

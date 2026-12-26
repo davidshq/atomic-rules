@@ -35,6 +35,10 @@ The effect of rows added meanwhile was added in extraction.
   and what a new row does to the pages.
 - [PostgreSQL, LIMIT and OFFSET](https://www.postgresql.org/docs/current/queries-limit.html): the skipped rows still have to be computed.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/prisma-patterns/SKILL.md#L199)
+
 ## Sources
 
 ```yaml

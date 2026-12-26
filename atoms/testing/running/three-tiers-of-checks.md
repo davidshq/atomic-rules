@@ -44,6 +44,11 @@ Where each layer ran a different subset, treating any one as full coverage led e
 (assuming CI ran every browser spec) or to over-testing. The same project's documents gave three
 different counts for the same gate.
 
+## In other rule sets
+
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/implement.md#L38)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-code-fixer.md#L134) (part)
+
 ## Sources
 
 ```yaml

@@ -49,6 +49,10 @@ renames and moves for approval. Tasks include tests for each layer, updates to m
 and configuration examples, a final task listing the exact test and lint commands, and nothing about
 staging, committing or merging.
 
+## In other rule sets
+
+- [Fission-AI/OpenSpec](../../research/77699--Fission-AI--OpenSpec--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -34,6 +34,11 @@ easily forgotten, so the agent should raise it.
 
 - [Semantic Versioning](https://semver.org/): what patch, minor and major mean.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/AGENTS.md#L218) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/ship/sections/release-prep.md#L58) (part)
+
 ## Sources
 
 ```yaml

@@ -63,6 +63,11 @@ Nothing stops a feature from shipping without a change folder unless a check is 
 - [OpenSpec CLI](https://github.com/Fission-AI/OpenSpec/blob/main/docs/cli.md): `openspec new change` and
   `openspec list`.
 
+## In other rule sets
+
+- [Fission-AI/OpenSpec](../../research/77699--Fission-AI--OpenSpec--2026-12-23.md)
+- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md)
+
 ## Sources
 
 ```yaml

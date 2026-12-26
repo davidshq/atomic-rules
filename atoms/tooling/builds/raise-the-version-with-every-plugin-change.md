@@ -32,6 +32,13 @@ unchanged, users keep the old files, and the fix appears not to work.
 - [Versions and updates](https://code.claude.com/docs/en/plugins/loading): a version set in the manifest
   keeps every user on the cached copy until it changes, however many commits are pushed.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/claude-plugin.md#L76)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/CLAUDE.md#L302)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev/skills/plugin-structure/SKILL.md#L399) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/.agents/install-block.md#L9) (part)
+
 ## Sources
 
 ```yaml

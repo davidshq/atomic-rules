@@ -54,6 +54,11 @@ proves.
 - [Bulk suppressions](https://eslint.org/docs/latest/use/suppressions): ESLint can do this itself;
   `--suppress-all` records the existing violations, and new ones are still reported.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](../../../research/126488--addyosmani--agent-skills--2026-12-23.md)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/software-factory/EXAMPLE-TASKS.md#L44)
+
 ## Sources
 
 ```yaml

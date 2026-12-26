@@ -53,6 +53,11 @@ Added here, not in the source: listing behaviors, and running the existing tests
 - [Software Engineering at Google, Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html): test
   behaviors, not methods.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-work/references/implementation-loop.md#L8)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/adoption-guide.md#L90) (part)
+
 ## Sources
 
 ```yaml

@@ -50,6 +50,10 @@ extraction. The advice on `9>&-` is not in the sources.
 - [flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html): a child process shares the lock, which
   ends only when every copy of the descriptor is closed.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-sweep.md#L174)
+
 ## Sources
 
 ```yaml

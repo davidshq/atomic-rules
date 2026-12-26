@@ -36,6 +36,10 @@ Without the comparison every difference looks like a regression, and the fix may
 that never existed or change a defect users have adapted to. The three answers call for different
 actions, and only the old version can tell them apart.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-land-a-fix-in-someone-elses-repo.md#L41) (part)
+
 ## Sources
 
 ```yaml

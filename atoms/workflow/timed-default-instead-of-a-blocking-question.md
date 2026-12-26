@@ -37,6 +37,10 @@ steer. The costly fallback is different: taking it unasked spends hours of their
 - [Tools reference](https://code.claude.com/docs/en/tools-reference): Claude Code can also close an
   unanswered question itself after 60 seconds, 5 or 10 minutes, if the user turns that on.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/skills/claude-security/role.md#L72)
+
 ## Sources
 
 ```yaml

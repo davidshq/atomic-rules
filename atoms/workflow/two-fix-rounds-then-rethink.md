@@ -46,6 +46,18 @@ trying a third idea of its own.
 - [Best practices](https://code.claude.com/docs/en/best-practices): after two failed corrections, a clean
   session with a better prompt works better than a third.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/astra-review.md#L98)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/SKILL.md#L102)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-dev/references/debug.md#L33)
+- [gsd-build/get-shit-done](../../research/64007--gsd-build--get-shit-done--2026-12-23.md)
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
+- [t3dotgg/tstack](../../research/5397--t3dotgg--tstack--2026-12-23.md)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-task-to-pr/SKILL.md#L172) (part)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/.agents/skills/ce-skill-work/references/respond-to-review.md#L13) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/review-policy.md#L185) (opposite): count the review rounds, and never limit them.
+
 ## Sources
 
 ```yaml

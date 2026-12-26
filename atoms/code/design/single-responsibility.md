@@ -50,6 +50,14 @@ not authorize a split the user has not agreed to.
 
 Corrected in review (2026-12-25): the summary, which said to split a module you are already editing.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.github/prompts/refactor.prompt.md#L32)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md#L16)
+- [palkan/layered-rails-skills](../../../research/488--palkan--layered-rails-skills--2026-12-23.md)
+- [twostraws/SwiftUI-Agent-Skill](../../../research/6818--twostraws--SwiftUI-Agent-Skill--2026-12-23.md)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md#L29) (part)
+
 ## Sources
 
 ```yaml

@@ -42,6 +42,10 @@ Added in review (2026-12-23), not in the source: `getClaims()` and when it is en
 - [Supabase: getClaims](https://supabase.com/docs/reference/javascript/auth-getclaims): it verifies the token
   locally if the project uses asymmetric signing keys, and asks the server otherwise.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/react-reviewer.md#L80) (part)
+
 ## Sources
 
 ```yaml

@@ -56,6 +56,10 @@ waiting runs.
   concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency):
   what happens to waiting runs, and the `queue` property.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/github-ops/references/ecc-release-checklist.md#L107) (part)
+
 ## Sources
 
 ```yaml

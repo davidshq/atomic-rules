@@ -43,6 +43,11 @@ reached protected pages, where every request then failed.
 - [OWASP: HTML5 Security](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html): one
   cross-site scripting hole gives away everything in local storage.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/kotlin/security.md#L68)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/data-minimisation/SKILL.md#L22) (part)
+
 ## Sources
 
 ```yaml

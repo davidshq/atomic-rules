@@ -47,6 +47,13 @@ shell's process group ended the `nohup` job and left the `setsid` job running.
 - [nohup(1)](https://man7.org/linux/man-pages/man1/nohup.1.html): makes a command ignore hangup signals,
   and no others.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/TESTING_INTERNALS.md#L2320)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L62) (part)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/latency-optimization/measuring.md#L98) (opposite): use the harness's own background mechanism, not `nohup` or
+  `setsid`, because a sandbox can end such a process.
+
 ## Sources
 
 ```yaml

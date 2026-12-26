@@ -51,6 +51,14 @@ separate list of exceptions.
 - [Configure rules](https://eslint.org/docs/latest/use/configure/rules): how to write the reason into a
   suppression, and how to have unused ones reported.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](../../../research/126488--addyosmani--agent-skills--2026-12-23.md)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/flutter-dart-code-review/SKILL.md#L396)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/matlab.md#L53)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/pregate.md#L2587)
+- [Nutlope/hallmark](../../../research/72350--Nutlope--hallmark--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -44,6 +44,14 @@ Added in review (2026-12-25), not in the source: this list.
 - [Google Shell Style Guide, ShellCheck](https://google.github.io/styleguide/shellguide.html#s6.1-shellcheck): recommends ShellCheck for all scripts,
   large or small.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/plankton-code-quality/SKILL.md#L106)
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty/blob/3b9972e41e7644502d808d324c3ba61697d490cd/HACKING.md#L169) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/CONTRIBUTING.md#L338) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/wizard/SKILL.md#L41) (part)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/build-and-test-workflow.md#L124) (part)
+
 ## Sources
 
 ```yaml

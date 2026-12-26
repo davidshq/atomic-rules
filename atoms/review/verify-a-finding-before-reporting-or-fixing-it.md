@@ -54,6 +54,23 @@ Added in review (2026-12-23), not in the source: the exception for security.
 - [Code Review](https://code.claude.com/docs/en/code-review): Claude's review has a separate step that
   checks each finding against the code and drops false positives.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L181)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/astra-review.md#L77)
+- [alibaba/open-code-review](../../research/60339--alibaba--open-code-review--2026-12-23.md)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-dispatcher/SKILL.md#L87)
+- [anthropics/claude-plugins-official](../../research/50509--anthropics--claude-plugins-official--2026-12-23.md)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-dev/references/review-medium.md#L11)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/UNIT-REVIEW.md#L279)
+- [DietrichGebert/ponytail](../../research/218829--DietrichGebert--ponytail--2026-12-23.md)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-simplify-code.md#L126)
+- [garrytan/gstack](../../research/145557--garrytan--gstack--2026-12-23.md)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/code-review.md#L73)
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
+- [t3dotgg/tstack](../../research/5397--t3dotgg--tstack--2026-12-23.md)
+- [twostraws/SwiftUI-Agent-Skill](../../research/6818--twostraws--SwiftUI-Agent-Skill--2026-12-23.md)
+
 ## Sources
 
 ```yaml

@@ -34,6 +34,10 @@ come with the Rust toolchain, so they cost no extra dependency.
 It replaces no other atom. Written at the library owner's request, not extracted from a repo. The
 wording is the agent's.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/rust/coding-style.md#L12)
+
 ## Sources
 
 ```yaml

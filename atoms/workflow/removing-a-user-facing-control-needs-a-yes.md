@@ -39,6 +39,10 @@ An agent removed a control the user still wanted. The first fix, asking before r
 silently: removals were mentioned only in docs or at the end of a summary, where nobody read them, so the
 callout half was added.
 
+## In other rule sets
+
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L29)
+
 ## Sources
 
 ```yaml

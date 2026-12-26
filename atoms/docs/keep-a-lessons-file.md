@@ -51,6 +51,12 @@ The two lessons files in the sources grew to about 750 and 1,900 lines, longer t
 read before a task. That is why this atom says to search for the area; the sources say to read the
 file. A lesson that must hold every time belongs in the rules, or in a check.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/steering/lessons-learned.md#L1)
+- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L1524) (part)
+
 ## Sources
 
 ```yaml

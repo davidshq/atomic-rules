@@ -37,6 +37,10 @@ still be served from it.
 - [How KV works](https://developers.cloudflare.com/kv/concepts/how-kv-works/): an example of such a
   store; a change can take 60 seconds or more to be visible everywhere.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md#L69) (part)
+
 ## Sources
 
 ```yaml

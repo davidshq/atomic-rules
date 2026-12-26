@@ -38,6 +38,10 @@ Same-reference mocks hid a bug that discarded a settings form's input, for month
 
 Added in review (2026-12-23), not in the source: `mockResolvedValue`. Tested with Vitest.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitest/references/features-mocking.md#L37) (part)
+
 ## Sources
 
 ```yaml

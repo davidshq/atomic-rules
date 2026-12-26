@@ -31,6 +31,10 @@ Where the test language goes on after a failed command, as a shell does, check e
 When the code never loaded, an assertion may not run, or may run against an old definition. The test
 then passes and says nothing.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L254) (part)
+
 ## Sources
 
 ```yaml

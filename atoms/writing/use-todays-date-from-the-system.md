@@ -32,6 +32,11 @@ searches for out-of-date results.
 - [Claude's training data](https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data):
   each model has a date after which it knows nothing.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/map-codebase.md#L295)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L2394) (part)
+
 ## Sources
 
 ```yaml

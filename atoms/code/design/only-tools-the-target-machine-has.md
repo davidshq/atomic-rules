@@ -36,6 +36,10 @@ its tests, and fails only on the target.
 The source targets a network router. Available: a shell, `grep`, `awk` and the core utilities.
 Excluded: Python, `jq` and Node.
 
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-phase-researcher.md#L720) (part)
+
 ## Sources
 
 ```yaml

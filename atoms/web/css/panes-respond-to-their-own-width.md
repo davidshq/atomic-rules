@@ -36,6 +36,11 @@ and squeezes it, and dragging the divider changes nothing.
 - [MDN: container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries): styles that depend on the size of a
   container instead of the window.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/container-queries/references/rule.md#L3)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/skills/ui-styling/references/tailwind-responsive.md#L227) (part)
+
 ## Sources
 
 ```yaml

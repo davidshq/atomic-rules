@@ -54,6 +54,10 @@ stored data.
 - [GDPR article 17](https://gdpr-info.eu/art-17-gdpr/): when a person can demand that their data be
   erased.
 
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/preserved-thinking-migration.md#L205) (part)
+
 ## Sources
 
 ```yaml

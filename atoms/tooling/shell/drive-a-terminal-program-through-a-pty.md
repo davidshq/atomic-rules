@@ -53,6 +53,10 @@ questions and of key handling differ between libraries.
 - [pyte](https://pyte.readthedocs.io/en/latest/): an in-memory terminal emulator library, made for
   reading the screens of terminal programs.
 
+## In other rule sets
+
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/skills/interactive-testing.md#L8) (part)
+
 ## Sources
 
 ```yaml

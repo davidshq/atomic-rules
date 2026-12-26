@@ -29,6 +29,10 @@ The host's variables follow its themes, so the plugin fits in light, dark and th
 installs. A user can override a class; an inline style wins over nearly everything. A prefix keeps
 your styles out of the host and out of other plugins.
 
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/mcp-server-dev/skills/build-mcp-app/references/iframe-sandbox.md#L155) (part)
+
 ## Sources
 
 ```yaml

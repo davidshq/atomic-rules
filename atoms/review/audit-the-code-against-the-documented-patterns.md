@@ -50,6 +50,12 @@ it the old way. A review of single changes never opens those files.
 Added here, not in the source: asking whether the pattern is still right, naming what was left out,
 and the lint rule.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/project-standards-reviewer.md#L3)
+- [palkan/layered-rails-skills](../../research/488--palkan--layered-rails-skills--2026-12-23.md)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/specs/opsx-verify-skill/spec.md#L162) (part)
+
 ## Sources
 
 ```yaml

@@ -43,6 +43,11 @@ and turn the linter's checks off for them.
 - [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html): argues against part of it. Test modules and test
   methods need no docstring, and one that only repeats the name should be left out.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/python-reviewer.md#L64) (part)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/reference/python_mcp_server.md#L278) (part)
+
 ## Sources
 
 ```yaml

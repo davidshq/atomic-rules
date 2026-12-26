@@ -34,6 +34,10 @@ fraction of itself. Lint is the cheapest place to catch it, before the commit.
 - [Playwright: forbidOnly](https://playwright.dev/docs/api/class-testconfig): the same, but it must be turned
   on.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/cross-browser-testing/references/rule.md#L16) (part)
+
 ## Sources
 
 ```yaml

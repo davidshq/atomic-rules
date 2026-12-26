@@ -44,6 +44,10 @@ other machine's database. Reconciling cost more than the work.
 A second checkout can still be worth keeping, for example to keep some credentials out of the agent's
 sandbox.
 
+## In other rule sets
+
+- [unclebob/swarm-forge](../../research/4134--unclebob--swarm-forge--2026-12-23.md)
+
 ## Sources
 
 ```yaml

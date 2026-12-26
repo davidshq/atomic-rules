@@ -51,6 +51,11 @@ Added in review (2026-12-23), not in the source: what the cache does not notice.
 - [Stryker: incremental mode](https://stryker-mutator.io/docs/stryker-js/incremental/): how it works, and which changes
   it does not notice.
 
+## In other rule sets
+
+- [unclebob/swarm-forge](../../../research/4134--unclebob--swarm-forge--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/port/references/porting-playbook.md#L25) (part)
+
 ## Sources
 
 ```yaml

@@ -42,6 +42,13 @@ dead connection and began to repair one that worked.
 - [Implementing health checks](https://aws.amazon.com/builders-library/implementing-health-checks/):
   weighs thorough checks against the harm that one false alarm does when machines act on it.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](../../../research/89867--cloudflare--security-audit-skill--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/pregate.md#L2431)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/skills/openspec-verify-change/SKILL.md#L208) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/extensions/bug/commands/speckit.bug.test.md#L94) (part)
+
 ## Sources
 
 ```yaml

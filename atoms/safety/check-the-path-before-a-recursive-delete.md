@@ -48,6 +48,12 @@ Added in review (2026-12-23), not in the source: the form `"${dir:?}"`.
 - [ShellCheck SC2115](https://www.shellcheck.net/wiki/SC2115): use `"${var:?}"` so that the path never
   becomes `/*`.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/afg/references/run.md#L53)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/docs/cli.md#L346) (part)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/design/file-helper.md#L222) (part)
+
 ## Sources
 
 ```yaml

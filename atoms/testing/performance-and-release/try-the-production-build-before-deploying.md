@@ -40,6 +40,10 @@ that fails to load shows up only there.
 - [Vite: deploying a static site](https://vite.dev/guide/static-deploy): `vite preview` serves the built app
   locally; it is not a production server.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/vite-patterns/SKILL.md#L360)
+
 ## Sources
 
 ```yaml

@@ -47,6 +47,10 @@ tried first, and only then does the failure count as the environment's.
 - [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci): it removes the installed packages, installs from the
   lockfile, and never writes to it.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L247) (part)
+
 ## Sources
 
 ```yaml

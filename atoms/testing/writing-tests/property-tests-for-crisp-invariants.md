@@ -47,6 +47,12 @@ nobody thought of, and the shrunk counterexample hands over the smallest failing
 - [fast-check: reading a test report](https://fast-check.dev/docs/tutorials/quick-start/read-test-reports/):
   running a failure again from its seed.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/fsharp-testing/SKILL.md#L257)
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty/blob/3b9972e41e7644502d808d324c3ba61697d490cd/src/terminal/compress/AGENTS.md#L29)
+- [KentBeck/BPlusTree3](https://github.com/KentBeck/BPlusTree3/blob/ca80e4d85a99cd0af2effe717f709d43e80403bc/.claude/system_prompt_additions.md#L131) (part)
+
 ## Sources
 
 ```yaml

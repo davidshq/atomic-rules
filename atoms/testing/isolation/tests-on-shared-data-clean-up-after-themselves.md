@@ -48,6 +48,10 @@ only when the test passes, which is when it matters least.
 The project's end-to-end suite once leaked user accounts into the shared development database on every
 run, until the after-all cleanup became a rule.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.opencode/commands/e2e.md#L62) (part)
+
 ## Sources
 
 ```yaml

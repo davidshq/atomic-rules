@@ -32,6 +32,11 @@ needs to load only that one.
 
 `personal`, because many frameworks expect folders by kind. There, follow the framework.
 
+## In other rule sets
+
+- [affaan-m/ECC](../../../research/327469--affaan-m--ECC--2026-12-23.md)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md#L29) (part)
+
 ## Sources
 
 ```yaml

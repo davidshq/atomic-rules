@@ -42,6 +42,12 @@ assumed one user with every repo on one machine. On that basis it cut version pi
 fetching as unneeded. The library was meant for the owner, collaborators and the public. Every cut
 followed from a premise nobody had stated, and nobody was asked about it.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md#L71)
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/EXAMPLES.md#L502)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/spec/SKILL.md#L277) (part)
+
 ## Sources
 
 ```yaml

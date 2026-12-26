@@ -46,6 +46,10 @@ atom.
 - [Size Limit](https://github.com/ai/size-limit): a tool that fails a pull request when the size passes the
   limit.
 
+## In other rule sets
+
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/references/perf.md#L10) (part)
+
 ## Sources
 
 ```yaml

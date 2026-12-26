@@ -48,6 +48,10 @@ Added in review (2026-12-23), not in the source: the note on the dispute.
 - [BashPitfalls, number 60](https://mywiki.wooledge.org/BashPitfalls): argues against
   `set -euo pipefail` as a default.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/opensource-packager.md#L155) (part)
+
 ## Sources
 
 ```yaml

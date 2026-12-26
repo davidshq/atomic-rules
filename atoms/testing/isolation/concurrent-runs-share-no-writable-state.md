@@ -43,6 +43,10 @@ going.
 - [Playwright: parallelism](https://playwright.dev/docs/test-parallel): how one run divides its tests over
   worker processes.
 
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmod-method/help/multi-engineer-teams.md#L11)
+
 ## Sources
 
 ```yaml

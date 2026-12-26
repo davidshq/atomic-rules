@@ -41,6 +41,12 @@ signal.
 - [CWE-367](https://cwe.mitre.org/data/definitions/367.html): the weakness in which the state changes
   between the check and the use.
 
+## In other rule sets
+
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/skills/openspec-explore/references/create-change.md#L5)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/spec/sections/gate-and-file.md#L427)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/github-cache-hygiene/SKILL.md#L64) (part)
+
 ## Sources
 
 ```yaml

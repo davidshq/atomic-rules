@@ -34,6 +34,10 @@ in one place because some other file has the full name.
 - [Tailwind: Detecting classes in source files](https://tailwindcss.com/docs/detecting-classes-in-source-files):
   source files are read as plain text, so a composed name is not found.
 
+## In other rule sets
+
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/skills/ui-styling/SKILL.md#L247)
+
 ## Sources
 
 ```yaml

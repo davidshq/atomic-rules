@@ -32,6 +32,11 @@ cannot see, and has to guess or close the dialog to look.
 An agent showed a diff in chat and then opened a dialog asking whether to apply it. The dialog hid the
 diff, and the user could not see what they were approving.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-setup/references/communication.md#L8)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/.opencode/skills/impeccable/reference/overdrive.md#L17)
+
 ## Sources
 
 ```yaml

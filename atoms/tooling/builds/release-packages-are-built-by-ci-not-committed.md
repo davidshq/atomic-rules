@@ -33,6 +33,11 @@ it. It also makes the repo larger for good, with each version.
 - [About releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases):
   a release packages software with links to its binary files.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/references/library-development.md#L161) (part)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/skills/release.md#L52) (part)
+
 ## Sources
 
 ```yaml

@@ -51,6 +51,12 @@ atom.
 - [TkDodo: Effective React Query Keys](https://tkdodo.eu/blog/effective-react-query-keys): one key factory per
   feature, from broad to narrow, by a maintainer of the library.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/references/optimization-patterns.md#L248)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/vue/patterns.md#L45) (part)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nuxt/references/best-practices-data-fetching.md#L119) (part)
+
 ## Sources
 
 ```yaml

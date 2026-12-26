@@ -54,6 +54,12 @@ Corrected in review (2026-12-23): the source says that `gh` cannot upload images
 
 - [gh pr create](https://cli.github.com/manual/gh_pr_create): `--attach` uploads an image or a video.
 
+## In other rule sets
+
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/references/visual-evidence.md#L1)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-commit-push-pr/references/visual-evidence.md#L9)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/CONTRIBUTING.md#L3)
+
 ## Sources
 
 ```yaml

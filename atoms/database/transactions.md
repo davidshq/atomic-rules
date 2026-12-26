@@ -32,6 +32,11 @@ first one stays, and the data contradicts itself until someone notices.
 - [PostgreSQL tutorial, transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html): several steps as one
   all-or-nothing operation.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/mybatis-patterns/SKILL.md#L229)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/php.md#L37)
+
 ## Sources
 
 ```yaml

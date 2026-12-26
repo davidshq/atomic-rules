@@ -52,6 +52,11 @@ here.
 - [What to look for in a code review](https://google.github.io/eng-practices/review/reviewer/looking-for.html):
   be especially vigilant about over-engineering.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/extensions/assess/commands/speckit.assess.decide.md#L40)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-doc-review/references/personas/product-lens-reviewer.md#L44) (part)
+
 ## Sources
 
 ```yaml

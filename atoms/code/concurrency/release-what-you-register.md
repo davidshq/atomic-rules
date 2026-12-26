@@ -32,6 +32,11 @@ each event is handled twice, and memory use grows.
 - [Synchronizing with effects](https://react.dev/learn/synchronizing-with-effects): the same rule in
   React; an effect returns the function that undoes it.
 
+## In other rule sets
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/memory-leaks/SKILL.md#L27)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/arkts.md#L18) (part)
+
 ## Sources
 
 ```yaml

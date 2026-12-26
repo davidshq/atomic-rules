@@ -35,6 +35,13 @@ a stated preference for new projects, the choice falls to whatever the agent saw
 
 The source's list for TypeScript is React, Zustand, TanStack, Radix, Tailwind, Lucide and Zod.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/web-performance-auditor.md#L171)
+- [emilkowalski/skills](../../../research/67698--emilkowalski--skills--2026-12-23.md)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/code-reviewer.md#L102) (part)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/templates/base/skill-content.md#L74) (part)
+
 ## Sources
 
 ```yaml

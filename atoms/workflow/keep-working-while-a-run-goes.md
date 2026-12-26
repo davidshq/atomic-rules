@@ -39,6 +39,11 @@ document the run never reads wastes those 30 minutes.
 The edit of a status document was left until a coverage run ended, though only the run's numbers
 depended on it.
 
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/model-overlays/fable-5.md#L21) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/research.md#L25) (part)
+
 ## Sources
 
 ```yaml

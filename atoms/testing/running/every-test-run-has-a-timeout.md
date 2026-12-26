@@ -49,6 +49,12 @@ a test with an endless loop and a limit of 1 second was still running after 20.
 
 - [Vitest: testTimeout](https://vitest.dev/config/testtimeout): the limit for one test and its default.
 
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L239)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/gdscript-reviewer.md#L43) (part)
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/node/SKILL.md#L49) (part)
+
 ## Sources
 
 ```yaml

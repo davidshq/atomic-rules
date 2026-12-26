@@ -45,6 +45,10 @@ The source uses `uv` and rules out `pyenv`.
 - [uv, managing dependencies](https://docs.astral.sh/uv/concepts/projects/dependencies/): `uv add` writes
   the dependency to `pyproject.toml`.
 
+## In other rule sets
+
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
+
 ## Sources
 
 ```yaml

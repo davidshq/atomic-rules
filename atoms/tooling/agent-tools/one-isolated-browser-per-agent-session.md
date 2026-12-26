@@ -45,6 +45,10 @@ Isolated sessions start signed out and keep no cookies, so each one signs in afr
 - [User profile](https://playwright.dev/mcp/configuration/user-profile): with `--isolated`, each session
   starts fresh and nothing is written to disk.
 
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md#L67) (part)
+
 ## Sources
 
 ```yaml

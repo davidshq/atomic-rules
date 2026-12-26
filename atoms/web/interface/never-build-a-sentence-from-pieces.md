@@ -34,6 +34,12 @@ cannot translate it. Many languages have more than two plural forms.
 - [ICU: Formatting Messages](https://unicode-org.github.io/icu/userguide/format_parse/messages/): plural forms
   in the message itself.
 
+## In other rule sets
+
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/clarify.md#L71)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/translation-strings/SKILL.md#L38)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/pot.md#L23) (part)
+
 ## Sources
 
 ```yaml

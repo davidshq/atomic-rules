@@ -44,6 +44,12 @@ The help text and the rule about keeping a code's meaning were added in extracti
 - [Command line interface guidelines](https://clig.dev/): zero on success, and codes mapped to the most
   important ways to fail.
 
+## In other rule sets
+
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/specs/cli-init/spec.md#L103)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/create-cli/references/cli-guidelines.md#L107)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/flaky.md#L229) (part)
+
 ## Sources
 
 ```yaml

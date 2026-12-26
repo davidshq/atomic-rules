@@ -31,6 +31,11 @@ Written during the search, the list of attempts keeps the agent from trying the 
 and it survives a compacted context or a new session. Written afterwards, it leaves out the dead
 ends, which are what the next person would repeat.
 
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/shelved-attempt.md#L3) (part)
+
 ## Sources
 
 ```yaml

@@ -44,6 +44,11 @@ The last bullet was added in extraction.
 - [Chrome: web accessible resources](https://developer.chrome.com/docs/extensions/reference/manifest/web-accessible-resources):
   why exposed files let a site recognize or attack the extension.
 
+## In other rule sets
+
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/skills/security-audit/CLIENT-SIDE.md#L80) (part)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/extending.md#L100) (part)
+
 ## Sources
 
 ```yaml

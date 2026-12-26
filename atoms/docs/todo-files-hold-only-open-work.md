@@ -40,6 +40,10 @@ The sources remove a finished item outright, and take the commit as its record.
 Changed in review (2026-12-23), on the library owner's decision: a finished item moves to the archive, as in
 `docs/completed-work-moves-to-the-archive`.
 
+## In other rule sets
+
+- [snarktank/ai-dev-tasks](../../research/7796--snarktank--ai-dev-tasks--2026-12-23.md)
+
 ## Sources
 
 ```yaml

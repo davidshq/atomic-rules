@@ -37,6 +37,10 @@ were added in extraction.
 - [Jest: Snapshot Testing](https://jestjs.io/docs/snapshot-testing): commit the stored output and review it like
   code.
 
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/flutter-test.md#L128)
+
 ## Sources
 
 ```yaml
