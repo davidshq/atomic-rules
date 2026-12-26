@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - review/ask-for-premises-before-judging
-  - code/build-the-smallest-thing-that-meets-the-request
+  - code/yagni
   - workflow/weigh-build-refuse-wait-and-reuse-equally
   - review/rate-each-item-for-priority
   - review/role-played-review-panel

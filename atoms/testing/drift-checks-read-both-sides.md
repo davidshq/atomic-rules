@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/one-constant-for-values-two-layers-share
+  - code/single-source-for-shared-values
   - testing/shared-fixture-for-cross-language-contracts
   - database/commit-a-stamped-schema-snapshot
 enforced_by: []

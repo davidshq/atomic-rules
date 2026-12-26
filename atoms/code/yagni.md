@@ -1,6 +1,6 @@
 ---
-id: code/build-the-smallest-thing-that-meets-the-request
-title: Build the smallest thing that meets the request
+id: code/yagni
+title: 'YAGNI: build only what the request needs'
 kind: rule
 summary: No new layer, injection point, cache or fallback the request does not need; prefer a fix that removes code or restores what was there to a new mechanism.
 scope: universal
@@ -12,7 +12,7 @@ conflicts: []
 related:
   - workflow/no-unrequested-hardening
   - writing/smallest-diff-no-churn
-  - code/extract-on-the-second-copy
+  - code/dry
 enforced_by: []
 status: draft
 ---

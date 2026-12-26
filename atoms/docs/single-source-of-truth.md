@@ -1,6 +1,6 @@
 ---
-id: docs/one-home-per-kind-of-information
-title: One home per kind of information
+id: docs/single-source-of-truth
+title: 'Single source of truth: one home per kind of information'
 kind: rule
 summary: Decide where each kind of fact is written (decisions, measured results, where code lives, status) and write it only there.
 scope: universal

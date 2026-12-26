@@ -12,7 +12,7 @@ conflicts: []
 related:
   - code/group-modules-by-feature-not-by-kind
   - code/a-missing-record-is-not-a-delete
-  - web/the-server-enforces-what-the-interface-hides
+  - web/never-trust-the-client
   - workflow/weigh-build-refuse-wait-and-reuse-equally
 enforced_by: []
 status: draft

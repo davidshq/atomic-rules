@@ -1,6 +1,6 @@
 ---
-id: code/extract-on-the-second-copy
-title: Extract shared logic on the second copy
+id: code/dry
+title: 'DRY: extract shared logic on the second copy'
 kind: rule
 summary: When two places repeat the same logic, extract it now; stop where sharing would need mode flags or optional props, and share only the identical core.
 scope: universal
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/reuse-the-helper-that-exists
-  - code/extract-when-responsibilities-pile-up
+  - code/single-responsibility
   - code/no-drip-conversions
   - workflow/dont-unify-deliberate-differences
 enforced_by: []

@@ -34,5 +34,5 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursorrules, "Whenever providing hard-coded dates" | merged | writing/use-todays-date-from-the-system |  |
 | review-code-changes command | skipped |  | covered by review/review-the-sessions-own-changes, through the copy in davidshq/ruledex-store |
 | .cursorrules, run pyright after a type change; lint after an edit | skipped |  | covered by testing/run-the-commit-hook-checks-before-handing-over |
-| .cursorrules, update the original issue document with the fix | skipped |  | covered by docs/one-home-per-kind-of-information |
+| .cursorrules, update the original issue document with the fix | skipped |  | covered by docs/single-source-of-truth |
 | .githooks/commit-msg | skipped |  | an empty placeholder |

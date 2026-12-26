@@ -52,7 +52,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/DEVELOPMENT.md, Event Registration Best Practices; Interval Registration | new | code/release-what-you-register |  |
 | docs/DEVELOPMENT.md, AbortController for Async Cancellation | new | web/cancel-the-request-that-was-overtaken |  |
-| docs/DEVELOPMENT.md, XSS Prevention | new | web/never-put-untrusted-text-into-html | also from davidshq/chatgpt-better, davidshq/tasks-api |
+| docs/DEVELOPMENT.md, XSS Prevention | new | web/prevent-xss | also from davidshq/chatgpt-better, davidshq/tasks-api |
 | docs/css-styling-best-practices.md, Core Principles; Naming Conventions | new | web/plugins-use-the-hosts-style-variables |  |
 | docs/DEVELOPMENT.md, setup, manifest, build configuration, settings tab | skipped | | facts about one platform |
 | docs/e2e-testing-electron-apps.md | skipped | | tool reference |
@@ -69,7 +69,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0005-accessibility-implementation.md, Semantic HTML | new | web/native-elements-before-aria | also from davidshq/mac |
 | docs/adr/0005-accessibility-implementation.md, Screen Reader Support | new | web/status-messages-are-announced | also from davidshq/mac |
 | docs/adr/0006-configuration-management.md, Decision | merged | code/read-settings-through-one-module |  |
-| docs/adr/0007-error-handling-and-rate-limiting.md, Retry Logic | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
+| docs/adr/0007-error-handling-and-rate-limiting.md, Retry Logic | merged | code/retry-with-backoff |  |
 | docs/adr/0005-accessibility-implementation.md, Keyboard Navigation; Focus Indicators | merged | web/new-ui-meets-wcag-aa |  |
 | docs/adr, 0001 and 0003, services and views | skipped |  | architecture of one plugin |
 | docs/plugin-development.md; tests/README.md | skipped |  | facts about one platform; how to run the tests |

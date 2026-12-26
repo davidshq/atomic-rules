@@ -1,6 +1,6 @@
 ---
-id: web/extensions-ask-for-the-fewest-permissions
-title: Extensions ask for the fewest permissions
+id: web/extension-least-privilege
+title: 'Least privilege: extensions ask for the fewest permissions'
 kind: rule
 summary: 'Request only what the core feature needs: named hosts rather than all sites, `activeTab` for the current tab, optional permissions for extras.'
 scope: stack
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/never-put-untrusted-text-into-html
+  - web/prevent-xss
 enforced_by: []
 status: draft
 ---

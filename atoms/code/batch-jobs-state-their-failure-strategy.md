@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/errors-keep-their-cause-and-are-never-swallowed
-  - database/multi-step-writes-are-atomic
+  - database/atomic-writes
 enforced_by: []
 status: draft
 ---

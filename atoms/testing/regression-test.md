@@ -1,6 +1,6 @@
 ---
-id: testing/a-fix-lands-with-a-test-that-fails-without-it
-title: A fix lands with a test that fails without it
+id: testing/regression-test
+title: 'Regression test: a fix lands with a test that fails without it'
 kind: rule
 summary: Every bug fix comes with a test that was run against the code before the fix and failed there; a test that passes on broken code does not count.
 scope: universal

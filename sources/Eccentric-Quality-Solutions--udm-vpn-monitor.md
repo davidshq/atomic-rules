@@ -51,7 +51,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 28, Avoid Over-Engineering Edge Case Protections; .cursor/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/build-the-smallest-thing-that-meets-the-request | also from Eccentric-Quality-Solutions/interactive-review, davidshq/QB64Fresh, davidshq/chronicle |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 28, Avoid Over-Engineering Edge Case Protections; .cursor/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, davidshq/QB64Fresh, davidshq/chronicle |
 | .cursor/rules/documenting-knowledge.mdc, last two bullets | new | code/doc-comments-say-what-the-name-does-not | also from davidshq/QB64Fresh |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 16, Don't Log Success When Operations Fail; lessons 14, 20a and 29 | new | code/no-success-message-after-a-failure | also from Eccentric-Quality-Solutions/interactive-review |
 | .cursor/rules/no-new-dependencies.mdc, whole rule; openspec/config.yaml, rules.design, first and last items | new | code/only-tools-the-target-machine-has |  |
@@ -71,7 +71,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/rules/debugging.mdc, whole rule; CLAUDE.md, Important Guidelines, item 7 | new | workflow/mark-code-you-are-debugging |  |
 | .cursor/commands/prep-for-commit.md, second and third bullets | new | workflow/suggest-a-version-bump-but-ask | also from Eccentric-Quality-Solutions/interactive-review |
 | .cursor/rules/project-conventions.mdc, "If a change does not fix the problem, revert it"; .cursor/commands/code-review.md, "In the process of debugging..." | new | workflow/undo-a-fix-that-did-not-help | also from davidshq/chronicle |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 43 | merged | code/delete-what-loses-its-last-caller |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 43 | merged | code/no-dead-code |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 14, Track Error State When Functions Log But Don't Exit | merged | code/errors-keep-their-cause-and-are-never-swallowed |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 6, Check for Code Duplication Across Files | merged | code/reuse-the-helper-that-exists |  |
 | .cursor/commands/prep-for-commit.md, first bullet | merged | docs/changelog-entry-ships-with-the-change |  |
@@ -123,12 +123,12 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 25, Always Re-Check Critical State; lesson 15, Handle Race Conditions in Process Management Operations | new | code/check-the-real-state-before-a-critical-action |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 30; lesson 26, Handle Hash Collisions in Anonymization Functions | new | code/deduplicate-on-every-identifying-attribute |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Wrap Network Commands with Timeout | new | code/every-network-call-has-a-timeout |  |
-| docs/reference/CODE_PATTERNS.md, Pattern: Early Returns and Guard Clauses | new | code/handle-the-exceptions-first-and-return | also from opensearch-project/OpenSearch-Dashboards |
+| docs/reference/CODE_PATTERNS.md, Pattern: Early Returns and Guard Clauses | new | code/guard-clauses | also from opensearch-project/OpenSearch-Dashboards |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 10, Use Character-by-Character Parsing for Complex Syntax; Summary, item 48 | new | code/parse-quoted-text-with-a-parser |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 11, Always Persist Corrected Values After Validation | new | code/save-the-value-you-corrected |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Defer State Writes When Same-Run Logic Depends on Previous Value | new | code/write-the-new-value-after-its-readers-are-done |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Validate Paths Before Deletion Operations; Pattern: Protect Against Symlink Attacks in Deletion Operations | new | safety/check-the-path-before-a-recursive-delete |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 44 | new | testing/each-test-sets-up-its-own-state | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 44 | new | testing/test-isolation | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 53 | new | tooling/a-package-ships-the-files-its-scripts-load |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 50 | new | tooling/batch-commands-never-wait-for-a-person |  |
 | .cursor/rules/testing.mdc, "Per-test duration limit"; docs/testing/BATS_GUIDE.md, Slow Test Tagging, Running Tests | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from davidshq/dev-principles |
@@ -169,7 +169,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0022-phase-1-detection-deferred.md, Future Consideration | merged | docs/keep-a-monitor-for-worth-list |  |
 | docs/testing/TEST_MAINTENANCE.md, Common Fixture Parameter Mistakes | merged | testing/a-test-that-cannot-load-its-code-fails |  |
 | docs/testing/TEST_STRATEGY.md, Test Execution Best Practices | merged | testing/mark-slow-tests-and-leave-them-out-of-quick-runs |  |
-| docs/testing/TEST_PATTERNS.md, 5. Test Setup and Teardown | merged | testing/each-test-sets-up-its-own-state | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
+| docs/testing/TEST_PATTERNS.md, 5. Test Setup and Teardown | merged | testing/test-isolation | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
 | docs/reference/DRY_OPPORTUNITIES.md, Acceptable Duplication (Do Not Chase) | merged | docs/keep-a-not-doing-list |  |
 | DEVELOPER.md, Error Handling | merged | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
 | DEVELOPER.md, 8. Git Pre-commit Hook | merged | tooling/versioned-pre-commit-hook-installed-by-setup |  |

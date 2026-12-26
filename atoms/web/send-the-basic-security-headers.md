@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/never-put-untrusted-text-into-html
+  - web/prevent-xss
   - web/outside-links-and-images-do-not-leak-the-page
   - tooling/start-a-new-check-report-only
 enforced_by: []

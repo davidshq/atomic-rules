@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - web/never-restore-permissions-from-storage
   - react/server-state-stays-out-of-the-ui-store
   - web/clear-stored-auth-on-sign-out

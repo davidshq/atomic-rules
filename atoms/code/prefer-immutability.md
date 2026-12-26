@@ -1,6 +1,6 @@
 ---
-id: code/do-not-change-what-the-caller-passed-in
-title: Prefer a new value to changing an existing one
+id: code/prefer-immutability
+title: 'Prefer immutability: make a new value instead of changing an existing one'
 kind: rule
 summary: Prefer making a new value to mutating one, above all one that other code can see; where changing in place is the better choice, keep it local or say so.
 scope: universal

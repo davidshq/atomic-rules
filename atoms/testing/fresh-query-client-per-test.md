@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/each-test-sets-up-its-own-state
+  - testing/test-isolation
   - testing/reset-module-singletons-between-tests
   - web/query-keys-hold-every-input
 enforced_by: []

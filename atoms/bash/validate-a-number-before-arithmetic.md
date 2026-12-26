@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - typescript/parse-numbers-strictly
 enforced_by: []
 status: draft

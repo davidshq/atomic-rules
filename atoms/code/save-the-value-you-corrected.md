@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - code/read-settings-through-one-module
 enforced_by: []
 status: draft

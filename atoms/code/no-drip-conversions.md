@@ -12,7 +12,7 @@ conflicts:
   - rails/partials-declare-their-locals
 related:
   - workflow/ask-before-structural-churn
-  - code/extract-when-responsibilities-pile-up
+  - code/single-responsibility
   - tooling/lint-ratchet-with-a-per-file-baseline
   - code/refactors-ship-as-their-own-changes
 enforced_by: []

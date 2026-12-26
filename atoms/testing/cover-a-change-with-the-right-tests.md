@@ -13,7 +13,7 @@ related:
   - testing/new-logic-ships-with-its-test
   - testing/test-at-the-layer-that-can-see-the-behavior
   - testing/update-every-test-of-changed-behavior
-  - testing/a-fix-lands-with-a-test-that-fails-without-it
+  - testing/regression-test
   - testing/review-the-tests-you-changed
 enforced_by: []
 status: draft

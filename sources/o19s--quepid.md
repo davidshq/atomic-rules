@@ -121,7 +121,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Backend (versions, Solr JSONP, Turbo) | skipped | | project facts |
 | A, JavaScript, Node 26 everywhere | new | tooling/one-runtime-version-everywhere | |
 | A, JavaScript, yarn not npm | new | tooling/use-the-projects-package-manager | user, incident |
-| A, JavaScript, last caller | new | code/delete-what-loses-its-last-caller | |
+| A, JavaScript, last caller | new | code/no-dead-code | |
 | A, Tests, run and lint commands (several) | skipped | | project commands |
 | A, Tests, missing native dependency | new | testing/reinstall-locked-dependencies-before-reporting-a-blocker | related to, and in tension with, testing/environment-failure-is-not-a-product-failure |
 | JT PR policy; stryker.config.mjs header | new | testing/new-logic-ships-with-its-test | the Stryker comment cites the policy as "CLAUDE.md § Tests", which no longer holds it |
@@ -181,7 +181,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | styleguide §4 | new | rails/permitted-params-live-in-controllers | |
 | styleguide §5 | skipped | | generic "share code"; too general to act on |
 | styleguide §6 | new | code/one-word-per-concept | |
-| styleguide §7 | new | code/one-constant-for-values-two-layers-share | |
+| styleguide §7 | new | code/single-source-for-shared-values | |
 | styleguide §8 | skipped | | taste, linter territory |
 | styleguide §9, bullets 1-2 | new | code/written-to-be-read-once | |
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |

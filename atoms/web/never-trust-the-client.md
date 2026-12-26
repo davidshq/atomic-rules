@@ -1,6 +1,6 @@
 ---
-id: web/the-server-enforces-what-the-interface-hides
-title: The server enforces what the interface hides
+id: web/never-trust-the-client
+title: 'Never trust the client: the server enforces what the interface hides'
 kind: rule
 summary: Hiding or disabling a control by permission is only a convenience; the same permission is checked on the server for every action it protects.
 scope: stack

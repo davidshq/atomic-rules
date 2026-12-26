@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - web/optimistic-updates-roll-back
-  - code/ask-what-can-run-during-each-await
+  - code/avoid-race-conditions
 enforced_by: []
 status: draft
 ---

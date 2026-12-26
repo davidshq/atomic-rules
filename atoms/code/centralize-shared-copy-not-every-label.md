@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/one-word-per-concept
-  - code/one-constant-for-values-two-layers-share
+  - code/single-source-for-shared-values
   - code/no-translation-catalog-before-a-second-language
 enforced_by: []
 status: draft

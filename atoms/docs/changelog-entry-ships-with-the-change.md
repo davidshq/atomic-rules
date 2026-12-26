@@ -12,7 +12,7 @@ conflicts: []
 related:
   - docs/dev-log-only-what-changes-a-later-decision
   - docs/code-change-updates-its-docs-in-the-same-change
-  - docs/one-home-per-kind-of-information
+  - docs/single-source-of-truth
   - docs/one-changelog-per-audience
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []

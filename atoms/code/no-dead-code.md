@@ -1,6 +1,6 @@
 ---
-id: code/delete-what-loses-its-last-caller
-title: Delete what loses its last caller, in the same change
+id: code/no-dead-code
+title: 'Leave no dead code: delete what your change leaves unused'
 kind: rule
 summary: When a change removes the last use of a module, service or event, delete it in that change, with its tests and any emitters or listeners left unpaired.
 scope: universal

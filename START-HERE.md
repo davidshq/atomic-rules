@@ -23,7 +23,7 @@ as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id
 
 ## The agent does more than you asked
 
-- [Build the smallest thing that meets the request](atoms/code/build-the-smallest-thing-that-meets-the-request.md): agents tend to add layers and fallbacks nobody needs.
+- [YAGNI: build only what the request needs](atoms/code/yagni.md): agents tend to add layers and fallbacks nobody needs.
 - [Keep diffs small; do not churn](atoms/writing/smallest-diff-no-churn.md): needless rewording hides the real change from the reviewer.
 - [Preserve behavior unless the user authorizes a change](atoms/workflow/preserve-behavior-unless-authorized.md): a cleanup should not change what users see.
 - [Ask when a request leaves a product choice open](atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md): a short question costs less than building the wrong thing.
@@ -40,7 +40,7 @@ as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id
 ## Work is called done when it is not
 
 - [Never weaken a check to make it pass](atoms/testing/never-weaken-a-check-to-make-it-pass.md): loosening the test is the shortest way to a green run.
-- [A fix lands with a test that fails without it](atoms/testing/a-fix-lands-with-a-test-that-fails-without-it.md): a test that passes on the broken code proves nothing.
+- [Regression test: a fix lands with a test that fails without it](atoms/testing/regression-test.md): a test that passes on the broken code proves nothing.
 - [Record only the coverage actually run](atoms/testing/record-only-the-coverage-actually-run.md): a partial check reported as a full one hides the gap.
 - [Review the session's own changes](atoms/review/review-the-sessions-own-changes.md): a last read of the diff finds leftovers and lost functionality.
 

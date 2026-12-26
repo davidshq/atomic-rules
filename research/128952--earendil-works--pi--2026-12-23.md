@@ -18,9 +18,9 @@ written from experience with many agents in one checkout.
 | Theirs | Ours |
 |---|---|
 | Several sessions share one folder: no stash, no reset | [never discard changes you did not make](../atoms/safety/never-discard-changes-you-did-not-make.md), [files may change while you work](../atoms/workflow/files-may-change-while-you-work.md) |
-| Tell variants apart by a tag | [one tag field tells variants apart](../atoms/typescript/one-tag-field-tells-variants-apart.md) |
+| Tell variants apart by a tag | [one tag field tells variants apart](../atoms/typescript/discriminated-unions.md) |
 | No `any` | [no any in TypeScript](../atoms/typescript/no-any-in-typescript.md) |
-| Check data where it enters | [validate data where it enters](../atoms/code/validate-data-where-it-enters.md) |
+| Check data where it enters | [validate data where it enters](../atoms/code/validate-at-the-boundary.md) |
 | Wait for the effect, not for seconds | [wait on state and freeze the clock](../atoms/testing/wait-on-state-and-freeze-the-clock.md) |
 
 ## Where it differs

@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/shut-down-cleanly-on-a-signal
+  - code/graceful-shutdown
   - code/child-process-handlers-settle-once
 enforced_by: []
 status: draft

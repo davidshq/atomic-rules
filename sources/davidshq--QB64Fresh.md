@@ -39,7 +39,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md, Pragmatic Engineering | new | code/build-the-smallest-thing-that-meets-the-request | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
+| CLAUDE.md, Pragmatic Engineering | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
 | CLAUDE.md, Documentation, Best Practices, items 1, 4 and 6; Documentation Requirements by Item Type; .cursor/rules/qb64fresh-rust-docs.mdc, whole rule | new | code/doc-comments-say-what-the-name-does-not | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Common Pitfalls, "API assumptions"; .cursor/rules/qb64fresh-rust-patterns.mdc, last paragraph | new | code/read-the-definition-before-using-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Logging System; .cursor/rules/qb64fresh-logging.mdc, whole rule | new | docs/log-each-session-as-it-happens |  |
@@ -89,7 +89,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adrs/ADR-0018-compiler-execution-resource-limits.md, Policy | merged | safety/cap-the-memory-of-risky-runs |  |
 | docs/MEMORY_LIMITS.md, Critical: Always Set Memory Limits; Built-in Source Size Limits | merged | safety/cap-the-memory-of-risky-runs |  |
 | ADR-0001 to 0005, 0008, 0009, 0013, 0015 | skipped |  | choices of language, tools and architecture for one compiler |
-| ADR-0002, one code generator behind a narrow interface | skipped |  | a layer for a second backend that does not exist; see code/build-the-smallest-thing-that-meets-the-request |
+| ADR-0002, one code generator behind a narrow interface | skipped |  | a layer for a second backend that does not exist; see code/yagni |
 
 ## Candidates, command pass
 

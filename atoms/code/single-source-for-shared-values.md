@@ -1,6 +1,6 @@
 ---
-id: code/one-constant-for-values-two-layers-share
-title: One constant for values that two layers share
+id: code/single-source-for-shared-values
+title: 'Single source of truth for shared values: one constant that both layers read'
 kind: rule
 summary: When one layer validates a set of values and another renders or offers them, both read a single constant so the two cannot drift apart.
 scope: universal

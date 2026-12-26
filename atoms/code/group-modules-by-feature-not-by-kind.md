@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/extract-when-responsibilities-pile-up
+  - code/single-responsibility
   - code/follow-an-existing-pattern-and-name-it
 enforced_by: []
 status: draft

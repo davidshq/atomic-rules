@@ -1,6 +1,6 @@
 ---
-id: typescript/one-tag-field-tells-variants-apart
-title: One tag field tells the variants apart
+id: typescript/discriminated-unions
+title: 'Discriminated unions: one tag field tells the variants apart'
 kind: rule
 summary: Model a value that takes several forms as a union with one shared literal field, and switch on it, instead of one type full of optional fields.
 scope: stack
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - typescript/no-any-in-typescript
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - typescript/expect-type-errors-do-not-ignore-them
 enforced_by: []
 status: draft

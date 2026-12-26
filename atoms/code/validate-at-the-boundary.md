@@ -1,6 +1,6 @@
 ---
-id: code/validate-data-where-it-enters
-title: Validate data where it enters the program
+id: code/validate-at-the-boundary
+title: 'Validate at the boundary: check outside data where it enters the program'
 kind: rule
 summary: Check API responses, parsed JSON, browser storage and user options against a schema or type guard on arrival; never cast them to the expected type.
 scope: universal

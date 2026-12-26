@@ -1,6 +1,6 @@
 ---
-id: code/stop-calling-a-service-that-keeps-failing
-title: Stop calling a service that keeps failing
+id: code/circuit-breaker
+title: 'Circuit breaker: stop calling a service that keeps failing'
 kind: rule
 summary: In a long batch, slow down when the failure rate rises, and after several bad batches in a row stop calling the service for a set time.
 scope: universal
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/retries-are-bounded-and-only-for-transient-errors
+  - code/retry-with-backoff
   - code/one-rate-budget-for-all-callers
 enforced_by: []
 status: draft

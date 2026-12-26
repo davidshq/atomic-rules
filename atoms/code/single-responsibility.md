@@ -1,6 +1,6 @@
 ---
-id: code/extract-when-responsibilities-pile-up
-title: Extract when a file's responsibilities pile up
+id: code/single-responsibility
+title: 'Single responsibility: propose a split when a file has two reasons to change'
 kind: rule
 summary: Split a module when it has two reasons to change, leaks internals or you are already editing it; a small diff is no reason to grow an orchestrator.
 scope: universal
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - writing/smallest-diff-no-churn
-  - code/extract-on-the-second-copy
+  - code/dry
   - code/no-drip-conversions
 enforced_by: []
 status: draft

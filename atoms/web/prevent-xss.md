@@ -1,6 +1,6 @@
 ---
-id: web/never-put-untrusted-text-into-html
-title: Never put untrusted text into HTML
+id: web/prevent-xss
+title: 'Prevent XSS: never put untrusted text into HTML'
 kind: rule
 summary: Show text you did not write with `textContent` or the framework's normal output, never `innerHTML` or `dangerouslySetInnerHTML`; never use `eval`.
 scope: stack

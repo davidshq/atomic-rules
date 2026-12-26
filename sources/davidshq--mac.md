@@ -84,7 +84,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | source | disposition | atom | note |
 |---|---|---|---|
 | any; as unknown as with runtime validation | new | typescript/no-any-in-typescript |  |
-| Validate localStorage; sort fields per table | new | code/validate-data-where-it-enters |  |
+| Validate localStorage; sort fields per table | new | code/validate-at-the-boundary |  |
 | Narrowing in async, dynamic select, discriminated unions, cause lib option | skipped |  | compiler details |
 | @ts-expect-error | new | typescript/expect-type-errors-do-not-ignore-them |  |
 | Form submit typing | merged | code/no-new-uses-of-deprecated-apis | through mac-ai |
@@ -107,7 +107,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | Query key structure | new | web/query-keys-hold-every-input |  |
 | When to centralize invalidation | skipped |  | one app's balance |
 | Recursive CTEs | skipped |  | one query's performance |
-| Atomic multi-step mutations | new | database/multi-step-writes-are-atomic |  |
+| Atomic multi-step mutations | new | database/atomic-writes |  |
 | State separation; state per context | new | react/server-state-stays-out-of-the-ui-store |  |
 | Convert types at the data layer | new | web/only-the-data-layer-calls-the-backend |  |
 | Optimistic updates | new | web/optimistic-updates-roll-back |  |
@@ -150,10 +150,10 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Stale Closures in Rapid State Updates | new | react/rapid-handlers-read-the-latest-state |  |
 | docs/dev/REALTIME_PATTERNS.md, Why invalidate instead of setQueryData?; docs/best-practices/TANSTACK_BEST_PRACTICES.md, Use `invalidateQueries` Over `setQueryData` When Unsure | new | web/refetch-when-a-live-event-arrives |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Loading States Need Screen Reader Announcements | new | web/status-messages-are-announced | also from davidshq/obsidian-plugins-advanced |
-| docs/dev/CODE_STYLE.md, Authorization (RBAC) | new | web/the-server-enforces-what-the-interface-hides |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Extract Repeated UI Patterns into Reusable Components | merged | code/extract-on-the-second-copy |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Customize Retry Logic for Non-Retryable Errors | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Supabase Data at Runtime | merged | code/validate-data-where-it-enters |  |
+| docs/dev/CODE_STYLE.md, Authorization (RBAC) | new | web/never-trust-the-client |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Extract Repeated UI Patterns into Reusable Components | merged | code/dry |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Customize Retry Logic for Non-Retryable Errors | merged | code/retry-with-backoff |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Supabase Data at Runtime | merged | code/validate-at-the-boundary |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Optimize RLS Policies for Query Plan Caching | merged | supabase/fast-row-level-security-policies |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Never Modify Applied Migrations | merged | database/migrations-are-immutable-once-created |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Sanitize User Input in PostgREST Filters | merged | supabase/quote-values-in-postgrest-filters |  |

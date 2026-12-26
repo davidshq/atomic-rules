@@ -36,12 +36,12 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/test-strategy.md, The rules, rule 2; Lessons from the defects, "Fixes regress too"; CLAUDE.md, Writing in the repo, last bullet | new | code/a-comment-that-claims-an-invariant-names-its-test |  |
 | docs/test-strategy.md, Lessons from the defects, "A missing record must read as the safe value" | new | code/a-missing-record-is-not-a-delete | also from davidshq/bookmarks-raindrop-sync |
-| CLAUDE.md, Building, "Build the smallest thing that meets the ask" | new | code/build-the-smallest-thing-that-meets-the-request | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh, davidshq/chronicle |
+| CLAUDE.md, Building, "Build the smallest thing that meets the ask" | new | code/yagni | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh, davidshq/chronicle |
 | docs/test-strategy.md, Lessons from the defects, "A failure must reach the caller" | new | code/no-success-message-after-a-failure | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Building, last bullet | new | meta/state-each-rule-once | folded in from a-new-rule-replaces-or-tightens-an-old-one 2026-12-23 |
 | CLAUDE.md, Scope, first bullet | new | review/a-review-request-means-report-and-stop | also from davidshq/QB64Fresh, davidshq/forgetfulme |
 | CLAUDE.md, Building, "Review findings are hypotheses, not facts" | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/forgetfulme |
-| CLAUDE.md, Verification, "A fix lands with a test that fails on the code before it"; docs/test-strategy.md, The diagnosis; The rules, rule 1; openspec/config.yaml, rules.tasks, first item | new | testing/a-fix-lands-with-a-test-that-fails-without-it |  |
+| CLAUDE.md, Verification, "A fix lands with a test that fails on the code before it"; docs/test-strategy.md, The diagnosis; The rules, rule 1; openspec/config.yaml, rules.tasks, first item | new | testing/regression-test |  |
 | docs/test-strategy.md, Waiting in integration tests, second and third bullets | new | testing/prove-idle-before-asserting-nothing-happened |  |
 | scripts/mutation-check.mjs, header comment; .github/workflows/ci.yml, unit job, "Mutation check" | new | testing/reintroduce-each-fixed-bug-in-ci |  |
 | docs/test-strategy.md, The rules, "Build stamp"; CLAUDE.md, Verification, last bullet | new | tooling/stamp-each-build |  |
@@ -77,6 +77,6 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/test-strategy.md, Lessons from the defects | new | code/ask-what-can-run-during-each-await |  |
+| docs/test-strategy.md, Lessons from the defects | new | code/avoid-race-conditions |  |
 | docs/test-strategy.md, Lessons from the defects, first bullet | new | git/read-a-file-from-the-index-by-its-exact-path |  |
 | docs/review-ui-legibility.md | skipped | | analysis of one interface |

@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/a-missing-record-is-not-a-delete
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - code/keep-the-raw-data-and-rebuild-the-rest
 enforced_by: []
 status: draft

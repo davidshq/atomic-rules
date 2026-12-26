@@ -12,7 +12,7 @@ conflicts: []
 related:
   - sourcing/reproduce-a-mechanism-before-asserting-it
   - review/findings-first-by-severity
-  - testing/a-fix-lands-with-a-test-that-fails-without-it
+  - testing/regression-test
 enforced_by: []
 status: draft
 ---

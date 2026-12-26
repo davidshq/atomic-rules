@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/no-success-message-after-a-failure
-  - code/one-constant-for-values-two-layers-share
+  - code/single-source-for-shared-values
 enforced_by: []
 status: draft
 ---

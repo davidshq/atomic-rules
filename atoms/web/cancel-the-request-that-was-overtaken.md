@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/ask-what-can-run-during-each-await
+  - code/avoid-race-conditions
   - web/query-keys-hold-every-input
 enforced_by: []
 status: draft

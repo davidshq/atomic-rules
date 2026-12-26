@@ -5,13 +5,13 @@ kind: rule
 summary: Before an action with consequences, read the actual state, not a cached one; and when an operation fails, check whether its goal is already met.
 scope: universal
 applies_to: []
-tags: [state, caching, races]
+tags: [state, caching, races, toctou]
 params: {}
 requires: []
 conflicts: []
 related:
   - code/derive-the-state-do-not-keep-a-second-ledger
-  - code/ask-what-can-run-during-each-await
+  - code/avoid-race-conditions
 enforced_by: []
 status: draft
 ---

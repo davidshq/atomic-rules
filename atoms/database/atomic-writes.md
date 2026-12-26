@@ -1,6 +1,6 @@
 ---
-id: database/multi-step-writes-are-atomic
-title: Writes that belong together succeed or fail together
+id: database/atomic-writes
+title: 'Atomic writes: changes that belong together succeed or fail together'
 kind: rule
 summary: When one action needs several writes, do them in one transaction, one database function or a cascade; never as separate calls from the client.
 scope: universal

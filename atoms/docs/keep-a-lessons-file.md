@@ -13,7 +13,7 @@ conflicts: []
 related:
   - meta/rules-live-in-the-repo-not-agent-memory
   - docs/dev-log-only-what-changes-a-later-decision
-  - docs/one-home-per-kind-of-information
+  - docs/single-source-of-truth
 enforced_by: []
 status: draft
 ---

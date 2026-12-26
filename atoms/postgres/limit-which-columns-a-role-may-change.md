@@ -12,7 +12,7 @@ conflicts: []
 related:
   - postgres/audit-columns-are-stamped-by-the-database
   - supabase/row-level-security-on-every-exposed-table
-  - web/the-server-enforces-what-the-interface-hides
+  - web/never-trust-the-client
 enforced_by: []
 status: draft
 ---

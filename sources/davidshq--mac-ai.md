@@ -47,8 +47,8 @@ files of their own.
 | ai, Deprecated APIs and React 19 event types | merged | code/no-new-uses-of-deprecated-apis | variant: replaces simple cases on sight |
 | ai, Running Tests | new | testing/rerun-outside-the-sandbox-before-giving-up |  |
 | chat-lessons | new | docs/keep-a-lessons-file | pattern |
-| database, SQL injection, binding, wildcards | new | database/keep-sql-static-and-bind-the-values |  |
-| database, Transactions; dos-and-donts, multi-step deletes | new | database/multi-step-writes-are-atomic |  |
+| database, SQL injection, binding, wildcards | new | database/parameterized-queries |  |
+| database, Transactions; dos-and-donts, multi-step deletes | new | database/atomic-writes |  |
 | database, Performance | skipped |  | general database advice |
 | dependency-selection | new | sourcing/check-maintenance-before-adding-a-dependency |  |
 | documentation, opening | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
@@ -64,7 +64,7 @@ files of their own.
 | engineering, YAGNI, DRY with discretion, readability, structure, stay on target | skipped |  | principles with no trigger and no action; an agent could not be shown to have broken them |
 | error-handling, logging, causes, async | new | code/errors-keep-their-cause-and-are-never-swallowed |  |
 | error-handling, Partial failure | new | code/batch-jobs-state-their-failure-strategy |  |
-| error-handling, Retries | new | code/retries-are-bounded-and-only-for-transient-errors |  |
+| error-handling, Retries | new | code/retry-with-backoff |  |
 | github-issue-lifecycle | new | workflow/track-significant-work-in-an-issue | `personal` |
 | github-issues (rule and command) | new | workflow/file-the-issue-yourself-after-a-duplicate-search | procedure |
 | os | skipped |  | PowerShell on Windows, bash elsewhere: current tools state the shell themselves |
@@ -98,7 +98,7 @@ files of their own.
 | tailwind, flex items and overflow | new | web/fix-overflow-at-the-flex-item |  |
 | tailwind, Avoid Dynamic Classes | new | web/write-tailwind-class-names-in-full |  |
 | tailwind, the rest | skipped |  | a tutorial |
-| typescript, type guards | new | code/validate-data-where-it-enters | with app-store-scraper-ts |
+| typescript, type guards | new | code/validate-at-the-boundary | with app-store-scraper-ts |
 | typescript, compiler options, generics, utility types | skipped |  | a tutorial |
 | zustand, structure, persistence, middleware | skipped |  | a tutorial |
 | troubleshooting | skipped |  | symptoms and fixes for one stack |
@@ -122,7 +122,7 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | .cursor/commands/update-doc.md, whole command; .cursor/skills/update-doc/SKILL.md, whole skill | new | docs/bring-a-document-up-to-date | also from davidshq/mac, davidshq/mac-store-crawler |
 | .cursor/rules/testing-standards.mdc, Testing Library, Query priority; Playwright (E2E) | new | testing/find-elements-the-way-a-user-does |  |
 | .cursor/rules/typescript-standards.mdc, Type safety principles | new | typescript/check-what-an-index-returns |  |
-| .cursor/rules/typescript-standards.mdc, Discriminated unions for error shapes; Discriminated unions (state and data) | new | typescript/one-tag-field-tells-variants-apart |  |
+| .cursor/rules/typescript-standards.mdc, Discriminated unions for error shapes; Discriminated unions (state and data) | new | typescript/discriminated-unions |  |
 | .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac |
 | .cursor/rules/zustand-standards.mdc, Persistence | new | web/give-stored-state-a-version |  |
 | .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/subscribe-to-the-part-of-the-store-you-show |  |

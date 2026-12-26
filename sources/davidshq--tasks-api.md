@@ -27,7 +27,7 @@ incidents, mostly by agents, and commit authorship proves nothing here. So most 
 the date is the ledger's "added" date. `user` is used where the ledger records a user or maintainer
 correction or request:
 
-- `code/extract-on-the-second-copy` (the maintainer's DRY ruling, 2026-12-06);
+- `code/dry` (the maintainer's DRY ruling, 2026-12-06);
 - `workflow/weigh-build-refuse-wait-and-reuse-equally` (two corrections, 2026-10-03);
 - `testing/offer-a-signed-in-view-of-the-change` (the user asked for it, 2026-11-01);
 - `writing/ascii-only` (the user caught curly quotes and a math symbol, 2026-09-08/09);
@@ -88,7 +88,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/todo-files-hold-only-open-work |
 | R living-histories, Ran / Excluded | merged | testing/record-only-the-coverage-actually-run | |
 | R changelogs; changelog README | split | docs/changelog-entry-ships-with-the-change, docs/dev-log-only-what-changes-a-later-decision, docs/one-changelog-per-audience | the last split out in review |
-| changelog README, related histories | merged | docs/one-home-per-kind-of-information | |
+| changelog README, related histories | merged | docs/single-source-of-truth | |
 | R chat-prompts-when-ask-unavailable | new | tooling/ask-in-chat-when-the-question-tool-is-missing | |
 | R code-review; review-code command | merged | review/findings-first-by-severity | |
 | R copy-centralization | split | code/centralize-shared-copy-not-every-label, code/no-translation-catalog-before-a-second-language | split in review |
@@ -113,10 +113,10 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R offer-browser-review | new | testing/offer-a-signed-in-view-of-the-change | |
 | R openspec-generated-files; openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | |
 | R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | web/ui-mockups-as-dated-html-files | procedure |
-| R pragmatic-refactoring, DRY default | new | code/extract-on-the-second-copy | |
+| R pragmatic-refactoring, DRY default | new | code/dry | |
 | R pragmatic-refactoring, drip conversions | new | code/no-drip-conversions | conflicts with rails/partials-declare-their-locals |
 | R pragmatic-refactoring, refactor-only changes | new | code/refactors-ship-as-their-own-changes | split from code/no-drip-conversions in review |
-| R pragmatic-refactoring, first paragraphs | new | code/extract-when-responsibilities-pile-up | qualifies writing/smallest-diff-no-churn |
+| R pragmatic-refactoring, first paragraphs | new | code/single-responsibility | qualifies writing/smallest-diff-no-churn |
 | R pragmatic-refactoring, feature folders | skipped | | project layout |
 | R pr-creation-gate | new | tooling/open-pull-requests-through-the-gate-script | |
 | R production-cloud-promotion; production skill, phase 2 | new | database/classify-each-migration-before-promoting | |
@@ -218,7 +218,7 @@ whole. They had been missed; the skills and commands had not.
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/design-system/accessibility.md, Modals and dialogs (2.4.3) | new | web/dialogs-hold-the-focus-and-give-it-back |  |
-| docs/security-input-xss.md, Default web client: XSS-safe rendering | new | web/never-put-untrusted-text-into-html | also from davidshq/chatgpt-better, davidshq/obsidian-plugins-advanced |
+| docs/security-input-xss.md, Default web client: XSS-safe rendering | new | web/prevent-xss | also from davidshq/chatgpt-better, davidshq/obsidian-plugins-advanced |
 | docs/security-input-xss.md, Default web client: XSS-safe rendering, items 5 and 6 | new | web/outside-links-and-images-do-not-leak-the-page |  |
 | docs/design-system/accessibility.md, Color and non-text cues; Forms and labels | new | web/status-is-never-shown-by-color-alone |  |
 | docs/security-input-xss.md, Summary; Allowed task Markdown (description + comment body) | new | web/store-formatted-text-as-source-not-html |  |

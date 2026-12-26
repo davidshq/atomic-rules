@@ -13,7 +13,7 @@ related:
   - code/refactors-ship-as-their-own-changes
   - workflow/preserve-behavior-unless-authorized
   - workflow/ask-before-structural-churn
-  - code/extract-on-the-second-copy
+  - code/dry
   - review/a-review-request-means-report-and-stop
 enforced_by: []
 status: draft

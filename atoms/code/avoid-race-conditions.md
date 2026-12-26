@@ -1,6 +1,6 @@
 ---
-id: code/ask-what-can-run-during-each-await
-title: Ask what can run during each await
+id: code/avoid-race-conditions
+title: 'Avoid race conditions: ask what can run during each await'
 kind: rule
 summary: For every `await` in code that reads, waits and then writes, ask what can run in the gap; keep work on one item in order and recheck before writing.
 scope: universal

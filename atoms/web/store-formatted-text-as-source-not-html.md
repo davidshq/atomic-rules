@@ -10,8 +10,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/never-put-untrusted-text-into-html
-  - code/validate-data-where-it-enters
+  - web/prevent-xss
+  - code/validate-at-the-boundary
 enforced_by: []
 status: draft
 ---

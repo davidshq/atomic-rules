@@ -5,7 +5,7 @@ kind: rule
 summary: Record each of the user's decisions as one dated row in a log, and read the log before changing direction, design or scope.
 scope: universal
 applies_to: []
-tags: [decisions, records]
+tags: [decisions, records, adr]
 params:
   decision_log: the path of the decision log
   decision_records: where standing decisions are recorded, such as ADRs or a decision log

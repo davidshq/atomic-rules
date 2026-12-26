@@ -17,7 +17,7 @@ a review, a whole-repo audit, a list of shortcuts taken, and three levels of str
 
 | Theirs | Ours |
 |---|---|
-| Skip what nobody asked for | [build the smallest thing](../atoms/code/build-the-smallest-thing-that-meets-the-request.md), [no unrequested hardening](../atoms/workflow/no-unrequested-hardening.md) |
+| Skip what nobody asked for | [build the smallest thing](../atoms/code/yagni.md), [no unrequested hardening](../atoms/workflow/no-unrequested-hardening.md) |
 | Use the helper that is already there | [reuse the helper that already exists](../atoms/code/reuse-the-helper-that-exists.md) |
 | No finding without a concrete case | [verify a finding before reporting it](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
 | A review lists findings and changes no code | [a review request means report and stop](../atoms/review/a-review-request-means-report-and-stop.md) |

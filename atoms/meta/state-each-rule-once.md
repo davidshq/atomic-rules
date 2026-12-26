@@ -1,6 +1,6 @@
 ---
 id: meta/state-each-rule-once
-title: State each rule once, and link to it elsewhere
+title: 'Single source of truth for rules: state each once, and link to it elsewhere'
 kind: rule
 summary: Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
 scope: universal
@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - meta/human-guides-own-shared-conventions
-  - docs/one-home-per-kind-of-information
+  - docs/single-source-of-truth
   - meta/keep-a-rules-ledger
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []

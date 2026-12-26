@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - web/write-tailwind-class-names-in-full
-  - code/extract-on-the-second-copy
+  - code/dry
 enforced_by: []
 status: draft
 ---

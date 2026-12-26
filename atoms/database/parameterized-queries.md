@@ -1,6 +1,6 @@
 ---
-id: database/keep-sql-static-and-bind-the-values
-title: Keep SQL text static and bind the values
+id: database/parameterized-queries
+title: 'Parameterized queries: keep SQL text static and bind the values'
 kind: rule
 summary: Never build SQL by concatenating or templating values, names or fragments; keep the text static in the data layer and pass every value as a parameter.
 scope: universal

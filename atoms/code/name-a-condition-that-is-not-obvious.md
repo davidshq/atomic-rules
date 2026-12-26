@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/handle-the-exceptions-first-and-return
+  - code/guard-clauses
 enforced_by: []
 status: draft
 ---

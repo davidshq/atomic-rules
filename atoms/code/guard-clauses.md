@@ -1,6 +1,6 @@
 ---
-id: code/handle-the-exceptions-first-and-return
-title: Handle the exceptions first and return
+id: code/guard-clauses
+title: 'Guard clauses: handle special cases first and return early'
 kind: rule
 summary: Check for invalid input and special cases at the top of a function and return or throw there, so the main path is not nested.
 scope: universal

@@ -17,7 +17,7 @@ processes. Two more are about instructions themselves.
 
 | Theirs | Ours |
 |---|---|
-| Close cleanly when told to stop | [shut down cleanly on a signal](../atoms/code/shut-down-cleanly-on-a-signal.md) |
+| Close cleanly when told to stop | [shut down cleanly on a signal](../atoms/code/graceful-shutdown.md) |
 | Wait on a condition, not on time | [wait on state and freeze the clock](../atoms/testing/wait-on-state-and-freeze-the-clock.md) |
 | Errors keep their cause | [errors keep their cause](../atoms/code/errors-keep-their-cause-and-are-never-swallowed.md) |
 | Only what must always be known goes into `AGENTS.md` | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |

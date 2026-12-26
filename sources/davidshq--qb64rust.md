@@ -206,7 +206,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | source | disposition | atom | note |
 |---|---|---|---|
 | rules.tasks, entry 1: do not restate the standing rules | new | meta/state-each-rule-once | folded in from plans-name-standing-rules-once 2026-12-22 |
-| rules.tasks, entries 2 and 3; rules.design | new | docs/one-home-per-kind-of-information | pattern, several entries |
+| rules.tasks, entries 2 and 3; rules.design | new | docs/single-source-of-truth | pattern, several entries |
 | rules.tasks, entry 2: counts written by a tool, never by hand | new | docs/never-hand-edit-generated-files | folded in from generated-numbers-never-by-hand 2026-12-22 |
 | rules.tasks, entry 4: name the reference pages | merged | docs/code-change-updates-its-docs-in-the-same-change | same rule as working rule 16; no source entry added, same repo |
 | the file as a whole | new | meta/planning-tool-config-carries-artifact-rules | pattern |

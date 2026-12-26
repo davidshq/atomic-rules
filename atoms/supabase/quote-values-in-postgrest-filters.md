@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/keep-sql-static-and-bind-the-values
+  - database/parameterized-queries
 enforced_by: []
 status: draft
 ---

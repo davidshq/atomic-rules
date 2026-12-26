@@ -34,7 +34,7 @@ short, dense and personal, and many carry the date of the incident that caused t
 
 1. **Compatibility needs a named contract.** By default the old path is deleted. It stays only if someone
    can name who depends on it. Agents keep old code "to be safe", and we have only [delete what loses its
-   last caller](../atoms/code/delete-what-loses-its-last-caller.md).
+   last caller](../atoms/code/no-dead-code.md).
 2. **Words with a fixed meaning.** "Fix CI" is defined as permission to commit and push until it is green. A
    project that wants fewer questions could define its own list, and stay clear about [what a yes
    covers](../atoms/safety/a-yes-covers-one-action.md).

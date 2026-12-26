@@ -1,6 +1,6 @@
 ---
-id: testing/each-test-sets-up-its-own-state
-title: Each test sets up its own state
+id: testing/test-isolation
+title: 'Test isolation: each test sets up and cleans up its own state'
 kind: rule
 summary: A test covers one feature, passes alone and in any order, and prepares and cleans up its own environment in the setup and teardown hooks.
 scope: universal

@@ -1,6 +1,6 @@
 ---
-id: code/retries-are-bounded-and-only-for-transient-errors
-title: Retries are bounded, back off, and cover only transient errors
+id: code/retry-with-backoff
+title: 'Retry with backoff: only transient errors, and a limited number of times'
 kind: rule
 summary: Retry only failures that can pass on their own, a fixed number of times with growing delays, and log the attempt, the limit and the delay.
 scope: universal
@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/stop-calling-a-service-that-keeps-failing
+  - code/circuit-breaker
   - safety/helper-scripts-bounded-retries
 enforced_by: []
 status: draft

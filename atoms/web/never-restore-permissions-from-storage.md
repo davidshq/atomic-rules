@@ -12,7 +12,7 @@ conflicts: []
 related:
   - supabase/ask-the-server-who-the-user-is-before-sensitive-work
   - web/clear-stored-auth-on-sign-out
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
 enforced_by: []
 status: draft
 ---

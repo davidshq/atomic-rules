@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/build-the-smallest-thing-that-meets-the-request
+  - code/yagni
   - react/callbacks-stay-out-of-effect-dependencies
 enforced_by: []
 status: draft

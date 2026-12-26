@@ -11,7 +11,7 @@ requires: []
 conflicts: []
 related:
   - code/send-only-the-fields-you-own
-  - database/multi-step-writes-are-atomic
+  - database/atomic-writes
 enforced_by: []
 status: draft
 ---

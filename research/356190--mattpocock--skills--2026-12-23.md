@@ -19,7 +19,7 @@ short: `grill-me` is 22 words, because it only calls another skill. A few hold t
 
 | Theirs | Ours |
 |---|---|
-| Regression test written before the fix, watched failing | [a fix lands with a test that fails without it](../atoms/testing/a-fix-lands-with-a-test-that-fails-without-it.md) |
+| Regression test written before the fix, watched failing | [a fix lands with a test that fails without it](../atoms/testing/regression-test.md) |
 | `retro`: improve the agent's surroundings after a session | [record the lessons of a session](../atoms/docs/record-the-lessons-of-a-session.md) |
 | A mechanical violation gets a check, not a sentence | [enforce by a check what a program can check](../atoms/meta/enforce-a-rule-that-text-did-not-hold.md) |
 | `.out-of-scope/`, one file per rejected idea | [keep a list of what was decided not to change](../atoms/docs/keep-a-not-doing-list.md) |

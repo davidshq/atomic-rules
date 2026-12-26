@@ -53,7 +53,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | CLAUDE.md, Mutation Testing, incremental | merged | testing/mutation-testing-runs-incrementally |  |
 | CLAUDE.md, Mutation Testing, local only | new | testing/mutation-testing-stays-out-of-ci | `personal`; conflicts with testing/mutation-score-floor-in-ci |
 | CLAUDE.md, Cursor rules mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
-| database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/keep-sql-static-and-bind-the-values |  |
+| database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/parameterized-queries |  |
 | eslint.config.js, restricted syntax | merged | tooling/encode-a-house-convention-as-a-lint-rule |  |
 | design-review | merged | review/role-played-review-panel | a panel for interface work |
 | documentation-maintenance | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
@@ -64,7 +64,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | configuration, dependency injection | skipped |  | one codebase's design |
 | test.mdc, do not remove failing tests | merged | testing/never-weaken-a-check-to-make-it-pass |  |
 | test.mdc, one at a time | new | testing/fix-failing-tests-one-at-a-time |  |
-| test.mdc, tests before consolidating | merged | code/extract-on-the-second-copy |  |
+| test.mdc, tests before consolidating | merged | code/dry |  |
 | test.mdc, keep tests in sync | skipped |  | covered by testing/new-logic-ships-with-its-test |
 | testing-local, code-style-local, project-standards, engineering-principles | skipped |  | layout, commands and paths of one codebase |
 | CODE conventions in CONTRIBUTING.md | skipped |  | Conventional Commits and set-up steps, with no reason given |
@@ -83,7 +83,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | Double cast to validated coercion | new | typescript/no-any-in-typescript |  |
 | Auth validation before protected content | new | web/clear-stored-auth-on-sign-out | incident |
 | WCAG AA contrast and focus | merged | web/new-ui-meets-wcag-aa | incident |
-| Common Crawl 403; errors need statusCode | new | code/retries-are-bounded-and-only-for-transient-errors |  |
+| Common Crawl 403; errors need statusCode | new | code/retry-with-backoff |  |
 | fetch and res.json(); 302 embeds the login | new | web/check-a-response-before-parsing-it-as-json | incidents |
 | Native fetch | new | sourcing/check-maintenance-before-adding-a-dependency | prefer the platform's own API |
 | Strict numeric validation | new | typescript/parse-numbers-strictly | incident |
@@ -114,15 +114,15 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | docs/dev/DASHBOARD_AUTH.md, Session secret | new | code/refuse-to-start-with-a-default-secret |  |
 | docs/manual/DATA_QUARANTINE.md, First occurrence; Repeat occurrences | new | code/report-a-repeated-problem-once | also from davidshq/obsidian-plugins-advanced |
 | docs/manual/ONE_OFF_BACKFILLS.md, Clear ETL lock (`stats.etl_running`) | new | code/scheduled-runs-hold-a-lock | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Signal handling (SIGINT / SIGTERM) | new | code/shut-down-cleanly-on-a-signal |  |
-| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 3. Adaptive throttling (batch fetchers); 4. Circuit breaker (batch fetchers) | new | code/stop-calling-a-service-that-keeps-failing |  |
+| docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Signal handling (SIGINT / SIGTERM) | new | code/graceful-shutdown |  |
+| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 3. Adaptive throttling (batch fetchers); 4. Circuit breaker (batch fetchers) | new | code/circuit-breaker |  |
 | docs/dev/TESTING.md, Pragmatic Approach; Disabling Mutants | new | testing/fix-only-mutants-that-show-a-real-gap |  |
 | docs/dev/TESTING.md, Regression Guards | new | testing/noisy-timings-report-exact-sizes-block | folded in from performance-guards-use-medians-and-wide-limits 2026-12-23 |
 | docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-each-side-of-a-compound-condition |  |
 | docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/no-magic-numbers |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/one-rate-budget-for-all-callers |  |
 | docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | typescript/parse-numbers-strictly |  |
-| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
+| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retry-with-backoff |  |
 | CODE_STANDARDS.md, naming, imports, formatting, commit types, "Failed to" prefix | skipped |  | house style |
 | DB_FACADE.md; DEPENDENCY_INJECTION.md | skipped |  | the interface of one module; an injection container, which code/no-test-hooks-in-production-code argues against |
 | TESTING.md, set-up, mocks, factories, commands | skipped |  | how to use one test set-up |

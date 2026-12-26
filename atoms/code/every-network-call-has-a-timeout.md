@@ -10,7 +10,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/retries-are-bounded-and-only-for-transient-errors
+  - code/retry-with-backoff
   - testing/every-test-run-has-a-timeout
 enforced_by: []
 status: draft
