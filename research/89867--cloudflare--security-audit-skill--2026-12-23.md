@@ -19,7 +19,7 @@ it.
 |---|---|
 | A finding names who or what is harmed, and how, or it is not confirmed | [verify a finding before reporting it](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
 | Known findings are kept in a baseline and not reported again | [keep a list of accepted risks](../atoms/review/keep-a-list-of-accepted-risks.md) |
-| Missing output means "did not run", never "no findings" | [a check that could not run is reported apart](../atoms/code/a-check-that-could-not-run-is-not-a-failure.md) |
+| Missing output means "did not run", never "no findings" | [a check that could not run is reported apart](../atoms/code/recovery/a-check-that-could-not-run-is-not-a-failure.md) |
 | Loading the skill does not authorize an audit or new files | [a review request means report and stop](../atoms/review/a-review-request-means-report-and-stop.md) |
 
 ## Where it differs

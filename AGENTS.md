@@ -4,7 +4,7 @@ A library of **atoms**: small, self-contained best practices for working with co
 one adoptable alone, each with its reason and the repo it came from.
 
 ```
-atoms/<domain>/<slug>.md      one atom each
+atoms/<domain>/<slug>.md      one atom each; long domains have group folders in between
 atoms/next-number             the number the next new atom gets, kept by the checker
 sources/<owner>--<repo>.md    one report per source repo: what was read, what became of each rule
 tests/                        do atoms change what an agent does? See tests/README.md

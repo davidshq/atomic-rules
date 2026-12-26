@@ -17,7 +17,7 @@ on a ladder of 13 rungs, and proposes the next step.
 
 | Theirs | Ours |
 |---|---|
-| One command that checks what CI checks | [one definition of what gets checked](../atoms/tooling/one-definition-of-what-gets-checked.md) |
+| One command that checks what CI checks | [one definition of what gets checked](../atoms/tooling/lint-and-gates/one-definition-of-what-gets-checked.md) |
 | Decisions are written down, with the refused ones | [keep a dated decision log](../atoms/docs/keep-a-dated-decision-log.md), [keep a not-doing list](../atoms/docs/keep-a-not-doing-list.md) |
 | A summary is made from the diff, not from memory | [read the diff before describing it](../atoms/git/read-the-diff-before-describing-it.md) |
 | Problems on the way are filed | [file the issue yourself](../atoms/workflow/file-the-issue-yourself-after-a-duplicate-search.md) |

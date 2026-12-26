@@ -100,7 +100,7 @@ request: it covers what makes a good atom, and the licensing terms a contributio
 ## Layout
 
 ```
-atoms/<domain>/<slug>.md    the atoms
+atoms/<domain>/<slug>.md    the atoms; long domains have group folders in between
 sources/<owner>--<repo>.md  one report per repository read
 START-HERE.md               short list of the atoms to look at first, kept by hand
 INDEX.md                    generated list of atoms

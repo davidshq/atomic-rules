@@ -2,6 +2,7 @@
 """Test whether an atom changes what an agent does. See README.md beside this file.
 
   run_atom_tests.py --selftest                 check the tests themselves; starts no agent
+  run_atom_tests.py --fix-links                point the links in results.md at where the atoms are now
   run_atom_tests.py --max-sessions 50 [test ...]  run the tests; each session costs money
 
 A test is named by its folder: replays/<name>, or private/<name> for one kept outside this library.
@@ -66,11 +67,59 @@ def atom_of(name):
     return json.loads((folder_of(name) / "source.json").read_text())["atom"]
 
 
+def file_of(atom):
+    """The atom's file. It may be in a group folder, which the id does not name."""
+    domain, slug = atom.split("/")
+    return next((LIBRARY / "atoms" / domain).rglob(f"{slug}.md"))
+
+
+def current_file(atom):
+    """The file of an atom that may have been renamed since, found through git's renames; None if it is gone."""
+    seen = set()
+    while atom not in seen:
+        seen.add(atom)
+        domain, slug = atom.split("/")
+        found = next((LIBRARY / "atoms" / domain).rglob(f"{slug}.md"), None)
+        if found:
+            return found
+        commit = git(LIBRARY, "log", "-1", "--format=%H", "--", f":(glob)atoms/{domain}/**/{slug}.md").strip()
+        if not commit:
+            return None
+        for line in git(LIBRARY, "show", "-M", "--diff-filter=R", "--name-status", "--format=", commit).splitlines():
+            old, new = (pathlib.PurePosixPath(path) for path in line.split("\t")[1:])
+            if old.parts[:2] == ("atoms", domain) and old.name == f"{slug}.md":
+                atom = f"{new.parts[1]}/{new.stem}"
+    return None
+
+
+def fix_links():
+    """Point each atom link in results.md at the atom's file. The link's text keeps the id it was tested under."""
+    gone = set()
+
+    def fixed(match):
+        """The link to the atom's present file, or the link as it was when there is none."""
+        path = pathlib.PurePosixPath(match[1])
+        file = current_file(f"{path.parts[0]}/{path.stem}")
+        if not file:
+            gone.add(match[1])
+            return match[0]
+        return f"](../{file.relative_to(LIBRARY).as_posix()})"
+
+    before = RESULTS.read_text()
+    after = re.sub(r"\]\(\.\./atoms/([^)]+\.md)\)", fixed, before)
+    if after != before:
+        RESULTS.write_text(after)
+    print(f"{sum(a != b for a, b in zip(before.splitlines(), after.splitlines()))} rows changed")
+    for path in sorted(gone):
+        print(f"no atom found for {path}; if it was renamed, commit the rename first")
+    return 1 if gone else 0
+
+
 def link_to(name):
     """What a row says of a test. Of a private one it gives the atom only, not even the test's name."""
     atom = atom_of(name)
     test = "a private repo" if name.startswith("private/") else f"[{name}]({name}/)"
-    return f"[{atom}](../atoms/{atom}.md), {test}"
+    return f"[{atom}](../{file_of(atom).relative_to(LIBRARY).as_posix()}), {test}"
 
 
 def load(test):
@@ -101,7 +150,7 @@ def build(test, work):
 
 def rule_text(atom, params):
     """The atom's title and Rule, with its placeholders filled in."""
-    text = (LIBRARY / "atoms" / f"{atom}.md").read_text()
+    text = file_of(atom).read_text()
     title = re.search(r"^title: (.*)$", text, re.M)[1]
     if title.startswith("'"):  # YAML quotes a title that holds a colon
         title = title[1:-1].replace("''", "'")
@@ -335,6 +384,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("atoms", nargs="*", metavar="test", help="test folders; all in replays/ when none is given")
     parser.add_argument("--selftest", action="store_true")
+    parser.add_argument("--fix-links", action="store_true",
+                        help="update the atom links in results.md after atoms moved, and stop")
     parser.add_argument("--max-sessions", type=int, default=0, help="start no more agent sessions than this")
     parser.add_argument("--runs", type=int, default=5, help="runs for each side (default 5)")
     parser.add_argument("--stop-at-week", type=int, metavar="PERCENT",
@@ -342,6 +393,8 @@ def main():
     parser.add_argument("--tool", choices=TOOLS, default="claude", help="the agent tool to test (default claude)")
     parser.add_argument("--model", help="default: " + ", ".join(MODELS.values()))
     args = parser.parse_args()
+    if args.fix_links:
+        return fix_links()
     args.model = args.model or MODELS[args.tool]
     names = args.atoms or sorted(str(p.parent.relative_to(HERE)) for p in HERE.glob("replays/*/check.py"))
     failed = selftest(names)

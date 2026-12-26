@@ -33,7 +33,7 @@ a list of tasks, which the agent then works through.
 
 1. **Questions that take four characters to answer.** Three to five questions, each with lettered options,
    so that the user can reply "1A, 2C". It works in every tool, and would suit [asking in
-   chat](../atoms/tooling/ask-in-chat-when-the-question-tool-is-missing.md).
+   chat](../atoms/tooling/agent-tools/ask-in-chat-when-the-question-tool-is-missing.md).
 2. **Stop between the outline and the detail.** The agent shows the main tasks and waits for "Go" before it
    writes the subtasks. The user corrects five lines and not fifty.
 3. **Write for a junior developer.** The named reader settles how much to explain, both for people and for a

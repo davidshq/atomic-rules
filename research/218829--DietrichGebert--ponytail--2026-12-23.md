@@ -17,8 +17,8 @@ a review, a whole-repo audit, a list of shortcuts taken, and three levels of str
 
 | Theirs | Ours |
 |---|---|
-| Skip what nobody asked for | [build the smallest thing](../atoms/code/yagni.md), [no unrequested hardening](../atoms/workflow/no-unrequested-hardening.md) |
-| Use the helper that is already there | [reuse the helper that already exists](../atoms/code/reuse-the-helper-that-exists.md) |
+| Skip what nobody asked for | [build the smallest thing](../atoms/code/design/yagni.md), [no unrequested hardening](../atoms/workflow/no-unrequested-hardening.md) |
+| Use the helper that is already there | [reuse the helper that already exists](../atoms/code/design/reuse-the-helper-that-exists.md) |
 | No finding without a concrete case | [verify a finding before reporting it](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
 | A review lists findings and changes no code | [a review request means report and stop](../atoms/review/a-review-request-means-report-and-stop.md) |
 | List every place the change must reach | [list what a change touches first](../atoms/workflow/list-what-a-change-touches-first.md) |
@@ -46,7 +46,7 @@ a review, a whole-repo audit, a list of shortcuts taken, and three levels of str
    flip criteria](../atoms/docs/keep-a-monitor-for-worth-list.md) in a document; this puts the same thing
    beside the code, where it can be searched.
 3. **Fix the shared function, not the caller that complained.** Before editing, search for every caller of
-   the function. Our [reading rule](../atoms/code/read-the-definition-before-using-it.md) asks for this only
+   the function. Our [reading rule](../atoms/code/diagnosis/read-the-definition-before-using-it.md) asks for this only
    when a signature changes.
 4. **Compare with and without.** Same agent, same tasks, rule on and off, and count what is left behind. It
    is the most complete example here of measuring a rule.

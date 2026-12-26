@@ -22,7 +22,7 @@ before doing anything else, even before asking a question.
 | Check a review comment against the code before acting on it | [verify a finding before reporting or fixing it](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
 | After three failed fixes, question the design | [after two rounds of fixes, stop patching](../atoms/workflow/two-fix-rounds-then-rethink.md) |
 | Never delete files that were never committed | [never discard changes you did not make](../atoms/safety/never-discard-changes-you-did-not-make.md) |
-| Fix the code, not the test | [never weaken a check to make it pass](../atoms/testing/never-weaken-a-check-to-make-it-pass.md) |
+| Fix the code, not the test | [never weaken a check to make it pass](../atoms/testing/diagnosis/never-weaken-a-check-to-make-it-pass.md) |
 | Automate a rule that a pattern can check | [enforce by a check what a program can check](../atoms/meta/enforce-a-rule-that-text-did-not-hold.md) |
 
 ## Where it differs
@@ -31,7 +31,7 @@ before doing anything else, even before asking a question.
 - **Force instead of reasons.** "Iron laws", capital letters, and tables that answer each excuse an agent
   might give. We state the rule plainly and give a `## Why`.
 - **Test-first is absolute**: code written before its test is deleted. We ask for
-  [a test with new logic](../atoms/testing/new-logic-ships-with-its-test.md), in either order.
+  [a test with new logic](../atoms/testing/what-to-test/new-logic-ships-with-its-test.md), in either order.
 - **Its text is tested.** A skill is not written until an agent has been seen failing without it.
 
 ## What we might learn
@@ -52,7 +52,7 @@ before doing anything else, even before asking a question.
    Its data is not in the skill, so take this as a strong hint. It could become an atom in `meta`.
 3. **No claim of success without fresh evidence.** Before "done", "fixed" or "passes": name the command
    that proves it, run it now, read the exit code, then claim. We have
-   [record only the coverage actually run](../atoms/testing/record-only-the-coverage-actually-run.md) for
+   [record only the coverage actually run](../atoms/testing/manual/record-only-the-coverage-actually-run.md) for
    written records, but nothing for the sentence an agent says in chat.
 4. **A skill's description says when to use it, never how it works.** An agent that reads a summary of the
    steps follows the summary and skips the skill. This bears on us: adopt-atoms renders each procedure's

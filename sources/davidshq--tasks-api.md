@@ -91,7 +91,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | changelog README, related histories | merged | docs/single-source-of-truth | |
 | R chat-prompts-when-ask-unavailable | new | tooling/ask-in-chat-when-the-question-tool-is-missing | |
 | R code-review; review-code command | merged | review/findings-first-by-severity | |
-| R copy-centralization | split | code/centralize-shared-copy-not-every-label, code/no-translation-catalog-before-a-second-language | split in review |
+| R copy-centralization | new | code/centralize-shared-copy-not-every-label | code/no-translation-catalog-before-a-second-language, split out in review, was deleted in review by the owner, 2026-12-25 |
 | R design-system, before changing UI | merged | web/design-tokens-not-literals | |
 | R design-system, after a visible change | split | testing/prove-ui-changes-with-screenshots, web/critique-the-design-of-a-visible-change | critique pass split out in review |
 | R design-system, reference app | merged | sourcing/check-outside-facts-in-their-source | |

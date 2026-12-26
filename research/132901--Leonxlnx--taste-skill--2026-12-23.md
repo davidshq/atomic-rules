@@ -17,12 +17,12 @@ use it.
 
 | Theirs | Ours |
 |---|---|
-| Look at the rendered page before finishing | [prove a user-visible change with screenshots](../atoms/testing/prove-ui-changes-with-screenshots.md) |
-| Fix the biggest visual problem first | [critique the design of a visible change](../atoms/web/critique-the-design-of-a-visible-change.md) |
-| Reduced motion goes straight to the result | [respect the reduced-motion setting](../atoms/web/respect-reduced-motion.md) |
-| An action keeps focus and position | [a list keeps its state](../atoms/web/list-state-survives-the-detail-page.md) |
+| Look at the rendered page before finishing | [prove a user-visible change with screenshots](../atoms/testing/browser/prove-ui-changes-with-screenshots.md) |
+| Fix the biggest visual problem first | [critique the design of a visible change](../atoms/web/interface/critique-the-design-of-a-visible-change.md) |
+| Reduced motion goes straight to the result | [respect the reduced-motion setting](../atoms/web/accessibility/respect-reduced-motion.md) |
+| An action keeps focus and position | [a list keeps its state](../atoms/web/state/list-state-survives-the-detail-page.md) |
 | Plain words, no slogans | [write plainly and specifically](../atoms/writing/write-plainly-and-specifically.md) |
-| A stop hook as the last check | [a stop hook checks that the app still loads](../atoms/tooling/stop-hook-checks-the-running-app.md) |
+| A stop hook as the last check | [a stop hook checks that the app still loads](../atoms/tooling/agent-tools/stop-hook-checks-the-running-app.md) |
 
 ## Where it differs
 
@@ -41,7 +41,7 @@ use it.
    as samples. Agents fill empty pages with plausible numbers, and nothing of ours forbids it.
 3. **Interface copy as a topic.** Say what a button does, so that "Send" sends. Give the smallest fix for an
    error, and name the affected item on the retry button. We cover errors ([a plain
-   message](../atoms/code/users-see-a-plain-message-not-the-raw-error.md)), not labels.
+   message](../atoms/code/errors/users-see-a-plain-message-not-the-raw-error.md)), not labels.
 4. **Reconcile the totals after filtering a dashboard**, and check the denominator of a share. A small rule
    with a clear failure behind it.
 

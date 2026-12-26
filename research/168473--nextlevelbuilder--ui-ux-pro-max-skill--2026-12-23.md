@@ -16,12 +16,12 @@ and notes for 23 stacks in local tables, and can write a design system for the p
 
 | Theirs | Ours |
 |---|---|
-| Contrast, keyboard, labels | [new UI meets WCAG AA](../atoms/web/new-ui-meets-wcag-aa.md) |
-| Do not rely on hover; targets of 44 by 44 | [actions shown on hover stay visible on touch](../atoms/web/actions-shown-on-hover-stay-visible-on-touch.md) |
-| Reserve space for images | [images get a reserved slot](../atoms/web/images-get-a-reserved-slot.md) |
-| Tokens, not raw hex values | [design tokens, not literals](../atoms/web/design-tokens-not-literals.md) |
-| Errors beside their field | [errors are tied to their field](../atoms/web/errors-are-tied-to-their-field.md) |
-| Not by color alone; reduced motion | [status is never shown by color alone](../atoms/web/status-is-never-shown-by-color-alone.md), [respect reduced motion](../atoms/web/respect-reduced-motion.md) |
+| Contrast, keyboard, labels | [new UI meets WCAG AA](../atoms/web/accessibility/new-ui-meets-wcag-aa.md) |
+| Do not rely on hover; targets of 44 by 44 | [actions shown on hover stay visible on touch](../atoms/web/css/actions-shown-on-hover-stay-visible-on-touch.md) |
+| Reserve space for images | [images get a reserved slot](../atoms/web/css/images-get-a-reserved-slot.md) |
+| Tokens, not raw hex values | [design tokens, not literals](../atoms/web/css/design-tokens-not-literals.md) |
+| Errors beside their field | [errors are tied to their field](../atoms/web/accessibility/errors-are-tied-to-their-field.md) |
+| Not by color alone; reduced motion | [status is never shown by color alone](../atoms/web/accessibility/status-is-never-shown-by-color-alone.md), [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
 
 ## Where it differs
 
@@ -38,7 +38,7 @@ and notes for 23 stacks in local tables, and can write a design system for the p
 2. **Say when a lookup found nothing.** The skill must not present general advice as if it came from the
    data; it retries once, then says "no match, using defaults". A good general rule for any agent that
    searches, and close to [check fuzzy search results for an exact
-   match](../atoms/code/check-fuzzy-search-results-for-an-exact-match.md).
+   match](../atoms/code/data/check-fuzzy-search-results-for-an-exact-match.md).
 3. **A master file with overrides.** One design file for the project and one per page that wins over it. It
    is a clear pattern for any rules that have exceptions by area.
 4. **Priority order for a review**: accessibility and touch first, decoration last.

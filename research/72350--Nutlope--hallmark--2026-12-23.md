@@ -15,10 +15,10 @@ habits that can be waived if the reason is recorded, and finishing touches.
 
 | Theirs | Ours |
 |---|---|
-| Visible focus, enough contrast | [new interface meets WCAG AA](../atoms/web/new-ui-meets-wcag-aa.md) |
-| Respect reduced motion | [respect reduced motion](../atoms/web/respect-reduced-motion.md) |
-| Colors and sizes come from tokens | [design tokens, not literals](../atoms/web/design-tokens-not-literals.md) |
-| A waiver is written down | [every exception carries its reason](../atoms/code/every-exception-carries-its-reason.md) |
+| Visible focus, enough contrast | [new interface meets WCAG AA](../atoms/web/accessibility/new-ui-meets-wcag-aa.md) |
+| Respect reduced motion | [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
+| Colors and sizes come from tokens | [design tokens, not literals](../atoms/web/css/design-tokens-not-literals.md) |
+| A waiver is written down | [every exception carries its reason](../atoms/code/readability/every-exception-carries-its-reason.md) |
 
 ## Where it differs
 

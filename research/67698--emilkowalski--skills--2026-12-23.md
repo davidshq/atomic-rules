@@ -16,11 +16,11 @@ and the details of an interface: whether to animate at all, how fast, and how to
 
 | Theirs | Ours |
 |---|---|
-| Honor the setting for reduced motion | [respect reduced motion](../atoms/web/respect-reduced-motion.md) |
-| Find what moves the layout, and reserve its space | [images get a reserved slot](../atoms/web/images-get-a-reserved-slot.md) |
-| Hover effects only where a pointer can hover | [actions shown on hover stay visible on touch](../atoms/web/actions-shown-on-hover-stay-visible-on-touch.md) |
+| Honor the setting for reduced motion | [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
+| Find what moves the layout, and reserve its space | [images get a reserved slot](../atoms/web/css/images-get-a-reserved-slot.md) |
+| Hover effects only where a pointer can hover | [actions shown on hover stay visible on touch](../atoms/web/css/actions-shown-on-hover-stay-visible-on-touch.md) |
 | Turn the user's corrections into rules | [record the lessons of a session](../atoms/docs/record-the-lessons-of-a-session.md) |
-| See what is installed before choosing a library | [the existing stack comes first](../atoms/code/existing-stack-before-preferred-stack.md) |
+| See what is installed before choosing a library | [the existing stack comes first](../atoms/code/design/existing-stack-before-preferred-stack.md) |
 
 ## Where it differs
 
@@ -33,7 +33,7 @@ and the details of an interface: whether to animate at all, how fast, and how to
 1. **Test with the worst plausible data.** `break-ui` reads the limits in the schema and fills one dataset
    with the longest names, empty lists and largest counts they allow. A development switch turns it on. It
    reports before it fixes. We have [an atom on fixing
-   overflow](../atoms/web/fix-overflow-at-the-flex-item.md), but none on looking for it.
+   overflow](../atoms/web/css/fix-overflow-at-the-flex-item.md), but none on looking for it.
 2. **A filter for new rules.** `learn-taste` keeps only what the user really corrected, never invents a
    reason, aims at the kind of mistake and not the instance, and prefers a check to a sentence. If a rule
    failed, it is rewritten, not repeated. This would sharpen our atom on lessons.

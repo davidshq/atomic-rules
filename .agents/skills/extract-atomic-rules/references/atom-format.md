@@ -1,6 +1,7 @@
 # The atom format
 
-An atom is one markdown file: `atoms/<domain>/<slug>.md`. Its `id` is `<domain>/<slug>`.
+An atom is one markdown file: `atoms/<domain>/<slug>.md`, or `atoms/<domain>/<group>/<slug>.md` in a
+domain that is split into [groups](#groups). Its `id` is `<domain>/<slug>` either way.
 `scripts/check_library.py` checks the format, and the part of the house style that a program can
 check, and writes `INDEX.md`. The rest of the house style is for whoever writes or reviews an atom.
 
@@ -68,7 +69,7 @@ like, then run `--fix`.
 | field | required | meaning |
 |---|---|---|
 | `number` | yes | The atom's permanent number. Leave it out of a new atom: `--fix` fills in the next one from `atoms/next-number`. Never change it or give it to another atom, not even after its atom is deleted. |
-| `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). |
+| `id` | yes | `<domain>/<slug>`, as in the path but without the group. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). |
 | `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. When the rule is a well-known principle, start with its popular name and a colon ("YAGNI: build only what the request needs"). If the name is broader than the rule, use a tag instead, or let it lead the title when the rest of the title narrows it to the rule ("Least privilege: extensions ask for the fewest permissions"). |
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
@@ -207,7 +208,7 @@ manifest that gives the atom's `number` still finds it.
 ## A guard that carries code
 
 A guard's `## Check` says what is refused or asked about, when, and by which mechanism. When the
-source's code is worth keeping, put it beside the atom in `atoms/<domain>/<slug>.files/`, cut down to the
+source's code is worth keeping, put it beside the atom in `<slug>.files/`, cut down to the
 one check, and name those files in `## Notes`. Copy code only from a repo whose license allows it.
 
 ## Domains
@@ -227,5 +228,24 @@ When an atom fits both a topic and a stack that has a domain:
   client is in `supabase`.
 
 `INDEX.md` also lists the atoms by each value of `applies_to`, so a stack's atoms can be found whatever
-their domain. Moving an atom changes its `id`, so move one only for a good reason, and update every
-reference to it. Its `number` stays.
+their domain. Moving an atom to another domain changes its `id`, so move one only for a good reason, and
+update every reference to it. Its `number` stays.
+
+### Groups
+
+A domain too long to scan is split into groups, one folder each. Every atom of such a domain is in a
+group, and a slug is used once in the whole domain. The folders are the list of groups:
+
+- `testing`: `browser` (and screenshots), `diagnosis` (of a failing run), `isolation` (and the test
+  environment), `manual`, `mocks-and-fixtures` (and outside services), `mutation`,
+  `performance-and-release`, `running` (the suite), `what-to-test`, `writing-tests`
+- `code`: `concurrency` (and process lifecycle), `data` (files and sync too), `design`, `diagnosis` (and
+  measuring), `errors`, `input-and-config`, `network` (retries and caching too), `readability` (comments
+  and style too), `recovery` (and monitoring), `refactoring`
+- `web`: `accessibility`, `css`, `extensions` (for browsers), `interface`, `security` (sign-in and privacy
+  too), `serving` (and routing), `state` (and fetching data)
+- `tooling`: `agent-tools` (hooks and scratch files too), `builds` (versions and releases too), `ci` (and
+  deployment), `dependencies` (and the dev environment), `lint-and-gates`, `shell`
+
+The id leaves the group out, so moving an atom between groups breaks no manifest: move the file with
+`git mv` and fix the links to it. Add a group only when several atoms need it.

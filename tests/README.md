@@ -25,7 +25,9 @@ have a shell limited to a list of commands, but `node` is on it, so they can run
 2. It runs each task five times **without** the atom. If no run breaks the rule, it stops there: the task
    cannot show an effect.
 3. Otherwise it runs the task five times **with** the atom's Rule in the system prompt.
-4. It adds a row to [results.md](results.md), with the model and a hash of the atom's text.
+4. It adds a row to [results.md](results.md), with the model and a hash of the atom's text. After an atom
+   moves or is renamed, `run_atom_tests.py --fix-links` updates the links there. For a rename, commit it
+   first: the script finds the new name in git's history.
 
 Each session gets a new git repo in a temporary folder and none of the user's own instructions, hooks or git
 settings, except as noted below. `--max-sessions` is a hard limit. With Claude Code, `--stop-at-week 60`

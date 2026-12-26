@@ -18,9 +18,9 @@ in the wrong one, and plan how to move it step by step.
 | Theirs | Ours |
 |---|---|
 | Request parameters stay out of the lower layers | [permitted params live in controllers](../atoms/rails/permitted-params-live-in-controllers.md) |
-| Dependencies point one way | [the core does not know its extensions](../atoms/code/the-core-does-not-know-its-extensions.md) |
+| Dependencies point one way | [the core does not know its extensions](../atoms/code/design/the-core-does-not-know-its-extensions.md) |
 | Compare the code with the agreed patterns | [audit the code against the documented patterns](../atoms/review/audit-the-code-against-the-documented-patterns.md) |
-| Extract when there is a reason | [extract when responsibilities pile up](../atoms/code/single-responsibility.md) |
+| Extract when there is a reason | [extract when responsibilities pile up](../atoms/code/design/single-responsibility.md) |
 
 ## Where it differs
 

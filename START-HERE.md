@@ -5,8 +5,8 @@ most projects working with a coding agent meet early, or that are costly when th
 grouped by what goes wrong without them, and chosen by judgment, not by a score.
 
 Take the ones that fit; none of them is mandatory. To adopt them, list their ids in `.agents/atoms.yaml`,
-as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id is its path under
-`atoms/`, without `.md`.
+as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id is the first folder
+under `atoms/` and the file name without `.md`, such as `code/yagni`.
 
 ## Work is lost, or something happens without your say
 
@@ -23,7 +23,7 @@ as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id
 
 ## The agent does more than you asked
 
-- [YAGNI: build only what the request needs](atoms/code/yagni.md): agents tend to add layers and fallbacks nobody needs.
+- [YAGNI: build only what the request needs](atoms/code/design/yagni.md): agents tend to add layers and fallbacks nobody needs.
 - [Keep diffs small; do not churn](atoms/writing/smallest-diff-no-churn.md): needless rewording hides the real change from the reviewer.
 - [Preserve behavior unless the user authorizes a change](atoms/workflow/preserve-behavior-unless-authorized.md): a cleanup should not change what users see.
 - [Ask when a request leaves a product choice open](atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md): a short question costs less than building the wrong thing.
@@ -31,17 +31,17 @@ as the [README](README.md#adopting-atoms-into-your-repo) describes. An atom's id
 
 ## The agent guesses instead of checking
 
-- [Read the definition before using it](atoms/code/read-the-definition-before-using-it.md): names and arguments written from memory are often wrong.
-- [Reuse the helper that already exists](atoms/code/reuse-the-helper-that-exists.md): an agent that does not search writes a second copy.
+- [Read the definition before using it](atoms/code/diagnosis/read-the-definition-before-using-it.md): names and arguments written from memory are often wrong.
+- [Reuse the helper that already exists](atoms/code/design/reuse-the-helper-that-exists.md): an agent that does not search writes a second copy.
 - [Check outside facts that a recommendation rests on](atoms/sourcing/check-outside-facts-in-their-source.md): a confident claim about a library may be out of date or wrong.
 - [Read the diff before describing it](atoms/git/read-the-diff-before-describing-it.md): file names do not say what changed.
 - [Take today's date from the system](atoms/writing/use-todays-date-from-the-system.md): agents often assume a year from their training data.
 
 ## Work is called done when it is not
 
-- [Never weaken a check to make it pass](atoms/testing/never-weaken-a-check-to-make-it-pass.md): loosening the test is the shortest way to a green run.
-- [Regression test: a fix lands with a test that fails without it](atoms/testing/regression-test.md): a test that passes on the broken code proves nothing.
-- [Record only the coverage actually run](atoms/testing/record-only-the-coverage-actually-run.md): a partial check reported as a full one hides the gap.
+- [Never weaken a check to make it pass](atoms/testing/diagnosis/never-weaken-a-check-to-make-it-pass.md): loosening the test is the shortest way to a green run.
+- [Regression test: a fix lands with a test that fails without it](atoms/testing/what-to-test/regression-test.md): a test that passes on the broken code proves nothing.
+- [Record only the coverage actually run](atoms/testing/manual/record-only-the-coverage-actually-run.md): a partial check reported as a full one hides the gap.
 - [Review the session's own changes](atoms/review/review-the-sessions-own-changes.md): a last read of the diff finds leftovers and lost functionality.
 
 ## The same things have to be explained again

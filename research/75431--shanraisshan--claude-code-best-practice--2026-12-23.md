@@ -19,7 +19,7 @@ subagents.
 |---|---|
 | Put a rule where it loads when needed; keep `CLAUDE.md` under 200 lines | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
 | Use a setting, not a sentence, for what must always hold | [enforce a rule that text did not hold](../atoms/meta/enforce-a-rule-that-text-did-not-hold.md) |
-| A half-finished migration misleads the model | [no drip conversions](../atoms/code/no-drip-conversions.md) |
+| A half-finished migration misleads the model | [no drip conversions](../atoms/code/refactoring/no-drip-conversions.md) |
 | A new task gets a new session | [start each session from the status file](../atoms/workflow/start-each-session-from-the-status-file.md) |
 | Small pull requests | [small pull requests that stand alone](../atoms/git/small-pull-requests-that-stand-alone.md) |
 

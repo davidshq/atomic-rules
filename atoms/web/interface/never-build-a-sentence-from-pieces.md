@@ -10,8 +10,7 @@ tags: [translation, copy]
 params: {}
 requires: []
 conflicts: []
-related:
-  - code/no-translation-catalog-before-a-second-language
+related: []
 enforced_by: []
 status: draft
 ---

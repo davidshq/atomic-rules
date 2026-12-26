@@ -18,10 +18,10 @@ reviewing a pull request, building a feature in stages, and keeping the rules fi
 | Theirs | Ours |
 |---|---|
 | Validate each issue before reporting it | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| An error is never swallowed | [errors keep their cause](../atoms/code/errors-keep-their-cause-and-are-never-swallowed.md) |
-| No message of success after a failure | [no success message after a failure](../atoms/code/no-success-message-after-a-failure.md) |
-| Comments are checked against the code | [doc comments say what the name does not](../atoms/code/doc-comments-say-what-the-name-does-not.md) |
-| No mocks in production code | [no test hooks in production code](../atoms/code/no-test-hooks-in-production-code.md) |
+| An error is never swallowed | [errors keep their cause](../atoms/code/errors/errors-keep-their-cause-and-are-never-swallowed.md) |
+| No message of success after a failure | [no success message after a failure](../atoms/code/errors/no-success-message-after-a-failure.md) |
+| Comments are checked against the code | [doc comments say what the name does not](../atoms/code/readability/doc-comments-say-what-the-name-does-not.md) |
+| No mocks in production code | [no test hooks in production code](../atoms/code/design/no-test-hooks-in-production-code.md) |
 
 ## Where it differs
 
@@ -38,7 +38,7 @@ reviewing a pull request, building a feature in stages, and keeping the rules fi
 2. **Quote the rule.** A finding that says a project rule was broken must quote it word for word. A reviewer
    then cannot invent one.
 3. **A fallback is visible.** If the code quietly uses another source, model or default, the user is told.
-   We have this for [old copies of data](../atoms/code/serve-the-last-good-copy-and-say-so.md), not in
+   We have this for [old copies of data](../atoms/code/network/serve-the-last-good-copy-and-say-so.md), not in
    general.
 4. **Two or three designs, then a choice.** `feature-dev` shows the smallest change, the cleanest design and
    a middle way before any code.

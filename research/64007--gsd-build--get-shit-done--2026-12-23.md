@@ -21,7 +21,7 @@ step runs in a fresh agent so that no context grows too long.
 | State in files, so that a new session can go on | [start each session from the status file](../atoms/workflow/start-each-session-from-the-status-file.md) |
 | A phase is done when its goal is met | [finish the batch, not a slice](../atoms/workflow/finish-the-batch-not-a-slice.md) |
 | A limit on revision rounds | [two fix rounds, then rethink](../atoms/workflow/two-fix-rounds-then-rethink.md) |
-| Start the server for the user before asking them to look | [leave the dev server running](../atoms/workflow/leave-the-dev-server-running.md), [offer a signed-in view](../atoms/testing/offer-a-signed-in-view-of-the-change.md) |
+| Start the server for the user before asking them to look | [leave the dev server running](../atoms/workflow/leave-the-dev-server-running.md), [offer a signed-in view](../atoms/testing/browser/offer-a-signed-in-view-of-the-change.md) |
 
 ## Where it differs
 

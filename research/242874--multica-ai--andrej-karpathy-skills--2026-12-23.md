@@ -18,12 +18,12 @@ The overlap is almost complete.
 
 | Theirs | Ours |
 |---|---|
-| Minimum code, nothing speculative | [build the smallest thing](../atoms/code/yagni.md) |
+| Minimum code, nothing speculative | [build the smallest thing](../atoms/code/design/yagni.md) |
 | Touch only what you must | [keep diffs small](../atoms/writing/smallest-diff-no-churn.md) |
-| Match the existing style | [style from config, then guidelines, then code](../atoms/code/style-from-config-then-guidelines-then-code.md) |
-| Remove what your change orphaned | [delete what loses its last caller](../atoms/code/no-dead-code.md) |
+| Match the existing style | [style from config, then guidelines, then code](../atoms/code/readability/style-from-config-then-guidelines-then-code.md) |
+| Remove what your change orphaned | [delete what loses its last caller](../atoms/code/refactoring/no-dead-code.md) |
 | Ask when there are several readings | [ask when a request leaves a product choice open](../atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md) |
-| Turn "fix the bug" into a failing test | [a fix lands with a test that fails without it](../atoms/testing/regression-test.md) |
+| Turn "fix the bug" into a failing test | [a fix lands with a test that fails without it](../atoms/testing/what-to-test/regression-test.md) |
 
 ## Where it differs
 

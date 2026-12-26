@@ -18,7 +18,7 @@ them and which rules apply to each type. The model does what needs judgment.
 |---|---|
 | Findings with file, line and severity | [findings first, by severity](../atoms/review/findings-first-by-severity.md) |
 | Check a finding before it is reported | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| Changes to an interface are shown | [public interface changes show up in review](../atoms/tooling/public-interface-changes-show-up-in-review.md) |
+| Changes to an interface are shown | [public interface changes show up in review](../atoms/tooling/lint-and-gates/public-interface-changes-show-up-in-review.md) |
 | Rules by file type | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
 
 ## Where it differs

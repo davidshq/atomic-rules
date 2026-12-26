@@ -19,7 +19,7 @@ record what was learned where it will stop the same mistake.
 |---|---|
 | Record what a session taught | [record the lessons of a session](../atoms/docs/record-the-lessons-of-a-session.md), [keep a lessons file](../atoms/docs/keep-a-lessons-file.md) |
 | A check is better than a sentence | [enforce a rule that text did not hold](../atoms/meta/enforce-a-rule-that-text-did-not-hold.md) |
-| See a new check fail on the defect | [prove a new check can fail](../atoms/testing/prove-a-new-check-can-fail.md) |
+| See a new check fail on the defect | [prove a new check can fail](../atoms/testing/writing-tests/prove-a-new-check-can-fail.md) |
 | Three failed fixes, then ask why | [two fix rounds, then rethink](../atoms/workflow/two-fix-rounds-then-rethink.md), [write up a hard problem](../atoms/docs/write-up-a-hard-problem-while-solving-it.md) |
 
 ## Where it differs

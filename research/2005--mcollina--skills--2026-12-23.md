@@ -17,11 +17,11 @@ processes. Two more are about instructions themselves.
 
 | Theirs | Ours |
 |---|---|
-| Close cleanly when told to stop | [shut down cleanly on a signal](../atoms/code/graceful-shutdown.md) |
-| Wait on a condition, not on time | [wait on state and freeze the clock](../atoms/testing/wait-on-state-and-freeze-the-clock.md) |
-| Errors keep their cause | [errors keep their cause](../atoms/code/errors-keep-their-cause-and-are-never-swallowed.md) |
+| Close cleanly when told to stop | [shut down cleanly on a signal](../atoms/code/concurrency/graceful-shutdown.md) |
+| Wait on a condition, not on time | [wait on state and freeze the clock](../atoms/testing/writing-tests/wait-on-state-and-freeze-the-clock.md) |
+| Errors keep their cause | [errors keep their cause](../atoms/code/errors/errors-keep-their-cause-and-are-never-swallowed.md) |
 | Only what must always be known goes into `AGENTS.md` | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
-| Settings are read and checked in one place | [read settings through one module](../atoms/code/read-settings-through-one-module.md) |
+| Settings are read and checked in one place | [read settings through one module](../atoms/code/input-and-config/read-settings-through-one-module.md) |
 
 ## Where it differs
 
@@ -37,7 +37,7 @@ processes. Two more are about instructions themselves.
 2. **Measure with and without.** `skill-optimizer` compares both, watches for tasks that got worse, and
    prefers a few strong rules to many.
 3. **Find what keeps a process alive.** A test run that never ends is a common trap for an agent. We have [a
-   timeout](../atoms/testing/every-test-run-has-a-timeout.md), but no way to the cause.
+   timeout](../atoms/testing/running/every-test-run-has-a-timeout.md), but no way to the cause.
 4. **Streams and back pressure.** Use `pipeline`, and do not read faster than the other side can write. It
    is a gap in our code domain.
 

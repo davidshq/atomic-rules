@@ -18,9 +18,9 @@ token cost. Small task skills of about 100 words each came along with it.
 | Theirs | Ours |
 |---|---|
 | One idea per sentence, short words, answer first | [write plainly and specifically](../atoms/writing/write-plainly-and-specifically.md) |
-| Fix at the narrowest responsible layer | [fix the fault, not the mechanism around it](../atoms/code/fix-the-fault-not-the-mechanism.md) |
-| Refactors keep features out | [refactors ship as their own changes](../atoms/code/refactors-ship-as-their-own-changes.md) |
-| Hooks never block a session | [a monitoring hook never blocks the session](../atoms/tooling/a-monitoring-hook-never-blocks-the-session.md) |
+| Fix at the narrowest responsible layer | [fix the fault, not the mechanism around it](../atoms/code/diagnosis/fix-the-fault-not-the-mechanism.md) |
+| Refactors keep features out | [refactors ship as their own changes](../atoms/code/refactoring/refactors-ship-as-their-own-changes.md) |
+| Hooks never block a session | [a monitoring hook never blocks the session](../atoms/tooling/agent-tools/a-monitoring-hook-never-blocks-the-session.md) |
 | No private details or local paths in the repo | [nothing private in the repo](../atoms/safety/nothing-private-in-the-repo.md) |
 | Edit sources, never mirrors | [never hand-edit generated files](../atoms/docs/never-hand-edit-generated-files.md) |
 
@@ -50,7 +50,7 @@ token cost. Small task skills of about 100 words each came along with it.
    polishing after the work is done, and no atom of ours says when to stop.
 4. **Numbers are real.** Each published figure comes from a recorded run, losing rows stay visible, and
    nothing is rounded up. It is a strong form of [never overwrite
-   evidence](../atoms/testing/never-overwrite-evidence.md).
+   evidence](../atoms/testing/browser/never-overwrite-evidence.md).
 
 ## What not to take
 

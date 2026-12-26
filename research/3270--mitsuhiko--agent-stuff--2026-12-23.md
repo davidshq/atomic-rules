@@ -20,7 +20,7 @@ is little general advice in it, and the best is inside the review prompt.
 |---|---|
 | A blocked command says what to use instead | [guard messages say what to do instead](../atoms/meta/guard-messages-say-what-to-do-instead.md) |
 | Python runs in the project's environment | [run Python in the project's environment](../atoms/python/run-python-in-the-projects-environment.md) |
-| Errors are not swallowed; fail early | [errors keep their cause](../atoms/code/errors-keep-their-cause-and-are-never-swallowed.md) |
+| Errors are not swallowed; fail early | [errors keep their cause](../atoms/code/errors/errors-keep-their-cause-and-are-never-swallowed.md) |
 | Clones for reading are kept in one place | [reference clones are read-only](../atoms/safety/reference-clones-are-read-only.md) |
 | A commit is only a commit, with no push | [commit only on an explicit request](../atoms/git/commit-only-on-an-explicit-request.md) |
 

@@ -14,7 +14,6 @@ conflicts: []
 related:
   - code/one-word-per-concept
   - code/single-source-for-shared-values
-  - code/no-translation-catalog-before-a-second-language
 enforced_by: []
 status: draft
 ---

@@ -18,10 +18,10 @@ models learned from years of old Swift code, and keep writing it.
 
 | Theirs | Ours |
 |---|---|
-| Current APIs in place of old ones | [no new uses of deprecated APIs](../atoms/code/no-new-uses-of-deprecated-apis.md) |
+| Current APIs in place of old ones | [no new uses of deprecated APIs](../atoms/code/refactoring/no-new-uses-of-deprecated-apis.md) |
 | Do not invent problems; skip files that are clean | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| Modernizing is offered, not done unasked | [suggest refactorings and let the user pick](../atoms/code/suggest-refactorings-and-let-the-user-pick.md) |
-| Split large views into files | [extract when responsibilities pile up](../atoms/code/single-responsibility.md) |
+| Modernizing is offered, not done unasked | [suggest refactorings and let the user pick](../atoms/code/refactoring/suggest-refactorings-and-let-the-user-pick.md) |
+| Split large views into files | [extract when responsibilities pile up](../atoms/code/design/single-responsibility.md) |
 
 ## Where it differs
 

@@ -17,10 +17,10 @@ rule into a skill, and a server lets an agent search them.
 
 | Theirs | Ours |
 |---|---|
-| Images state their size | [images get a reserved slot](../atoms/web/images-get-a-reserved-slot.md) |
-| Headings in order, ids unique | [headings do not skip levels](../atoms/web/headings-do-not-skip-levels.md), [ids are unique](../atoms/web/ids-are-unique-per-instance.md) |
-| A link to skip to the content | [a skip link comes first](../atoms/web/a-skip-link-comes-first.md) |
-| Security headers | [send the basic security headers](../atoms/web/send-the-basic-security-headers.md) |
+| Images state their size | [images get a reserved slot](../atoms/web/css/images-get-a-reserved-slot.md) |
+| Headings in order, ids unique | [headings do not skip levels](../atoms/web/accessibility/headings-do-not-skip-levels.md), [ids are unique](../atoms/web/accessibility/ids-are-unique-per-instance.md) |
+| A link to skip to the content | [a skip link comes first](../atoms/web/accessibility/a-skip-link-comes-first.md) |
+| Security headers | [send the basic security headers](../atoms/web/security/send-the-basic-security-headers.md) |
 | Generated skills with one source | [never edit generated files by hand](../atoms/docs/never-hand-edit-generated-files.md) |
 
 ## Where it differs

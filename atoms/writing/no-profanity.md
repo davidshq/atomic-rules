@@ -13,7 +13,7 @@ conflicts: []
 related:
   - writing/smallest-diff-no-churn
 enforced_by: []
-status: draft
+status: reviewed
 ---
 
 ## Rule

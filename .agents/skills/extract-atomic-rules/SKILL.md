@@ -16,7 +16,8 @@ it. The steps below spend most of their words there.
 **The library root** is the repo that holds this skill. Its layout:
 
 ```
-atoms/<domain>/<slug>.md      one atom each (format: references/atom-format.md)
+atoms/<domain>/<slug>.md      one atom each, in some domains one folder deeper, in a group
+                              (format: references/atom-format.md)
 sources/<owner>--<repo>.md    one report per repo: what was read, and what became of each rule
 INDEX.md                      written by scripts/check_library.py
 ```

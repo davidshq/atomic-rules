@@ -17,9 +17,9 @@ is written for people, not to be loaded by an agent.
 
 | Theirs | Ours |
 |---|---|
-| See a new test fail | [prove a new check can fail](../atoms/testing/prove-a-new-check-can-fail.md) |
-| Small pull requests, with evidence that it works | [small pull requests](../atoms/git/small-pull-requests-that-stand-alone.md), [prove interface changes with screenshots](../atoms/testing/prove-ui-changes-with-screenshots.md) |
-| Report only what was really run | [record only the coverage actually run](../atoms/testing/record-only-the-coverage-actually-run.md) |
+| See a new test fail | [prove a new check can fail](../atoms/testing/writing-tests/prove-a-new-check-can-fail.md) |
+| Small pull requests, with evidence that it works | [small pull requests](../atoms/git/small-pull-requests-that-stand-alone.md), [prove interface changes with screenshots](../atoms/testing/browser/prove-ui-changes-with-screenshots.md) |
+| Report only what was really run | [record only the coverage actually run](../atoms/testing/manual/record-only-the-coverage-actually-run.md) |
 | Check descriptions that an agent wrote | [read the diff before describing it](../atoms/git/read-the-diff-before-describing-it.md) |
 
 ## Where it differs

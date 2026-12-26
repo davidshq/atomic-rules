@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Check every atom in the library and rebuild INDEX.md.
 
-An atom is a markdown file under ``atoms/<domain>/<slug>.md`` whose format is
-described in ``references/atom-format.md`` of this skill.
+An atom is a markdown file ``atoms/<domain>/<slug>.md``, or ``atoms/<domain>/<group>/<slug>.md`` in a
+domain split into groups. Its id is ``<domain>/<slug>`` either way. The format is described in
+``references/atom-format.md`` of this skill.
 
 Usage:
     check_library.py <library-root>            check, then write INDEX.md
@@ -275,6 +276,26 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def id_of(rel: str) -> str:
+    """Return the id that an atom's path gives it: its domain and slug, without the group."""
+    parts = rel[len("atoms/"):-len(".md")].split("/")
+    return "/".join([parts[0], parts[-1]]) if len(parts) > 1 else parts[0]
+
+
+def check_places(rels: list[str]) -> list[tuple[str, str]]:
+    """Return (file, message) for each id used twice, and each atom outside the groups of its domain."""
+    found: list[tuple[str, str]] = []
+    grouped = {rel.split("/")[1] for rel in rels if rel.count("/") == 3}
+    first: dict[str, str] = {}
+    for rel in rels:
+        other = first.setdefault(id_of(rel), rel)
+        if other != rel:
+            found.append((rel, f"has the same id as {other}; a slug is used once in a domain"))
+        if rel.count("/") == 2 and rel.split("/")[1] in grouped:
+            found.append((rel, f"`{rel.split('/')[1]}` is split into groups; move the atom into one of them"))
+    return found
+
+
 def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     """Return the errors and the warnings of one atom."""
     errors: list[str] = []
@@ -284,14 +305,15 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
             errors.append(f"missing `{field}`" + ("; run with --fix" if field == "number" else ""))
     if meta.get("number") and not valid_number(meta["number"]):
         errors.append(f"`number` is {meta['number']!r}, not a whole number above 0")
-    expected_id = rel[len("atoms/"):-len(".md")]
+    expected_id = id_of(rel)
     if meta.get("id") != expected_id:
         errors.append(f"`id` is {meta.get('id')!r}, but the path says {expected_id!r}")
-    for part in expected_id.split("/"):
+    parts = rel[len("atoms/"):-len(".md")].split("/")
+    for part in parts:
         if not SLUG.match(part):
             errors.append(f"`{part}` is not lowercase-with-hyphens")
-    if expected_id.count("/") != 1:
-        errors.append("an atom lives at atoms/<domain>/<slug>.md, one folder deep")
+    if len(parts) not in (2, 3):
+        errors.append("an atom lives at atoms/<domain>/<slug>.md or atoms/<domain>/<group>/<slug>.md")
 
     kind = meta.get("kind")
     if kind not in KINDS:
@@ -379,13 +401,13 @@ def assign_numbers(root: Path, metas: list[dict]) -> None:
         (root / NEXT_NUMBER).write_text(f"{following}\n", encoding="utf-8")
 
 
-def check_numbers(root: Path, atoms: dict[str, dict]) -> list[tuple[str, str]]:
+def check_numbers(root: Path, atoms: dict[str, dict], paths: dict[str, str]) -> list[tuple[str, str]]:
     """Return (file, message) for each number used twice, and for a wrong atoms/next-number."""
     owners: dict[int, list[str]] = {}
     for atom_id, meta in atoms.items():
         if valid_number(meta.get("number")):
             owners.setdefault(meta["number"], []).append(atom_id)
-    found = [(f"atoms/{atom_id}.md", f"`number` {number} is also used by "
+    found = [(paths[atom_id], f"`number` {number} is also used by "
               f"{', '.join(i for i in ids if i != atom_id)}; delete the line from the newer atom and "
               "run with --fix")
              for number, ids in owners.items() if len(ids) > 1 for atom_id in ids]
@@ -402,8 +424,8 @@ def source_repos(meta: dict) -> set[str]:
     return {str(s["repo"]) for s in meta.get("sources") or [] if isinstance(s, dict) and s.get("repo")}
 
 
-def render_index(atoms: dict[str, dict]) -> str:
-    """Render INDEX.md: one line per atom, grouped by domain, then links grouped by stack.
+def render_index(atoms: dict[str, dict], paths: dict[str, str]) -> str:
+    """Render INDEX.md: one line per atom, by domain and group, then links grouped by stack.
 
     Atoms with `scope: repo` are left out of both and listed last, grouped by source repo.
     """
@@ -416,13 +438,16 @@ def render_index(atoms: dict[str, dict]) -> str:
         "",
     ]
     shared = [i for i in sorted(atoms) if atoms[i].get("scope") != "repo"]
-    domain = None
-    for atom_id in shared:
+    domain = group = None
+    for atom_id in sorted(shared, key=lambda i: paths[i].split("/")):
         meta = atoms[atom_id]
-        head = atom_id.split("/")[0]
-        if head != domain:
-            domain = head
+        folders = paths[atom_id].split("/")[1:-1]
+        if folders[0] != domain:
+            domain, group = folders[0], None
             out += ["", f"## {domain}", ""]
+        if folders[1:] and folders[1] != group:
+            out += [f"### {domain}/{folders[1]}", ""] if group is None else ["", f"### {domain}/{folders[1]}", ""]
+            group = folders[1]
         repos = source_repos(meta)
         facts = [str(meta.get("number")), str(meta.get("kind")), str(meta.get("scope"))]
         if meta.get("applies_to"):
@@ -430,7 +455,7 @@ def render_index(atoms: dict[str, dict]) -> str:
         facts.append(f"{len(repos)} repo{'s' if len(repos) != 1 else ''}")
         if meta.get("status") == "draft":
             facts.append("draft")
-        out.append(f"- [{meta.get('title')}](atoms/{atom_id}.md): {meta.get('summary')} ({', '.join(facts)})")
+        out.append(f"- [{meta.get('title')}]({paths[atom_id]}): {meta.get('summary')} ({', '.join(facts)})")
 
     stacks: dict[str, list[str]] = {}
     for atom_id in shared:
@@ -441,7 +466,7 @@ def render_index(atoms: dict[str, dict]) -> str:
             "`applies_to`. An atom that names several is listed under each."]
     for stack in sorted(stacks):
         out += ["", f"### {stack}", ""]
-        out += [f"- [{atoms[i].get('title')}](atoms/{i}.md) ({i.split('/')[0]})" for i in stacks[stack]]
+        out += [f"- [{atoms[i].get('title')}]({paths[i]}) ({i.split('/')[0]})" for i in stacks[stack]]
 
     by_repo: dict[str, list[str]] = {}
     for atom_id in sorted(set(atoms) - set(shared)):
@@ -460,7 +485,7 @@ def render_index(atoms: dict[str, dict]) -> str:
                 facts.append("+".join(map(str, meta["applies_to"])))
             if meta.get("status") == "draft":
                 facts.append("draft")
-            out.append(f"- [{meta.get('title')}](atoms/{atom_id}.md): {meta.get('summary')} ({', '.join(facts)})")
+            out.append(f"- [{meta.get('title')}]({paths[atom_id]}): {meta.get('summary')} ({', '.join(facts)})")
     return "\n".join(out) + "\n"
 
 
@@ -493,6 +518,7 @@ def main() -> int:
         return 2
 
     atoms: dict[str, dict] = {}
+    paths: dict[str, str] = {}  # each atom's file, by its id
     bad: set[str] = set()
     problems: list[tuple[str, str, str]] = []  # (level, file, message)
     loaded = [(path, *load(path)) for path in sorted(folder.rglob("*.md"))]
@@ -521,17 +547,19 @@ def main() -> int:
         problems += [("warning", rel, w) for w in warnings]
         if errors:
             bad.add(rel)
-        atoms[rel[len("atoms/"):-len(".md")]] = meta
+        atoms[id_of(rel)] = meta
+        paths[id_of(rel)] = rel
 
     for atom_id, meta in atoms.items():
         for field in LINK_FIELDS:
             for target in meta.get(field) or []:
                 if target not in atoms:
-                    problems.append(("error", f"atoms/{atom_id}.md",
+                    problems.append(("error", paths[atom_id],
                                      f"`{field}` names {target!r}, which does not exist"))
-                    bad.add(f"atoms/{atom_id}.md")
+                    bad.add(paths[atom_id])
 
-    for rel, message in check_numbers(args.root, atoms):
+    places = check_places([path.relative_to(args.root).as_posix() for path, *_ in loaded])
+    for rel, message in places + check_numbers(args.root, atoms, paths):
         problems.append(("error", rel, message))
         bad.add(rel)
 
@@ -550,7 +578,7 @@ def main() -> int:
             print(f"::{level} file={rel}::{message}")
     print(f"{len(atoms)} atoms, {failed} files with errors")
     if not args.check and not failed:
-        (args.root / "INDEX.md").write_text(render_index(atoms), encoding="utf-8")
+        (args.root / "INDEX.md").write_text(render_index(atoms, paths), encoding="utf-8")
         print("wrote INDEX.md")
     return 1 if failed else 0
 
