@@ -15,7 +15,7 @@ conflicts: []
 related:
   - database/migrations-harden-when-another-database-runs-them
   - docs/dev-log-only-what-changes-a-later-decision
-  - code/written-to-be-read-once
+  - code/kiss
 enforced_by: []
 status: draft
 ---

@@ -27,7 +27,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | AGENTS.md, Do not build a package manager, "the installed file is the record"; TODO.md, Deliberately not doing, first item | new | code/derive-the-state-do-not-keep-a-second-ledger |  |
 | AGENTS.md, Never run a writing command against the live store; .claude/skills/ruledex-sandbox-run/SKILL.md, opening; sections 1 to 3; Reporting | new | safety/try-writing-commands-on-a-clone-first |  |
 | .claude/skills/ruledex-sandbox-run/SKILL.md, Driving the TUI headlessly; Reporting | new | tooling/drive-a-terminal-program-through-a-pty |  |
-| AGENTS.md, Store writes go through `internal/fsx` | merged | code/write-state-files-atomically |  |
+| AGENTS.md, Store writes go through `internal/fsx` | merged | code/atomic-file-writes |  |
 | TODO.md, Deliberately not doing | merged | docs/keep-a-not-doing-list |  |
 | AGENTS.md, opening | merged | meta/one-rules-file-imported-per-tool |  |
 | AGENTS.md, Docs must not name real repos, paths, or hosts | merged | safety/nothing-private-in-the-repo |  |

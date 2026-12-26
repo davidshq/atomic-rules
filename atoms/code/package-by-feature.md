@@ -1,12 +1,12 @@
 ---
 number: 46
-id: code/group-modules-by-feature-not-by-kind
-title: Group modules by feature, not by kind
+id: code/package-by-feature
+title: 'Package by feature: split a large module by subject, not by kind'
 kind: rule
 summary: Split a large module by the subject it deals with (graphics, files, audio), not by technical kind, so that one feature's code sits in one file.
 scope: personal
 applies_to: []
-tags: [structure]
+tags: [structure, cohesion]
 params: {}
 requires: []
 conflicts: []

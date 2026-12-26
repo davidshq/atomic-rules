@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - code/written-to-be-read-once
+  - code/kiss
   - docs/describe-the-present-not-the-history
 enforced_by: []
 status: draft

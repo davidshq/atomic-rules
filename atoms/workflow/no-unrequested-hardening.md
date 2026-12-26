@@ -1,12 +1,12 @@
 ---
 number: 482
 id: workflow/no-unrequested-hardening
-title: No defensive changes nobody asked for
+title: 'No scope creep: make no defensive changes nobody asked for'
 kind: rule
 summary: Do not pin values, add gates or harden things outside the request; that is scope you invented. Propose it instead, with what it would prevent.
 scope: universal
 applies_to: []
-tags: [scope, hardening, discipline]
+tags: [scope, hardening, discipline, scope-creep]
 params: {}
 requires: []
 conflicts: []

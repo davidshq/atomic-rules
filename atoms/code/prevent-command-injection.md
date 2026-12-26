@@ -1,7 +1,7 @@
 ---
 number: 69
-id: code/pass-arguments-as-a-list-not-a-shell-string
-title: Pass arguments as a list, not as a shell string
+id: code/prevent-command-injection
+title: 'Prevent command injection: pass arguments as a list, not as a shell string'
 kind: rule
 summary: Start another program with a list of arguments and no shell; never build a command line by joining text that came from outside.
 scope: universal

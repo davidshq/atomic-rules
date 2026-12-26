@@ -1,12 +1,12 @@
 ---
 number: 335
 id: testing/shared-fixture-for-cross-language-contracts
-title: A shared fixture pins a contract between two languages
+title: 'Contract test: one shared fixture for a format two languages share'
 kind: rule
 summary: When code in two languages must agree on a format, check in one fixture that both test suites read; changing either side then fails one of them.
 scope: universal
 applies_to: []
-tags: [contracts, fixtures]
+tags: [contracts, fixtures, contract-testing]
 params: {}
 requires: []
 conflicts: []

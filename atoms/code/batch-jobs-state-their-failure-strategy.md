@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/errors-keep-their-cause-and-are-never-swallowed
-  - database/atomic-writes
+  - database/transactions
 enforced_by: []
 status: draft
 ---

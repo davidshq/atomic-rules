@@ -1,12 +1,12 @@
 ---
 number: 100
-id: database/atomic-writes
-title: 'Atomic writes: changes that belong together succeed or fail together'
+id: database/transactions
+title: 'Transactions: changes that belong together succeed or fail together'
 kind: rule
 summary: When one action needs several writes, do them in one transaction, one database function or a cascade; never as separate calls from the client.
 scope: universal
 applies_to: []
-tags: [consistency, data-loss, functions]
+tags: [consistency, data-loss, functions, atomicity]
 params: {}
 requires: []
 conflicts: []

@@ -6,7 +6,7 @@ kind: rule
 summary: For lists that can grow long, page by the last row seen, on a unique sort order such as `(created_at, id)`, not by a growing offset.
 scope: universal
 applies_to: []
-tags: [performance, pagination]
+tags: [performance, pagination, keyset]
 params: {}
 requires: []
 conflicts: []

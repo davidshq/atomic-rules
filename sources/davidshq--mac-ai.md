@@ -48,7 +48,7 @@ files of their own.
 | ai, Running Tests | new | testing/rerun-outside-the-sandbox-before-giving-up |  |
 | chat-lessons | new | docs/keep-a-lessons-file | pattern |
 | database, SQL injection, binding, wildcards | new | database/parameterized-queries |  |
-| database, Transactions; dos-and-donts, multi-step deletes | new | database/atomic-writes |  |
+| database, Transactions; dos-and-donts, multi-step deletes | new | database/transactions |  |
 | database, Performance | skipped |  | general database advice |
 | dependency-selection | new | sourcing/check-maintenance-before-adding-a-dependency |  |
 | documentation, opening | merged | docs/code-change-updates-its-docs-in-the-same-change |  |

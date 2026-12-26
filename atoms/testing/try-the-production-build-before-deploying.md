@@ -15,7 +15,7 @@ conflicts: []
 related:
   - tooling/verify-the-bundle-holds-its-settings
   - tooling/health-check-after-a-deploy
-  - web/a-reload-works-on-every-client-side-route
+  - web/spa-fallback
   - testing/smoke-test-the-app-after-a-dependency-bump
 enforced_by: []
 status: draft

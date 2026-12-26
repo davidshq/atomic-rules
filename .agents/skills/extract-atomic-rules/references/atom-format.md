@@ -69,7 +69,7 @@ like, then run `--fix`.
 |---|---|---|
 | `number` | yes | The atom's permanent number. Leave it out of a new atom: `--fix` fills in the next one from `atoms/next-number`. Never change it or give it to another atom, not even after its atom is deleted. |
 | `id` | yes | `<domain>/<slug>`, the same as the path. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). |
-| `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. When the rule is a well-known principle, start with its popular name and a colon ("YAGNI: build only what the request needs"). If the name is broader than the rule, use a tag instead. |
+| `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. When the rule is a well-known principle, start with its popular name and a colon ("YAGNI: build only what the request needs"). If the name is broader than the rule, use a tag instead, or let it lead the title when the rest of the title narrows it to the rule ("Least privilege: extensions ask for the fewest permissions"). |
 | `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
 | `scope` | yes | `universal`, `stack`, `personal` or `repo` (below). |

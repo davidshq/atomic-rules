@@ -6,7 +6,7 @@ kind: rule
 summary: In production, or whenever sign-in is on, the program does not start while a secret still has its development default; a warning is not enough.
 scope: universal
 applies_to: []
-tags: [configuration, security]
+tags: [configuration, security, fail-fast]
 params: {}
 requires: []
 conflicts: []

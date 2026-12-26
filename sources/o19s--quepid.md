@@ -183,7 +183,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | styleguide §6 | new | code/one-word-per-concept | |
 | styleguide §7 | new | code/single-source-for-shared-values | |
 | styleguide §8 | skipped | | taste, linter territory |
-| styleguide §9, bullets 1-2 | new | code/written-to-be-read-once | |
+| styleguide §9, bullets 1-2 | new | code/kiss | |
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |
 | styleguide preamble; openspec rules.design | split | code/follow-an-existing-pattern-and-name-it, meta/each-style-rule-names-an-example | split in review |
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |

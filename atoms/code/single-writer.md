@@ -1,7 +1,7 @@
 ---
 number: 62
-id: code/one-program-writes-each-field
-title: One program writes each field
+id: code/single-writer
+title: 'Single writer: one program writes each field'
 kind: rule
 summary: When two programs share a database, each field has one program that writes it, and the program that writes a table also owns its migrations.
 scope: universal
@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/send-only-the-fields-you-own
-  - database/atomic-writes
+  - database/transactions
 enforced_by: []
 status: draft
 ---

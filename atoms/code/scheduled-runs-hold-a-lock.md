@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/write-state-files-atomically
+  - code/atomic-file-writes
   - bash/exit-traps-finish-and-keep-the-exit-code
 enforced_by: []
 status: draft

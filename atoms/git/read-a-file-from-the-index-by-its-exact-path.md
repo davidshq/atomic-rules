@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/pass-arguments-as-a-list-not-a-shell-string
+  - code/prevent-command-injection
 enforced_by: []
 status: draft
 ---

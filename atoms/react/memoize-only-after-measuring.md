@@ -1,17 +1,18 @@
 ---
 number: 202
 id: react/memoize-only-after-measuring
-title: Memoize only after measuring
+title: 'No premature optimization: memoize only after measuring'
 kind: rule
 summary: Add `memo`, `useMemo` or `useCallback` when the profiler shows a slow render they fix, not as a habit; the React compiler already does most of it.
 scope: stack
 applies_to: [react]
-tags: [performance]
+tags: [performance, premature-optimization]
 params: {}
 requires: []
 conflicts: []
 related:
   - code/yagni
+  - code/measure-before-optimizing
   - react/callbacks-stay-out-of-effect-dependencies
 enforced_by: []
 status: draft

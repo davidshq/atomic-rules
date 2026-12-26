@@ -6,7 +6,7 @@ kind: rule
 summary: Only the config module reads environment variables; it parses, defaults and validates them at startup, and everything else takes its values from there.
 scope: universal
 applies_to: []
-tags: [configuration, environment, validation]
+tags: [configuration, environment, validation, fail-fast]
 params:
   config_module: the path of the config module
 requires: []

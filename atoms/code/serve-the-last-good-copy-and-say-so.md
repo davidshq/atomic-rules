@@ -6,7 +6,7 @@ kind: rule
 summary: When a refresh fails and an older copy is stored, show the older copy with a note that it is old; fail only when there is nothing to show.
 scope: universal
 applies_to: []
-tags: [caching, http]
+tags: [caching, http, stale-if-error, graceful-degradation]
 params: {}
 requires: []
 conflicts: []

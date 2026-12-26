@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/written-to-be-read-once
+  - code/kiss
   - python/docstrings-on-everything
 enforced_by: []
 status: draft

@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/write-state-files-atomically
+  - code/atomic-file-writes
   - code/check-the-real-state-before-a-critical-action
 enforced_by: []
 status: draft

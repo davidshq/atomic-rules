@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - bash/validate-a-number-before-arithmetic
-  - code/pass-arguments-as-a-list-not-a-shell-string
+  - code/prevent-command-injection
 enforced_by: []
 status: draft
 ---

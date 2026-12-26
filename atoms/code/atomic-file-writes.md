@@ -1,7 +1,7 @@
 ---
 number: 95
-id: code/write-state-files-atomically
-title: Write state files atomically
+id: code/atomic-file-writes
+title: 'Atomic file writes: write a temporary file, then rename it over the old one'
 kind: rule
 summary: Write a state or config file to a temporary file in the same folder, flush it, then rename it over the old one, so a crash never leaves half a file.
 scope: universal

@@ -1,12 +1,12 @@
 ---
 number: 23
-id: code/ask-whether-it-changed-before-downloading
-title: Ask whether it changed before downloading
+id: code/conditional-requests
+title: 'Conditional requests: ask whether it changed before downloading'
 kind: rule
 summary: Store the ETag of a resource you fetch repeatedly and send it with `If-None-Match`; on a 304 answer, keep your copy and renew its time.
 scope: universal
 applies_to: []
-tags: [caching, http]
+tags: [caching, http, etag]
 params: {}
 requires: []
 conflicts: []

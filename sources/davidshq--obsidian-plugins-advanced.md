@@ -61,7 +61,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/adr/0002-caching-strategy.md, ETag Implementation | new | code/ask-whether-it-changed-before-downloading |  |
+| docs/adr/0002-caching-strategy.md, ETag Implementation | new | code/conditional-requests |  |
 | docs/adr/0007-error-handling-and-rate-limiting.md, Error Caching | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adr/0007-error-handling-and-rate-limiting.md, User Feedback | new | code/report-a-repeated-problem-once | also from davidshq/mac-store-crawler |
 | docs/adr/0007-error-handling-and-rate-limiting.md, Graceful Degradation; docs/adr/0002-caching-strategy.md, Decision | new | code/serve-the-last-good-copy-and-say-so |  |

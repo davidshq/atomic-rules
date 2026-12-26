@@ -1,12 +1,12 @@
 ---
 number: 423
 id: web/dialogs-hold-the-focus-and-give-it-back
-title: Dialogs hold the focus and give it back
+title: Dialogs trap the focus and give it back
 kind: rule
 summary: A modal dialog moves focus into itself, keeps Tab inside, closes on Escape, and returns focus to the control that opened it.
 scope: stack
 applies_to: [web]
-tags: [accessibility, keyboard]
+tags: [accessibility, keyboard, focus-trap]
 params: {}
 requires: []
 conflicts: []

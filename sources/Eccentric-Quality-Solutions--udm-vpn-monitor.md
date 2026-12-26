@@ -57,7 +57,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/rules/no-new-dependencies.mdc, whole rule; openspec/config.yaml, rules.design, first and last items | new | code/only-tools-the-target-machine-has |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 3, Verify Function Signatures Match Calls | new | code/read-the-definition-before-using-it | also from davidshq/QB64Fresh |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 4, Remove Debug Code, Don't Just Comment It | new | code/remove-debug-code-do-not-comment-it-out |  |
-| .cursor/rules/code-patterns.mdc, first bullet; CLAUDE.md, Atomic File Writes | new | code/write-state-files-atomically | also from davidshq/chronicle |
+| .cursor/rules/code-patterns.mdc, first bullet; CLAUDE.md, Atomic File Writes | new | code/atomic-file-writes | also from davidshq/chronicle |
 | .cursor/commands/code-review.md, "Are there any TODOs"; .cursor/rules/project-conventions.mdc, "add suggestions to FUTURE.md" | new | docs/keep-needed-work-apart-from-ideas | also from davidshq/forgetfulme |
 | .cursor/commands/codebase-review.md, whole command | new | review/check-the-whole-codebase-and-its-direction | also from davidshq/QB64Fresh, davidshq/chronicle |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 5, Verify Findings Before Documenting | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
@@ -133,7 +133,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 50 | new | tooling/batch-commands-never-wait-for-a-person |  |
 | .cursor/rules/testing.mdc, "Per-test duration limit"; docs/testing/BATS_GUIDE.md, Slow Test Tagging, Running Tests | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from davidshq/dev-principles |
 | docs/reference/ACCEPTABLE_RISKS.md, whole file | new | review/keep-a-list-of-accepted-risks |  |
-| docs/reference/CODE_PATTERNS.md, Pattern: Atomic File Writes | merged | code/write-state-files-atomically |  |
+| docs/reference/CODE_PATTERNS.md, Pattern: Atomic File Writes | merged | code/atomic-file-writes |  |
 | docs/reference/ACCEPTABLE_RISKS.md, opening | merged | review/check-the-whole-codebase-and-its-direction |  |
 | BASH_CODING_GUIDE.md, naming, function comments, formatting | skipped | | house style; shfmt and ShellCheck cover the rest |
 | BASH_CODING_GUIDE.md, performance, floating point, debugging with `set -x`, file locking | skipped | | reference material, not a rule |
@@ -164,7 +164,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0027-enhanced-command-availability-checking.md, Decision | merged | bash/scheduled-scripts-do-not-rely-on-path |  |
 | docs/ISSUES_AND_TECH_DECISIONS.md, Recovery failures | merged | code/deduplicate-on-every-identifying-attribute |  |
 | docs/adr/0010-configuration-schema-validation.md, Decision | merged | code/read-settings-through-one-module |  |
-| docs/adr/0012-atomic-file-operations.md, Decision | merged | code/write-state-files-atomically |  |
+| docs/adr/0012-atomic-file-operations.md, Decision | merged | code/atomic-file-writes |  |
 | docs/ISSUES_AND_TECH_DECISIONS.md, Patterns We Keep Relearning | merged | code/write-the-new-value-after-its-readers-are-done |  |
 | docs/adr/0022-phase-1-detection-deferred.md, Future Consideration | merged | docs/keep-a-monitor-for-worth-list |  |
 | docs/testing/TEST_MAINTENANCE.md, Common Fixture Parameter Mistakes | merged | testing/a-test-that-cannot-load-its-code-fails |  |

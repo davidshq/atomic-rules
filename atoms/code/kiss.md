@@ -1,12 +1,12 @@
 ---
 number: 97
-id: code/written-to-be-read-once
-title: Write code a reviewer understands on one reading
+id: code/kiss
+title: 'KISS: write code a reviewer understands on one reading'
 kind: rule
 summary: Prefer the obvious implementation; code a reviewer has to decode gets a simpler shape or a one-line reason, and comments explain why in plain words.
 scope: universal
 applies_to: []
-tags: [readability, comments, review]
+tags: [readability, comments, review, simplicity]
 params: {}
 requires: []
 conflicts: []

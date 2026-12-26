@@ -1,12 +1,12 @@
 ---
 number: 433
 id: web/images-get-a-reserved-slot
-title: Images get a reserved slot
+title: 'Prevent layout shift: reserve the space for each image'
 kind: rule
 summary: Give every image that loads later a container with a fixed aspect ratio, or width and height attributes, so that the page does not jump.
 scope: stack
 applies_to: [web]
-tags: [layout, images]
+tags: [layout, images, cls]
 params: {}
 requires: []
 conflicts: []

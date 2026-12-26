@@ -36,7 +36,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | .claude/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
-| CLAUDE.md, Key Design Decisions, "Restart-safe capture" | new | code/write-state-files-atomically | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| CLAUDE.md, Key Design Decisions, "Restart-safe capture" | new | code/atomic-file-writes | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .claude/commands/codebase-review.md, whole command | new | review/check-the-whole-codebase-and-its-direction | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
 | CLAUDE.md, Watchdog; Key Design Decisions, "Fail-safe watchdog" | new | tooling/a-monitoring-hook-never-blocks-the-session |  |
 | .claude/commands/code-review.md, "In the process of debugging..." | new | workflow/undo-a-fix-that-did-not-help | also from Eccentric-Quality-Solutions/udm-vpn-monitor |

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - bash/exit-traps-finish-and-keep-the-exit-code
-  - code/write-state-files-atomically
+  - code/atomic-file-writes
 enforced_by: []
 status: draft
 ---

@@ -6,12 +6,12 @@ kind: rule
 summary: Optional features plug into slots the core offers; core code never names one, stores its fields or checks whether it is on.
 scope: universal
 applies_to: []
-tags: [plugins, architecture, boundaries]
+tags: [plugins, architecture, boundaries, open-closed, dependency-inversion]
 params: {}
 requires: []
 conflicts: []
 related:
-  - code/group-modules-by-feature-not-by-kind
+  - code/package-by-feature
   - code/a-missing-record-is-not-a-delete
   - web/never-trust-the-client
   - workflow/weigh-build-refuse-wait-and-reuse-equally

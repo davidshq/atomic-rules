@@ -107,7 +107,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | Query key structure | new | web/query-keys-hold-every-input |  |
 | When to centralize invalidation | skipped |  | one app's balance |
 | Recursive CTEs | skipped |  | one query's performance |
-| Atomic multi-step mutations | new | database/atomic-writes |  |
+| Atomic multi-step mutations | new | database/transactions |  |
 | State separation; state per context | new | react/server-state-stays-out-of-the-ui-store |  |
 | Convert types at the data layer | new | web/only-the-data-layer-calls-the-backend |  |
 | Optimistic updates | new | web/optimistic-updates-roll-back |  |
@@ -196,7 +196,7 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | .cursor/skills/update-doc/SKILL.md, whole skill | new | docs/bring-a-document-up-to-date | also from davidshq/mac-ai, davidshq/mac-store-crawler |
 | .cursor/skills/chat-lessons/SKILL.md, whole skill | new | docs/record-the-lessons-of-a-session | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .cursor/skills/deployment/SKILL.md, Local Testing Before Deployment; Deployment Checklist | new | testing/try-the-production-build-before-deploying |  |
-| .cursor/skills/deployment/SKILL.md, SPA Routing; Page Not Found Errors | new | web/a-reload-works-on-every-client-side-route |  |
+| .cursor/skills/deployment/SKILL.md, SPA Routing; Page Not Found Errors | new | web/spa-fallback |  |
 | .cursor/rules/security-local-standards.mdc, Protected routes | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac-ai |
 | .cursor/skills/deployment/SKILL.md, Caching Strategy | new | web/cache-hashed-files-for-good-and-the-page-never |  |
 | .cursor/skills/deployment/SKILL.md, Security Headers; netlify.toml, headers for "/*" | new | web/send-the-basic-security-headers |  |

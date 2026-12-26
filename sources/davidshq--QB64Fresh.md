@@ -69,7 +69,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/pass-arguments-as-a-list-not-a-shell-string |  |
+| docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/prevent-command-injection |  |
 | docs/TESTING.md, Error Recovery Tests | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/TESTING.md, Golden Tests | new | testing/golden-files-change-only-on-purpose |  |
 | docs/TESTING.md, Property-Based Tests | merged | testing/property-tests-for-crisp-invariants |  |
@@ -80,7 +80,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/adrs/ADR-0012-preprocessor-architecture.md, Cycle Detection; Safety Limits; Error Types | new | code/bound-recursion-over-user-input |  |
-| docs/adrs/ADR-0010-parser-modularization.md, Decision | new | code/group-modules-by-feature-not-by-kind |  |
+| docs/adrs/ADR-0010-parser-modularization.md, Decision | new | code/package-by-feature |  |
 | docs/adrs/ADR-0016-intentional-behavioral-differences.md, Policy; docs/adrs/ADR-0014-scope-and-excluded-features.md, Context; Positive | new | docs/list-the-intentional-differences |  |
 | docs/adrs/ADR-0006-graphics-system.md, Rationale; Backend Selection via Feature Flags; docs/adrs/ADR-0007-audio-system.md, Decision | new | testing/test-device-output-through-a-recording-backend |  |
 | docs/adrs/ADR-0011-error-handling.md, Error Recovery; Rationale | skipped |  | atom deleted in review by the owner, 2026-12-23 |

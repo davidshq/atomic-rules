@@ -1,7 +1,7 @@
 ---
 number: 410
-id: web/a-reload-works-on-every-client-side-route
-title: A reload works on every client-side route
+id: web/spa-fallback
+title: 'SPA fallback: answer unknown page paths with the app, not a 404'
 kind: rule
 summary: The host answers unknown page paths of a single-page app with the app's HTML and status 200; missing scripts and API paths still answer 404.
 scope: stack

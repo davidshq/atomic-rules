@@ -13,7 +13,7 @@ conflicts: []
 related:
   - tooling/health-check-after-a-deploy
   - tooling/stamp-each-build
-  - web/a-reload-works-on-every-client-side-route
+  - web/spa-fallback
 enforced_by: []
 status: draft
 ---

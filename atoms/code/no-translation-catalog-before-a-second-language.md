@@ -1,17 +1,18 @@
 ---
 number: 61
 id: code/no-translation-catalog-before-a-second-language
-title: No translation catalog before a second language ships
+title: 'YAGNI: no translation catalog before a second language ships'
 kind: rule
 summary: Keep user-facing strings as plain code until a second language actually ships; do not build a translation catalog in advance.
 scope: universal
 applies_to: []
-tags: [copy, ui, i18n]
+tags: [copy, ui, i18n, yagni]
 params: {}
 requires: []
 conflicts: []
 related:
   - code/centralize-shared-copy-not-every-label
+  - code/yagni
 enforced_by: []
 status: draft
 ---
