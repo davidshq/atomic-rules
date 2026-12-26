@@ -25,7 +25,8 @@ rather than starting its own:
 
 - Choose by what ties the instance to this checkout, such as the directory a container mounts. Never
   take the first match, or match by service name alone.
-- With exactly one match, use it. With none at all, start a fresh one of your own.
+- With exactly one match, use it. With none at all, start a fresh one of your own, unless the
+  project's rules forbid a new one; then stop and say that none is running.
 - With more than one match, or with instances running that all belong to other checkouts, stop and
   say which ones were found. Do not guess.
 
@@ -42,6 +43,11 @@ the app path, and keeps the ones that mount this checkout. It strips the path pr
 Desktop on macOS adds. It runs in a single match, refuses if there are several, and refuses if
 containers are running but none mounts this checkout. Only when no app container is running at all
 does it start a one-off container.
+
+## Notes
+
+Added in review (2026-12-26), not in the source: the exception for projects that forbid a new instance, as
+`tooling/run-commands-in-the-existing-dev-container` does.
 
 ## Further reading
 

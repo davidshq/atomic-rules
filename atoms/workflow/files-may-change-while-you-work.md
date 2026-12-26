@@ -20,7 +20,8 @@ status: draft
 ## Rule
 
 The user, or another session, may edit files while you work. That is normal, so do not stop for it.
-Read a file again before you edit it if it may have changed.
+Read a file again before you edit it if it may have changed, and keep the other changes. If your edit would
+conflict with them, stop and ask.
 
 Mention it only when it matters to the work: an edit no longer applies, or a script of yours could
 overwrite the other change.
@@ -29,6 +30,10 @@ overwrite the other change.
 
 An agent that treats every outside edit as an incident interrupts the user about the user's own
 work. One that does not look before it writes loses that work.
+
+## Notes
+
+Added in review (2026-12-26), not in the source: keep the other changes, and ask on a conflict.
 
 ## In other rule sets
 

@@ -3,7 +3,7 @@ number: 460
 id: web/ui-mockups-as-dated-html-files
 title: UI mockups are dated HTML files opened for the user
 kind: procedure
-summary: Make UI mockups as date-prefixed HTML files, open them in the user's browser, screenshot the full page, critique and fix before presenting.
+summary: Make UI mockups as date-prefixed HTML files, screenshot the full page, critique and fix, then offer to open them in the user's browser.
 scope: universal
 applies_to: []
 tags: [mockups, design, ui]
@@ -15,6 +15,7 @@ related:
   - web/design-tokens-not-literals
   - testing/offer-a-signed-in-view-of-the-change
   - web/critique-the-design-of-a-visible-change
+  - safety/no-runs-that-interrupt-the-user
 enforced_by: []
 status: draft
 ---
@@ -26,10 +27,11 @@ status: draft
 2. Take colors from the app's design tokens by name, not from the previous mockup's hex values.
 3. Keep the app frame to what a user would see. Notes about the design go outside it, marked
    "Mockup note:". Show current and proposed states side by side, old on the left.
-4. Open it in the user's own browser through a local HTTP URL (not `file://`, which fails on a remote
-   session), and take a full-page screenshot.
+4. Take a full-page screenshot.
 5. Run a design critique on the screenshot and report its findings in chat: what you fixed and what you
-   left, and why. Fix obvious layout bugs in the same turn.
+   left, and why. Fix obvious layout bugs in the same turn. Then offer to open the mockup in the user's own
+   browser, and open it only after a yes, through a local HTTP URL (not `file://`, which fails on a remote
+   session). One yes covers later versions of the same mockup.
 6. Before planning UI work, list existing mockups for that surface and read them. Cite them or say there
    were none. Where a mockup and the spec disagree, the spec wins.
 
@@ -42,6 +44,11 @@ app.
 
 Five mockups each passed a layout check and were all rejected by the maintainer as cluttered, because
 nothing in the procedure asked whether they looked right. The critique step was added after that session.
+
+## Notes
+
+Corrected in review (2026-12-26): the source opens the mockup without asking, which contradicted
+`safety/no-runs-that-interrupt-the-user`.
 
 ## In other rule sets
 

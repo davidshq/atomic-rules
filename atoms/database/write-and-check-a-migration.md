@@ -16,6 +16,7 @@ requires: []
 conflicts: []
 related:
   - database/migrations-are-immutable-once-created
+  - database/migrations-harden-when-another-database-runs-them
   - postgres/one-lock-target-per-migration-file
   - database/commit-a-stamped-schema-snapshot
   - database/find-every-function-that-checks-a-rule
@@ -32,8 +33,8 @@ status: draft
 2. Add a new file whose timestamp sorts after the latest one, with a name that says what it does.
    Never put a fix into a migration that other databases have already run.
 3. While drafting, apply it with `{{apply_command}}`, which keeps your local test data. If it fails
-   halfway, or you edit a file that has already run, rebuild with `{{replay_command}}`; a recorded
-   version does not run again.
+   halfway, rebuild with `{{replay_command}}`. Edit a file that has already run on your machine only if
+   the project's rules allow it, and then rebuild too; a recorded version does not run again.
 4. Test access as each role, including one that should be refused: `{{access_test_command}}`.
 5. Before the merge, run `{{replay_command}}` once. It proves that the whole chain works on an empty
    database and that the seed data still fits, for example after a new required column.
@@ -53,6 +54,11 @@ and leave a table that nobody may read. Each step checks something the one befor
 
 One source allows edits to a migration that has run only on the author's own machine, followed by a
 rebuild. Another forbids any edit once the file exists.
+
+## Notes
+
+Corrected in review (2026-12-26): step 3 took for granted that a file that has run locally may be
+edited, which `database/migrations-are-immutable-once-created` forbids.
 
 ## In other rule sets
 

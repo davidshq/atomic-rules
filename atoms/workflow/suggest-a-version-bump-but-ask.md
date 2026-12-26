@@ -3,7 +3,7 @@ number: 491
 id: workflow/suggest-a-version-bump-but-ask
 title: Suggest a version bump, but do not make one unasked
 kind: rule
-summary: When a change seems to need a new version, say so and suggest patch, minor or major; change the version only after the user says yes.
+summary: When a change seems to need a new version, say so and suggest patch, minor or major; change the version only after the user says yes, except an agent plugin's.
 scope: universal
 applies_to: []
 tags: [versioning, releases]
@@ -13,6 +13,7 @@ conflicts: []
 related:
   - workflow/settle-the-version-before-the-merge
   - docs/changelog-entry-ships-with-the-change
+  - tooling/raise-the-version-with-every-plugin-change
 enforced_by: []
 status: draft
 ---
@@ -23,12 +24,20 @@ When a change seems to call for a new version (a fix or feature that users see, 
 pull request), ask whether to raise it, and suggest patch, minor or major with the reason. Do not
 change the version without a yes.
 
+The exception is an agent plugin, because users get a change only under a new version: raise its patch
+version in the same change without asking, and say that you did. If the change seems to call for a minor or
+major version, ask whether to make it that instead.
+
 When preparing a commit, also say if the version has not changed since the last released one.
 
 ## Why
 
 A version number is a promise to users about what changed, so the choice is the user's. It is also
 easily forgotten, so the agent should raise it.
+
+## Notes
+
+Added in review (2026-12-26), not in the source: the exception for agent plugins.
 
 ## Further reading
 

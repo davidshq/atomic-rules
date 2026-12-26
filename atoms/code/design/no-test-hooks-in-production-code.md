@@ -3,7 +3,7 @@ number: 60
 id: code/no-test-hooks-in-production-code
 title: No test-only hooks in production code
 kind: rule
-summary: Production modules import their dependencies directly; tests replace them with module mocks or stubbed globals kept in the spec, not injection points.
+summary: Production modules import their dependencies directly; tests replace them with module mocks or stubbed globals kept in test code, not injection points.
 scope: stack
 applies_to: [javascript, typescript, python, ruby]
 tags: [testing, mocking, design]
@@ -12,6 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/kiss
+  - testing/reset-module-singletons-between-tests
 enforced_by: []
 status: draft
 ---
@@ -19,10 +20,13 @@ status: draft
 ## Rule
 
 - Do not add parameters, setters or registries to a production module only so a test can swap a
-  dependency (an "injected transport", a `setClientForTesting`).
+  dependency (an "injected transport", a `setClientForTesting`). The one exception is a helper that resets
+  a connection, client, store or cache kept at module level.
 - Modules import what they use. Tests substitute at the module boundary with the test runner's tools:
   mock the imported module, or stub the global it calls.
-- Keep each fake in the spec that uses it. Do not ship shared fakes inside production modules.
+- Keep fakes out of production modules: in the spec that uses them, or in a test helper or setup file when
+  several specs share one. The one exception is a recording version of a device that a test machine
+  does not have, such as a screen, a sound card or a printer.
 
 ## Why
 
@@ -38,6 +42,10 @@ not apply.
 
 Added in review (2026-12-21), not in the source: TypeScript, Python and Ruby in `applies_to`; the source
 is JavaScript.
+
+Corrected in review (2026-12-26): the source keeps each fake in the spec that uses it; shared test
+helpers are now allowed. Added in the same review, not in the source: the reset helper, and the
+recording version of a device.
 
 ## Further reading
 

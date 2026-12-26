@@ -3,7 +3,7 @@ number: 219
 id: review/verify-a-finding-before-reporting-or-fixing-it
 title: Verify a finding before reporting or fixing it
 kind: rule
-summary: 'Treat a review finding as a hypothesis: read the code around it, look for a guard that already handles it, and reproduce it with a test before fixing it.'
+summary: 'Treat a review finding as a hypothesis: read the code around it, look for a guard that already handles it, and reproduce it before fixing it.'
 scope: universal
 applies_to: []
 tags: [findings, false-positives]
@@ -24,7 +24,8 @@ A review finding, your own or another reviewer's, is a hypothesis.
 
 - Before reporting it, read the code around it, follow the execution path and look for a guard or an
   early return that already handles the case. Report only what survives.
-- Before fixing it, write a test that reproduces it. If no test can, say so and do not patch.
+- Before fixing it, write a test that reproduces it. If no test can, show the bug another way, such as
+  a command's output, a log or a screenshot. If you cannot show it at all, say so and do not patch.
 - Drop a finding that needs a situation the user will not realistically meet, unless the spec covers
   it. This does not hold for security: an attacker brings the unlikely situation about on purpose.
 - Say whether the change introduced the problem or it was there before.
@@ -48,6 +49,9 @@ milliseconds, memory use and performance.
 ## Notes
 
 Added in review (2026-12-23), not in the source: the exception for security.
+
+Corrected in review (2026-12-26): the source says not to patch whenever no test can reproduce the
+finding. That contradicted `testing/regression-test`, so other evidence now counts too.
 
 ## Further reading
 

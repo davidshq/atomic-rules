@@ -35,8 +35,8 @@ a memoization cache.
 
 ## Notes
 
-A reset helper is an export that only tests use, so it stretches
-`code/no-test-hooks-in-production-code`. Where the test runner can reload modules between tests,
+A reset helper is an export that only tests use. It is the exception that
+`code/no-test-hooks-in-production-code` allows. Where the test runner can reload modules between tests,
 that avoids the helper.
 
 ## Further reading

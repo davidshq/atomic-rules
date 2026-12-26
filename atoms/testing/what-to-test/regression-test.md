@@ -13,6 +13,7 @@ conflicts: []
 related:
   - testing/prove-a-new-check-can-fail
   - testing/new-logic-ships-with-its-test
+  - review/verify-a-finding-before-reporting-or-fixing-it
 enforced_by:
   - testing/reintroduce-each-fixed-bug-in-ci
 status: draft
@@ -24,7 +25,9 @@ A bug fix comes with a test that fails on the code before the fix and passes aft
 ways and say that you did; that it should fail is not enough. A bug-fix task starts with the failing
 test.
 
-If a fix cannot be tested, say so and say why.
+If you have shown that the bug is real but an automated test of the fix is not practical, fix it, say why
+there is no test, and show other evidence from before and after the fix, such as a command's output or a
+screenshot.
 
 ## Why
 
@@ -36,6 +39,11 @@ not been earned. The only proof that it catches the bug is to see it fail.
 After a run of regressions, two independent reviews found that every fix of one day could be
 reverted with the suite still passing. One existing regression test never changed the file between
 its two steps, so the broken code passed it too.
+
+## Notes
+
+Added in review (2026-12-26), not in the source: the bug must be shown to be real, and other evidence
+takes the place of the missing test.
 
 ## Further reading
 

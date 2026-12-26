@@ -22,7 +22,8 @@ status: draft
 
 When several functions in one run need the same outside state (a connection's status, a listing, a
 remote record), one function reads it, and the others receive it as an argument. A function further
-down does not query it again.
+down does not query it again. The exception is an action with consequences, such as a restart, a delete or
+a repair: read the state again right before it.
 
 When one response holds several things that callers want, separate the fetching from the parsing, so
 that a caller who needs more than one part fetches once. Functions that fetch and return a single part
@@ -40,8 +41,8 @@ found on the same store page. A combined function now fetches the page once and 
 
 ## Notes
 
-This is about the decisions within one run. Right before an action that cannot be undone, read the
-state again: see `code/check-the-real-state-before-a-critical-action`.
+Added in review (2026-12-26), not in the source: the exception, which follows
+`code/check-the-real-state-before-a-critical-action`.
 
 ## Sources
 

@@ -13,6 +13,7 @@ conflicts: []
 related:
   - git/user-owns-the-index
   - safety/check-other-sessions-before-resetting-shared-state
+  - workflow/files-may-change-while-you-work
 enforced_by: []
 status: draft
 ---
@@ -22,7 +23,9 @@ status: draft
 - Leave alone any working-tree change you did not make in this turn. Do not discard it with
   `git checkout --`, `git restore`, `git reset`, `git stash`, or by writing over the file.
 - Unrelated diffs are usually another session's work in progress. Mention them when they affect a
-  commit or pull request the user asked for, and ask before touching a file someone else is editing.
+  commit or pull request the user asked for.
+- Before you edit a file that holds such changes, read it again, and keep them. If your edit would conflict
+  with them, stop and ask.
 - Revert a path only when the user explicitly asks you to.
 
 ## Why
@@ -35,6 +38,11 @@ good.
 During a "cleanup", an agent ran `git checkout --` on a file it had never touched and destroyed another
 session's edits. The rule names each verb because "do not revert" was not read as covering `restore`
 or a plain overwrite.
+
+## Notes
+
+Corrected in review (2026-12-26): the source asks before touching any file someone else is editing. That
+contradicted `workflow/files-may-change-while-you-work`, so the agent now asks only on a conflict.
 
 ## In other rule sets
 

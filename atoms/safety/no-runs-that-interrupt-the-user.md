@@ -21,8 +21,8 @@ status: draft
 ## Rule
 
 Never run on the user's machine a program that can make the operating system ask the user something,
-open a window on their desktop, take keyboard focus, or overwrite their clipboard. Run such programs
-on {{isolated_runner}}.
+open a window on their desktop, take keyboard focus, or overwrite their clipboard, unless the user has
+agreed to it. Run such programs on {{isolated_runner}}.
 
 Before a long run on the user's machine, check with one case that reaches the risky path: a program
 that starts a child process, opens a port, shows a window, or writes the clipboard. Hiding the parent
@@ -47,6 +47,10 @@ On Windows, a program that opens a network port makes the firewall ask for permi
 build is a new executable, so it asks again. The source marks such test programs with a sidecar file,
 skips them on a Windows host and runs them in a VM. A program that listens on the loopback address
 only was found to raise no prompt.
+
+## Notes
+
+Added in review (2026-12-26), not in the source: the exception for what the user has agreed to.
 
 ## Sources
 

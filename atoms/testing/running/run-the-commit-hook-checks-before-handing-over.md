@@ -3,7 +3,7 @@ number: 330
 id: testing/run-the-commit-hook-checks-before-handing-over
 title: Run the commit hook's checks yourself before handing over
 kind: rule
-summary: Before finishing, run the linters and format checks the pre-commit hook would run on the files you changed; do not leave them for the commit to catch.
+summary: Before finishing, run the pre-commit hook's linters and format checks over the whole tree, not only on the files you changed.
 scope: universal
 applies_to: []
 tags: [lint, formatting, handover]
