@@ -109,7 +109,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/BASH_CODING_GUIDE.md, ShellCheck; shfmt; Project enforcement | new | bash/lint-with-shellcheck-and-format-with-shfmt |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Interactive User Input; Pattern: Command-Line Argument Parsing | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Do Not Parse `ls`, `find`, or Command Output as Filename Lists | skipped |  | atom deleted in review by the owner, 2026-12-25 |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 49; docs/reference/BASH_CODING_GUIDE.md, Post-Increment with `set -e` Pitfall; `set -e` + `[[ condition ]] && command` in sourced libraries | new | bash/no-bare-tests-or-increments-under-set-e |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 49; docs/reference/BASH_CODING_GUIDE.md, Post-Increment with `set -e` Pitfall; `set -e` + `[[ condition ]] && command` in sourced libraries | new | bash/know-where-set-e-does-not-stop | first filed as an atom of its own, merged 2026-12-26 |
 | docs/reference/BASH_CODING_GUIDE.md, Passing Arrays by Reference (Namerefs); Returning Values via `printf -v` (Variable Name Parameters) | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Always Quote Variables; Regular Arrays; Common Array Mistakes; docs/reference/CODE_PATTERNS.md, Pattern: Always Quote Variable Expansions | skipped |  | atom deleted in review by the owner, 2026-12-25 |
 | docs/reference/CODE_PATTERNS.md, Pattern: Quote Heredoc Delimiters Appropriately | skipped |  | atom deleted in review by the owner, 2026-12-23 |
@@ -117,7 +117,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_PATTERNS.md, Pattern: Avoid Masking Command Failures in Pipelines; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 41 | new | bash/run-a-critical-command-before-filtering-its-output |  |
 | docs/reference/BASH_CODING_GUIDE.md, Platform-Specific Considerations; docs/reference/CODE_PATTERNS.md, Pattern: Check Command Availability Before Use | new | bash/scheduled-scripts-do-not-rely-on-path |  |
 | docs/reference/BASH_CODING_GUIDE.md, Enable Strict Mode; Error Handling in Library Modules; docs/reference/CODE_PATTERNS.md, Pattern: Use Strict Mode in Main Scripts | new | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
-| docs/reference/BASH_CODING_GUIDE.md, Temporary File Creation; Security Checklist | new | bash/temporary-files-come-from-mktemp |  |
+| docs/reference/BASH_CODING_GUIDE.md, Temporary File Creation; Security Checklist | new | code/temporary-files | first filed as a Bash atom, merged into the general one 2026-12-26 |
 | docs/reference/BASH_CODING_GUIDE.md, Validate Numeric Input | new | bash/validate-a-number-before-arithmetic |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 29, Log Messages Must Accurately Reflect the Operation Performed | new | code/no-success-message-after-a-failure | folded in from a-log-line-says-what-was-done 2026-12-23 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 25, Always Re-Check Critical State; lesson 15, Handle Race Conditions in Process Management Operations | new | code/check-the-real-state-before-a-critical-action |  |
@@ -146,7 +146,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | bash/give-commands-that-can-hang-a-timeout |  |
+| docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | code/every-network-call-has-a-timeout | first filed as a Bash atom, merged into the general one 2026-12-26 |
 | docs/adr/0011-security-measures-ip-validation-fixed-string-matching.md, Context; Decision | new | bash/match-literal-text-as-literal-text |  |
 | docs/adr/0026-detection-reliability-safeguard.md, Decision; docs/adr/0025-network-partition-detection.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, False positives — environment | new | code/a-check-that-could-not-run-is-not-a-failure |  |
 | docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | bash/reset-counter-baseline |  |

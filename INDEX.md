@@ -2,7 +2,7 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-506 atoms. The number in parentheses after a summary is the atom's own, and never changes.
+503 atoms. The number in parentheses after a summary is the atom's own, and never changes.
 
 
 ## bash
@@ -10,17 +10,14 @@ Written by `check_library.py`. Do not edit by hand.
 - [Declare associative arrays before use](atoms/bash/declare-associative-arrays.md): Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0. (2, rule, stack, bash, 1 repo, draft)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md): Save `$?` first in an EXIT trap, turn `set -e` off, tolerate unset variables, and leave with the saved status. (4, rule, stack, bash, 1 repo, draft)
 - [Find a file's own folder from BASH_SOURCE](atoms/bash/find-the-script-folder-from-bash-source.md): Take a script's or library's own folder from `${BASH_SOURCE[0]}`, not from `$0` or the current folder, and check the path again after moving the file. (5, rule, stack, bash, 1 repo, draft)
-- [Give commands that can hang a timeout](atoms/bash/give-commands-that-can-hang-a-timeout.md): In a script nobody watches, run each command that may block on a lock, a device or a network under `timeout`, and treat exit codes 124 and 137 as a case apart. (6, rule, stack, bash, 1 repo, draft)
-- [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md): `set -e` is off inside anything used as a condition and inside `$(...)`; check failures there yourself, and catch an expected failure with `|| rc=$?`. (7, rule, stack, bash, 1 repo, draft)
+- [Know what set -e misses and what it stops by mistake](atoms/bash/know-where-set-e-does-not-stop.md): `set -e` misses failures in conditions and in `$(...)`, and stops on harmless ones such as `((n++))` at 0; check the first yourself, and avoid the second. (7, rule, stack, bash, 1 repo, draft)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md): Run ShellCheck and shfmt on every Bash file, in the commit hook or CI; write no style rules or checks of your own for what they cover. (8, rule, stack, bash, 1 repo, draft)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md): Use `grep -F --` for a value that is not a pattern, and compare whole fields when only an exact match counts: a plain grep reads dots as wildcards. (9, rule, stack, bash, 1 repo, draft)
-- [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md): Under `set -e`, use `if` rather than `[[ ... ]] && command` as a function's last line, and `n=$((n + 1))` rather than `((n++))`. (11, rule, stack, bash, 1 repo, draft)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md): Read lines with `while IFS= read -r line || [[ -n "$line" ]]`, and feed the loop with a redirect or `< <(command)`, not a pipe. (13, rule, stack, bash, 1 repo, draft)
 - [A counter that restarts gets a new baseline](atoms/bash/reset-counter-baseline.md): When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop. (1, rule, stack, bash, 1 repo, draft)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md): When a command's failure matters, store its output and status first and filter the stored text; do not pipe it straight into `grep` or `head`. (14, rule, stack, bash, 1 repo, draft)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md): A script run by cron or systemd sets the PATH it needs and checks that each command exists before it starts work. (15, rule, stack, bash+cron+systemd, 1 repo, draft)
 - [Strict mode in scripts, explicit checks in libraries](atoms/bash/strict-mode-in-scripts-explicit-checks-in-libraries.md): Start every main script with `set -euo pipefail`; a sourced library does not set it, and handles each failure itself with a return code. (16, rule, stack, bash, 1 repo, draft)
-- [Temporary files come from mktemp](atoms/bash/temporary-files-come-from-mktemp.md): Create temporary files and folders only with `mktemp`, never under a name you made up, and remove them in an exit trap. (17, rule, stack, bash, 1 repo, draft)
 - [Check that a value is a number before doing arithmetic with it](atoms/bash/validate-a-number-before-arithmetic.md): Match a value from outside against `^[0-9]+$` before it reaches `$(( ))`, `(( ))` or `[[ -gt ]]`, which can run code hidden in it. (18, rule, stack, bash, 1 repo, draft)
 
 ## code
@@ -48,6 +45,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Read a growing file only up to its last full line](atoms/code/data/read-a-growing-file-up-to-its-last-full-line.md): When you follow a file that another program appends to, process only up to the last newline, and save the position after the work is stored. (71, rule, universal, 1 repo, draft)
 - [Use the corrected value, not the one you checked](atoms/code/data/save-the-value-you-corrected.md): When validation fills in a default, converts or limits a value, the rest of the program must receive the corrected value, and a test must show it does. (82, rule, universal, 1 repo, draft)
 - [Send only the fields you own](atoms/code/data/send-only-the-fields-you-own.md): When you update a record in another system, send just the changed fields your program is responsible for; never send empty values for the rest. (84, rule, universal, 1 repo, draft)
+- [Temporary files get a name nobody can guess, and are always removed](atoms/code/data/temporary-files.md): Create temporary files with the platform's own function for it, never under a fixed or guessable name, and remove them when the work ends, also when it fails. (516, rule, universal, 1 repo, draft)
 - [Use the API, not another program's data files](atoms/code/data/use-the-api-not-another-programs-data-files.md): Never write to a file that another program owns, even when that program is closed; go through its API, or ask when it has none. (92, rule, universal, 1 repo, draft)
 
 ### code/design
@@ -73,7 +71,7 @@ Written by `check_library.py`. Do not edit by hand.
 ### code/diagnosis
 
 - [Fix the fault, not the mechanism around it](atoms/code/diagnosis/fix-the-fault-not-the-mechanism.md): When one caller or setting breaks under a shared mechanism, fix that case; do not switch the mechanism off for everyone to make the symptom go away. (43, rule, universal, 1 repo, draft)
-- [No premature optimization: measure before optimizing](atoms/code/diagnosis/measure-before-optimizing.md): Make code more complex for speed only where a measurement shows the time goes, measure again afterwards, and take the change out if it did not help. (509, rule, universal, 1 repo, draft)
+- [No premature optimization: measure before optimizing](atoms/code/diagnosis/measure-before-optimizing.md): Make code more complex for speed only where a measurement shows the time goes, measure again afterwards, and take the change out if it did not help. (509, rule, universal, 2 repos, draft)
 - [Read the definition before using it](atoms/code/diagnosis/read-the-definition-before-using-it.md): Before writing code that depends on a type or function, open its definition and check names, arguments and ownership; do not write from memory. (74, rule, universal, 2 repos, draft)
 
 ### code/errors
@@ -88,6 +86,7 @@ Written by `check_library.py`. Do not edit by hand.
 ### code/input-and-config
 
 - [Bound recursion over user input](atoms/code/input-and-config/bound-recursion-over-user-input.md): Code that follows includes, imports or nesting in a user's input detects cycles by canonical path, limits the depth, and shows the chain in the error. (27, rule, universal, 1 repo, draft)
+- [Parse numbers from users strictly](atoms/code/input-and-config/parse-numbers-strictly.md): Reject input that is not entirely a number, and name the field in the error; never keep just the leading digits or fall back to a default silently. (517, rule, universal, 1 repo, draft)
 - [Parse quoted text with a parser, not a pattern](atoms/code/input-and-config/parse-quoted-text-with-a-parser.md): Read a format with quotes or comments, such as `.env`, CSV or INI, with a parser; do not split lines at `#`, `=` or commas, which may be inside quotes. (67, rule, universal, 1 repo, draft)
 - [Parse true and false explicitly](atoms/code/input-and-config/parse-true-and-false-explicitly.md): Text from a form, an environment variable or a scraper is not a boolean: the string "false" counts as true; accept a fixed list of words. (68, rule, universal, 1 repo, draft)
 - [Prevent command injection: pass arguments as a list, not as a shell string](atoms/code/input-and-config/prevent-command-injection.md): Start another program with a list of arguments and no shell; never build a command line by joining text that came from outside. (69, rule, universal, 1 repo, draft)
@@ -100,7 +99,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [A cache does not decide who is locked out](atoms/code/network/a-cache-does-not-decide-who-is-locked-out.md): A store that spreads changes with a delay may be used to grant access, not to withdraw it; when withdrawing, remove the thing itself too. (19, rule, universal, 1 repo, draft)
 - [Circuit breaker: stop calling a service that keeps failing](atoms/code/network/circuit-breaker.md): In a long batch, slow down when the failure rate rises, and after several bad batches in a row stop calling the service for a set time. (32, rule, universal, 1 repo, draft)
 - [Conditional requests: ask whether it changed before downloading](atoms/code/network/conditional-requests.md): Store the ETag of a resource you fetch repeatedly and send it with `If-None-Match`; on a 304 answer, keep your copy and renew its time. (23, rule, universal, 1 repo, draft)
-- [Every network call has a timeout](atoms/code/network/every-network-call-has-a-timeout.md): Give each network call a time limit, and handle a timeout as its own case, apart from "the other side said no". (40, rule, universal, 1 repo, draft)
+- [Timeouts: whatever can hang gets a time limit](atoms/code/network/every-network-call-has-a-timeout.md): Give each call that waits on a network, a lock or a device a time limit, and handle a timeout as its own case, apart from "the other side said no". (40, rule, universal, 1 repo, draft)
 - [One rate budget for all callers](atoms/code/network/one-rate-budget-for-all-callers.md): Count every call to a rate-limited service against one shared budget, stop before the limit is reached, and remember the wait across restarts. (63, rule, universal, 2 repos, draft)
 - [Read shared state once per run](atoms/code/network/read-shared-state-once-per-run.md): Read the state several steps depend on once at the start and pass it to them, so that all steps decide from the same facts. (73, rule, universal, 2 repos, draft)
 - [Retry with backoff: only transient errors, and a limited number of times](atoms/code/network/retry-with-backoff.md): Retry only failures that can pass on their own, a fixed number of times with growing delays, and log the attempt, the limit and the delay. (80, rule, universal, 4 repos, draft)
@@ -263,7 +262,6 @@ Written by `check_library.py`. Do not edit by hand.
 
 - [Callbacks stay out of effect dependencies](atoms/react/callbacks-stay-out-of-effect-dependencies.md): A hook that takes a callback or an options object keeps the latest one in a ref; as an effect dependency it would rerun the effect on every render. (200, rule, stack, react, 1 repo, draft)
 - [Error boundaries at the page, the section and the list item](atoms/react/error-boundaries-at-page-section-and-item.md): Wrap routes, major sections and repeated items in error boundaries, so that one bad record costs one card and not the page. (201, rule, stack, react, 1 repo, draft)
-- [No premature optimization: memoize only after measuring](atoms/react/memoize-only-after-measuring.md): Add `memo`, `useMemo` or `useCallback` when the profiler shows a slow render they fix, not as a habit; the React compiler already does most of it. (202, rule, stack, react, 1 repo, draft)
 - [Rapid handlers read the latest state](atoms/react/rapid-handlers-read-the-latest-state.md): A handler that can fire again before the next render computes from the latest state through a reducer or an updater function, not from the render's copy. (203, rule, stack, react, 1 repo, draft)
 - [Server data stays out of the UI store](atoms/react/server-state-stays-out-of-the-ui-store.md): Keep fetched data in the query cache only, shareable view state in the URL, and just interface state in the client store; never copy one into another. (204, rule, stack, react, 2 repos, draft)
 - [Subscribe to the part of the store you show](atoms/react/subscribe-to-the-part-of-the-store-you-show.md): A component reads the client store through its hook with a selector for the fields it shows, never the whole store and never a one-off read. (205, rule, stack, react, 1 repo, draft)
@@ -355,7 +353,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Match the state before comparing screenshots](atoms/testing/browser/match-state-before-comparing-screenshots.md): Before and after captures share viewport, sign-in, data, tabs and scroll, taken once the page settles; recapture mismatches before blaming the change. (301, rule, universal, 1 repo, draft)
 - [Never overwrite evidence](atoms/testing/browser/never-overwrite-evidence.md): Each capture gets a fresh file name; never overwrite an earlier capture or delete the only half of a before/after pair; annotate copies, not originals. (309, rule, universal, 1 repo, draft)
 - [Offer the user a signed-in view of the change](atoms/testing/browser/offer-a-signed-in-view-of-the-change.md): After a visible change, offer to open the exact page in the user's own browser, already signed in; never a bare URL or a headless agent browser. (316, rule, stack, web, 1 repo, draft)
-- [Prepare browser tests through the API](atoms/testing/browser/prepare-browser-tests-through-the-api.md): In a browser test, create the data through the API and use the interface only for what the test is about; find elements by a stable attribute. (317, rule, stack, web, 1 repo, draft)
+- [Prepare browser tests through the API](atoms/testing/browser/prepare-browser-tests-through-the-api.md): In a browser test, create the data through the API and use the interface only for what the test is about. (317, rule, stack, web, 1 repo, draft)
 - [Prove a user-visible change with screenshots](atoms/testing/browser/prove-ui-changes-with-screenshots.md): For any change a user can see, drive the app in a real browser and capture screenshots as proof; never substitute a description or memory of how it looks. (321, rule, stack, web, 3 repos, draft)
 - [Sample browser checks per batch; sweep only before claiming full coverage](atoms/testing/browser/sample-browser-checks-per-batch.md): Check a representative sample of affected flows per batch, with success and error paths; ask before big sweeps, and skip what is already verified. (332, rule, stack, web, 1 repo, draft)
 - [Screenshot tests capture only what the fixture controls](atoms/testing/browser/screenshot-tests-capture-only-fixture-controlled-content.md): A pixel comparison excludes data others change; check that behaviorally, and update baselines only for affected tests, inspecting each. (333, rule, universal, 1 repo, draft)
@@ -537,7 +535,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md): Run ESLint with typescript-eslint, and Prettier, on every file in the commit hook or CI; write no rules of your own for what they cover. (513, rule, stack, typescript+javascript, 3 repos, draft)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md): Export by name, and import only from a module's public entry file, never from a file inside it. (405, rule, stack, typescript+javascript, 1 repo, draft)
 - [No `any` in new TypeScript](atoms/typescript/no-any-in-typescript.md): Do not write `any`, or disable the lint rule against it; use `unknown` with a type guard, a generic or a real interface. (406, rule, stack, typescript, 4 repos, draft)
-- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md): Reject input that is not entirely a number; `parseInt` turns "250abc" into 250, so a typo is saved as a value nobody entered. (409, rule, stack, javascript+typescript, 2 repos, draft)
+- [No parseInt on input](atoms/typescript/no-parseint-on-input.md): Match the whole text against a number pattern before `Number()`; `parseInt` turns "250abc" into 250, and `Number("")` is 0. (409, rule, stack, javascript+typescript, 2 repos, draft)
 
 ## web
 
@@ -558,9 +556,8 @@ Written by `check_library.py`. Do not edit by hand.
 ### web/css
 
 - [Actions shown on hover stay visible on touch](atoms/web/css/actions-shown-on-hover-stay-visible-on-touch.md): A control that appears only on hover is always visible on devices without hover, and appears on keyboard focus too. (413, rule, stack, web, 1 repo, draft)
-- [Check that UI is visible, not only present](atoms/web/css/check-rendered-visibility-not-presence.md): After changing overlays or styles, confirm in a real browser that the element is visible (computed display, opacity, size), not just in the DOM. (419, rule, stack, web, 1 repo, draft)
+- [Check that UI is visible, not only present](atoms/web/css/check-rendered-visibility-not-presence.md): After changing overlays or styles, confirm in a real browser, and in its tests, that the element is visible (display, opacity, size), not just in the DOM. (419, rule, stack, web, 1 repo, draft)
 - [Use the design's variables and utilities, not literal values](atoms/web/css/design-tokens-not-literals.md): No color literals in views, scripts or new CSS; use the project's CSS variables and spacing utilities, and ask before adding a new color. (422, rule, stack, web, 4 repos, draft)
-- [End-to-end tests assert real visibility](atoms/web/css/e2e-asserts-real-visibility.md): Browser tests for overlays assert real visibility with visibility matchers and computed styles, so present-but-invisible UI fails the suite. (424, guard, stack, web+playwright, 1 repo, draft)
 - [Fix horizontal overflow at the flex item, not on the body](atoms/web/css/fix-overflow-at-the-flex-item.md): When a page scrolls sideways, give the flex or grid children that must shrink `min-width: 0`, or let them wrap; do not hide the overflow on `body`. (428, rule, stack, web, 2 repos, draft)
 - [Prevent layout shift: reserve the space for each image](atoms/web/css/images-get-a-reserved-slot.md): Give every image that loads later a container with a fixed aspect ratio, or width and height attributes, so that the page does not jump. (433, rule, stack, web, 1 repo, draft)
 - [No @apply in Tailwind](atoms/web/css/no-apply-in-tailwind.md): Reuse a component, not a class made with `@apply`; keep the utilities in the markup, and use `@apply` only to restyle a third-party library. (440, rule, stack, tailwind, 1 repo, draft)
@@ -680,17 +677,14 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Declare associative arrays before use](atoms/bash/declare-associative-arrays.md) (bash)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md) (bash)
 - [Find a file's own folder from BASH_SOURCE](atoms/bash/find-the-script-folder-from-bash-source.md) (bash)
-- [Give commands that can hang a timeout](atoms/bash/give-commands-that-can-hang-a-timeout.md) (bash)
-- [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md) (bash)
+- [Know what set -e misses and what it stops by mistake](atoms/bash/know-where-set-e-does-not-stop.md) (bash)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md) (bash)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md) (bash)
-- [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md) (bash)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md) (bash)
 - [A counter that restarts gets a new baseline](atoms/bash/reset-counter-baseline.md) (bash)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md) (bash)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
 - [Strict mode in scripts, explicit checks in libraries](atoms/bash/strict-mode-in-scripts-explicit-checks-in-libraries.md) (bash)
-- [Temporary files come from mktemp](atoms/bash/temporary-files-come-from-mktemp.md) (bash)
 - [Check that a value is a number before doing arithmetic with it](atoms/bash/validate-a-number-before-arithmetic.md) (bash)
 - [Text with backslashes does not go through the shell](atoms/tooling/shell/no-backslash-text-through-the-shell.md) (tooling)
 - [Refuse shell commands that pass backslash text to a writer](atoms/tooling/shell/refuse-backslash-text-in-shell-commands.md) (tooling)
@@ -751,7 +745,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Assert async errors so that the test cannot pass silently](atoms/testing/writing-tests/assert-rejections-so-they-cannot-pass-silently.md) (testing)
 - [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md) (typescript)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
-- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
+- [No parseInt on input](atoms/typescript/no-parseint-on-input.md) (typescript)
 
 ### jest
 
@@ -769,10 +763,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 ### openspec
 
 - [The planning tool's config carries the rules for its artifacts](atoms/meta/planning-tool-config-carries-artifact-rules.md) (meta)
-
-### playwright
-
-- [End-to-end tests assert real visibility](atoms/web/css/e2e-asserts-real-visibility.md) (web)
 
 ### playwright-mcp
 
@@ -818,7 +808,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 - [Callbacks stay out of effect dependencies](atoms/react/callbacks-stay-out-of-effect-dependencies.md) (react)
 - [Error boundaries at the page, the section and the list item](atoms/react/error-boundaries-at-page-section-and-item.md) (react)
-- [No premature optimization: memoize only after measuring](atoms/react/memoize-only-after-measuring.md) (react)
 - [Rapid handlers read the latest state](atoms/react/rapid-handlers-read-the-latest-state.md) (react)
 - [Server data stays out of the UI store](atoms/react/server-state-stays-out-of-the-ui-store.md) (react)
 - [Subscribe to the part of the store you show](atoms/react/subscribe-to-the-part-of-the-store-you-show.md) (react)
@@ -881,7 +870,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [ESLint and Prettier settle TypeScript style](atoms/typescript/eslint-and-prettier.md) (typescript)
 - [Named exports, not default ones](atoms/typescript/named-exports-not-default.md) (typescript)
 - [No `any` in new TypeScript](atoms/typescript/no-any-in-typescript.md) (typescript)
-- [Parse numbers from users strictly](atoms/typescript/parse-numbers-strictly.md) (typescript)
+- [No parseInt on input](atoms/typescript/no-parseint-on-input.md) (typescript)
 
 ### vitest
 
@@ -915,7 +904,6 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 - [Clear stored auth state on sign-out and failed refresh](atoms/web/security/clear-stored-auth-on-sign-out.md) (web)
 - [Use the design's variables and utilities, not literal values](atoms/web/css/design-tokens-not-literals.md) (web)
 - [Dialogs trap the focus and give it back](atoms/web/accessibility/dialogs-hold-the-focus-and-give-it-back.md) (web)
-- [End-to-end tests assert real visibility](atoms/web/css/e2e-asserts-real-visibility.md) (web)
 - [Errors are tied to their field](atoms/web/accessibility/errors-are-tied-to-their-field.md) (web)
 - [Fix horizontal overflow at the flex item, not on the body](atoms/web/css/fix-overflow-at-the-flex-item.md) (web)
 - [A generic sign-in error only for wrong credentials](atoms/web/security/generic-message-only-for-wrong-credentials.md) (web)

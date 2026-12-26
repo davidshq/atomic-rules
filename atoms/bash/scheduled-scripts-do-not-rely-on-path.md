@@ -41,7 +41,8 @@ included `/usr/sbin`.
 
 ## In other rule sets
 
-- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/docs/windows/polyglot-hooks.md#L154) (part)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/docs/windows/polyglot-hooks.md#L154) (part), in a guide to agent hooks: "hook scripts should be self-contained and
+  not depend on login-shell PATH setup"
 
 ## Sources
 

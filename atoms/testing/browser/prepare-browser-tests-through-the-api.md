@@ -3,7 +3,7 @@ number: 317
 id: testing/prepare-browser-tests-through-the-api
 title: Prepare browser tests through the API
 kind: rule
-summary: In a browser test, create the data through the API and use the interface only for what the test is about; find elements by a stable attribute.
+summary: In a browser test, create the data through the API and use the interface only for what the test is about.
 scope: stack
 applies_to: [web]
 tags: [e2e, setup, flaky-tests]
@@ -11,6 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
+  - testing/find-elements-the-way-a-user-does
   - testing/tests-on-shared-data-clean-up-after-themselves
   - testing/wait-on-state-and-freeze-the-clock
 enforced_by: []
@@ -22,7 +23,6 @@ status: draft
 - Create the users, records and settings a browser test needs by calling the API or the database,
   not by clicking through forms.
 - Use the interface for the one flow under test.
-- Find elements by an attribute kept for tests, or by role and label, not by CSS class or position.
 - Run with one fixed time zone, UTC. Run the tests of pages that show or accept dates in a second zone as
   well, one behind UTC such as `America/New_York`: in UTC, a date that is off by a day looks right.
 
@@ -35,6 +35,9 @@ changed form then breaks fifty tests that only passed through it.
 
 Added in review (2026-12-23), not in the source: the second time zone. Tested: `new Date("2026-12-23")`
 shows as December 23 in UTC and as December 22 in New York.
+
+Removed in review (2026-12-26): the source also says how to find elements, test attributes first. That
+contradicted `testing/find-elements-the-way-a-user-does`, which now covers it alone.
 
 ## Further reading
 

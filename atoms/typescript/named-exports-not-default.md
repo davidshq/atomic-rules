@@ -43,9 +43,12 @@ Added in review (2026-12-23), not in the source: the last bullet, on the limits 
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/typescript-patterns/SKILL.md#L367)
-- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/node/rules/modules.md#L64)
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/es-modules/SKILL.md#L22) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/typescript-patterns/SKILL.md#L367): "Prefer explicit named exports over default exports, and re-export
+  at the public edge so consumers import from the module that owns the type - not from deep internals"
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/node/rules/modules.md#L64) (part), in a guide to TypeScript modules on Node.js: "Prefer named exports
+  for better refactoring and tree-shaking"
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/es-modules/SKILL.md#L22) (part), in a rule about ES modules: "Default exports are
+  fine but named exports scale better in large codebases"
 
 ## Sources
 

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - typescript/no-any-in-typescript
-  - typescript/parse-numbers-strictly
+  - code/parse-numbers-strictly
 enforced_by: []
 status: draft
 ---

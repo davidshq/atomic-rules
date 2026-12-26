@@ -72,7 +72,8 @@ sources are those of the atoms it replaces.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/vue/hooks.md#L24) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/vue/hooks.md#L23) (part), in hooks for Vue projects that also run on `.ts` files:
+  "`eslint --fix` with `eslint-plugin-vue` ... `prettier --write` for formatting."
 
 ## Sources
 

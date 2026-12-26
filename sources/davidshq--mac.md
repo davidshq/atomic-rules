@@ -142,7 +142,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Form Error Handling with ARIA | new | web/errors-are-tied-to-their-field |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Logical Levels; Typically One Main Title, No Skipped Levels | new | web/headings-do-not-skip-levels |  |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Use Fixed Aspect-Ratio Containers and object-fit | new | web/images-get-a-reserved-slot |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, React.memo, useCallback, and useMemo | new | react/memoize-only-after-measuring |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, React.memo, useCallback, and useMemo | new | code/measure-before-optimizing | first filed as a React atom, merged into the general one 2026-12-26 |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Always Use Semantic HTML First; Landmark Regions with aria-labelledby | new | web/native-elements-before-aria | also from davidshq/obsidian-plugins-advanced |
 | docs/best-practices/REACT_BEST_PRACTICES.md, Exclude Sensitive Auth Fields from Persistence Hydration; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Session Expiration in Type Guards | new | web/never-restore-permissions-from-storage |  |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Prefer Utilities in Markup Over @apply | new | web/no-apply-in-tailwind |  |

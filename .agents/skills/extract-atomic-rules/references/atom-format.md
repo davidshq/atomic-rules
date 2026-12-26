@@ -159,12 +159,30 @@ The other sections each hold one thing:
 - `## In other rule sets`: other people's published rule sets, compared in `research/`, that hold the same
   rule. They are not sources: the atom was not taken from them, and the index does not count them. One list
   item per set, the same rule first, then parts, then opposites, each in alphabetical order:
-  - `- [owner/repo](https://...)`: the same rule, perhaps narrower or for another reason;
-  - `- [owner/repo](https://...) (part)`: only one piece of the rule, or the rule for one tool;
+  - `- [owner/repo](https://...): "quote"`: the same rule, perhaps narrower or for another reason;
+  - `- [owner/repo](https://...) (part): "quote"`: only one piece of the rule, or the rule for one tool;
   - `- [owner/repo](https://...) (opposite): what it says instead.`
 
-  Link the line at a fixed commit. Where only the comparison names the match, link the comparison file.
+  Each match shows its evidence:
+  - The quote is the set's own words, as few as show the match. Leave out link addresses and bold marks,
+    write `'` for a double quote and ASCII for other characters, and mark a cut with `...`.
+  - When the file is about something else, say what it is before the quote:
+    `- [owner/repo](https://...) (part), in a Node.js build guide: "Shell scripts with shellcheck"`.
+  - Link the line that holds the quote, at a fixed commit, never line 1. Where only the comparison names
+    the match, link the comparison file and quote it.
+
   Leave the section out when no match is known, which does not show that nobody else has the rule.
+
+  An atom with `scope: stack` lists only rules about that stack. What counts is what the rule is about,
+  not the file it is in. When a match shares only the principle, move it to the general atom that holds the
+  principle. If there is none, propose one to the library's owner: raise a rule only if its reason holds
+  outside the stack. Keep a stack's atom beside a general one only if an agent that follows the general
+  rule would still get it wrong on that stack. Otherwise merge it, and move its matches there.
+  Put the stack's detail in the general atom's Rule, and name the specific habit or command: agents never
+  get `## Notes`, and in the atom tests the general wording alone was not enough.
+
+  A draft may still have matches from before these rules. Redo them when the atom is reviewed: the
+  checker reports a match without a quote, or with a link to line 1, as an error in a `reviewed` atom.
 
 ## House style
 

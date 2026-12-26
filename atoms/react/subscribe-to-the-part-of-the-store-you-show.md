@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - react/server-state-stays-out-of-the-ui-store
-  - react/memoize-only-after-measuring
+  - code/measure-before-optimizing
   - react/rapid-handlers-read-the-latest-state
 enforced_by: []
 status: draft

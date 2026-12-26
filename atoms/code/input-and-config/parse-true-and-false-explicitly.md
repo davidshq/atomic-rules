@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - typescript/parse-numbers-strictly
+  - code/parse-numbers-strictly
   - code/validate-at-the-boundary
 enforced_by: []
 status: draft
@@ -32,7 +32,7 @@ switch that someone set to off is then on.
 ## Notes
 
 The source turns an unknown word into `false`. Treating it as an error was added in extraction, to
-match `typescript/parse-numbers-strictly`.
+match `code/parse-numbers-strictly`.
 
 ## Further reading
 

@@ -157,7 +157,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Code Style, importmap paths, Vitest stubs, RuboCop options | skipped | | project tooling |
 | A, Bootstrap 5 on core, root font size and layer bleed | skipped | | project CSS; kept as the incident in web/check-rendered-visibility-not-presence |
 | A, Bootstrap 5 on core, "Verify visually" | new | web/check-rendered-visibility-not-presence | |
-| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/e2e-asserts-real-visibility | guard; specs cite "CLAUDE.md trap #5", now stale |
+| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/check-rendered-visibility-not-presence | first filed as a guard of its own, merged 2026-12-26; specs cite "CLAUDE.md trap #5", now stale |
 | A, UI changes, Playwright MCP isolation and browser_close; branch-ui-diff browser concurrency | new | tooling/one-isolated-browser-per-agent-session | |
 | A, UI changes, "prove the behavior with Playwright MCP screenshots" | new | testing/prove-ui-changes-with-screenshots | |
 | screenshot_review, "Capturing a screenshot is not verifying it"; A, PR screenshots; gallery | new | testing/look-at-every-screenshot-you-cite | |

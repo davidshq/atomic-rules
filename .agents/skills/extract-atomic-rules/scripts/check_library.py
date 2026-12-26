@@ -79,7 +79,9 @@ OTHER_SETS_HEADING = "## In other rule sets"
 SECTIONS_AFTER_PAYLOAD = (
     "## Why", "## Seen in practice", "## Variants", "## Notes", "## Further reading", OTHER_SETS_HEADING,
 )
-OTHER_SET = re.compile(r"- \[([\w.-]+/[\w.-]+)\]\(([^)\s]+)\)(?: (\(part\))| (\(opposite\)): (?s:.+)\.)?")
+OTHER_SET = re.compile(r"- \[([\w.-]+/[\w.-]+)\]\(([^)\s]+)\)(?: \((part|opposite)\))?((?s:.*))")
+OPPOSITE_TEXT = re.compile(r":\s(?s:.+)\.")
+QUOTE = re.compile(r"(?:,\s[^\":]+)?:\s+\"[^\"]+\"")  # what the file is, if it is about something else; the quote
 MAX_BODY_LINE = 110  # outside code blocks and tables, link addresses not counted
 
 # The house style's one word per concept: (pattern, what to write instead).
@@ -232,20 +234,34 @@ def prose_lines(body: str) -> list[str]:
     return lines
 
 
-def check_other_sets(rel: str, body: str, sources: set[str], root: Path) -> list[str]:
-    """Check the list in `## In other rule sets`: its form, its order, and its links to files."""
+def check_other_sets(rel: str, meta: dict, body: str, root: Path) -> tuple[list[str], int]:
+    """Check the list in `## In other rule sets`: its form, its order, and its links to files.
+
+    Return the errors, and how many matches of a draft lack their quote or link line 1. In a
+    reviewed atom those are errors.
+    """
     if f"\n{OTHER_SETS_HEADING}\n" not in body:
-        return []
+        return [], 0
+    sources = source_repos(meta)
+    old_form = 0
     section = re.split(r"\n## ", body.split(f"\n{OTHER_SETS_HEADING}\n", 1)[1])[0].strip()
     errors: list[str] = []
     order: list[tuple[int, str]] = []
     for item in re.split(r"\n(?=\S)", section):
         match = OTHER_SET.fullmatch(item)
-        if not match:
+        form = OPPOSITE_TEXT if match and match[3] == "opposite" else QUOTE
+        if not match or not form.fullmatch(match[4]) and (match[4] or match[3] == "opposite"):
             errors.append(f"`{OTHER_SETS_HEADING}`: not in the form atom-format.md gives: {item[:60]!r}")
             continue
-        name, link, part, opposite = match.groups()
-        order.append((2 if opposite else 1 if part else 0, name.lower()))
+        name, link, kind, text = match.groups()
+        order.append(({None: 0, "part": 1, "opposite": 2}[kind], name.lower()))
+        faults = [] if text else [f"{name} has no quote"]
+        if link.endswith("#L1"):
+            faults.append(f"{name} links line 1, not the line that holds the rule")
+        if meta.get("status") == "reviewed":
+            errors += [f"`{OTHER_SETS_HEADING}`: {fault}" for fault in faults]
+        elif faults:
+            old_form += 1
         if name in sources:
             errors.append(f"`{OTHER_SETS_HEADING}`: {name} is already in `## Sources`")
         if not link.startswith("https://") and not (root / rel).parent.joinpath(link).is_file():
@@ -254,7 +270,7 @@ def check_other_sets(rel: str, body: str, sources: set[str], root: Path) -> list
         errors.append(f"`{OTHER_SETS_HEADING}`: a rule set is listed twice")
     if order != sorted(order):
         errors.append(f"`{OTHER_SETS_HEADING}`: list the same rule first, then parts, then opposites, by name")
-    return errors
+    return errors, old_form
 
 
 def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
@@ -552,6 +568,7 @@ def main() -> int:
     paths: dict[str, str] = {}  # each atom's file, by its id
     bad: set[str] = set()
     problems: list[tuple[str, str, str]] = []  # (level, file, message)
+    old_forms = 0  # drafts' matches in other rule sets without a quote or a real line
     loaded = [(path, *load(path)) for path in sorted(folder.rglob("*.md"))]
     if args.fix:
         assign_numbers(args.root, [meta for _, meta, _, _ in loaded if meta is not None])
@@ -562,7 +579,9 @@ def main() -> int:
             bad.add(rel)
             continue
         errors, warnings = check_atom(rel, meta, body)
-        errors += check_other_sets(rel, body, source_repos(meta), args.root)
+        set_errors, old_form = check_other_sets(rel, meta, body, args.root)
+        errors += set_errors
+        old_forms += old_form
         canonical = canonical_text(meta, body)
         if canonical != path.read_text(encoding="utf-8"):
             # Refuse a rewrite that would change what the atom says.
@@ -608,6 +627,8 @@ def main() -> int:
     if os.environ.get("GITHUB_ACTIONS") == "true":
         for level, rel, message in problems:
             print(f"::{level} file={rel}::{message}")
+    if old_forms:
+        print(f"{old_forms} matches in other rule sets lack a quote or link line 1, all in drafts")
     print(f"{len(atoms)} atoms, {failed} files with errors")
     if not args.check and not failed:
         (args.root / "INDEX.md").write_text(render_index(atoms, paths), encoding="utf-8")

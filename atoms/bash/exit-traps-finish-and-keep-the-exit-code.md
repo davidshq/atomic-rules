@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - bash/temporary-files-come-from-mktemp
+  - code/temporary-files
   - bash/know-where-set-e-does-not-stop
 enforced_by: []
 status: draft

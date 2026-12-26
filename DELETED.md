@@ -7,6 +7,11 @@ Kept by hand since 2026-12-25; atoms deleted before that are not listed.
 
 | No. | Atom | Deleted | Why | Covered by |
 |---|---|---|---|---|
+| 202 | react/memoize-only-after-measuring | 2026-12-26 | One bullet in the general atom does the same work: with it, no run in the atom tests memoized. | `code/measure-before-optimizing` |
+| 424 | web/e2e-asserts-real-visibility | 2026-12-26 | It tests for the failure that the other atom says to look for, so the two were merged. | `web/check-rendered-visibility-not-presence` |
+| 11 | bash/no-bare-tests-or-increments-under-set-e | 2026-12-26 | Both atoms are about what `set -e` does unexpectedly, so they were merged. | `bash/know-where-set-e-does-not-stop` |
+| 6 | bash/give-commands-that-can-hang-a-timeout | 2026-12-26 | The general atom already gave the shell command, so it was merged into it. | `code/every-network-call-has-a-timeout` |
+| 17 | bash/temporary-files-come-from-mktemp | 2026-12-26 | It said little that the general atom does not, so it was merged into it. | `code/temporary-files` |
 | 408 | typescript/no-type-error-suppression-at-all | 2026-12-25 | ESLint can enforce it (ban-ts-comment). The owner chose the milder form, `@ts-expect-error` with a reason. | `typescript/eslint-and-prettier` |
 | 407 | typescript/no-non-null-assertions | 2026-12-25 | ESLint reports it (no-non-null-assertion), just use ESLint. | `typescript/eslint-and-prettier` |
 | 404 | typescript/expect-type-errors-do-not-ignore-them | 2026-12-25 | ESLint reports it (ban-ts-comment), just use ESLint. | `typescript/eslint-and-prettier` |
