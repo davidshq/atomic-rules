@@ -12,7 +12,6 @@ requires: []
 conflicts: []
 related:
   - safety/destructive-test-helpers-check-the-database-name
-  - bash/quote-expansions-and-build-lists-in-arrays
 enforced_by: []
 status: draft
 ---

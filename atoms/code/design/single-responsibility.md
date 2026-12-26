@@ -3,7 +3,7 @@ number: 87
 id: code/single-responsibility
 title: 'Single responsibility: propose a split when a file has two reasons to change'
 kind: rule
-summary: Split a module when it has two reasons to change, leaks internals or you are already editing it; a small diff is no reason to grow an orchestrator.
+summary: Propose a split when a file has two reasons to change, leaks its internals or is about to gain another responsibility; a small diff is no excuse.
 scope: universal
 applies_to: []
 tags: [refactoring, modularity, design]
@@ -47,6 +47,8 @@ change, but not at the cost of piling another responsibility onto the file.
 
 Added in review (2026-12-21), not in the source: "propose" in place of "extract", and that the rule does
 not authorize a split the user has not agreed to.
+
+Corrected in review (2026-12-25): the summary, which said to split a module you are already editing.
 
 ## Sources
 

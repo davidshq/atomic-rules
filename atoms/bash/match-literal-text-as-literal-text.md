@@ -12,7 +12,6 @@ requires: []
 conflicts: []
 related:
   - code/check-fuzzy-search-results-for-an-exact-match
-  - bash/quote-expansions-and-build-lists-in-arrays
 enforced_by: []
 status: draft
 ---

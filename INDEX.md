@@ -2,24 +2,21 @@
 
 Written by `check_library.py`. Do not edit by hand.
 
-508 atoms. The number in parentheses after a summary is the atom's own, and never changes.
+505 atoms. The number in parentheses after a summary is the atom's own, and never changes.
 
 
 ## bash
 
-- [A counter that restarts gets a new baseline](atoms/bash/a-counter-that-restarts-gets-a-new-baseline.md): When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop. (1, rule, stack, bash, 1 repo, draft)
-- [Declare an associative array before anything uses it](atoms/bash/declare-associative-arrays-before-use.md): Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0. (2, rule, stack, bash, 1 repo, draft)
-- [Declare a local variable apart from the command that fills it](atoms/bash/declare-local-apart-from-the-command.md): Write `local x` and `x=$(command)` as two lines; `local x=$(command)` always succeeds and hides the command's failure. (3, rule, stack, bash, 1 repo, draft)
+- [Declare associative arrays before use](atoms/bash/declare-associative-arrays.md): Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0. (2, rule, stack, bash, 1 repo, draft)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md): Save `$?` first in an EXIT trap, turn `set -e` off, tolerate unset variables, and leave with the saved status. (4, rule, stack, bash, 1 repo, draft)
 - [Find a file's own folder from BASH_SOURCE](atoms/bash/find-the-script-folder-from-bash-source.md): Take a script's or library's own folder from `${BASH_SOURCE[0]}`, not from `$0` or the current folder, and check the path again after moving the file. (5, rule, stack, bash, 1 repo, draft)
 - [Give commands that can hang a timeout](atoms/bash/give-commands-that-can-hang-a-timeout.md): In a script nobody watches, run each command that may block on a lock, a device or a network under `timeout`, and treat exit codes 124 and 137 as a case apart. (6, rule, stack, bash, 1 repo, draft)
 - [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md): `set -e` is off inside anything used as a condition and inside `$(...)`; check failures there yourself, and catch an expected failure with `|| rc=$?`. (7, rule, stack, bash, 1 repo, draft)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md): Run ShellCheck and shfmt on every Bash file, in the commit hook or CI; write no style rules or checks of your own for what they cover. (8, rule, stack, bash, 1 repo, draft)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md): Use `grep -F --` for a value that is not a pattern, and compare whole fields when only an exact match counts: a plain grep reads dots as wildcards. (9, rule, stack, bash, 1 repo, draft)
-- [Never use printed file names as a list](atoms/bash/never-parse-ls-or-find-output.md): Loop over files with a glob, or with `find -print0` and `read -d ''`; never over the output of `ls` or `find`. (10, rule, stack, bash, 1 repo, draft)
 - [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md): Under `set -e`, use `if` rather than `[[ ... ]] && command` as a function's last line, and `n=$((n + 1))` rather than `((n++))`. (11, rule, stack, bash, 1 repo, draft)
-- [Quote every expansion and build lists in arrays](atoms/bash/quote-expansions-and-build-lists-in-arrays.md): Quote every variable and command substitution; keep lists and command lines in arrays, expanded as `"${args[@]}"`, never in a string. (12, rule, stack, bash, 1 repo, draft)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md): Read lines with `while IFS= read -r line || [[ -n "$line" ]]`, and feed the loop with a redirect or `< <(command)`, not a pipe. (13, rule, stack, bash, 1 repo, draft)
+- [A counter that restarts gets a new baseline](atoms/bash/reset-counter-baseline.md): When a counter you compare between runs starts again, because its owner was replaced or restarted, store a new baseline instead of reporting a drop. (1, rule, stack, bash, 1 repo, draft)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md): When a command's failure matters, store its output and status first and filter the stored text; do not pipe it straight into `grep` or `head`. (14, rule, stack, bash, 1 repo, draft)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md): A script run by cron or systemd sets the PATH it needs and checks that each command exists before it starts work. (15, rule, stack, bash+cron+systemd, 1 repo, draft)
 - [Strict mode in scripts, explicit checks in libraries](atoms/bash/strict-mode-in-scripts-explicit-checks-in-libraries.md): Start every main script with `set -euo pipefail`; a sourced library does not set it, and handles each failure itself with a return code. (16, rule, stack, bash, 1 repo, draft)
@@ -67,7 +64,7 @@ Written by `check_library.py`. Do not edit by hand.
 - [Package by feature: split a large module by subject, not by kind](atoms/code/design/package-by-feature.md): Split a large module by the subject it deals with (graphics, files, audio), not by technical kind, so that one feature's code sits in one file. (46, rule, personal, 1 repo, draft)
 - [Prefer immutability: make a new value instead of changing an existing one](atoms/code/design/prefer-immutability.md): Prefer making a new value to mutating one, above all one that other code can see; where changing in place is the better choice, keep it local or say so. (70, rule, universal, 1 repo, draft)
 - [Reuse the helper that already exists](atoms/code/design/reuse-the-helper-that-exists.md): Before writing a parameter cast, permission check, formatting helper or similar, search the project's shared helpers for one and use it. (81, rule, universal, 2 repos, draft)
-- [Single responsibility: propose a split when a file has two reasons to change](atoms/code/design/single-responsibility.md): Split a module when it has two reasons to change, leaks internals or you are already editing it; a small diff is no reason to grow an orchestrator. (87, rule, universal, 1 repo, draft)
+- [Single responsibility: propose a split when a file has two reasons to change](atoms/code/design/single-responsibility.md): Propose a split when a file has two reasons to change, leaks its internals or is about to gain another responsibility; a small diff is no excuse. (87, rule, universal, 1 repo, draft)
 - [Single source of truth for shared values: one constant that both layers read](atoms/code/design/single-source-for-shared-values.md): When one layer validates a set of values and another renders or offers them, both read a single constant so the two cannot drift apart. (88, rule, universal, 1 repo, draft)
 - [Single writer: one program writes each field](atoms/code/design/single-writer.md): When two programs share a database, each field has one program that writes it, and the program that writes a table also owns its migrations. (62, rule, universal, 1 repo, draft)
 - [The core does not know its extensions](atoms/code/design/the-core-does-not-know-its-extensions.md): Optional features plug into slots the core offers; core code never names one, stores its fields or checks whether it is on. (91, rule, universal, 1 repo, draft)
@@ -676,19 +673,16 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 ### bash
 
-- [A counter that restarts gets a new baseline](atoms/bash/a-counter-that-restarts-gets-a-new-baseline.md) (bash)
-- [Declare an associative array before anything uses it](atoms/bash/declare-associative-arrays-before-use.md) (bash)
-- [Declare a local variable apart from the command that fills it](atoms/bash/declare-local-apart-from-the-command.md) (bash)
+- [Declare associative arrays before use](atoms/bash/declare-associative-arrays.md) (bash)
 - [An exit trap finishes its clean-up and keeps the exit code](atoms/bash/exit-traps-finish-and-keep-the-exit-code.md) (bash)
 - [Find a file's own folder from BASH_SOURCE](atoms/bash/find-the-script-folder-from-bash-source.md) (bash)
 - [Give commands that can hang a timeout](atoms/bash/give-commands-that-can-hang-a-timeout.md) (bash)
 - [Know where set -e does not stop](atoms/bash/know-where-set-e-does-not-stop.md) (bash)
 - [ShellCheck and shfmt settle Bash style](atoms/bash/lint-with-shellcheck-and-format-with-shfmt.md) (bash)
 - [Match literal text as literal text](atoms/bash/match-literal-text-as-literal-text.md) (bash)
-- [Never use printed file names as a list](atoms/bash/never-parse-ls-or-find-output.md) (bash)
 - [No bare tests or increments under set -e](atoms/bash/no-bare-tests-or-increments-under-set-e.md) (bash)
-- [Quote every expansion and build lists in arrays](atoms/bash/quote-expansions-and-build-lists-in-arrays.md) (bash)
 - [Read every line, in a loop that runs in this shell](atoms/bash/read-every-line-and-keep-the-loop-in-this-shell.md) (bash)
+- [A counter that restarts gets a new baseline](atoms/bash/reset-counter-baseline.md) (bash)
 - [Run a critical command first, then filter its output](atoms/bash/run-a-critical-command-before-filtering-its-output.md) (bash)
 - [Scheduled scripts do not rely on the login PATH](atoms/bash/scheduled-scripts-do-not-rely-on-path.md) (bash)
 - [Strict mode in scripts, explicit checks in libraries](atoms/bash/strict-mode-in-scripts-explicit-checks-in-libraries.md) (bash)

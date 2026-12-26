@@ -205,6 +205,12 @@ the checker if it checks it, then in every atom, all in one change.
 Param names are not restyled once published, because adopters' manifests name them. An id may change: a
 manifest that gives the atom's `number` still finds it.
 
+## Deleting an atom
+
+Only the library's owner decides to delete one. Add a row to `DELETED.md` in the library's root with the
+reason and what covers the rule now, if anything, and remove every reference to the atom. Before writing
+a new atom, look there: do not bring back a deleted rule unless the owner asks for it.
+
 ## A guard that carries code
 
 A guard's `## Check` says what is refused or asked about, when, and by which mechanism. When the

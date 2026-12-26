@@ -12,7 +12,6 @@ requires: []
 conflicts: []
 related:
   - bash/strict-mode-in-scripts-explicit-checks-in-libraries
-  - bash/declare-local-apart-from-the-command
   - bash/no-bare-tests-or-increments-under-set-e
 enforced_by: []
 status: draft

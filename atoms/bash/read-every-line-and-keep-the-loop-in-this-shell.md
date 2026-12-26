@@ -10,8 +10,7 @@ tags: [loops, files]
 params: {}
 requires: []
 conflicts: []
-related:
-  - bash/never-parse-ls-or-find-output
+related: []
 enforced_by: []
 status: draft
 ---

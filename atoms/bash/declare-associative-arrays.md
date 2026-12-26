@@ -1,7 +1,7 @@
 ---
 number: 2
-id: bash/declare-associative-arrays-before-use
-title: Declare an associative array before anything uses it
+id: bash/declare-associative-arrays
+title: Declare associative arrays before use
 kind: rule
 summary: Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0.
 scope: stack

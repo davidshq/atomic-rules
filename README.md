@@ -104,6 +104,7 @@ atoms/<domain>/<slug>.md    the atoms; long domains have group folders in betwee
 sources/<owner>--<repo>.md  one report per repository read
 START-HERE.md               short list of the atoms to look at first, kept by hand
 INDEX.md                    generated list of atoms
+DELETED.md                  why each deleted atom was deleted
 .agents/skills/             the skills, shared by every agent (.claude/skills links here)
 AGENTS.md                   instructions for agents working on this library
 ```

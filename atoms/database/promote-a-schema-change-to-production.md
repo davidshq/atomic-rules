@@ -31,8 +31,10 @@ the change looks small.
 1. **Back up.** Run `{{backup_command}}`, then look at the files on disk: present, not empty, with
    the expected number of records. An exit code of 0 is not enough. Note where the backup is.
 2. **Say what happens to existing data.** For each pending migration state one of: adds only,
-   changes rows (with the number of rows, counted in production), or destroys something (name it,
-   and get the user's explicit yes).
+   changes rows (with the number of rows, counted in production), can fail on existing rows, such as
+   a new NOT NULL or UNIQUE constraint (with the number of rows that violate it, counted in
+   production; if there are any, fix them first), or destroys something (name it, and get the user's
+   explicit yes).
 3. **Check the commit.** The commit you promote is the one CI passed. If anything was added since,
    run CI again.
 4. **Do a dry run.** `{{push_command}}` must list exactly the migrations from step 2. If it lists
@@ -64,6 +66,9 @@ starting it.
 
 Added in review (2026-12-23), not in the source: the order for a change that removes or renames
 something.
+
+Added in review (2026-12-25), not in the source: "can fail on existing rows" in step 2, as in
+`database/classify-each-migration-before-promoting`.
 
 ## Further reading
 

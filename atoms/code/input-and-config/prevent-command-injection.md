@@ -12,7 +12,6 @@ requires: []
 conflicts: []
 related:
   - code/child-process-handlers-settle-once
-  - bash/quote-expansions-and-build-lists-in-arrays
 enforced_by: []
 status: draft
 ---
