@@ -1,12 +1,12 @@
 ---
 number: 382
-id: tooling/read-ci-failures-from-the-summary-first
+id: skills/read-ci-failures
 title: Read CI failures from the summary first
-kind: procedure
+kind: skill
 summary: To find why a pull request fails, list its checks, read the posted failure summary, then the report files, and read raw logs only for what is left.
 scope: stack
 applies_to: [github]
-tags: [ci, github, diagnosis]
+tags: [tooling, ci, github, diagnosis]
 params: {}
 requires: []
 conflicts: []

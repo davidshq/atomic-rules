@@ -13,7 +13,7 @@ Kept by hand since 2026-12-25; atoms deleted before that are not listed.
 | 141 | git/check-the-index-each-turn | 2026-12-26 | The other atom required it and applies at the same moment, so they were merged. | `git/read-the-diff-before-describing-it` |
 | 137 | docs/todo-files-hold-only-open-work | 2026-12-26 | The other atom already said that a finished to-do item moves to the archive, so it was merged into it. | `docs/completed-work-moves-to-the-archive` |
 | 120 | docs/document-each-new-environment-variable | 2026-12-26 | The other atom already said it in its second paragraph, so it was merged into it. | `code/read-settings-through-one-module` |
-| 101 | database/classify-each-migration-before-promoting | 2026-12-26 | It was one step of the other procedure, for the same occasion, so it was merged into that step. | `database/promote-a-schema-change-to-production` |
+| 101 | database/classify-each-migration-before-promoting | 2026-12-26 | It was one step of the other procedure, for the same occasion, so it was merged into that step. | `commands/promote-schema` |
 | 202 | react/memoize-only-after-measuring | 2026-12-26 | One bullet in the general atom does the same work: with it, no run in the atom tests memoized. | `code/measure-before-optimizing` |
 | 424 | web/e2e-asserts-real-visibility | 2026-12-26 | It tests for the failure that the other atom says to look for, so the two were merged. | `web/check-rendered-visibility-not-presence` |
 | 11 | bash/no-bare-tests-or-increments-under-set-e | 2026-12-26 | Both atoms are about what `set -e` does unexpectedly, so they were merged. | `bash/know-where-set-e-does-not-stop` |

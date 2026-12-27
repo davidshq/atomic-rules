@@ -2,8 +2,9 @@
 """Check every atom in the library and rebuild INDEX.md.
 
 An atom is a markdown file ``atoms/<domain>/<slug>.md``, or ``atoms/<domain>/<group>/<slug>.md`` in a
-domain split into groups. Its id is ``<domain>/<slug>`` either way. The format is described in
-``references/atom-format.md`` of this skill.
+domain split into groups. Its id is ``<domain>/<slug>`` either way. What the user starts by name is in
+``commands/<slug>.md``, and what the agent starts itself is in ``skills/<slug>.md``. The format is
+described in ``references/atom-format.md`` of this skill.
 
 Usage:
     check_library.py <library-root>            check, then write INDEX.md
@@ -53,8 +54,10 @@ KINDS = {
     "rule": "## Rule",
     "pattern": "## Rule",
     "guard": "## Check",
-    "procedure": "## Steps",
+    "command": "## Steps",
+    "skill": "## Steps",
 }
+FOLDER_KINDS = {"commands": "command", "skills": "skill"}  # flat folders beside atoms/, one kind in each
 SCOPES = {"universal", "stack", "personal", "repo"}
 STATUSES = {"draft", "reviewed"}
 ORIGINS = {"user", "agent", "vendored", "unknown"}
@@ -62,7 +65,7 @@ BACKINGS = {"incident", "stated"}
 REQUIRED = ("number", "id", "title", "kind", "summary", "scope", "status", "sources")
 LINK_FIELDS = ("requires", "conflicts", "related", "enforced_by")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-ATOM_LINK = re.compile(r"\]\((atoms/[^)#\s]+)")
+ATOM_LINK = re.compile(r"\]\(((?:atoms|commands|skills)/[^)#\s]+)")
 PARAM = re.compile(r"\{\{\s*([a-z0-9_]+)\s*\}\}")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NEXT_NUMBER = "atoms/next-number"  # the first number never given to an atom
@@ -325,7 +328,7 @@ def check_style(meta: dict, body: str) -> tuple[list[str], list[str]]:
 
 def id_of(rel: str) -> str:
     """Return the id that an atom's path gives it: its domain and slug, without the group."""
-    parts = rel[len("atoms/"):-len(".md")].split("/")
+    parts = rel.removeprefix("atoms/")[:-len(".md")].split("/")
     return "/".join([parts[0], parts[-1]]) if len(parts) > 1 else parts[0]
 
 
@@ -355,16 +358,23 @@ def check_atom(rel: str, meta: dict, body: str) -> tuple[list[str], list[str]]:
     expected_id = id_of(rel)
     if meta.get("id") != expected_id:
         errors.append(f"`id` is {meta.get('id')!r}, but the path says {expected_id!r}")
-    parts = rel[len("atoms/"):-len(".md")].split("/")
+    parts = rel.removeprefix("atoms/")[:-len(".md")].split("/")
     for part in parts:
         if not SLUG.match(part):
             errors.append(f"`{part}` is not lowercase-with-hyphens")
-    if len(parts) not in (2, 3):
+    folder = rel.split("/")[0]
+    if folder in FOLDER_KINDS and len(parts) != 2:
+        errors.append(f"a {FOLDER_KINDS[folder]} lives at {folder}/<slug>.md")
+    elif len(parts) not in (2, 3):
         errors.append("an atom lives at atoms/<domain>/<slug>.md or atoms/<domain>/<group>/<slug>.md")
 
     kind = meta.get("kind")
     if kind not in KINDS:
         errors.append(f"`kind` must be one of {sorted(KINDS)}")
+    elif folder in FOLDER_KINDS and kind != FOLDER_KINDS[folder]:
+        errors.append(f"`kind` is {kind}, but {folder}/ holds only the kind {FOLDER_KINDS[folder]}")
+    elif folder == "atoms" and kind in FOLDER_KINDS.values():
+        errors.append(f"a {kind} lives in {kind}s/, not in atoms/")
     elif KINDS[kind] not in body:
         errors.append(f"a {kind} needs a `{KINDS[kind]}` section")
     if "## Why" not in body:
@@ -471,8 +481,20 @@ def source_repos(meta: dict) -> set[str]:
     return {str(s["repo"]) for s in meta.get("sources") or [] if isinstance(s, dict) and s.get("repo")}
 
 
+def index_line(meta: dict, path: str, show_kind: bool = True) -> str:
+    """Return an atom's line in INDEX.md."""
+    repos = source_repos(meta)
+    facts = [str(meta.get("number")), *([str(meta.get("kind"))] if show_kind else []), str(meta.get("scope"))]
+    if meta.get("applies_to"):
+        facts.append("+".join(map(str, meta["applies_to"])))
+    facts.append(f"{len(repos)} repo{'s' if len(repos) != 1 else ''}")
+    if meta.get("status") == "draft":
+        facts.append("draft")
+    return f"- [{meta.get('title')}]({path}): {meta.get('summary')} ({', '.join(facts)})"
+
+
 def render_index(atoms: dict[str, dict], paths: dict[str, str]) -> str:
-    """Render INDEX.md: one line per atom, by domain and group, then links grouped by stack.
+    """Render INDEX.md: commands and skills, then the atoms by domain and group, then links by stack.
 
     Atoms with `scope: repo` are left out of both and listed last, grouped by source repo.
     """
@@ -485,8 +507,14 @@ def render_index(atoms: dict[str, dict], paths: dict[str, str]) -> str:
         "",
     ]
     shared = [i for i in sorted(atoms) if atoms[i].get("scope") != "repo"]
+    for folder, intro in (("commands", "The user starts these by name, such as `/{}`. The agent never starts one."),
+                          ("skills", "The agent starts these itself when the occasion comes up.")):
+        ids = [i for i in shared if paths[i].startswith(f"{folder}/")]
+        if ids:
+            out += ["", f"## {folder}", "", intro.format(ids[0].split("/")[1]), ""]
+            out += [f"- `{i.split('/')[1]}`: " + index_line(atoms[i], paths[i], show_kind=False)[2:] for i in ids]
     domain = group = None
-    for atom_id in sorted(shared, key=lambda i: paths[i].split("/")):
+    for atom_id in sorted((i for i in shared if paths[i].startswith("atoms/")), key=lambda i: paths[i].split("/")):
         meta = atoms[atom_id]
         folders = paths[atom_id].split("/")[1:-1]
         if folders[0] != domain:
@@ -495,14 +523,7 @@ def render_index(atoms: dict[str, dict], paths: dict[str, str]) -> str:
         if folders[1:] and folders[1] != group:
             out += [f"### {domain}/{folders[1]}", ""] if group is None else ["", f"### {domain}/{folders[1]}", ""]
             group = folders[1]
-        repos = source_repos(meta)
-        facts = [str(meta.get("number")), str(meta.get("kind")), str(meta.get("scope"))]
-        if meta.get("applies_to"):
-            facts.append("+".join(map(str, meta["applies_to"])))
-        facts.append(f"{len(repos)} repo{'s' if len(repos) != 1 else ''}")
-        if meta.get("status") == "draft":
-            facts.append("draft")
-        out.append(f"- [{meta.get('title')}]({paths[atom_id]}): {meta.get('summary')} ({', '.join(facts)})")
+        out.append(index_line(meta, paths[atom_id]))
 
     stacks: dict[str, list[str]] = {}
     for atom_id in shared:
@@ -569,7 +590,8 @@ def main() -> int:
     bad: set[str] = set()
     problems: list[tuple[str, str, str]] = []  # (level, file, message)
     old_forms = 0  # drafts' matches in other rule sets without a quote or a real line
-    loaded = [(path, *load(path)) for path in sorted(folder.rglob("*.md"))]
+    loaded = [(path, *load(path)) for path in sorted(
+        path for name in ("atoms", *FOLDER_KINDS) for path in (args.root / name).rglob("*.md"))]
     if args.fix:
         assign_numbers(args.root, [meta for _, meta, _, _ in loaded if meta is not None])
     for path, meta, body, error in loaded:
@@ -608,6 +630,12 @@ def main() -> int:
                     problems.append(("error", paths[atom_id],
                                      f"`{field}` names {target!r}, which does not exist"))
                     bad.add(paths[atom_id])
+        # What the agent follows by itself cannot depend on something only the user starts.
+        for target in meta.get("requires") or []:
+            if meta.get("kind") in ("rule", "pattern", "skill") and str(target).startswith("commands/"):
+                problems.append(("error", paths[atom_id],
+                                 f"a {meta['kind']} cannot require {target!r}: only the user starts a command"))
+                bad.add(paths[atom_id])
 
     places = check_places([path.relative_to(args.root).as_posix() for path, *_ in loaded])
     for rel, message in places + check_numbers(args.root, atoms, paths):

@@ -9,7 +9,7 @@ applies_to: []
 tags: [secrets, git, security]
 params: {}
 requires:
-  - safety/scan-the-diff-for-secrets-before-committing
+  - skills/scan-for-secrets
 conflicts: []
 related:
   - safety/nothing-private-in-the-repo
@@ -22,7 +22,7 @@ status: draft
 
 Never stage or commit a secret, even when asked to commit everything. Before you finish a change, and
 again when the user asks for a commit or a pull request, use the skill
-`scan-the-diff-for-secrets-before-committing`.
+`scan-for-secrets`.
 
 ## Why
 
@@ -31,7 +31,7 @@ seconds, but only helps if it runs before the commit.
 
 ## Notes
 
-The rule says when to scan, and `safety/scan-the-diff-for-secrets-before-committing` holds the steps, so
+The rule says when to scan, and `skills/scan-for-secrets` holds the steps, so
 that only the rule takes up context in every session.
 
 Added in review (2026-12-22), not in the source: the split into a rule and a procedure, and the Why.

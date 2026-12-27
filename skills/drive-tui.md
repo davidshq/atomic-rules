@@ -1,12 +1,12 @@
 ---
 number: 362
-id: tooling/drive-a-terminal-program-through-a-pty
+id: skills/drive-tui
 title: Drive an interactive terminal program through a pseudo-terminal
-kind: procedure
+kind: skill
 summary: To test a full-screen terminal program without a terminal, run it in a pty, answer its queries, send one key per write, and read a rendered screen.
 scope: stack
 applies_to: [terminal]
-tags: [terminal, tui, testing]
+tags: [tooling, terminal, tui, testing]
 params: {}
 requires: []
 conflicts: []

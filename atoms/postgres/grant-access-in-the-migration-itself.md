@@ -13,7 +13,7 @@ conflicts: []
 related:
   - supabase/row-level-security-on-every-exposed-table
   - postgres/limit-which-columns-a-role-may-change
-  - database/write-and-check-a-migration
+  - skills/write-migration
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft

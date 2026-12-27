@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/outside-ids-are-a-cache-not-an-identity
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - skills/verify-backup
 enforced_by: []
 status: draft
 ---

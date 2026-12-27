@@ -37,11 +37,11 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | .claude/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
 | CLAUDE.md, Key Design Decisions, "Restart-safe capture" | new | code/atomic-file-writes | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| .claude/commands/codebase-review.md, whole command | new | review/check-the-whole-codebase-and-its-direction | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
+| .claude/commands/codebase-review.md, whole command | new | commands/codebase-review | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
 | CLAUDE.md, Watchdog; Key Design Decisions, "Fail-safe watchdog" | new | tooling/a-monitoring-hook-never-blocks-the-session |  |
 | .claude/commands/code-review.md, "In the process of debugging..." | new | workflow/undo-a-fix-that-did-not-help | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| .claude/commands/codebase-review.md, first bullet | merged | review/rate-each-item-for-priority |  |
-| .claude/commands/code-review.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .claude/commands/codebase-review.md, first bullet | merged | commands/prioritize |  |
+| .claude/commands/code-review.md, whole command | merged | commands/review-changes |  |
 | CLAUDE.md, Code Quality, first bullet | merged | testing/run-the-commit-hook-checks-before-handing-over |  |
 | CLAUDE.md, raw archive as ground truth, derived layers rebuilt | skipped | | architecture of this program; could become an atom if a second source says it |
 | CLAUDE.md, fixed binary path, store pointer, layout, configuration | skipped | | facts about one codebase |

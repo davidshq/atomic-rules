@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/find-every-function-that-checks-a-rule
+  - skills/find-rule-checks
   - tooling/forward-only-gate-from-a-watermark
 enforced_by: []
 status: draft

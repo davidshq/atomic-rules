@@ -66,7 +66,7 @@ files of their own.
 | error-handling, Partial failure | new | code/batch-jobs-state-their-failure-strategy |  |
 | error-handling, Retries | new | code/retry-with-backoff |  |
 | github-issue-lifecycle | new | workflow/track-significant-work-in-an-issue | `personal` |
-| github-issues (rule and command) | new | workflow/file-the-issue-yourself-after-a-duplicate-search | procedure |
+| github-issues (rule and command) | new | commands/file-issue | procedure |
 | os | skipped |  | PowerShell on Windows, bash elsewhere: current tools state the shell themselves |
 | nodejs-esm | skipped |  | general module and naming style |
 | code-review | skipped |  | a checklist that points to the other rules; severity order is in review/findings-first-by-severity |
@@ -109,8 +109,8 @@ files of their own.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| review-session-changes; no-tests-review; quick-review | new | review/review-the-sessions-own-changes | procedure |
-| monthly-review | new | meta/review-the-rules-and-dependencies-periodically | procedure |
+| review-session-changes; no-tests-review; quick-review | new | commands/review-changes | procedure |
+| monthly-review | new | skills/review-rules | procedure |
 | update-doc (command and skill) | skipped |  | one sentence, and pointers to the documentation rule |
 
 ## Candidates, command pass
@@ -119,14 +119,14 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/update-doc.md, whole command; .cursor/skills/update-doc/SKILL.md, whole skill | new | docs/bring-a-document-up-to-date | also from davidshq/mac, davidshq/mac-store-crawler |
+| .cursor/commands/update-doc.md, whole command; .cursor/skills/update-doc/SKILL.md, whole skill | new | commands/update-doc | also from davidshq/mac, davidshq/mac-store-crawler |
 | .cursor/rules/testing-standards.mdc, Testing Library, Query priority; Playwright (E2E) | new | testing/find-elements-the-way-a-user-does |  |
 | .cursor/rules/typescript-standards.mdc, Type safety principles | new | typescript/check-what-an-index-returns |  |
 | .cursor/rules/typescript-standards.mdc, Discriminated unions for error shapes; Discriminated unions (state and data) | new | typescript/discriminated-unions |  |
 | .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac |
 | .cursor/rules/zustand-standards.mdc, Persistence | new | web/give-stored-state-a-version |  |
 | .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/subscribe-to-the-part-of-the-store-you-show |  |
-| github-issues, monthly-review commands | skipped |  | already procedures: workflow/file-the-issue-yourself-after-a-duplicate-search, meta/review-the-rules-and-dependencies-periodically |
+| github-issues, monthly-review commands | skipped |  | already procedures: commands/file-issue, skills/review-rules |
 | no-tests-review, quick-review, review-session-changes commands | skipped |  | covered by the review atoms, which already cite it |
 | react, lazy routes, image fallbacks, performance targets, prefetching; tailwind, the rest | skipped |  | general framework advice, with no case where an agent got it wrong |
 | security, client-side rate limiting | skipped |  | the source calls it optional; the server limit is what protects |

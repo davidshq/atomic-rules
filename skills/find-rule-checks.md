@@ -1,12 +1,12 @@
 ---
 number: 103
-id: database/find-every-function-that-checks-a-rule
+id: skills/find-rule-checks
 title: Find every function that checks a rule before changing it
-kind: procedure
+kind: skill
 summary: When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose.
 scope: universal
 applies_to: []
-tags: [permissions, functions, policies]
+tags: [database, permissions, functions, policies]
 params: {}
 requires: []
 conflicts: []

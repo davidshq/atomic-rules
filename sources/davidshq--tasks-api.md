@@ -32,7 +32,7 @@ correction or request:
 - `testing/offer-a-signed-in-view-of-the-change` (the user asked for it, 2026-11-01);
 - `writing/ascii-only` (the user caught curly quotes and a math symbol, 2026-09-08/09);
 - `web/critique-the-design-of-a-visible-change` (split in review from `testing/prove-ui-changes-with-screenshots`),
-  `sourcing/check-outside-facts-in-their-source` and `web/ui-mockups-as-dated-html-files` (2026-11-02);
+  `sourcing/check-outside-facts-in-their-source` and `skills/ui-mockups` (2026-11-02);
 - the "small tweaks need no plan" addition to `workflow/design-docs-only-for-open-questions` (2026-11-02).
 
 ## Files read
@@ -72,7 +72,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R no-revert-unrelated-work | new | safety/never-discard-changes-you-did-not-make | |
 | R no-vm-mutation-without-permission, pipe trap | new | tooling/no-pipe-before-and-and-when-the-next-step-mutates | |
 | R no-vm-mutation-without-permission, rest | merged | safety/check-other-sessions-before-resetting-shared-state, safety/a-yes-covers-one-action | |
-| R no-secrets-in-git | split | safety/no-secrets-get-committed, safety/scan-the-diff-for-secrets-before-committing | rule and procedure; the rule split out in review |
+| R no-secrets-in-git | split | safety/no-secrets-get-committed, skills/scan-for-secrets | rule and procedure; the rule split out in review |
 | R edit-in-the-vm-not-the-host | split | safety/one-writable-checkout-per-branch, git/hook-refuses-writes-in-a-marked-clone | rule and guard |
 | Ledger, three layers | merged | meta/enforce-a-rule-that-text-did-not-hold | |
 | agent-vm/host-claude-settings.json | merged | safety/refuse-writes-to-read-only-paths | variant without a hook |
@@ -112,20 +112,20 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R no-deprecated-apis; R react-19-event-types | new | code/no-new-uses-of-deprecated-apis | the second is its example |
 | R offer-browser-review | new | testing/offer-a-signed-in-view-of-the-change | |
 | R openspec-generated-files; openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | |
-| R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | web/ui-mockups-as-dated-html-files | procedure |
+| R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | skills/ui-mockups | procedure |
 | R pragmatic-refactoring, DRY default | new | code/dry | |
 | R pragmatic-refactoring, drip conversions | new | code/no-drip-conversions | conflicts with rails/partials-declare-their-locals |
 | R pragmatic-refactoring, refactor-only changes | new | code/refactors-ship-as-their-own-changes | split from code/no-drip-conversions in review |
 | R pragmatic-refactoring, first paragraphs | new | code/single-responsibility | qualifies writing/smallest-diff-no-churn |
 | R pragmatic-refactoring, feature folders | skipped | | project layout |
 | R pr-creation-gate | new | tooling/open-pull-requests-through-the-gate-script | |
-| R production-cloud-promotion; production skill, phase 2 | new | database/promote-a-schema-change-to-production | first filed as an atom of its own, merged 2026-12-26 |
-| production skill, phases 1 and 4; backup command | new | safety/verify-the-backup-on-disk-before-a-production-change | |
+| R production-cloud-promotion; production skill, phase 2 | new | commands/promote-schema | first filed as an atom of its own, merged 2026-12-26 |
+| production skill, phases 1 and 4; backup command | new | skills/verify-backup | |
 | R production-cloud-promotion, CI clause | new | safety/promote-only-a-tip-ci-passed | |
 | production skill, advisors; Ledger, public-table-grant-shapes | new | tooling/gate-on-an-allowlist-of-expected-findings | guard |
 | R project-overview, Playwright MCP sandbox | merged | testing/environment-failure-is-not-a-product-failure | |
 | Ledger, CLI upgrade version split | merged | tooling/one-runtime-version-everywhere | |
-| R sql-expert-review, predicate drift | new | database/find-every-function-that-checks-a-rule | |
+| R sql-expert-review, predicate drift | new | skills/find-rule-checks | |
 | R sql-expert-review, planner-only predicates | new | testing/guard-non-behavioral-code-structurally | |
 | R sql-expert-review, DDL | new | postgres/one-lock-target-per-migration-file | `stack: postgres` |
 | R sql-expert-review, references, pgls, mega-RPC helpers | skipped | | tool and project detail |
@@ -236,16 +236,16 @@ Where this table and an earlier one disagree about a passage, this one holds. `.
 |---|---|---|---|
 | .cursor/skills/extensions/SKILL.md, The two rules everything else follows; Putting extension items into a core surface; docs/adr/0030-extensions-capability-gate.md, Decision; Absence from the catalog is what makes something core | new | code/the-core-does-not-know-its-extensions |  |
 | .cursor/skills/supabase-migration/SKILL.md, 2. Write SQL in `supabase/migrations/`, "Every new `public` table"; SECURITY DEFINER RPCs, RPC checklist | new | postgres/grant-access-in-the-migration-itself |  |
-| .cursor/skills/production-cloud-promotion/SKILL.md, Phase 1 to Phase 4; Final checklist; .cursor/commands/backup.md, whole command | new | database/promote-a-schema-change-to-production |  |
+| .cursor/skills/production-cloud-promotion/SKILL.md, Phase 1 to Phase 4; Final checklist; .cursor/commands/backup.md, whole command | new | commands/promote-schema |  |
 | .cursor/rules/sql-expert-review.mdc, pgls, "A predicate that exists to reach a PARTIAL index must be inline in the query" | new | postgres/repeat-a-partial-indexs-condition-in-the-query |  |
-| .cursor/skills/supabase-migration/SKILL.md, Migration Workflow; Migration Checklist | new | database/write-and-check-a-migration | also from davidshq/mac |
-| .cursor/commands/ccm.md, whole command | new | git/draft-a-commit-message-from-the-staged-changes | also from davidshq/obsidian-plugins-advanced |
+| .cursor/skills/supabase-migration/SKILL.md, Migration Workflow; Migration Checklist | new | skills/write-migration | also from davidshq/mac |
+| .cursor/commands/ccm.md, whole command | new | commands/commit-message | also from davidshq/obsidian-plugins-advanced |
 | .cursor/skills/production-cloud-promotion/SKILL.md, Auth URL changes on linked projects | new | safety/change-one-production-setting-not-the-whole-config |  |
-| .cursor/rules/manual-testing-timestamps.mdc, whole rule | new | testing/run-the-manual-scenarios-that-are-due | also from o19s/quepid |
+| .cursor/rules/manual-testing-timestamps.mdc, whole rule | new | commands/manual-test | also from o19s/quepid |
 | .cursor/rules/design-system.mdc, Traps lint does not catch, "hover-hidden actions stay visible" | new | web/actions-shown-on-hover-stay-visible-on-touch |  |
 | .cursor/rules/design-system.mdc, Traps lint does not catch, "user-resized panes reflow" | new | web/panes-respond-to-their-own-width |  |
 | .cursor/commands/review-code.md, whole command | merged | review/findings-first-by-severity | it cited the command already |
 | supabase-migration skill, policy templates, RLS helpers, DRY helper table, CLI version notes | skipped |  | helpers and versions of one project |
 | review-clients skill and command | skipped |  | one project's start scripts; the general part is in testing/offer-a-signed-in-view-of-the-change |
-| scratchpad-mockups skill | skipped |  | already a procedure: web/ui-mockups-as-dated-html-files |
+| scratchpad-mockups skill | skipped |  | already a procedure: skills/ui-mockups |
 | R methodology-agnostic-product; R react-19-event-types; R project-overview | skipped |  | one product's identity, one library's renamed types, facts about one environment |

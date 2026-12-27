@@ -5,6 +5,42 @@ Written by `check_library.py`. Do not edit by hand.
 496 atoms. The number in parentheses after a summary is the atom's own, and never changes.
 
 
+## commands
+
+The user starts these by name, such as `/add-tests`. The agent never starts one.
+
+- `add-tests`: [Cover a change with the right tests](commands/add-tests.md): For changed or selected code, find the existing tests, decide whether new ones are warranted, write them in the project's style, and run them. (278, universal, 1 repo, draft)
+- `check-patterns`: [Audit the code against the documented patterns](commands/check-patterns.md): On request, check every source file against the project's written patterns and lessons, and report each deviation with its place and its harm. (209, universal, 1 repo, draft)
+- `codebase-review`: [Review the whole codebase and its direction](commands/codebase-review.md): On request, review the entire codebase for real problems, compare the documents with reality, and write one dated, prioritized report. (210, universal, 3 repos, draft)
+- `commit-message`: [Draft a commit message from the staged changes](commands/commit-message.md): On request, read the staged diff and the recent log, stop at anything secret, and hand over a commit message as text without committing. (143, universal, 2 repos, draft)
+- `compare-ui`: [Compare a branch with its base on screen](commands/compare-ui.md): Find the screens a branch affects, run the base version beside the current one, and capture the same states in both for a before and after report. (273, stack, web, 1 repo, draft)
+- `file-issue`: [File the issue yourself, after searching for duplicates](commands/file-issue.md): Asked to file text as an issue, search open and closed issues, settle the repo, then create it with the command-line tool and report the link. (473, stack, github, 1 repo, draft)
+- `get-pragmatic`: [Ask whether it is worth doing](commands/get-pragmatic.md): Give a pragmatic engineer's verdict on a plan or a change: does it make sense, is it worth the time, and is there a simpler way. (208, universal, 1 repo, draft)
+- `lessons-learned`: [Record the lessons of a session](commands/lessons-learned.md): At the end of a session, pick the few things that were hard or will come up again, and write each into the document where it will be read. (131, universal, 2 repos, draft)
+- `manual-test`: [Run the manual scenarios that are due](commands/manual-test.md): List the manual scenarios whose code changed since their last run, agree on a sample, drive each to its end, and record only what was covered. (331, universal, 2 repos, draft)
+- `prep-for-commit`: [Prepare the staged changes for a commit](commands/prep-for-commit.md): Before a commit, check the staged changes for lost functionality, bring the changelog and docs up to date, and suggest a version and a message. (151, universal, 3 repos, draft)
+- `prioritize`: [Rate each item of a document for priority](commands/prioritize.md): Go through a list of findings or recommendations as a pragmatic engineer and put a priority, with a short reason where useful, on each item's heading. (214, universal, 5 repos, draft)
+- `promote-schema`: [Promote a schema change to production](commands/promote-schema.md): Back up and verify, state what each migration does to existing rows, push only the commit CI passed, then compare the live counts with the backup. (109, universal, 1 repo, draft)
+- `review-changes`: [Review the session's own changes](commands/review-changes.md): At the end of a session, reread the whole diff for bugs, lost functionality and leftovers, run type check, lint and format, and report with a verdict. (216, universal, 10 repos, draft)
+- `review-tests`: [Review the tests you changed](commands/review-tests.md): After changing tests, mocks or fixtures, check them against the testing guide, look for slow ones, and rerun everything that uses them. (329, universal, 2 repos, draft)
+- `suggest-refactorings`: [Suggest refactorings and let the user pick](commands/suggest-refactorings.md): Asked to refactor, first list the few changes with a clear benefit, each with before and after, and change nothing until the user has chosen. (90, universal, 1 repo, draft)
+- `triage-findings`: [Triage a list of findings before fixing any](commands/triage-findings.md): Check each review finding against the code, decide fix now, skip or backlog with a one-line reason, and end with the smallest useful follow-up. (218, universal, 1 repo, draft)
+- `update-doc`: [Bring a document up to date with the code](commands/update-doc.md): Given a document, check each claim in it against the code, fix what is wrong or missing, keep the facts that still hold, and report the changes. (114, universal, 3 repos, draft)
+
+## skills
+
+The agent starts these itself when the occasion comes up.
+
+- `drive-tui`: [Drive an interactive terminal program through a pseudo-terminal](skills/drive-tui.md): To test a full-screen terminal program without a terminal, run it in a pty, answer its queries, send one key per write, and read a rendered screen. (362, stack, terminal, 1 repo, draft)
+- `find-rule-checks`: [Find every function that checks a rule before changing it](skills/find-rule-checks.md): When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose. (103, universal, 1 repo, draft)
+- `pr-screenshots`: [A pull request that changes what users see carries screenshots](skills/pr-screenshots.md): For a visible change, capture before/after pairs against the merge-base, put them in the pull request without committing images, or state "No UI changes". (213, universal, 1 repo, draft)
+- `read-ci-failures`: [Read CI failures from the summary first](skills/read-ci-failures.md): To find why a pull request fails, list its checks, read the posted failure summary, then the report files, and read raw logs only for what is left. (382, stack, github, 1 repo, draft)
+- `review-rules`: [Review the rules and the dependencies periodically](skills/review-rules.md): On a schedule, check that rules, commands and docs still match the codebase, and that dependencies are current and safe to update. (175, universal, 2 repos, draft)
+- `scan-for-secrets`: [Scan the diff and the staged paths for secrets before finishing](skills/scan-for-secrets.md): Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all. (246, universal, 1 repo, draft)
+- `ui-mockups`: [UI mockups are dated HTML files opened for the user](skills/ui-mockups.md): Make UI mockups as date-prefixed HTML files, screenshot the full page, critique and fix, then offer to open them in the user's browser. (460, universal, 1 repo, draft)
+- `verify-backup`: [Verify the backup on disk before a production change](skills/verify-backup.md): Before a risky production change, run the backup yourself, check the files exist and are not empty, then compare row counts after the change. (249, universal, 2 repos, draft)
+- `write-migration`: [Write a migration and check it from an empty database](skills/write-migration.md): Write the change as a new file, apply it while drafting, then replay the whole chain, test the access rules and regenerate what depends on it. (110, universal, 2 repos, draft)
+
 ## bash
 
 - [Declare associative arrays before use](atoms/bash/declare-associative-arrays.md): Run `declare -A` (with `-g` inside a function) before the first use of an associative array; without it, all text keys fall into element 0. (2, rule, stack, bash, 1 repo, draft)
@@ -133,28 +169,23 @@ Written by `check_library.py`. Do not edit by hand.
 - [No new uses of deprecated APIs](atoms/code/refactoring/no-new-uses-of-deprecated-apis.md): Never introduce or extend an API marked deprecated; use the documented replacement. (58, rule, universal, 5 repos, draft)
 - [Refactors ship as their own changes](atoms/code/refactoring/refactors-ship-as-their-own-changes.md): Open a refactor-only change only when asked; a wanted refactor ships on its own, not mixed into feature work. (75, rule, universal, 1 repo, draft)
 - [Remove debug code, do not comment it out](atoms/code/refactoring/remove-debug-code-do-not-comment-it-out.md): Before finishing, search the diff for debug output, hard-coded log paths and commented-out code, and delete them; keep lasting debug output behind a switch. (78, rule, universal, 2 repos, draft)
-- [Suggest refactorings and let the user pick](atoms/code/refactoring/suggest-refactorings-and-let-the-user-pick.md): Asked to refactor, first list the few changes with a clear benefit, each with before and after, and change nothing until the user has chosen. (90, procedure, universal, 1 repo, draft)
 
 ## database
 
 - [Aggregate in the database](atoms/database/aggregate-in-the-database.md): Compute counts, sums and averages in a query or a database function; never fetch the rows and add them up in the client. (99, rule, universal, 1 repo, draft)
 - [Commit a stamped snapshot of the effective schema](atoms/database/commit-a-stamped-schema-snapshot.md): Commit a generated dump of the current schema, stamped with the migrations it was built from, so agents read what is live and staleness is cheap to detect. (102, rule, universal, 1 repo, draft)
-- [Find every function that checks a rule before changing it](atoms/database/find-every-function-that-checks-a-rule.md): When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose. (103, procedure, universal, 1 repo, draft)
 - [Migration comments state the decision, not the story](atoms/database/migration-comments-state-the-decision.md): A comment in an immutable migration says why the statement is there and what breaks if changed; the discovery story goes in the dev log. (104, rule, universal, 1 repo, draft)
 - [A migration file is immutable once it exists](atoms/database/migrations-are-immutable-once-created.md): Never edit an existing migration file, not even for a typo; put every correction in a new migration. (105, rule, personal, 2 repos, draft)
 - [A migration hardens once another database has run it](atoms/database/migrations-harden-when-another-database-runs-them.md): Edit a migration freely until it reaches a database nobody can rebuild or another machine runs it; after that, fix forward with a new file. (106, rule, universal, 1 repo, draft)
 - [Page long lists with a cursor](atoms/database/page-long-lists-with-a-cursor.md): For lists that can grow long, page by the last row seen, on a unique sort order such as `(created_at, id)`, not by a growing offset. (107, rule, universal, 1 repo, draft)
 - [Parameterized queries: keep SQL text static and bind the values](atoms/database/parameterized-queries.md): Never build SQL by concatenating or templating values, names or fragments; keep the text static in the data layer and pass every value as a parameter. (108, rule, universal, 2 repos, draft)
-- [Promote a schema change to production](atoms/database/promote-a-schema-change-to-production.md): Back up and verify, state what each migration does to existing rows, push only the commit CI passed, then compare the live counts with the backup. (109, procedure, universal, 1 repo, draft)
 - [Transactions: changes that belong together succeed or fail together](atoms/database/transactions.md): When one action needs several writes, do them in one transaction, one database function or a cascade; never as separate calls from the client. (100, rule, universal, 2 repos, draft)
-- [Write a migration and check it from an empty database](atoms/database/write-and-check-a-migration.md): Write the change as a new file, apply it while drafting, then replay the whole chain, test the access rules and regenerate what depends on it. (110, procedure, universal, 2 repos, draft)
 
 ## docs
 
 - [A moved page keeps its old address](atoms/docs/a-moved-page-keeps-its-old-address.md): When moving or renaming a page that has been published, add a redirect or alias from its old address, so that links to it keep working. (111, rule, universal, 1 repo, draft)
 - [Append-only histories are never rewritten](atoms/docs/append-only-histories-are-never-rewritten.md): Name the files that are append-only histories; never delete, truncate or rewrite them, and a cleanup or a stale date is not permission to. (112, rule, universal, 2 repos, draft)
 - [The archive is read only when needed, and edited only with a yes](atoms/docs/archive-is-read-only-when-needed.md): Archived documents are not read to get oriented; open one only when pointed there, and ask before changing anything already archived. (113, rule, universal, 1 repo, draft)
-- [Bring a document up to date with the code](atoms/docs/bring-a-document-up-to-date.md): Given a document, check each claim in it against the code, fix what is wrong or missing, keep the facts that still hold, and report the changes. (114, procedure, universal, 3 repos, draft)
 - [The changelog entry ships with the change](atoms/docs/changelog-entry-ships-with-the-change.md): Add the changelog entry in the step that finishes the change, when it is archived or committed; never claim unfinished work shipped. (115, rule, universal, 6 repos, draft)
 - [A code change updates the reference documentation in the same change](atoms/docs/code-change-updates-its-docs-in-the-same-change.md): A change that alters what the reference says edits the hand-written page in the same change; a staleness check cannot find wrong prose. (116, rule, universal, 6 repos, draft)
 - [What is completed moves to the archive when it is completed](atoms/docs/completed-work-moves-to-the-archive.md): Finished work moves to an archive once the live document says what it decided; only what is open or still in use stays live. (117, rule, universal, 4 repos, draft)
@@ -170,7 +201,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Log each session as it happens](atoms/docs/log-each-session-as-it-happens.md): Keep one dated log file per working session with its decisions and milestones; create it at the start, update it as you go, and check it before a commit. (128, rule, personal, 1 repo, draft)
 - [Change the source of a generated file, never the file](atoms/docs/never-hand-edit-generated-files.md): Never edit a generated file by hand; change what it is generated from, run the generator, and have the file's header name both. (129, rule, universal, 4 repos, draft)
 - [One changelog per audience](atoms/docs/one-changelog-per-audience.md): Keep a changelog for people using the product, behavior only, and one for integrators, with contract changes by name and breaking changes marked. (130, rule, universal, 1 repo, draft)
-- [Record the lessons of a session](atoms/docs/record-the-lessons-of-a-session.md): At the end of a session, pick the few things that were hard or will come up again, and write each into the document where it will be read. (131, procedure, universal, 2 repos, draft)
 - [Records live in the repo they describe](atoms/docs/records-live-in-the-repo-they-describe.md): When work spans several repos, a piece of work's plan, decisions, status and to-dos go in the repo it changes; only findings about another repo go there. (132, rule, universal, 1 repo, draft)
 - [Recurring chores show when they are due](atoms/docs/recurring-chores-show-when-they-are-due.md): List each maintenance task with its interval, the date it was last done and the date it is next due, and update both dates when you do it. (133, rule, universal, 1 repo, draft)
 - [Restructuring a document moves facts, never drops them](atoms/docs/restructuring-moves-facts-never-drops-them.md): When condensing or reorganizing a document, move every route, setting, limit and caveat to its new place; check the old text against the new before finishing. (134, rule, universal, 1 repo, draft)
@@ -183,7 +213,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Ask the user before a command that touches the index](atoms/git/ask-before-index-commands.md): A pre-tool hook on shell tools that raises the permission prompt for commands that stage, stash or reset. (139, guard, stack, claude-code, 1 repo, draft)
 - [A bulk reformat is its own commit, listed for blame to skip](atoms/git/bulk-reformat-in-its-own-commit.md): Running a formatter across many files is a commit with no other change, and its hash as it lands on main goes into .git-blame-ignore-revs. (140, rule, universal, 1 repo, draft)
 - [Commit only on an explicit request this turn](atoms/git/commit-only-on-an-explicit-request.md): Never stage, commit, push or open a pull request unless the user asked for that in this turn; a request for a commit message gets text only. (142, rule, universal, 3 repos, draft)
-- [Draft a commit message from the staged changes](atoms/git/draft-a-commit-message-from-the-staged-changes.md): On request, read the staged diff and the recent log, stop at anything secret, and hand over a commit message as text without committing. (143, procedure, universal, 2 repos, draft)
 - [Work on a fork goes on a branch, and is pushed only when asked](atoms/git/fork-work-on-a-branch-push-only-when-asked.md): Changes to a fork of someone else's project go on a branch, never its main branch, in that project's style; push and open pull requests only when the user asks. (144, rule, universal, 1 repo, draft)
 - [Hand work over in the repo's own checkout, one piece at a time](atoms/git/hand-over-in-the-main-checkout.md): Work done in a worktree is brought into the main folder, unstaged and on the branch in progress, one piece after the last is committed. (145, rule, personal, 1 repo, draft)
 - [A tracked hook refuses commits in a clone marked read-only](atoms/git/hook-refuses-writes-in-a-marked-clone.md): Tracked pre-commit and pre-push hooks refuse when a per-clone git config flag marks it read-only; unmarked clones pass, and the machine is never guessed. (146, guard, universal, 1 repo, draft)
@@ -191,7 +220,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Merge and tag only on the user's word](atoms/git/merge-and-tag-only-on-the-users-word.md): Never merge a pull request or push a tag without the user saying yes for that action; tag only after the full checks have passed. (148, rule, universal, 1 repo, draft)
 - [A new branch tracks itself, never the main branch](atoms/git/new-branch-tracks-itself.md): Create a branch so that its upstream is a branch of the same name, not the main branch. (149, rule, universal, 1 repo, draft)
 - [No agent attribution in commits or pull requests](atoms/git/no-agent-attribution.md): Never add a co-author trailer or any other line that credits the agent to a commit message or a pull request. (150, rule, personal, 1 repo, draft)
-- [Prepare the staged changes for a commit](atoms/git/prepare-the-staged-changes-for-a-commit.md): Before a commit, check the staged changes for lost functionality, bring the changelog and docs up to date, and suggest a version and a message. (151, procedure, universal, 3 repos, draft)
 - [Read a stored file by its exact path](atoms/git/read-a-file-from-the-index-by-its-exact-path.md): In code, read a file from the index with `git cat-file blob ":0:<path>"`, not `git show ":<path>"`, and test with names like `x[1].txt`. (152, rule, universal, 1 repo, draft)
 - [Read the diff before describing it](atoms/git/read-the-diff-before-describing-it.md): Check what is staged in the same turn, and write a commit message or a review from the diff itself, never from file names, a diffstat or memory. (153, rule, universal, 3 repos, draft)
 - [Refuse a plain move or delete of a tracked file](atoms/git/refuse-plain-move-or-delete-of-tracked-files.md): A pre-tool hook that refuses `mv`, `rm` and their PowerShell forms when the first path is tracked by git. (154, guard, stack, claude-code, 1 repo, draft)
@@ -218,7 +246,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Place each convention by when it must fire](atoms/meta/place-each-convention-by-when-it-must-fire.md): Always-on rules only for what must fire before the agent acts; path-scoped rules for surfaces; skills for procedures; orientation goes in docs. (172, pattern, universal, 3 repos, draft)
 - [The planning tool's config carries the rules for its artifacts](atoms/meta/planning-tool-config-carries-artifact-rules.md): Put rules for proposals, designs and task lists in the planning tool's own config, so they apply when those artifacts are generated. (173, pattern, stack, openspec, 5 repos, draft)
 - [Keep a recipe for each change that crosses layers](atoms/meta/recipes-for-changes-that-cross-layers.md): For a kind of change made again and again through several layers, list in the agent docs every place to edit, in order. (174, pattern, universal, 2 repos, draft)
-- [Review the rules and the dependencies periodically](atoms/meta/review-the-rules-and-dependencies-periodically.md): On a schedule, check that rules, commands and docs still match the codebase, and that dependencies are current and safe to update. (175, procedure, universal, 2 repos, draft)
 - [Rules live in the repo, not in the agent's memory](atoms/meta/rules-live-in-the-repo-not-agent-memory.md): Any rule, decision or fact worth keeping is written into the repo; the agent's private memory may hold a copy, never the only copy. (176, rule, universal, 6 repos, draft)
 - [Share rules between repos from one source](atoms/meta/share-rules-between-repos-from-one-source.md): Keep rules common to several repos in one repo and link them into the others from a manifest; each repo adds its own facts in a separate local file. (177, pattern, universal, 4 repos, draft)
 - [Single source of truth for rules: state each once, and link to it elsewhere](atoms/meta/state-each-rule-once.md): Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only. (178, rule, universal, 3 repos, draft)
@@ -266,17 +293,10 @@ Written by `check_library.py`. Do not edit by hand.
 
 - [A review request means report and stop](atoms/review/a-review-request-means-report-and-stop.md): Asked to review, triage or suggest refactorings, return the findings and change nothing; the user decides which ones to act on. (206, rule, universal, 3 repos, draft)
 - [Ask for the premises a verdict rests on; do not assume them](atoms/review/ask-for-premises-before-judging.md): Before a review or design verdict, list the facts it depends on (who uses it, scale, lifetime); ask about each one not stated instead of assuming it. (207, rule, universal, 1 repo, draft)
-- [Ask whether it is worth doing](atoms/review/ask-whether-it-is-worth-doing.md): Give a pragmatic engineer's verdict on a plan or a change: does it make sense, is it worth the time, and is there a simpler way. (208, procedure, universal, 1 repo, draft)
-- [Audit the code against the documented patterns](atoms/review/audit-the-code-against-the-documented-patterns.md): On request, check every source file against the project's written patterns and lessons, and report each deviation with its place and its harm. (209, procedure, universal, 1 repo, draft)
-- [Review the whole codebase and its direction](atoms/review/check-the-whole-codebase-and-its-direction.md): On request, review the entire codebase for real problems, compare the documents with reality, and write one dated, prioritized report. (210, procedure, universal, 3 repos, draft)
 - [A review leads with its findings, most severe first](atoms/review/findings-first-by-severity.md): Report actionable findings first, ordered by severity, with file and line; if there are none, say so and describe what was checked. (211, rule, universal, 2 repos, draft)
 - [Keep a list of accepted risks and leave them out of reviews](atoms/review/keep-a-list-of-accepted-risks.md): Record each known problem that was judged acceptable, with the reason and the date, so that later reviews do not report it again. (212, rule, universal, 1 repo, draft)
-- [A pull request that changes what users see carries screenshots](atoms/review/pr-screenshots-for-visible-changes.md): For a visible change, capture before/after pairs against the merge-base, put them in the pull request without committing images, or state "No UI changes". (213, procedure, universal, 1 repo, draft)
-- [Rate each item of a document for priority](atoms/review/rate-each-item-for-priority.md): Go through a list of findings or recommendations as a pragmatic engineer and put a priority, with a short reason where useful, on each item's heading. (214, procedure, universal, 5 repos, draft)
 - ["Review changes" means the repo the session is working in](atoms/review/review-the-repo-in-session-not-the-open-file.md): A review request refers to the repo the conversation has been working in, not the one whose file the editor happens to show; when in doubt, ask. (215, rule, universal, 2 repos, draft)
-- [Review the session's own changes](atoms/review/review-the-sessions-own-changes.md): At the end of a session, reread the whole diff for bugs, lost functionality and leftovers, run type check, lint and format, and report with a verdict. (216, procedure, universal, 10 repos, draft)
 - [A named panel of reviewers, role-played inline](atoms/review/role-played-review-panel.md): Define "the panel" as a fixed set of reviewer roles the agent plays itself, and give its view and recommendation with every decision put to the user. (217, rule, personal, 4 repos, draft)
-- [Triage a list of findings before fixing any](atoms/review/triage-findings-before-fixing-them.md): Check each review finding against the code, decide fix now, skip or backlog with a one-line reason, and end with the smallest useful follow-up. (218, procedure, universal, 1 repo, draft)
 - [Verify a finding before reporting or fixing it](atoms/review/verify-a-finding-before-reporting-or-fixing-it.md): Treat a review finding as a hypothesis: read the code around it, look for a guard that already handles it, and reproduce it before fixing it. (219, rule, universal, 3 repos, draft)
 
 ## rust
@@ -311,10 +331,8 @@ Written by `check_library.py`. Do not edit by hand.
 - [Refuse writes into a read-only folder](atoms/safety/refuse-writes-to-read-only-paths.md): A pre-tool hook on Write and Edit that refuses any file whose resolved path lies under a folder declared read-only. (243, guard, stack, claude-code, 2 repos, draft)
 - [Scan files from CI before they enter the repo](atoms/safety/scan-ci-output-before-it-enters-the-repo.md): Before applying files a CI run produced, refuse any that hold the runner's paths, host name or account; apply without staging. (244, guard, universal, 1 repo, draft)
 - [Scan release artifacts before publishing them](atoms/safety/scan-release-artifacts-before-publishing.md): Build the release files as a candidate that publishes nothing, then scan each for private paths and license problems before the tag is pushed. (245, rule, universal, 1 repo, draft)
-- [Scan the diff and the staged paths for secrets before finishing](atoms/safety/scan-the-diff-for-secrets-before-committing.md): Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all. (246, procedure, universal, 1 repo, draft)
 - [Scan tracked files for private paths](atoms/safety/scan-tracked-files-for-private-paths.md): A script that flags local paths, home folders, temp folders and network shares in tracked files; run it on every change. (247, guard, universal, 1 repo, draft)
 - [Try writing commands on a clone of the live data first](atoms/safety/try-writing-commands-on-a-clone-first.md): While finding out whether a command that writes does the right thing, run it on a clone of the live data; ask before the result goes into the real one. (248, rule, universal, 1 repo, draft)
-- [Verify the backup on disk before a production change](atoms/safety/verify-the-backup-on-disk-before-a-production-change.md): Before a risky production change, run the backup yourself, check the files exist and are not empty, then compare row counts after the change. (249, procedure, universal, 2 repos, draft)
 
 ## sourcing
 
@@ -342,7 +360,6 @@ Written by `check_library.py`. Do not edit by hand.
 ### testing/browser
 
 - [An automated accessibility check in component and page tests](atoms/testing/browser/axe-check-in-component-and-page-tests.md): Every new component or page test runs an axe scan on the loaded state and the right root; a disabled rule carries a TODO that says what to fix. (269, guard, stack, react, 1 repo, draft)
-- [Compare a branch with its base on screen](atoms/testing/browser/compare-a-branch-with-its-base-on-screen.md): Find the screens a branch affects, run the base version beside the current one, and capture the same states in both for a before and after report. (273, procedure, stack, web, 1 repo, draft)
 - [Compare versions side by side, not by switching files in place](atoms/testing/browser/compare-versions-side-by-side-not-in-place.md): To compare old and new behavior, run the old version as a second instance with its own worktree and data; never swap files in the working tree. (274, rule, universal, 1 repo, draft)
 - [Find elements the way a user does](atoms/testing/browser/find-elements-the-way-a-user-does.md): UI tests find elements by role and name, then by label or text; a test id is the last resort, and CSS classes are never used. (284, rule, stack, web, 1 repo, draft)
 - [Look at every screenshot you cite](atoms/testing/browser/look-at-every-screenshot-you-cite.md): Capturing a screenshot is not verifying it; open and inspect each image before claiming states match or differ, and report what you saw. (297, rule, universal, 1 repo, draft)
@@ -386,7 +403,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Keep manual test scenarios mapped to the code they exercise](atoms/testing/manual/keep-manual-scenarios-mapped-to-code.md): Each manual scenario lists the paths it exercises and when it last ran; a script reports what is due, and the agent runs due scenarios. (294, rule, universal, 2 repos, draft)
 - [Manual checklists are a regression suite](atoms/testing/manual/manual-checklists-are-a-regression-suite.md): Never remove a manual checklist row because an automated test covers it; record that on the row. Change or remove it only when the feature changes. (298, rule, universal, 1 repo, draft)
 - [Record only the coverage actually run](atoms/testing/manual/record-only-the-coverage-actually-run.md): Mark a check as run only if you ran it; say what it covered, keep its real time, label simulated results, never call a partial pass full. (323, rule, universal, 2 repos, draft)
-- [Run the manual scenarios that are due](atoms/testing/manual/run-the-manual-scenarios-that-are-due.md): List the manual scenarios whose code changed since their last run, agree on a sample, drive each to its end, and record only what was covered. (331, procedure, universal, 2 repos, draft)
 
 ### testing/mocks-and-fixtures
 
@@ -431,7 +447,6 @@ Written by `check_library.py`. Do not edit by hand.
 
 ### testing/what-to-test
 
-- [Cover a change with the right tests](atoms/testing/what-to-test/cover-a-change-with-the-right-tests.md): For changed or selected code, find the existing tests, decide whether new ones are warranted, write them in the project's style, and run them. (278, procedure, universal, 1 repo, draft)
 - [A drift check reads both sides](atoms/testing/what-to-test/drift-checks-read-both-sides.md): When two layers must list the same ids, the check parses both real sources and compares them; a test that restates one side's list proves nothing. (281, guard, universal, 1 repo, draft)
 - [Keep a table from code to its tests](atoms/testing/what-to-test/keep-a-code-to-test-table.md): Maintain one table that says which tests cover which part of the code; use it to pick the tests to run, and update it when either side moves. (293, rule, universal, 1 repo, draft)
 - [New logic ships with its test, in the same pull request](atoms/testing/what-to-test/new-logic-ships-with-its-test.md): New or materially changed logic in the strict areas gets a unit test in the same pull request; elsewhere, add tests for real behavior changes only. (311, rule, universal, 3 repos, draft)
@@ -450,7 +465,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Property-based tests for pure code with a crisp invariant](atoms/testing/writing-tests/property-tests-for-crisp-invariants.md): A pure function with a clear invariant (round trip, aggregation, ordering) gets a property test; each shrunk failure is pinned as an example. (318, rule, universal, 3 repos, draft)
 - [Prove a new check can fail](atoms/testing/writing-tests/prove-a-new-check-can-fail.md): After writing a property, a visual comparison or another check, temporarily break the code it guards and confirm it fails, then restore the code. (319, rule, universal, 3 repos, draft)
 - [Prove the system is idle before asserting that nothing happened](atoms/testing/writing-tests/prove-idle-before-asserting-nothing-happened.md): Before asserting that something did not happen, wait until the system reports no pending work, or until a later marker event has arrived; never a sleep. (320, rule, universal, 1 repo, draft)
-- [Review the tests you changed](atoms/testing/writing-tests/review-the-tests-you-changed.md): After changing tests, mocks or fixtures, check them against the testing guide, look for slow ones, and rerun everything that uses them. (329, procedure, universal, 2 repos, draft)
 - [Test at the layer that can see the behavior](atoms/testing/writing-tests/test-at-the-layer-that-can-see-the-behavior.md): Behavior a simulated DOM cannot run (layout, scrolling, observers, focus traps) needs a real-browser test; a cosmetic style tweak needs no new one. (340, rule, stack, web, 1 repo, draft)
 - [Test each side of a compound condition](atoms/testing/writing-tests/test-each-side-of-a-compound-condition.md): For a condition such as `a && b`, add one case where only `a` holds and one where only `b` holds; otherwise swapping `&&` for `||` goes unnoticed. (342, rule, universal, 1 repo, draft)
 - [Test path checks on a real folder](atoms/testing/writing-tests/test-path-checks-on-a-real-folder.md): Test a guard against path traversal in a real temporary folder with real `..` paths and a symlink that leads out, not with a mocked file system. (345, rule, universal, 1 repo, draft)
@@ -484,7 +498,6 @@ Written by `check_library.py`. Do not edit by hand.
 
 - [A health check after each deploy](atoms/tooling/ci/health-check-after-a-deploy.md): The deploy job ends by fetching the live site: status 200, the app's root element in the page, and the deployed script free of the missing-settings error. (367, guard, stack, web, 1 repo, draft)
 - [Open pull requests through the gate script](atoms/tooling/ci/open-pull-requests-through-the-gate-script.md): Open pull requests with the project's wrapper, which runs the local integration gate first; never the bare create command. (377, rule, universal, 1 repo, draft)
-- [Read CI failures from the summary first](atoms/tooling/ci/read-ci-failures-from-the-summary-first.md): To find why a pull request fails, list its checks, read the posted failure summary, then the report files, and read raw logs only for what is left. (382, procedure, stack, github, 1 repo, draft)
 - [Verify that the built bundle holds its settings](atoms/tooling/ci/verify-the-bundle-holds-its-settings.md): After a frontend build, search the output: the text of the missing-settings error must be absent, and the expected backend host must be present. (399, guard, stack, web, 1 repo, draft)
 
 ### tooling/dependencies
@@ -515,7 +528,6 @@ Written by `check_library.py`. Do not edit by hand.
 
 - [Batch commands never wait for a person](atoms/tooling/shell/batch-commands-never-wait-for-a-person.md): When a command may run unattended, in CI, on a schedule or in an agent's shell, it asks nothing by default; questions and live views are options to turn on. (358, rule, universal, 1 repo, draft)
 - [Detach multi-hour jobs from the agent shell](atoms/tooling/shell/detach-multi-hour-jobs-from-the-agent-shell.md): Start a job that runs for hours in a session of its own (setsid) with a log the user can tail; never as the agent shell's background child. (361, rule, universal, 1 repo, draft)
-- [Drive an interactive terminal program through a pseudo-terminal](atoms/tooling/shell/drive-a-terminal-program-through-a-pty.md): To test a full-screen terminal program without a terminal, run it in a pty, answer its queries, send one key per write, and read a rendered screen. (362, procedure, stack, terminal, 1 repo, draft)
 - [Never leave the shell parked in another directory](atoms/tooling/shell/never-leave-the-shell-in-another-directory.md): Work in other trees with git -C, absolute paths or a subshell; a stray cd retargets every later relative command, the user's own included. (370, rule, universal, 1 repo, draft)
 - [Text with backslashes does not go through the shell](atoms/tooling/shell/no-backslash-text-through-the-shell.md): Write text that contains a backslash with the file tools or a script file, never in a heredoc, an inline script, sed or printf in the shell tool. (371, rule, stack, claude-code+bash, 1 repo, draft)
 - [No pipe on the left of && when the right side changes something](atoms/tooling/shell/no-pipe-before-and-and-when-the-next-step-mutates.md): In `a | tail && b`, && sees tail's exit status, so b runs even when a failed; never chain a mutating step after a pipeline that way. (372, rule, universal, 2 repos, draft)
@@ -573,7 +585,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Buttons state their type](atoms/web/interface/buttons-state-their-type.md): Write `type="button"` on every button that does not submit a form; without a type, a button inside a form submits it. (414, rule, stack, web, 1 repo, draft)
 - [Critique the design of a visible change](atoms/web/interface/critique-the-design-of-a-visible-change.md): After a visible change, run a design critique on its screenshot and report what was fixed and what was left, before calling the work done. (421, rule, universal, 1 repo, draft)
 - [Never build a sentence from translated pieces](atoms/web/interface/never-build-a-sentence-from-pieces.md): Translate a whole sentence as one message with named placeholders and plural forms; never join fragments or add an "s" in code. (436, rule, stack, web+i18n, 1 repo, draft)
-- [UI mockups are dated HTML files opened for the user](atoms/web/interface/ui-mockups-as-dated-html-files.md): Make UI mockups as date-prefixed HTML files, screenshot the full page, critique and fix, then offer to open them in the user's browser. (460, procedure, universal, 1 repo, draft)
 
 ### web/security
 
@@ -617,7 +628,6 @@ Written by `check_library.py`. Do not edit by hand.
 - [Do not change the dev tooling to fit the agent's mistakes](atoms/workflow/dont-change-dev-tooling-to-fit-agent-mistakes.md): When the agent misuses a developer script or the container config, it fixes how it calls them; it does not edit the scripts or config to make its call work. (470, rule, universal, 1 repo, draft)
 - [Do not unify parts of a product that differ on purpose](atoms/workflow/dont-unify-deliberate-differences.md): Where two surfaces deliberately behave differently, do not merge them or make one match the other without a product decision; verify each on its own. (471, rule, universal, 1 repo, draft)
 - [The review comes before the final long run](atoms/workflow/external-review-before-the-final-long-run.md): When the checks before a merge take hours, wait for the review and commit its fixes before starting them, so that they test the final code once. (472, rule, universal, 1 repo, draft)
-- [File the issue yourself, after searching for duplicates](atoms/workflow/file-the-issue-yourself-after-a-duplicate-search.md): Asked to file text as an issue, search open and closed issues, settle the repo, then create it with the command-line tool and report the link. (473, procedure, stack, github, 1 repo, draft)
 - [Files may change while you work](atoms/workflow/files-may-change-while-you-work.md): The user or another session may edit files during your work; keep going, reread before you edit, and mention it only when it affects what you are doing. (474, rule, universal, 1 repo, draft)
 - [Finish the requested batch, not a convenient slice of it](atoms/workflow/finish-the-batch-not-a-slice.md): When asked for the next step of a plan, do the whole next batch with its acceptance checks; do not hand back after one helper or test. (475, rule, universal, 1 repo, draft)
 - [Fix a regression forward; ask before a broad rollback](atoms/workflow/fix-forward-ask-before-rollback.md): When an authorized change causes a regression, fix it while keeping the new implementation; ask before reverting large parts of the change. (476, rule, universal, 1 repo, draft)
@@ -720,8 +730,8 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 ### github
 
-- [Read CI failures from the summary first](atoms/tooling/ci/read-ci-failures-from-the-summary-first.md) (tooling)
-- [File the issue yourself, after searching for duplicates](atoms/workflow/file-the-issue-yourself-after-a-duplicate-search.md) (workflow)
+- [File the issue yourself, after searching for duplicates](commands/file-issue.md) (commands)
+- [Read CI failures from the summary first](skills/read-ci-failures.md) (skills)
 
 ### github-actions
 
@@ -849,7 +859,7 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 ### terminal
 
-- [Drive an interactive terminal program through a pseudo-terminal](atoms/tooling/shell/drive-a-terminal-program-through-a-pty.md) (tooling)
+- [Drive an interactive terminal program through a pseudo-terminal](skills/drive-tui.md) (skills)
 
 ### typescript
 
@@ -871,8 +881,8 @@ The atoms that need a certain language, OS, tool or kind of project, by each val
 
 ### web
 
+- [Compare a branch with its base on screen](commands/compare-ui.md) (commands)
 - [Ask the server who the user is before sensitive work](atoms/supabase/ask-the-server-who-the-user-is-before-sensitive-work.md) (supabase)
-- [Compare a branch with its base on screen](atoms/testing/browser/compare-a-branch-with-its-base-on-screen.md) (testing)
 - [Find elements the way a user does](atoms/testing/browser/find-elements-the-way-a-user-does.md) (testing)
 - [Offer the user a signed-in view of the change](atoms/testing/browser/offer-a-signed-in-view-of-the-change.md) (testing)
 - [Prepare browser tests through the API](atoms/testing/browser/prepare-browser-tests-through-the-api.md) (testing)

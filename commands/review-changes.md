@@ -1,12 +1,12 @@
 ---
 number: 216
-id: review/review-the-sessions-own-changes
+id: commands/review-changes
 title: Review the session's own changes
-kind: procedure
+kind: command
 summary: At the end of a session, reread the whole diff for bugs, lost functionality and leftovers, run type check, lint and format, and report with a verdict.
 scope: universal
 applies_to: []
-tags: [regressions, diffs, lint]
+tags: [review, regressions, diffs, lint]
 params: {}
 requires: []
 conflicts: []

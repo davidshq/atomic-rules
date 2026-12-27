@@ -26,7 +26,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursor/rules/GENERAL.md, "If you are finding a specific portion of code difficult to understand" | new | workflow/say-when-code-is-hard-to-work-with |  |
-| .cursor/rules/GENERAL.md, "Review your code for errors" | merged | review/review-the-sessions-own-changes |  |
+| .cursor/rules/GENERAL.md, "Review your code for errors" | merged | commands/review-changes |  |
 | .cursor/rules/GENERAL.md, "Create tests when you write new code" | merged | testing/new-logic-ships-with-its-test |  |
 | .cursor/rules/GENERAL.md, first bullet | merged | workflow/no-unrequested-hardening |  |
 | .cursor/rules/GENERAL.md, last bullet | merged | workflow/preserve-behavior-unless-authorized |  |

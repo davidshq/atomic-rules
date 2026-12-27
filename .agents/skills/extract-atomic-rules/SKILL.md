@@ -18,6 +18,8 @@ it. The steps below spend most of their words there.
 ```
 atoms/<domain>/<slug>.md      one atom each, in some domains one folder deeper, in a group
                               (format: references/atom-format.md)
+commands/<slug>.md            steps the user starts by name
+skills/<slug>.md              steps the agent starts itself
 sources/<owner>--<repo>.md    one report per repo: what was read, and what became of each rule
 INDEX.md                      written by scripts/check_library.py
 ```
@@ -138,7 +140,7 @@ The reason and the incident are worth more than the rule's wording. A rule with 
 behind it ("a 24-minute run was proposed after a step that only moved code") tells an adopter
 whether their situation is the same. Carry it over, retold plainly.
 
-Then classify: `kind` (rule, guard, procedure, pattern) and `scope` (universal, stack, personal, repo),
+Then classify: `kind` (rule, guard, command, skill, pattern) and `scope` (universal, stack, personal, repo),
 as `references/atom-format.md` defines them.
 
 Last, look across the candidates for **patterns**: habits of arranging rules that no single rule
@@ -150,8 +152,8 @@ extraction in a session.
 
 ### 5. Check the library before writing
 
-For each candidate that survived, search the library: read `INDEX.md`, and grep `atoms/` for the key
-terms. Then:
+For each candidate that survived, search the library: read `INDEX.md`, and grep `atoms/`,
+`commands/` and `skills/` for the key terms. Then:
 
 - **Same decision, already an atom:** add an entry to its `## Sources`. If the new source has a better
   reason, an incident, or a useful qualification, work that into the atom. Do not add a second atom.

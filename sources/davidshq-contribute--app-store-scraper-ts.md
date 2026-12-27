@@ -47,8 +47,8 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | testing, no snapshot tests | new | testing/no-snapshots-of-live-responses |  |
 | testing, structure, naming, edge cases, assertions | skipped |  | general test style |
 | testing, no mandatory 100% coverage; no E2E framework | skipped |  | choices for one package |
-| skill pragmatic-rating | new | review/rate-each-item-for-priority | with mac-store-crawler |
-| skill review-changes | new | review/review-the-sessions-own-changes | with mac-ai |
+| skill pragmatic-rating | new | commands/prioritize | with mac-store-crawler |
+| skill review-changes | new | commands/review-changes | with mac-ai |
 | skill typescript-conventions, validation, numbers, URLs | new | code/validate-at-the-boundary, typescript/no-parseint-on-input |  |
 | skill typescript-conventions, != null; ensureArray | skipped |  | style; mac-store-crawler forbids `!= null` |
 | ci.yml, integration job; weekly-tests.yml | new | testing/live-api-tests-are-scheduled-and-do-not-block | guard |

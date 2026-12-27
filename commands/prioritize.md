@@ -1,12 +1,12 @@
 ---
 number: 214
-id: review/rate-each-item-for-priority
+id: commands/prioritize
 title: Rate each item of a document for priority
-kind: procedure
+kind: command
 summary: Go through a list of findings or recommendations as a pragmatic engineer and put a priority, with a short reason where useful, on each item's heading.
 scope: universal
 applies_to: []
-tags: [recommendations, triage, backlog]
+tags: [review, recommendations, triage, backlog]
 params: {}
 requires: []
 conflicts: []

@@ -1,17 +1,17 @@
 ---
 number: 249
-id: safety/verify-the-backup-on-disk-before-a-production-change
+id: skills/verify-backup
 title: Verify the backup on disk before a production change
-kind: procedure
+kind: skill
 summary: Before a risky production change, run the backup yourself, check the files exist and are not empty, then compare row counts after the change.
 scope: universal
 applies_to: []
-tags: [backup, production, verification]
+tags: [safety, backup, production, verification]
 params: {}
 requires: []
 conflicts: []
 related:
-  - database/promote-a-schema-change-to-production
+  - commands/promote-schema
   - safety/promote-only-a-tip-ci-passed
 enforced_by: []
 status: draft

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - safety/no-secrets-get-committed
-  - safety/scan-the-diff-for-secrets-before-committing
+  - skills/scan-for-secrets
   - tooling/versioned-pre-commit-hook-installed-by-setup
   - testing/prove-a-new-check-can-fail
   - meta/guard-messages-say-what-to-do-instead

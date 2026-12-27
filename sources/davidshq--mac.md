@@ -192,9 +192,9 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/rules/project-local-standards.mdc, Database Changes | new | database/write-and-check-a-migration | also from davidshq/tasks-api |
-| .cursor/skills/update-doc/SKILL.md, whole skill | new | docs/bring-a-document-up-to-date | also from davidshq/mac-ai, davidshq/mac-store-crawler |
-| .cursor/skills/chat-lessons/SKILL.md, whole skill | new | docs/record-the-lessons-of-a-session | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| .cursor/rules/project-local-standards.mdc, Database Changes | new | skills/write-migration | also from davidshq/tasks-api |
+| .cursor/skills/update-doc/SKILL.md, whole skill | new | commands/update-doc | also from davidshq/mac-ai, davidshq/mac-store-crawler |
+| .cursor/skills/chat-lessons/SKILL.md, whole skill | new | commands/lessons-learned | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .cursor/skills/deployment/SKILL.md, Local Testing Before Deployment; Deployment Checklist | new | testing/try-the-production-build-before-deploying |  |
 | .cursor/skills/deployment/SKILL.md, SPA Routing; Page Not Found Errors | new | web/spa-fallback |  |
 | .cursor/rules/security-local-standards.mdc, Protected routes | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac-ai |

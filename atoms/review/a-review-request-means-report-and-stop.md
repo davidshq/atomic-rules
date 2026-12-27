@@ -34,7 +34,7 @@ worth acting on.
 
 ## Notes
 
-A command that is defined to fix what it finds, such as `review/review-the-sessions-own-changes`, is
+A command that is defined to fix what it finds, such as `commands/review-changes`, is
 the user asking for the fixes. This rule covers a plain request for a review.
 
 ## In other rule sets

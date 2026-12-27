@@ -11,10 +11,10 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - skills/verify-backup
   - code/send-only-the-fields-you-own
   - safety/a-yes-covers-one-action
-  - database/promote-a-schema-change-to-production
+  - commands/promote-schema
 enforced_by: []
 status: draft
 ---

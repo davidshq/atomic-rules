@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - supabase/row-level-security-on-every-exposed-table
-  - database/find-every-function-that-checks-a-rule
+  - skills/find-rule-checks
 enforced_by: []
 status: draft
 ---

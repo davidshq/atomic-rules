@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - safety/check-other-sessions-before-resetting-shared-state
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - skills/verify-backup
 enforced_by: []
 status: draft
 ---

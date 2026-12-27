@@ -126,7 +126,7 @@ to build directly. That generalizes to `workflow/design-docs-only-for-open-quest
 
 Source, `.claude/skills/release/SKILL.md`, eight ordered sections for a merge into `main`.
 
-Most steps name this project's files. Do not make one `procedure` atom out of the whole skill: it
+Most steps name this project's files. Do not make one `command` or `skill` atom out of the whole skill: it
 would be a template nobody can adopt. Take the steps that carry a lesson:
 
 - "Ask which version the merge brings, first, before anything else", with its incident (a version

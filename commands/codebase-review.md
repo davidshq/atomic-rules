@@ -1,12 +1,12 @@
 ---
 number: 210
-id: review/check-the-whole-codebase-and-its-direction
+id: commands/codebase-review
 title: Review the whole codebase and its direction
-kind: procedure
+kind: command
 summary: On request, review the entire codebase for real problems, compare the documents with reality, and write one dated, prioritized report.
 scope: universal
 applies_to: []
-tags: [codebase-review, technical-debt]
+tags: [review, codebase-review, technical-debt]
 params:
   report_folder: where review reports are kept
 requires: []

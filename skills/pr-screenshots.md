@@ -1,12 +1,12 @@
 ---
 number: 213
-id: review/pr-screenshots-for-visible-changes
+id: skills/pr-screenshots
 title: A pull request that changes what users see carries screenshots
-kind: procedure
+kind: skill
 summary: For a visible change, capture before/after pairs against the merge-base, put them in the pull request without committing images, or state "No UI changes".
 scope: universal
 applies_to: []
-tags: [pull-requests, screenshots, ui]
+tags: [review, pull-requests, screenshots, ui]
 params:
   capture_dir: where captures are saved
 requires: []

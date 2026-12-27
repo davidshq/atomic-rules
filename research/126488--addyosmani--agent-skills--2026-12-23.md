@@ -23,7 +23,7 @@ handbook for engineers.
 | Touch only what you are asked to | [keep diffs small](../atoms/writing/smallest-diff-no-churn.md) |
 | Hold a measured number and do not let it fall | [ratchet a convention with a baseline](../atoms/tooling/lint-and-gates/lint-ratchet-with-a-per-file-baseline.md) |
 | Each exception has a reason, an owner and an end date | [every exception carries its reason](../atoms/code/readability/every-exception-carries-its-reason.md) |
-| Add, move over, then remove a column | [promote a schema change to production](../atoms/database/promote-a-schema-change-to-production.md) |
+| Add, move over, then remove a column | [promote a schema change to production](../commands/promote-schema.md) |
 | Start a new session from files, not from chat | [start each session from the status file](../atoms/workflow/start-each-session-from-the-status-file.md) |
 
 ## Where it differs

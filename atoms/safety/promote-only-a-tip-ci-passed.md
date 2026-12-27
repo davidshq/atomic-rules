@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/promote-a-schema-change-to-production
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - commands/promote-schema
+  - skills/verify-backup
 enforced_by:
   - safety/deploy-only-the-commit-ci-passed
 status: draft

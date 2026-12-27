@@ -41,7 +41,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursorrules, sixth bullet | merged | code/no-new-uses-of-deprecated-apis |  |
 | .cursorrules, fourth and fifth bullets | merged | docs/keep-a-lessons-file |  |
 | .cursor/commands/commit-message.md, first line | merged | git/commit-only-on-an-explicit-request |  |
-| .cursor/commands/review-code.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .cursor/commands/review-code.md, whole command | merged | commands/review-changes |  |
 | .cursorrules, first bullet | merged | writing/use-todays-date-from-the-system |  |
 | .cursorrules, keep dependencies current; follow best practices | skipped | | too general to act on |
 | .cursorrules, lint, format, add tests on critical paths | skipped | | covered by existing atoms |
@@ -80,6 +80,6 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/commit-message.md, first line | new | git/draft-a-commit-message-from-the-staged-changes | also from davidshq/tasks-api |
-| .cursor/commands/commit-message.md, second line | new | git/prepare-the-staged-changes-for-a-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, o19s/hello-ltr |
+| .cursor/commands/commit-message.md, first line | new | commands/commit-message | also from davidshq/tasks-api |
+| .cursor/commands/commit-message.md, second line | new | commands/prep-for-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, o19s/hello-ltr |
 | review-code command | skipped |  | covered by the review atoms, which already cite it |

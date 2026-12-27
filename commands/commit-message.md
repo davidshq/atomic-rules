@@ -1,12 +1,12 @@
 ---
 number: 143
-id: git/draft-a-commit-message-from-the-staged-changes
+id: commands/commit-message
 title: Draft a commit message from the staged changes
-kind: procedure
+kind: command
 summary: On request, read the staged diff and the recent log, stop at anything secret, and hand over a commit message as text without committing.
 scope: universal
 applies_to: []
-tags: [commit-messages]
+tags: [git, commit-messages]
 params: {}
 requires: []
 conflicts: []
@@ -14,7 +14,7 @@ related:
   - git/read-the-diff-before-describing-it
   - git/commit-only-on-an-explicit-request
   - writing/commit-messages-say-what-and-why
-  - git/prepare-the-staged-changes-for-a-commit
+  - commands/prep-for-commit
 enforced_by: []
 status: draft
 ---

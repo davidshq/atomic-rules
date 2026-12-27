@@ -12,9 +12,9 @@ requires: []
 conflicts: []
 related:
   - testing/look-at-every-screenshot-you-cite
-  - review/pr-screenshots-for-visible-changes
+  - skills/pr-screenshots
   - web/check-rendered-visibility-not-presence
-  - web/ui-mockups-as-dated-html-files
+  - skills/ui-mockups
   - web/critique-the-design-of-a-visible-change
   - testing/offer-a-signed-in-view-of-the-change
 enforced_by: []

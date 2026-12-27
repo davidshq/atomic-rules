@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/promote-a-schema-change-to-production
+  - commands/promote-schema
   - postgres/one-lock-target-per-migration-file
 enforced_by: []
 status: draft

@@ -1,19 +1,19 @@
 ---
 number: 109
-id: database/promote-a-schema-change-to-production
+id: commands/promote-schema
 title: Promote a schema change to production
-kind: procedure
+kind: command
 summary: Back up and verify, state what each migration does to existing rows, push only the commit CI passed, then compare the live counts with the backup.
 scope: universal
 applies_to: []
-tags: [migrations, deployment, backup, data-loss]
+tags: [database, migrations, deployment, backup, data-loss]
 params:
   backup_command: the command that backs up the production database
   push_command: the command that applies migrations to production, with a dry run by default
 requires: []
 conflicts: []
 related:
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - skills/verify-backup
   - safety/promote-only-a-tip-ci-passed
   - safety/change-one-production-setting-not-the-whole-config
   - tooling/gate-on-an-allowlist-of-expected-findings
@@ -89,7 +89,7 @@ atom, which gave step 2 its details.
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](../../research/126488--addyosmani--agent-skills--2026-12-23.md)
+- [addyosmani/agent-skills](../research/126488--addyosmani--agent-skills--2026-12-23.md)
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/sql.md#L4) (part)
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/data-migration-reviewer.md#L54) (part)
 

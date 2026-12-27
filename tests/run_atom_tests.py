@@ -67,10 +67,22 @@ def atom_of(name):
     return json.loads((folder_of(name) / "source.json").read_text())["atom"]
 
 
-def file_of(atom):
-    """The atom's file. It may be in a group folder, which the id does not name."""
+def find_file(atom):
+    """The atom's file, or None. It may be in a group folder, which the id does not name."""
     domain, slug = atom.split("/")
-    return next((LIBRARY / "atoms" / domain).rglob(f"{slug}.md"))
+    folder = LIBRARY / domain if domain in ("commands", "skills") else LIBRARY / "atoms" / domain
+    return next(folder.rglob(f"{slug}.md"), None)
+
+
+def file_of(atom):
+    """The atom's file, which must exist."""
+    return find_file(atom) or sys.exit(f"no atom {atom}")
+
+
+def id_at(path):
+    """The id of the atom whose file is at this path in the library."""
+    parts = path.parts[1:] if path.parts[0] == "atoms" else path.parts
+    return f"{parts[0]}/{path.stem}"
 
 
 def current_file(atom):
@@ -79,16 +91,17 @@ def current_file(atom):
     while atom not in seen:
         seen.add(atom)
         domain, slug = atom.split("/")
-        found = next((LIBRARY / "atoms" / domain).rglob(f"{slug}.md"), None)
+        found = find_file(atom)
         if found:
             return found
-        commit = git(LIBRARY, "log", "-1", "--format=%H", "--", f":(glob)atoms/{domain}/**/{slug}.md").strip()
+        places = [f":(glob)atoms/{domain}/**/{slug}.md", f":(glob){domain}/{slug}.md"]
+        commit = git(LIBRARY, "log", "-1", "--format=%H", "--", *places).strip()
         if not commit:
             return None
         for line in git(LIBRARY, "show", "-M", "--diff-filter=R", "--name-status", "--format=", commit).splitlines():
             old, new = (pathlib.PurePosixPath(path) for path in line.split("\t")[1:])
-            if old.parts[:2] == ("atoms", domain) and old.name == f"{slug}.md":
-                atom = f"{new.parts[1]}/{new.stem}"
+            if id_at(old) == f"{domain}/{slug}" and new.parts[0] in ("atoms", "commands", "skills"):
+                atom = id_at(new)
     return None
 
 
@@ -99,14 +112,14 @@ def fix_links():
     def fixed(match):
         """The link to the atom's present file, or the link as it was when there is none."""
         path = pathlib.PurePosixPath(match[1])
-        file = current_file(f"{path.parts[0]}/{path.stem}")
+        file = current_file(id_at(path))
         if not file:
             gone.add(match[1])
             return match[0]
         return f"](../{file.relative_to(LIBRARY).as_posix()})"
 
     before = RESULTS.read_text()
-    after = re.sub(r"\]\(\.\./atoms/([^)]+\.md)\)", fixed, before)
+    after = re.sub(r"\]\(\.\./((?:atoms|commands|skills)/[^)]+\.md)\)", fixed, before)
     if after != before:
         RESULTS.write_text(after)
     print(f"{sum(a != b for a, b in zip(before.splitlines(), after.splitlines()))} rows changed")

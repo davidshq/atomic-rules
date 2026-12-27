@@ -31,7 +31,7 @@ action, and a body with specifics can be found by searching.
 ## Notes
 
 Changed in review (2026-12-23), on the library owner's decision: a subject of at most about 72
-characters, as in `git/draft-a-commit-message-from-the-staged-changes`. The source says about 50.
+characters, as in `commands/commit-message`. The source says about 50.
 
 ## Further reading
 

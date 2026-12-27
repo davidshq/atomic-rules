@@ -1,12 +1,12 @@
 ---
 number: 114
-id: docs/bring-a-document-up-to-date
+id: commands/update-doc
 title: Bring a document up to date with the code
-kind: procedure
+kind: command
 summary: Given a document, check each claim in it against the code, fix what is wrong or missing, keep the facts that still hold, and report the changes.
 scope: universal
 applies_to: []
-tags: [drift, documentation]
+tags: [docs, drift, documentation]
 params: {}
 requires: []
 conflicts: []

@@ -1,19 +1,19 @@
 ---
 number: 329
-id: testing/review-the-tests-you-changed
+id: commands/review-tests
 title: Review the tests you changed
-kind: procedure
+kind: command
 summary: After changing tests, mocks or fixtures, check them against the testing guide, look for slow ones, and rerun everything that uses them.
 scope: universal
 applies_to: []
-tags: [mocks, fixtures]
+tags: [testing, mocks, fixtures]
 params:
   testing_guide: the project's guide to writing tests
 requires: []
 conflicts: []
 related:
-  - review/review-the-sessions-own-changes
-  - testing/cover-a-change-with-the-right-tests
+  - commands/review-changes
+  - commands/add-tests
   - testing/mocks-match-the-real-shape
   - testing/never-weaken-a-check-to-make-it-pass
   - testing/mark-slow-tests-and-leave-them-out-of-quick-runs

@@ -33,7 +33,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | hooks/pre-push, whole file; hooks/README.md, whole file | new | safety/a-pre-push-hook-scans-for-secrets |  |
 | osc/hello-ltr/.cursor/commands/prepare-for-commit.md, first bullet | merged | docs/changelog-entry-ships-with-the-change |  |
 | osc/hello-ltr/.cursor/commands/review-code-changes.md, "Did you learn any important lessons" | merged | docs/keep-a-lessons-file |  |
-| osc/hello-ltr/.cursor/commands/review-code-changes.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| osc/hello-ltr/.cursor/commands/review-code-changes.md, whole command | merged | commands/review-changes |  |
 | hooks/README.md, Verifying it works | merged | testing/prove-a-new-check-can-fail |  |
 | osc/hello-ltr/.cursor/commands/prepare-for-commit.md, bullets on the version | merged | workflow/suggest-a-version-bump-but-ask |  |
 | osc/hello-ltr/.cursor/commands/prepare-for-commit.md, decision records and commit message | skipped | | covered by docs/keep-a-dated-decision-log and writing/commit-messages-say-what-and-why |

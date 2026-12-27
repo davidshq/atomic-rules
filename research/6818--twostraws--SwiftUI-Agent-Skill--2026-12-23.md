@@ -20,7 +20,7 @@ models learned from years of old Swift code, and keep writing it.
 |---|---|
 | Current APIs in place of old ones | [no new uses of deprecated APIs](../atoms/code/refactoring/no-new-uses-of-deprecated-apis.md) |
 | Do not invent problems; skip files that are clean | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| Modernizing is offered, not done unasked | [suggest refactorings and let the user pick](../atoms/code/refactoring/suggest-refactorings-and-let-the-user-pick.md) |
+| Modernizing is offered, not done unasked | [suggest refactorings and let the user pick](../commands/suggest-refactorings.md) |
 | Split large views into files | [extract when responsibilities pile up](../atoms/code/design/single-responsibility.md) |
 
 ## Where it differs

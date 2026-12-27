@@ -52,7 +52,7 @@ fresh clone rewrites that time with no content change, so a walked scenario can 
 tools that preserve timestamps can hide changes.
 
 Changed in review (2026-12-23), not in the sources: the sample when many scenarios are due, to agree with
-`testing/run-the-manual-scenarios-that-are-due`.
+`commands/manual-test`.
 
 ## Sources
 

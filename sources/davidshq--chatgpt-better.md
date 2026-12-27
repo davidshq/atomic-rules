@@ -25,7 +25,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursorrules, "If tests involve hitting an actual website" | new | testing/no-snapshots-of-live-responses | first filed as an atom of its own, merged 2026-12-26 |
-| .cursorrules, last bullet | merged | review/review-the-sessions-own-changes |  |
+| .cursorrules, last bullet | merged | commands/review-changes |  |
 | .cursorrules, first bullet | merged | writing/use-todays-date-from-the-system |  |
 | .cursorrules, follow the guides, write JSDoc | skipped | | pointers and general advice |
 | .cursorrules, choice of test runners | skipped | | project stack |

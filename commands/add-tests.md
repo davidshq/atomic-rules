@@ -1,12 +1,12 @@
 ---
 number: 278
-id: testing/cover-a-change-with-the-right-tests
+id: commands/add-tests
 title: Cover a change with the right tests
-kind: procedure
+kind: command
 summary: For changed or selected code, find the existing tests, decide whether new ones are warranted, write them in the project's style, and run them.
 scope: universal
 applies_to: []
-tags: [coverage, regressions]
+tags: [testing, coverage, regressions]
 params: {}
 requires: []
 conflicts: []
@@ -15,7 +15,7 @@ related:
   - testing/test-at-the-layer-that-can-see-the-behavior
   - testing/update-every-test-of-changed-behavior
   - testing/regression-test
-  - testing/review-the-tests-you-changed
+  - commands/review-tests
 enforced_by: []
 status: draft
 ---

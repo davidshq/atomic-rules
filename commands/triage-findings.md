@@ -1,18 +1,18 @@
 ---
 number: 218
-id: review/triage-findings-before-fixing-them
+id: commands/triage-findings
 title: Triage a list of findings before fixing any
-kind: procedure
+kind: command
 summary: Check each review finding against the code, decide fix now, skip or backlog with a one-line reason, and end with the smallest useful follow-up.
 scope: universal
 applies_to: []
-tags: [triage, findings]
+tags: [review, triage, findings]
 params: {}
 requires: []
 conflicts: []
 related:
   - review/verify-a-finding-before-reporting-or-fixing-it
-  - review/rate-each-item-for-priority
+  - commands/prioritize
   - review/a-review-request-means-report-and-stop
   - docs/keep-a-not-doing-list
 enforced_by: []

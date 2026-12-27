@@ -1,12 +1,12 @@
 ---
 number: 331
-id: testing/run-the-manual-scenarios-that-are-due
+id: commands/manual-test
 title: Run the manual scenarios that are due
-kind: procedure
+kind: command
 summary: List the manual scenarios whose code changed since their last run, agree on a sample, drive each to its end, and record only what was covered.
 scope: universal
 applies_to: []
-tags: [manual-testing, tracking]
+tags: [testing, manual-testing, tracking]
 params:
   status_command: the command that lists the scenarios that are due
   tracking_file: the file that records when each scenario was last run

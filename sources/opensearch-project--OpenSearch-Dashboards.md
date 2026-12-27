@@ -34,7 +34,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md, Analyzing CI Failures for a PR | new | tooling/read-ci-failures-from-the-summary-first |  |
+| CLAUDE.md, Analyzing CI Failures for a PR | new | skills/read-ci-failures |  |
 | CLAUDE.md, Testing Conventions, "Selenium is legacy" | merged | code/no-new-uses-of-deprecated-apis |  |
 | CLAUDE.md, Core API Changes | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
 | CLAUDE.md, commands, architecture, plugin structure | skipped | | facts about one codebase |

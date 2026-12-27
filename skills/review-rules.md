@@ -1,12 +1,12 @@
 ---
 number: 175
-id: meta/review-the-rules-and-dependencies-periodically
+id: skills/review-rules
 title: Review the rules and the dependencies periodically
-kind: procedure
+kind: skill
 summary: On a schedule, check that rules, commands and docs still match the codebase, and that dependencies are current and safe to update.
 scope: universal
 applies_to: []
-tags: [maintenance, dependencies, drift]
+tags: [meta, maintenance, dependencies, drift]
 params:
   interval: how often the review runs
 requires: []

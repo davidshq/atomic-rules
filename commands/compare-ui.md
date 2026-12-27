@@ -1,12 +1,12 @@
 ---
 number: 273
-id: testing/compare-a-branch-with-its-base-on-screen
+id: commands/compare-ui
 title: Compare a branch with its base on screen
-kind: procedure
+kind: command
 summary: Find the screens a branch affects, run the base version beside the current one, and capture the same states in both for a before and after report.
 scope: stack
 applies_to: [web]
-tags: [screenshots, visual-regression]
+tags: [testing, screenshots, visual-regression]
 params:
   baseline_command: the command that starts the old version as a second instance on its own port
 requires: []
@@ -16,7 +16,7 @@ related:
   - testing/match-state-before-comparing-screenshots
   - testing/look-at-every-screenshot-you-cite
   - testing/keep-manual-scenarios-mapped-to-code
-  - review/pr-screenshots-for-visible-changes
+  - skills/pr-screenshots
   - safety/check-other-sessions-before-resetting-shared-state
 enforced_by: []
 status: draft

@@ -42,8 +42,8 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .github/copilot-instructions.md, Important Gotchas, item 1; Project Overview, Key Constraint | new | web/extension-workers-keep-no-state-in-memory |  |
 | .cursor/rules/markdown-tables.mdc, whole rule | new | writing/short-separator-rows-in-markdown-tables |  |
 | .cursor/rules/prettier-eslint.mdc, opening paragraph | merged | code/style-from-config-then-guidelines-then-code |  |
-| .cursor/commands/pragverify.md, Decision framework; Output format | merged | review/rate-each-item-for-priority |  |
-| .cursor/commands/review-code.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .cursor/commands/pragverify.md, Decision framework; Output format | merged | commands/prioritize |  |
+| .cursor/commands/review-code.md, whole command | merged | commands/review-changes |  |
 | .cursor/rules/playwright-e2e.mdc, Fail fast; When tests fail | merged | testing/fix-failing-tests-one-at-a-time |  |
 | .cursor/rules/playwright-e2e.mdc, Speed | merged | testing/wait-on-state-and-freeze-the-clock |  |
 | .cursor/rules/prettier-eslint.mdc, After editing | merged | tooling/format-only-the-paths-you-edited |  |
@@ -78,6 +78,6 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/pragverify.md, whole command | new | review/triage-findings-before-fixing-them |  |
-| .cursor/commands/review-for-tests.md, whole command | new | testing/review-the-tests-you-changed | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| .cursor/commands/pragverify.md, whole command | new | commands/triage-findings |  |
+| .cursor/commands/review-for-tests.md, whole command | new | commands/review-tests | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | review-code command | skipped |  | covered by the review atoms, which already cite it |

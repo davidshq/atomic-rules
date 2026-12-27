@@ -13,7 +13,7 @@ conflicts: []
 related:
   - workflow/two-fix-rounds-then-rethink
   - workflow/ask-before-structural-churn
-  - code/suggest-refactorings-and-let-the-user-pick
+  - commands/suggest-refactorings
 enforced_by: []
 status: draft
 ---

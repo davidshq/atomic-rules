@@ -1,19 +1,19 @@
 ---
 number: 209
-id: review/audit-the-code-against-the-documented-patterns
+id: commands/check-patterns
 title: Audit the code against the documented patterns
-kind: procedure
+kind: command
 summary: On request, check every source file against the project's written patterns and lessons, and report each deviation with its place and its harm.
 scope: universal
 applies_to: []
-tags: [codebase-review, conventions]
+tags: [review, codebase-review, conventions]
 params:
   pattern_documents: the documents that hold the project's code patterns and lessons
   report_file: where the audit report is written
 requires: []
 conflicts: []
 related:
-  - review/check-the-whole-codebase-and-its-direction
+  - commands/codebase-review
   - docs/keep-a-lessons-file
   - meta/enforce-a-rule-that-text-did-not-hold
   - review/keep-a-list-of-accepted-risks
@@ -53,7 +53,7 @@ and the lint rule.
 ## In other rule sets
 
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/project-standards-reviewer.md#L3)
-- [palkan/layered-rails-skills](../../research/488--palkan--layered-rails-skills--2026-12-23.md)
+- [palkan/layered-rails-skills](../research/488--palkan--layered-rails-skills--2026-12-23.md)
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/specs/opsx-verify-skill/spec.md#L162) (part)
 
 ## Sources

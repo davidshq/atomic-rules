@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/find-every-function-that-checks-a-rule
+  - skills/find-rule-checks
   - testing/prove-a-new-check-can-fail
 enforced_by: []
 status: draft

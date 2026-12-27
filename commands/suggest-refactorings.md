@@ -1,12 +1,12 @@
 ---
 number: 90
-id: code/suggest-refactorings-and-let-the-user-pick
+id: commands/suggest-refactorings
 title: Suggest refactorings and let the user pick
-kind: procedure
+kind: command
 summary: Asked to refactor, first list the few changes with a clear benefit, each with before and after, and change nothing until the user has chosen.
 scope: universal
 applies_to: []
-tags: [refactoring]
+tags: [code, refactoring]
 params: {}
 requires: []
 conflicts: []
@@ -52,7 +52,7 @@ Added here, not in the source: the tests in step 3, and running them after each 
 
 ## In other rule sets
 
-- [twostraws/SwiftUI-Agent-Skill](../../../research/6818--twostraws--SwiftUI-Agent-Skill--2026-12-23.md)
+- [twostraws/SwiftUI-Agent-Skill](../research/6818--twostraws--SwiftUI-Agent-Skill--2026-12-23.md)
 
 ## Sources
 

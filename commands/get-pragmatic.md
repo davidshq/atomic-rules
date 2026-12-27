@@ -1,12 +1,12 @@
 ---
 number: 208
-id: review/ask-whether-it-is-worth-doing
+id: commands/get-pragmatic
 title: Ask whether it is worth doing
-kind: procedure
+kind: command
 summary: 'Give a pragmatic engineer''s verdict on a plan or a change: does it make sense, is it worth the time, and is there a simpler way.'
 scope: universal
 applies_to: []
-tags: [scope, recommendations]
+tags: [review, scope, recommendations]
 params: {}
 requires: []
 conflicts: []
@@ -14,7 +14,7 @@ related:
   - review/ask-for-premises-before-judging
   - code/yagni
   - workflow/weigh-build-refuse-wait-and-reuse-equally
-  - review/rate-each-item-for-priority
+  - commands/prioritize
   - review/role-played-review-panel
 enforced_by: []
 status: draft

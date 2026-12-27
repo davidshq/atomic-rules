@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - database/migrations-harden-when-another-database-runs-them
-  - database/find-every-function-that-checks-a-rule
+  - skills/find-rule-checks
   - testing/drift-checks-read-both-sides
   - docs/never-hand-edit-generated-files
 enforced_by: []

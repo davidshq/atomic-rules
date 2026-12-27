@@ -1,12 +1,12 @@
 ---
 number: 246
-id: safety/scan-the-diff-for-secrets-before-committing
+id: skills/scan-for-secrets
 title: Scan the diff and the staged paths for secrets before finishing
-kind: procedure
+kind: skill
 summary: Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all.
 scope: universal
 applies_to: []
-tags: [secrets, git, security]
+tags: [safety, secrets, git, security]
 params:
   secret_pattern: the regex of key prefixes and assignments the project scans for
 requires: []

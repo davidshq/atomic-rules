@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - review/check-the-whole-codebase-and-its-direction
+  - commands/codebase-review
   - review/verify-a-finding-before-reporting-or-fixing-it
 enforced_by: []
 status: draft

@@ -59,7 +59,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 4, Remove Debug Code, Don't Just Comment It | new | code/remove-debug-code-do-not-comment-it-out |  |
 | .cursor/rules/code-patterns.mdc, first bullet; CLAUDE.md, Atomic File Writes | new | code/atomic-file-writes | also from davidshq/chronicle |
 | .cursor/commands/code-review.md, "Are there any TODOs"; .cursor/rules/project-conventions.mdc, "add suggestions to FUTURE.md" | new | docs/keep-needed-work-apart-from-ideas | also from davidshq/forgetfulme |
-| .cursor/commands/codebase-review.md, whole command | new | review/check-the-whole-codebase-and-its-direction | also from davidshq/QB64Fresh, davidshq/chronicle |
+| .cursor/commands/codebase-review.md, whole command | new | commands/codebase-review | also from davidshq/QB64Fresh, davidshq/chronicle |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 5, Verify Findings Before Documenting | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
 | .cursor/commands/analyze-vpn.md, whole command | new | safety/anonymize-a-log-before-reading-it |  |
 | .cursor/rules/linting-formatting.mdc, "Never run shellcheck with -x"; scripts/shellcheck-safe.sh, header comment | new | safety/cap-the-memory-of-risky-runs | also from davidshq/QB64Fresh |
@@ -78,8 +78,8 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/commands/lessons-learned.md, whole command; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, whole file | merged | docs/keep-a-lessons-file |  |
 | openspec/config.yaml, context and rules | merged | meta/planning-tool-config-carries-artifact-rules |  |
 | .cursor/rules/documenting-knowledge.mdc, second bullet | merged | meta/rules-live-in-the-repo-not-agent-memory |  |
-| .cursor/commands/codebase-review.md, "general priority ... as well as the pragmatic priority" | merged | review/rate-each-item-for-priority |  |
-| .cursor/commands/code-review.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .cursor/commands/codebase-review.md, "general priority ... as well as the pragmatic priority" | merged | commands/prioritize |  |
+| .cursor/commands/code-review.md, whole command | merged | commands/review-changes |  |
 | .cursor/commands/codebase-review.md, second bullet | merged | review/role-played-review-panel |  |
 | .cursor/rules/project-conventions.mdc, "DO NOT FIT CODE TO TESTS"; .cursor/rules/update-related-tests.mdc, What to update, item 3 | merged | testing/do-not-weaken-the-product-to-pass-a-test |  |
 | .cursor/rules/testing.mdc, "Run relevant tests for your changes" | merged | testing/three-tiers-of-checks |  |
@@ -134,7 +134,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/rules/testing.mdc, "Per-test duration limit"; docs/testing/BATS_GUIDE.md, Slow Test Tagging, Running Tests | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from davidshq/dev-principles |
 | docs/reference/ACCEPTABLE_RISKS.md, whole file | new | review/keep-a-list-of-accepted-risks |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Atomic File Writes | merged | code/atomic-file-writes |  |
-| docs/reference/ACCEPTABLE_RISKS.md, opening | merged | review/check-the-whole-codebase-and-its-direction |  |
+| docs/reference/ACCEPTABLE_RISKS.md, opening | merged | commands/codebase-review |  |
 | BASH_CODING_GUIDE.md, naming, function comments, formatting | skipped | | house style; shfmt and ShellCheck cover the rest |
 | BASH_CODING_GUIDE.md, performance, floating point, debugging with `set -x`, file locking | skipped | | reference material, not a rule |
 | BASH_CODING_GUIDE.md, `sshpass` with `ssh -f`; awk has no ceiling function | skipped | | facts about one tool |
@@ -191,10 +191,10 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/lessons-learned.md, whole command | new | docs/record-the-lessons-of-a-session | also from davidshq/mac |
-| .cursor/commands/prep-for-commit.md, whole command | new | git/prepare-the-staged-changes-for-a-commit | also from davidshq/obsidian-plugins-advanced, o19s/hello-ltr |
-| .cursor/commands/pragmatic-engineer.md, whole command; .cursor/commands/get-pragmatic.md, whole command; .cursor/commands/code-review.md, "Always give a pragmatic engineers opinion" | new | review/ask-whether-it-is-worth-doing |  |
-| .cursor/commands/evaluate-code-patterns.md, whole command | new | review/audit-the-code-against-the-documented-patterns |  |
-| .cursor/commands/review-tests.md, whole command | new | testing/review-the-tests-you-changed | also from davidshq/forgetfulme |
+| .cursor/commands/lessons-learned.md, whole command | new | commands/lessons-learned | also from davidshq/mac |
+| .cursor/commands/prep-for-commit.md, whole command | new | commands/prep-for-commit | also from davidshq/obsidian-plugins-advanced, o19s/hello-ltr |
+| .cursor/commands/pragmatic-engineer.md, whole command; .cursor/commands/get-pragmatic.md, whole command; .cursor/commands/code-review.md, "Always give a pragmatic engineers opinion" | new | commands/get-pragmatic |  |
+| .cursor/commands/evaluate-code-patterns.md, whole command | new | commands/check-patterns |  |
+| .cursor/commands/review-tests.md, whole command | new | commands/review-tests | also from davidshq/forgetfulme |
 | code-review, codebase-review commands | skipped |  | covered by the review atoms, which already cite it |
 | analyze-vpn command | skipped |  | covered by safety/anonymize-a-log-before-reading-it |

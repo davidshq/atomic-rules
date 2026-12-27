@@ -68,9 +68,9 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | test.mdc, keep tests in sync | skipped |  | covered by testing/new-logic-ships-with-its-test |
 | testing-local, code-style-local, project-standards, engineering-principles | skipped |  | layout, commands and paths of one codebase |
 | CODE conventions in CONTRIBUTING.md | skipped |  | Conventional Commits and set-up steps, with no reason given |
-| command recurring-checks | new | meta/review-the-rules-and-dependencies-periodically | with mac-ai |
+| command recurring-checks | new | skills/review-rules | with mac-ai |
 | command recurring-checks, comment on alwaysApply | skipped |  | a quirk of one tool |
-| skill pragmatic-doc-review | new | review/rate-each-item-for-priority | with app-store-scraper-ts |
+| skill pragmatic-doc-review | new | commands/prioritize | with app-store-scraper-ts |
 | skill database-ops | skipped |  | scripts and folders of one codebase |
 | ci.yml, dependabot.yml | skipped |  | standard set-up |
 
@@ -134,6 +134,6 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/update-doc.mdc, whole command | new | docs/bring-a-document-up-to-date | also from davidshq/mac, davidshq/mac-ai |
-| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: meta/review-the-rules-and-dependencies-periodically, review/rate-each-item-for-priority |
+| .cursor/commands/update-doc.mdc, whole command | new | commands/update-doc | also from davidshq/mac, davidshq/mac-ai |
+| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: skills/review-rules, commands/prioritize |
 | database-ops skill | skipped |  | scripts and folders of one codebase |

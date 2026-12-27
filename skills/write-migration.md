@@ -1,12 +1,12 @@
 ---
 number: 110
-id: database/write-and-check-a-migration
+id: skills/write-migration
 title: Write a migration and check it from an empty database
-kind: procedure
+kind: skill
 summary: Write the change as a new file, apply it while drafting, then replay the whole chain, test the access rules and regenerate what depends on it.
 scope: universal
 applies_to: []
-tags: [migrations, schema]
+tags: [database, migrations, schema]
 params:
   apply_command: the command that applies pending migrations locally
   replay_command: the command that rebuilds the local database from all migrations and the seed data
@@ -19,8 +19,8 @@ related:
   - database/migrations-harden-when-another-database-runs-them
   - postgres/one-lock-target-per-migration-file
   - database/commit-a-stamped-schema-snapshot
-  - database/find-every-function-that-checks-a-rule
-  - database/promote-a-schema-change-to-production
+  - skills/find-rule-checks
+  - commands/promote-schema
   - docs/never-hand-edit-generated-files
 enforced_by: []
 status: draft

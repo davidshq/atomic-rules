@@ -1,7 +1,9 @@
 # The atom format
 
 An atom is one markdown file: `atoms/<domain>/<slug>.md`, or `atoms/<domain>/<group>/<slug>.md` in a
-domain that is split into [groups](#groups). Its `id` is `<domain>/<slug>` either way.
+domain that is split into [groups](#groups). Its `id` is `<domain>/<slug>` either way. Two kinds have a
+flat folder of their own beside `atoms/`: `commands/<slug>.md` and `skills/<slug>.md`. Their ids are
+`commands/<slug>` and `skills/<slug>`; everything else here holds for them too.
 `scripts/check_library.py` checks the format, and the part of the house style that a program can
 check, and writes `INDEX.md`. The rest of the house style is for whoever writes or reviews an atom.
 
@@ -69,13 +71,13 @@ like, then run `--fix`.
 | field | required | meaning |
 |---|---|---|
 | `number` | yes | The atom's permanent number. Leave it out of a new atom: `--fix` fills in the next one from `atoms/next-number`. Never change it or give it to another atom, not even after its atom is deleted. |
-| `id` | yes | `<domain>/<slug>`, as in the path but without the group. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). |
+| `id` | yes | `<domain>/<slug>`, as in the path but without the group. Lowercase words joined by hyphens. Keep the slug short, and use the rule's popular name when it has one (`code/dry`). The slug of a command or a skill is the name a person types: one to three words (`commands/prep-for-commit`). |
 | `title` | yes | The rule in one short phrase, as an imperative ("Read the diff before describing it") or a statement ("The user owns the index"). Sentence case, no final period. When the rule is a well-known principle, start with its popular name and a colon ("YAGNI: build only what the request needs"). If the name is broader than the rule, use a tag instead, or let it lead the title when the rest of the title narrows it to the rule ("Least privilege: extensions ask for the fewest permissions"). |
-| `kind` | yes | `rule`, `guard`, `procedure` or `pattern` (below). |
+| `kind` | yes | `rule`, `guard`, `command`, `skill` or `pattern` (below). |
 | `summary` | yes | One sentence with a final period, under 160 characters. It is the index line, and what a reader uses to decide whether to open the atom. |
 | `scope` | yes | `universal`, `stack`, `personal` or `repo` (below). |
 | `applies_to` | when `scope: stack` | What it needs: a language, an OS, a tool, or a kind of project. Examples: `[rust]`, `[windows]`, `[claude-code]`, `[browser-extension]`. Node.js is `nodejs`, never `node`. |
-| `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. |
+| `tags` | no | Words for searching. Use a tag the library already has before making a new one, and never the atom's own domain. A command or a skill has its topic, such as `git`, as its first tag. |
 | `params` | no | A mapping of placeholder name to what it stands for, as a phrase with no capital and no final period ("the path of the decision log"). Every `{{name}}` in the body is listed here. |
 | `requires` | no | Atoms this one makes no sense without. |
 | `conflicts` | no | Atoms that cannot be adopted together with this one. |
@@ -89,8 +91,15 @@ like, then run `--fix`.
 |---|---|---|
 | `rule` | Guidance an agent keeps in mind all the time. It belongs in an instructions file. | `## Rule` |
 | `guard` | A mechanical check: a hook, a permission, a CI step. It refuses or asks; it does not persuade. | `## Check` |
-| `procedure` | Ordered steps for one occasion. It belongs in a skill or a command. | `## Steps` |
+| `command` | Ordered steps that the user starts by name, as a slash command. The agent never starts one. | `## Steps` |
+| `skill` | Ordered steps that the agent starts itself when their occasion comes up. | `## Steps` |
 | `pattern` | A way of arranging the rules themselves: how files import each other, how a rule records who made it. | `## Rule` |
+
+To choose between `command` and `skill`, ask who notices that it is time. If the steps begin "When the
+user asks ...", or the user wants to control when they run (preparing a commit, promoting to production),
+it is a command. If the agent has to notice the occasion in the middle of other work (a scan for secrets
+before finishing), it is a skill. A procedure that was a slash command in its source stays a command. The
+folder decides: adopt-atoms renders a command so that the agent cannot start it.
 
 Every atom also has `## Why` and, as its last section, `## Sources`. `## Seen in practice`, `## Variants`,
 `## Notes`, `## Further reading` and `## In other rule sets` are optional and come between them, in that
@@ -139,8 +148,8 @@ there with nothing else. That means:
 
 - no rule numbers, study numbers or names from the source repo;
 - no "as above" and no pointing at another atom from inside the payload (use `requires`). One exception:
-  a rule that says when to run a `procedure` names its skill, which is the last part of the procedure's id,
-  and lists the procedure in `requires`;
+  a rule that says when to run a `skill` names it by the last part of its id, and lists it in `requires`.
+  A rule never tells the agent to run a `command`;
 - imperative, specific, and with the trigger stated: *when* does this apply;
 - a `{{placeholder}}` wherever an adopter must fill in their own value, each one listed in `params`.
 
@@ -213,7 +222,7 @@ the checker if it checks it, then in every atom, all in one change.
 
 **A person or an agent checks these:**
 
-- The payload of a `rule` or a `procedure` speaks to the agent as "you", mostly in the imperative. A
+- The payload of a `rule`, a `command` or a `skill` speaks to the agent as "you", mostly in the imperative. A
   `guard` or a `pattern` describes a setup, and may say "the agent".
 - The person the agent works for is "the user". The branch work is merged into is "the main branch".
 - The repo a rule came from is "the source", and a second one "a second source". Neither appears in the

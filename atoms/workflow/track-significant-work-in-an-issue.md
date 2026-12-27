@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - workflow/file-the-issue-yourself-after-a-duplicate-search
+  - commands/file-issue
 enforced_by: []
 status: draft
 ---

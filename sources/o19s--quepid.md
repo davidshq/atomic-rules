@@ -166,7 +166,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, UI changes, visual suite and capture history | skipped | | project procedure |
 | A, UI changes, deferred Playwright tools | new | tooling/search-deferred-tools-before-calling-one-missing | |
 | A, UI changes, sandbox login | skipped | | project fixture; credentials not copied |
-| A, Screenshots in pull requests; screenshot_review branch comparison | new | review/pr-screenshots-for-visible-changes | procedure |
+| A, Screenshots in pull requests; screenshot_review branch comparison | new | skills/pr-screenshots | procedure |
 | A, Code reviews, perspectives | merged | review/role-played-review-panel | |
 | A, Code reviews, report format | new | review/findings-first-by-severity | |
 | branch-ui-diff, two instances vs flipping files; gallery separate worktree | new | testing/compare-versions-side-by-side-not-in-place | |
@@ -235,7 +235,7 @@ Where this table and an earlier one disagree about a passage, this one holds. Th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .agents/skills/branch-ui-diff/SKILL.md, Steps | new | testing/compare-a-branch-with-its-base-on-screen |  |
-| .agents/skills/manual-testing/SKILL.md, whole skill | new | testing/run-the-manual-scenarios-that-are-due | also from davidshq/tasks-api |
+| .agents/skills/branch-ui-diff/SKILL.md, Steps | new | commands/compare-ui |  |
+| .agents/skills/manual-testing/SKILL.md, whole skill | new | commands/manual-test | also from davidshq/tasks-api |
 | review-chat command | skipped |  | a pointer to AGENTS.md |
 | branch-ui-diff, concurrency guardrail, mtime comparison | skipped |  | covered by the atoms the first pass took from it |

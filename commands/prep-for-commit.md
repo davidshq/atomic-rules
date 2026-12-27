@@ -1,22 +1,22 @@
 ---
 number: 151
-id: git/prepare-the-staged-changes-for-a-commit
+id: commands/prep-for-commit
 title: Prepare the staged changes for a commit
-kind: procedure
+kind: command
 summary: Before a commit, check the staged changes for lost functionality, bring the changelog and docs up to date, and suggest a version and a message.
 scope: universal
 applies_to: []
-tags: [changelog, versioning, commit-messages]
+tags: [git, changelog, versioning, commit-messages]
 params:
   changelog: the path of the changelog
 requires: []
 conflicts: []
 related:
-  - git/draft-a-commit-message-from-the-staged-changes
+  - commands/commit-message
   - docs/changelog-entry-ships-with-the-change
   - workflow/suggest-a-version-bump-but-ask
   - docs/keep-a-dated-decision-log
-  - review/review-the-sessions-own-changes
+  - commands/review-changes
 enforced_by: []
 status: draft
 ---

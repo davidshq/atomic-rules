@@ -36,7 +36,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | AGENTS.md, Never treat an Edge bookmark id as durable identity | new | code/outside-ids-are-a-cache-not-an-identity |  |
 | AGENTS.md, Never edit the browser's Bookmarks file on disk | new | code/use-the-api-not-another-programs-data-files |  |
 | AGENTS.md, Live Raindrop tests use the test account only; scripts/lib/token.mjs, assertTestAccount | new | safety/live-tests-use-only-the-test-account |  |
-| AGENTS.md, Before any destructive sync change | merged | safety/verify-the-backup-on-disk-before-a-production-change |  |
+| AGENTS.md, Before any destructive sync change | merged | skills/verify-backup |  |
 
 ## Candidates, second pass
 
