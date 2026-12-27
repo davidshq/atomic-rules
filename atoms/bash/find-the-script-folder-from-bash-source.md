@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/never-leave-the-shell-in-another-directory
+  - tooling/stay-in-the-working-directory
 enforced_by: []
 status: draft
 ---

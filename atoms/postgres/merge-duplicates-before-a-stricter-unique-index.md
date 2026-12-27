@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - commands/promote-schema
-  - postgres/one-lock-target-per-migration-file
+  - postgres/one-lock-per-migration
 enforced_by: []
 status: draft
 ---

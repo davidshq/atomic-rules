@@ -13,7 +13,7 @@ conflicts: []
 related:
   - docs/keep-a-dated-decision-log
   - meta/state-each-rule-once
-  - docs/changelog-entry-ships-with-the-change
+  - docs/changelog-with-the-change
 enforced_by: []
 status: draft
 ---

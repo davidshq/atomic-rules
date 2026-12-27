@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - workflow/leave-the-dev-server-running
-  - web/check-rendered-visibility-not-presence
+  - web/check-rendered-visibility
 enforced_by: []
 status: draft
 ---

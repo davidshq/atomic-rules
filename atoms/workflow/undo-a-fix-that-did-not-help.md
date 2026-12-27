@@ -13,7 +13,7 @@ conflicts: []
 related:
   - writing/smallest-diff-no-churn
   - safety/never-discard-changes-you-did-not-make
-  - code/remove-debug-code-do-not-comment-it-out
+  - code/remove-debug-code
 enforced_by: []
 status: draft
 ---

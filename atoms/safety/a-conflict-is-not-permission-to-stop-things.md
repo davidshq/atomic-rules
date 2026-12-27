@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - workflow/leave-the-dev-server-running
-  - safety/check-other-sessions-before-resetting-shared-state
+  - safety/check-before-resetting-shared-state
 enforced_by: []
 status: draft
 ---

@@ -13,7 +13,7 @@ conflicts: []
 related:
   - web/design-tokens-not-literals
 enforced_by:
-  - testing/axe-check-in-component-and-page-tests
+  - testing/axe-checks
 status: draft
 ---
 

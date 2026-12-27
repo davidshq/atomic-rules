@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - git/fork-work-on-a-branch-push-only-when-asked
-  - sourcing/dependency-license-policy-in-ci
+  - sourcing/check-licenses-in-ci
 enforced_by: []
 status: draft
 ---

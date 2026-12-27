@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/no-success-message-after-a-failure
+  - code/no-success-after-failure
 enforced_by: []
 status: draft
 ---

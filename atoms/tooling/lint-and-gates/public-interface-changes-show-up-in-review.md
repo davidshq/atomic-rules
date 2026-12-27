@@ -15,7 +15,7 @@ related:
   - database/commit-a-stamped-schema-snapshot
   - testing/golden-files-change-only-on-purpose
   - docs/never-hand-edit-generated-files
-  - code/keep-a-misleading-public-name-and-document-it
+  - code/document-misleading-names
   - docs/code-change-updates-its-docs-in-the-same-change
 enforced_by: []
 status: draft

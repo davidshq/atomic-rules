@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/look-at-every-screenshot-you-cite
-  - testing/screenshot-tests-capture-only-fixture-controlled-content
+  - testing/look-at-your-screenshots
+  - testing/screenshot-only-fixture-content
 enforced_by: []
 status: draft
 ---

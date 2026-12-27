@@ -13,8 +13,8 @@ requires: []
 conflicts: []
 related:
   - commands/commit-message
-  - docs/changelog-entry-ships-with-the-change
-  - workflow/suggest-a-version-bump-but-ask
+  - docs/changelog-with-the-change
+  - workflow/suggest-version-bumps
   - docs/keep-a-dated-decision-log
   - commands/review-changes
 enforced_by: []

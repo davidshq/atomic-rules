@@ -13,10 +13,10 @@ requires: []
 conflicts: []
 related:
   - docs/keep-a-dated-decision-log
-  - docs/completed-work-moves-to-the-archive
-  - docs/keep-a-monitor-for-worth-list
-  - testing/keep-manual-scenarios-mapped-to-code
-  - testing/screenshot-tests-capture-only-fixture-controlled-content
+  - docs/archive-completed-work
+  - docs/list-deferred-options
+  - testing/map-scenarios-to-code
+  - testing/screenshot-only-fixture-content
 enforced_by: []
 status: draft
 ---

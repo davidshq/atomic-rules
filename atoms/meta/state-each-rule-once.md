@@ -11,10 +11,10 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - meta/human-guides-own-shared-conventions
+  - meta/human-guides-own-conventions
   - docs/single-source-of-truth
   - meta/keep-a-rules-ledger
-  - meta/place-each-convention-by-when-it-must-fire
+  - meta/place-rules-by-timing
 enforced_by: []
 status: draft
 ---

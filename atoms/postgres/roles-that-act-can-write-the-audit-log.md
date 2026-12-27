@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - postgres/audit-columns-are-stamped-by-the-database
-  - postgres/check-every-query-when-a-policy-changes
+  - postgres/database-stamps-audit-columns
+  - postgres/check-queries-on-policy-change
 enforced_by: []
 status: draft
 ---

@@ -11,12 +11,12 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/look-at-every-screenshot-you-cite
+  - testing/look-at-your-screenshots
   - skills/pr-screenshots
-  - web/check-rendered-visibility-not-presence
+  - web/check-rendered-visibility
   - skills/ui-mockups
   - web/critique-the-design-of-a-visible-change
-  - testing/offer-a-signed-in-view-of-the-change
+  - testing/offer-a-signed-in-view
 enforced_by: []
 status: draft
 ---

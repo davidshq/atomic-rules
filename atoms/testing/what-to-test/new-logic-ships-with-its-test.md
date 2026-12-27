@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - testing/mutation-score-floor-in-ci
-  - testing/test-at-the-layer-that-can-see-the-behavior
+  - testing/test-at-the-right-layer
 enforced_by: []
 status: draft
 ---

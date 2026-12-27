@@ -11,11 +11,11 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/refactors-ship-as-their-own-changes
-  - workflow/preserve-behavior-unless-authorized
+  - code/separate-refactors
+  - workflow/preserve-behavior
   - workflow/ask-before-structural-churn
   - code/dry
-  - review/a-review-request-means-report-and-stop
+  - review/review-means-report
 enforced_by: []
 status: draft
 ---

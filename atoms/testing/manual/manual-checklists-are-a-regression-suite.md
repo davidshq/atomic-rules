@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/keep-manual-scenarios-mapped-to-code
-  - testing/record-only-the-coverage-actually-run
+  - testing/map-scenarios-to-code
+  - testing/record-only-what-ran
 enforced_by: []
 status: draft
 ---

@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - tooling/scheduled-dependency-audit
-  - testing/smoke-test-the-app-after-a-dependency-bump
+  - testing/smoke-test-dependency-bumps
 enforced_by: []
 status: draft
 ---

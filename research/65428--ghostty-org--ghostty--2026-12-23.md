@@ -20,7 +20,7 @@ contributions made with AI.
 | Theirs | Ours |
 |---|---|
 | Commands and layout first | [keep a layout map](../atoms/docs/keep-a-layout-map.md) |
-| Rules load where they apply | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
+| Rules load where they apply | [place each convention by when it must fire](../atoms/meta/place-rules-by-timing.md) |
 | An agent never opens an issue or a pull request | [only on an explicit request](../atoms/git/commit-only-on-an-explicit-request.md) |
 
 ## Where it differs

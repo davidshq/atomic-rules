@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/record-only-the-coverage-actually-run
+  - testing/record-only-what-ran
 enforced_by: []
 status: draft
 ---

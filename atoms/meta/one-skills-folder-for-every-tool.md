@@ -11,10 +11,10 @@ params:
   skills_dir: the shared skills folder
 requires: []
 conflicts:
-  - meta/generate-tool-copies-from-one-canonical-tree
+  - meta/generate-tool-copies
 related:
   - meta/one-rules-file-imported-per-tool
-  - meta/place-each-convention-by-when-it-must-fire
+  - meta/place-rules-by-timing
 enforced_by: []
 status: draft
 ---

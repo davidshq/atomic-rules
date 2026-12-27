@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/lint-ratchet-with-a-per-file-baseline
-  - database/migrations-harden-when-another-database-runs-them
+  - tooling/lint-ratchet
+  - database/migrations-harden-when-shared
   - code/every-exception-carries-its-reason
   - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by: []

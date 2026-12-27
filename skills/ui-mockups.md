@@ -13,7 +13,7 @@ conflicts: []
 related:
   - testing/prove-ui-changes-with-screenshots
   - web/design-tokens-not-literals
-  - testing/offer-a-signed-in-view-of-the-change
+  - testing/offer-a-signed-in-view
   - web/critique-the-design-of-a-visible-change
   - safety/no-runs-that-interrupt-the-user
 enforced_by: []

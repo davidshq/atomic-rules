@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/retry-with-backoff
-  - code/one-rate-budget-for-all-callers
+  - code/shared-rate-budget
 enforced_by: []
 status: draft
 ---

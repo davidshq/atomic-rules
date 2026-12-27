@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/read-settings-through-one-module
-  - code/no-success-message-after-a-failure
+  - code/one-config-module
+  - code/no-success-after-failure
 enforced_by: []
 status: draft
 ---

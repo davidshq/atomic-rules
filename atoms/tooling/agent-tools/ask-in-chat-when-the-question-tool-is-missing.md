@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/search-deferred-tools-before-calling-one-missing
-  - workflow/timed-default-instead-of-a-blocking-question
+  - tooling/search-deferred-tools-first
+  - workflow/timed-default
 enforced_by: []
 status: draft
 ---

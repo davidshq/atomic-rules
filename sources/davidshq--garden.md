@@ -25,9 +25,9 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| content/AGENTS.md, second bullet | new | docs/a-moved-page-keeps-its-old-address |  |
-| content/AGENTS.md, first bullet | new | tooling/update-through-the-tools-own-mechanism |  |
-| content/health/nutrition/AGENTS.md, "Do not add dated review or evidence sections" | merged | docs/describe-the-present-not-the-history |  |
+| content/AGENTS.md, second bullet | new | docs/redirect-moved-pages |  |
+| content/AGENTS.md, first bullet | new | tooling/use-the-tools-updater |  |
+| content/health/nutrition/AGENTS.md, "Do not add dated review or evidence sections" | merged | docs/describe-the-present |  |
 | content/AGENTS.md, last bullet | merged | git/user-owns-the-index |  |
 | content/AGENTS.md, third bullet | merged | writing/smallest-diff-no-churn |  |
 | content/health/nutrition/AGENTS.md, all but the rule on dated sections | skipped | | content conventions for one set of notes |

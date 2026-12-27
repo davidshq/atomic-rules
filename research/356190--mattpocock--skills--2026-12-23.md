@@ -43,7 +43,7 @@ short: `grill-me` is 22 words, because it only calls another skill. A few hold t
    command, already run, goes red on this exact bug. Then: shrink the case, rank three to five hypotheses
    that each predict something, change one thing at a time. We have pieces ( [undo a fix that did not
    help](../atoms/workflow/undo-a-fix-that-did-not-help.md), [reproduce a mechanism before asserting
-   it](../atoms/sourcing/reproduce-a-mechanism-before-asserting-it.md)) but no procedure that joins them.
+   it](../atoms/sourcing/reproduce-before-asserting.md)) but no procedure that joins them.
 2. **Tautological tests.** An expected value computed the same way as the code can never disagree with it.
    It has to come from an independent source: a known value, a worked example, the spec. No atom of ours
    says this.
@@ -56,7 +56,7 @@ short: `grill-me` is 22 words, because it only calls another skill. A few hold t
 5. **Review on two axes that are not merged.** "Follows our standards" and "does what the spec asked" are
    reported apart, so that a pass on one does not hide a failure on the other.
 6. **A tag on every debug line** (`[DEBUG-a4f2]`), so that clean-up is one search. This would sharpen
-   [remove debug code](../atoms/code/refactoring/remove-debug-code-do-not-comment-it-out.md).
+   [remove debug code](../atoms/code/refactoring/remove-debug-code.md).
 
 ## What not to take
 
@@ -64,4 +64,4 @@ short: `grill-me` is 22 words, because it only calls another skill. A few hold t
   each step in the index.
 - The git guardrail hook as written. It searches the command text for patterns, so it would also block a
   command that only mentions `git push`. Our [guards list their
-  limits](../atoms/meta/a-guard-has-tests-and-listed-limits.md); this one does not.
+  limits](../atoms/meta/guard-tests-and-limits.md); this one does not.

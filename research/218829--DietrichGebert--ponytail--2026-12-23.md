@@ -18,9 +18,9 @@ a review, a whole-repo audit, a list of shortcuts taken, and three levels of str
 | Theirs | Ours |
 |---|---|
 | Skip what nobody asked for | [build the smallest thing](../atoms/code/design/yagni.md), [no unrequested hardening](../atoms/workflow/no-unrequested-hardening.md) |
-| Use the helper that is already there | [reuse the helper that already exists](../atoms/code/design/reuse-the-helper-that-exists.md) |
-| No finding without a concrete case | [verify a finding before reporting it](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| A review lists findings and changes no code | [a review request means report and stop](../atoms/review/a-review-request-means-report-and-stop.md) |
+| Use the helper that is already there | [reuse the helper that already exists](../atoms/code/design/reuse-existing-helpers.md) |
+| No finding without a concrete case | [verify a finding before reporting it](../atoms/review/verify-findings.md) |
+| A review lists findings and changes no code | [a review request means report and stop](../atoms/review/review-means-report.md) |
 | List every place the change must reach | [list what a change touches first](../atoms/workflow/list-what-a-change-touches-first.md) |
 
 ## Where it differs
@@ -39,14 +39,14 @@ a review, a whole-repo audit, a list of shortcuts taken, and three levels of str
 
 1. **Standard library, then platform, then an installed dependency, then new code.** We have rules for
    [checking a dependency before adding
-   it](../atoms/sourcing/check-maintenance-before-adding-a-dependency.md), but none that says to look for a
+   it](../atoms/sourcing/check-dependency-maintenance.md), but none that says to look for a
    built-in first. The clearest missing rule in this repo.
 2. **A shortcut names its limit.** A comment in a fixed form, `shortcut: <the limit>, <when to upgrade>`,
    and a command that lists them all and flags those without a trigger. We [keep deferred bets with their
-   flip criteria](../atoms/docs/keep-a-monitor-for-worth-list.md) in a document; this puts the same thing
+   flip criteria](../atoms/docs/list-deferred-options.md) in a document; this puts the same thing
    beside the code, where it can be searched.
 3. **Fix the shared function, not the caller that complained.** Before editing, search for every caller of
-   the function. Our [reading rule](../atoms/code/diagnosis/read-the-definition-before-using-it.md) asks for this only
+   the function. Our [reading rule](../atoms/code/diagnosis/read-the-definition-first.md) asks for this only
    when a signature changes.
 4. **Compare with and without.** Same agent, same tasks, rule on and off, and count what is left behind. It
    is the most complete example here of measuring a rule.

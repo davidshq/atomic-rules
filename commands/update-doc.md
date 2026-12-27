@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - docs/code-change-updates-its-docs-in-the-same-change
-  - docs/describe-the-present-not-the-history
+  - docs/describe-the-present
   - docs/restructuring-moves-facts-never-drops-them
   - writing/smallest-diff-no-churn
   - docs/never-hand-edit-generated-files

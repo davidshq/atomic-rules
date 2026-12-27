@@ -17,9 +17,9 @@ them and which rules apply to each type. The model does what needs judgment.
 | Theirs | Ours |
 |---|---|
 | Findings with file, line and severity | [findings first, by severity](../atoms/review/findings-first-by-severity.md) |
-| Check a finding before it is reported | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
+| Check a finding before it is reported | [verify a finding first](../atoms/review/verify-findings.md) |
 | Changes to an interface are shown | [public interface changes show up in review](../atoms/tooling/lint-and-gates/public-interface-changes-show-up-in-review.md) |
-| Rules by file type | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
+| Rules by file type | [place each convention by when it must fire](../atoms/meta/place-rules-by-timing.md) |
 
 ## Where it differs
 
@@ -34,7 +34,7 @@ them and which rules apply to each type. The model does what needs judgment.
    best idea in the repo, and it needs no tool.
 2. **Report changed behavior even when it is not a defect.** What happened before, what happens now, and who
    notices. The author can then say whether it was meant. It helps with [preserve behavior unless
-   authorized](../atoms/workflow/preserve-behavior-unless-authorized.md).
+   authorized](../atoms/workflow/preserve-behavior.md).
 3. **Say when not to report.** Each rule document lists the cases that look like the problem and are fine.
    Our atoms seldom give the exception that a reviewer needs.
 

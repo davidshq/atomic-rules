@@ -19,12 +19,12 @@ handbook for engineers.
 
 | Theirs | Ours |
 |---|---|
-| Check the official documentation before writing framework code | [check outside facts](../atoms/sourcing/check-outside-facts-in-their-source.md) |
+| Check the official documentation before writing framework code | [check outside facts](../atoms/sourcing/check-outside-facts.md) |
 | Touch only what you are asked to | [keep diffs small](../atoms/writing/smallest-diff-no-churn.md) |
-| Hold a measured number and do not let it fall | [ratchet a convention with a baseline](../atoms/tooling/lint-and-gates/lint-ratchet-with-a-per-file-baseline.md) |
+| Hold a measured number and do not let it fall | [ratchet a convention with a baseline](../atoms/tooling/lint-and-gates/lint-ratchet.md) |
 | Each exception has a reason, an owner and an end date | [every exception carries its reason](../atoms/code/readability/every-exception-carries-its-reason.md) |
 | Add, move over, then remove a column | [promote a schema change to production](../commands/promote-schema.md) |
-| Start a new session from files, not from chat | [start each session from the status file](../atoms/workflow/start-each-session-from-the-status-file.md) |
+| Start a new session from files, not from chat | [start each session from the status file](../atoms/workflow/start-from-the-status-file.md) |
 
 ## Where it differs
 
@@ -43,7 +43,7 @@ handbook for engineers.
    issues or logs.
 2. **A written quality bar.** `CONSTRAINTS.md` gives each dimension a number **and the command that checks
    it**. "A number and no command is an aspiration, not a constraint." It fits beside [one definition of
-   what gets checked](../atoms/tooling/lint-and-gates/one-definition-of-what-gets-checked.md).
+   what gets checked](../atoms/tooling/lint-and-gates/one-definition-of-checks.md).
 3. **Give a reviewer the work, not your conclusion.** Pass on the artifact and what it must satisfy; leave
    out your own claim, or the reviewer agrees with it. This is useful wherever subagents are allowed, and
    when a second person reviews.
@@ -52,7 +52,7 @@ handbook for engineers.
    on production logs.
 5. **Disagree plainly.** Name the problem, its concrete cost and an alternative; then accept the user's
    decision. We have [say when code is hard to work
-   with](../atoms/workflow/say-when-code-is-hard-to-work-with.md), which is narrower.
+   with](../atoms/workflow/say-when-code-is-hard.md), which is narrower.
 
 ## What not to take
 

@@ -11,10 +11,10 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/parse-true-and-false-explicitly
+  - code/parse-booleans
   - code/validate-at-the-boundary
   - typescript/no-parseint-on-input
-  - bash/validate-a-number-before-arithmetic
+  - bash/validate-before-arithmetic
 enforced_by: []
 status: draft
 ---
@@ -36,7 +36,7 @@ if the user had entered it, and nothing shows that it was not.
 
 ## Notes
 
-`typescript/no-parseint-on-input` and `bash/validate-a-number-before-arithmetic` hold what goes wrong in
+`typescript/no-parseint-on-input` and `bash/validate-before-arithmetic` hold what goes wrong in
 those languages even for an agent that follows this rule.
 
 Added in review (2026-12-26), not in the source: the general form. The source states the rule for

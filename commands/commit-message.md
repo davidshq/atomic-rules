@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - git/read-the-diff-before-describing-it
+  - git/read-the-diff-first
   - git/commit-only-on-an-explicit-request
   - writing/commit-messages-say-what-and-why
   - commands/prep-for-commit

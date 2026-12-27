@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - workflow/two-fix-rounds-then-rethink
-  - sourcing/reproduce-a-mechanism-before-asserting-it
+  - sourcing/reproduce-before-asserting
 enforced_by: []
 status: draft
 ---

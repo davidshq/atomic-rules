@@ -22,7 +22,7 @@ The overlap is almost complete.
 | Touch only what you must | [keep diffs small](../atoms/writing/smallest-diff-no-churn.md) |
 | Match the existing style | [style from config, then guidelines, then code](../atoms/code/readability/style-from-config-then-guidelines-then-code.md) |
 | Remove what your change orphaned | [delete what loses its last caller](../atoms/code/refactoring/no-dead-code.md) |
-| Ask when there are several readings | [ask when a request leaves a product choice open](../atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md) |
+| Ask when there are several readings | [ask when a request leaves a product choice open](../atoms/workflow/ask-about-product-choices.md) |
 | Turn "fix the bug" into a failing test | [a fix lands with a test that fails without it](../atoms/testing/what-to-test/regression-test.md) |
 
 ## Where it differs

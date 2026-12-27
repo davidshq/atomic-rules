@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - testing/guard-non-behavioral-code-structurally
-  - code/name-a-condition-that-is-not-obvious
+  - code/name-complex-conditions
   - database/aggregate-in-the-database
 enforced_by: []
 status: draft

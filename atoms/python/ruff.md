@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/every-exception-carries-its-reason
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
   - python/docstrings-on-everything
 enforced_by: []
 status: draft

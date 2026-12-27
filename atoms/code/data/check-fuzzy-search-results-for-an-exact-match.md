@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/outside-ids-are-a-cache-not-an-identity
+  - code/outside-ids-are-a-cache
 enforced_by: []
 status: draft
 ---

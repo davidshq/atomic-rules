@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - docs/keep-a-not-doing-list
-  - workflow/dont-unify-deliberate-differences
-  - testing/compare-with-the-old-version-before-calling-it-a-regression
+  - workflow/keep-deliberate-differences
+  - testing/check-the-old-version-first
 enforced_by: []
 status: draft
 ---

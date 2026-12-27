@@ -24,10 +24,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| typescript/stack-choices.md, whole file | new | code/existing-stack-before-preferred-stack |  |
+| typescript/stack-choices.md, whole file | new | code/existing-stack-first |  |
 | python/development-environment.md, pytest markers | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | python/development-environment.md, second bullet; typescript/development-environment.md, first two bullets | merged | tooling/one-runtime-version-everywhere |  |
 | python/development-environment.md, first bullet | merged | tooling/use-the-projects-package-manager |  |
 | general/general.md | skipped | | ignore files and line endings; too small for an atom |
-| python/development-environment.md, linter, sorter, test libraries, formatter settings | skipped | | preferred tools; an adopter can put them in code/existing-stack-before-preferred-stack |
+| python/development-environment.md, linter, sorter, test libraries, formatter settings | skipped | | preferred tools; an adopter can put them in code/existing-stack-first |
 | typescript/development-environment.md, all but version pinning | skipped | | preferred tools, as above |

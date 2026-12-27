@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - writing/smallest-diff-no-churn
-  - workflow/preserve-behavior-unless-authorized
+  - workflow/preserve-behavior
   - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft

@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/check-rendered-visibility-not-presence
+  - web/check-rendered-visibility
 enforced_by: []
 status: draft
 ---

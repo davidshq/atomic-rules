@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - safety/name-the-production-database-even-when-it-is-local
+  - safety/name-the-production-database
   - testing/environment-failure-is-not-a-product-failure
-  - testing/unit-tests-run-with-the-network-off
+  - testing/unit-tests-without-network
 enforced_by: []
 status: draft
 ---

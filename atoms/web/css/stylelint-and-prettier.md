@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/every-exception-carries-its-reason
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
   - web/undefined-css-variables-fail-the-check
 enforced_by: []
 status: draft

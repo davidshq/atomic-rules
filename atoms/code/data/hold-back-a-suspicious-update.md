@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/a-missing-record-is-not-a-delete
+  - code/missing-is-not-deleted
   - code/validate-at-the-boundary
   - code/keep-the-raw-data-and-rebuild-the-rest
 enforced_by: []

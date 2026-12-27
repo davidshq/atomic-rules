@@ -40,30 +40,30 @@ files of their own.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| ai, Date and Time | merged | writing/use-todays-date-from-the-system |  |
-| ai, Documentation and System-Specific Recommendations | merged | sourcing/check-outside-facts-in-their-source | widened to configuration and setup advice |
+| ai, Date and Time | merged | writing/use-the-system-date |  |
+| ai, Documentation and System-Specific Recommendations | merged | sourcing/check-outside-facts | widened to configuration and setup advice |
 | ai, Postponed Items Check; documentation, Postponed enhancements | merged | docs/keep-a-not-doing-list | variant |
 | ai, Type Safety; typescript, Avoid any | new | typescript/no-any-in-typescript |  |
 | ai, Deprecated APIs and React 19 event types | merged | code/no-new-uses-of-deprecated-apis | variant: replaces simple cases on sight |
-| ai, Running Tests | new | testing/rerun-outside-the-sandbox-before-giving-up |  |
+| ai, Running Tests | new | testing/rerun-outside-the-sandbox |  |
 | chat-lessons | new | docs/keep-a-lessons-file | pattern |
 | database, SQL injection, binding, wildcards | new | database/parameterized-queries |  |
 | database, Transactions; dos-and-donts, multi-step deletes | new | database/transactions |  |
 | database, Performance | skipped |  | general database advice |
-| dependency-selection | new | sourcing/check-maintenance-before-adding-a-dependency |  |
+| dependency-selection | new | sourcing/check-dependency-maintenance |  |
 | documentation, opening | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
-| documentation, Changelogs | merged | docs/changelog-entry-ships-with-the-change | completed work only; which changelog in a multi-repo workspace |
+| documentation, Changelogs | merged | docs/changelog-with-the-change | completed work only; which changelog in a multi-repo workspace |
 | documentation, changelog tense and layout | skipped |  | style of one project's changelog |
 | documentation, Long documentation | new | docs/restructuring-moves-facts-never-drops-them | the rest of the section is general writing advice |
 | documentation-comments | skipped |  | general JSDoc advice; the library has comment atoms |
 | dos-and-donts, regenerate generated types | merged | docs/never-hand-edit-generated-files |  |
-| dos-and-donts, data client from the wrong layer | new | web/only-the-data-layer-calls-the-backend | with davidshq/mac and mac-curate |
-| dos-and-donts, gate non-essential tracking | new | web/tracking-waits-for-consent-and-stops-with-it | with davidshq/mac |
+| dos-and-donts, data client from the wrong layer | new | web/backend-only-via-data-layer | with davidshq/mac and mac-curate |
+| dos-and-donts, gate non-essential tracking | new | web/tracking-needs-consent | with davidshq/mac |
 | dos-and-donts, the rest | skipped |  | pointers to other rules in this repo |
 | engineering, Tests and production code | new | testing/do-not-weaken-the-product-to-pass-a-test | the incident is in davidshq/mac |
 | engineering, YAGNI, DRY with discretion, readability, structure, stay on target | skipped |  | principles with no trigger and no action; an agent could not be shown to have broken them |
-| error-handling, logging, causes, async | new | code/errors-keep-their-cause-and-are-never-swallowed |  |
-| error-handling, Partial failure | new | code/batch-jobs-state-their-failure-strategy |  |
+| error-handling, logging, causes, async | new | code/never-swallow-errors |  |
+| error-handling, Partial failure | new | code/batch-failure-strategy |  |
 | error-handling, Retries | new | code/retry-with-backoff |  |
 | github-issue-lifecycle | new | workflow/track-significant-work-in-an-issue | `personal` |
 | github-issues (rule and command) | new | commands/file-issue | procedure |
@@ -72,38 +72,38 @@ files of their own.
 | code-review | skipped |  | a checklist that points to the other rules; severity order is in review/findings-first-by-severity |
 | security, custom persistence and sign-out | new | web/clear-stored-auth-on-sign-out |  |
 | security, Error handling security | new | web/generic-message-only-for-wrong-credentials |  |
-| security, Environment variables, third bullet | new | code/read-settings-through-one-module | with mac-store-crawler |
+| security, Environment variables, third bullet | new | code/one-config-module | with mac-store-crawler |
 | security, Dependency security | new | tooling/scheduled-dependency-audit | the mechanism is in app-store-scraper-ts |
 | security, XSS, PII, client rate limiting, the rest | skipped |  | general web security advice, or tied to one app's helper |
-| supabase, Row Level Security | split | supabase/row-level-security-on-every-exposed-table, supabase/fast-row-level-security-policies | whether, and how to keep it fast |
-| supabase, PostgREST Filter Sanitization | new | supabase/quote-values-in-postgrest-filters |  |
-| supabase, Migration Immutability | new | database/migrations-are-immutable-once-created | conflicts with database/migrations-harden-when-another-database-runs-them |
+| supabase, Row Level Security | split | supabase/row-level-security-on-every-exposed-table, supabase/fast-rls-policies | whether, and how to keep it fast |
+| supabase, PostgREST Filter Sanitization | new | supabase/quote-postgrest-filters |  |
+| supabase, Migration Immutability | new | database/immutable-migrations | conflicts with database/migrations-harden-when-shared |
 | supabase, client, queries, real-time, performance | skipped |  | a summary of the product's documentation |
-| testing, Vitest without RTL, never against production | new | safety/name-the-production-database-even-when-it-is-local | the incident is in mac-store-crawler |
+| testing, Vitest without RTL, never against production | new | safety/name-the-production-database | the incident is in mac-store-crawler |
 | testing, Isolation | new | testing/reset-module-singletons-between-tests | with mac-store-crawler |
-| testing, rejects | new | testing/assert-rejections-so-they-cannot-pass-silently | with davidshq/mac |
-| testing, foo.test.ts beside foo.test.tsx | new | testing/no-ts-and-tsx-tests-of-the-same-name |  |
+| testing, rejects | new | testing/assert-rejections | with davidshq/mac |
+| testing, foo.test.ts beside foo.test.tsx | new | testing/no-ts-tsx-test-twins |  |
 | testing, waitFor, locators | merged | testing/wait-on-state-and-freeze-the-clock |  |
-| testing, Mutation testing | merged | testing/mutation-testing-runs-incrementally |  |
+| testing, Mutation testing | merged | testing/incremental-mutation-testing |  |
 | testing, the rest | skipped |  | general Testing Library and Playwright practice |
 | accessibility, principles, keyboard, contrast | merged | web/new-ui-meets-wcag-aa | visible focus added |
 | accessibility, ARIA and form examples | skipped |  | a tutorial |
-| react, State Management; zustand, stores and Query | new | react/server-state-stays-out-of-the-ui-store |  |
-| react, Error boundary patterns | new | react/error-boundaries-at-page-section-and-item |  |
+| react, State Management; zustand, stores and Query | new | react/server-data-out-of-ui-store |  |
+| react, Error boundary patterns | new | react/error-boundaries |  |
 | react, callbacks in refs, focus only on open | skipped |  | a framework idiom |
 | react, hooks, performance, router, the rest | skipped |  | a tutorial |
 | tanstack-query, Query keys | new | web/query-keys-hold-every-input |  |
 | tanstack-query, Optimistic updates | new | web/optimistic-updates-roll-back |  |
 | tanstack-query, options, basics | skipped |  | a tutorial |
 | tailwind, flex items and overflow | new | web/fix-overflow-at-the-flex-item |  |
-| tailwind, Avoid Dynamic Classes | new | web/write-tailwind-class-names-in-full |  |
+| tailwind, Avoid Dynamic Classes | new | web/full-tailwind-class-names |  |
 | tailwind, the rest | skipped |  | a tutorial |
 | typescript, type guards | new | code/validate-at-the-boundary | with app-store-scraper-ts |
 | typescript, compiler options, generics, utility types | skipped |  | a tutorial |
 | zustand, structure, persistence, middleware | skipped |  | a tutorial |
 | troubleshooting | skipped |  | symptoms and fixes for one stack |
-| README, When to use rules, skills, commands | merged | meta/place-each-convention-by-when-it-must-fire |  |
-| README, Naming conventions; Consuming repos | new | meta/share-rules-between-repos-from-one-source | pattern |
+| README, When to use rules, skills, commands | merged | meta/place-rules-by-timing |  |
+| README, Naming conventions; Consuming repos | new | meta/share-rules-between-repos | pattern |
 
 ### Commands and skills
 
@@ -120,12 +120,12 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursor/commands/update-doc.md, whole command; .cursor/skills/update-doc/SKILL.md, whole skill | new | commands/update-doc | also from davidshq/mac, davidshq/mac-store-crawler |
-| .cursor/rules/testing-standards.mdc, Testing Library, Query priority; Playwright (E2E) | new | testing/find-elements-the-way-a-user-does |  |
+| .cursor/rules/testing-standards.mdc, Testing Library, Query priority; Playwright (E2E) | new | testing/find-elements-like-a-user |  |
 | .cursor/rules/typescript-standards.mdc, Type safety principles | new | typescript/check-what-an-index-returns |  |
 | .cursor/rules/typescript-standards.mdc, Discriminated unions for error shapes; Discriminated unions (state and data) | new | typescript/discriminated-unions |  |
-| .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac |
+| .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/wait-for-the-sign-in-check | also from davidshq/mac |
 | .cursor/rules/zustand-standards.mdc, Persistence | new | web/give-stored-state-a-version |  |
-| .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/subscribe-to-the-part-of-the-store-you-show |  |
+| .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/select-store-fields |  |
 | github-issues, monthly-review commands | skipped |  | already procedures: commands/file-issue, skills/review-rules |
 | no-tests-review, quick-review, review-session-changes commands | skipped |  | covered by the review atoms, which already cite it |
 | react, lazy routes, image fallbacks, performance targets, prefetching; tailwind, the rest | skipped |  | general framework advice, with no case where an agent got it wrong |

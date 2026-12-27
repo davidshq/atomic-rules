@@ -93,31 +93,31 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| A, Scope and change control, bullets 1-2; DG Error-message policies; openspec rules.proposal | new | workflow/preserve-behavior-unless-authorized | |
-| A, Scope, bullet 2 sub-bullet; JT property tests; DG visual checks | new | testing/never-weaken-a-check-to-make-it-pass | three sources, one decision |
+| A, Scope and change control, bullets 1-2; DG Error-message policies; openspec rules.proposal | new | workflow/preserve-behavior | |
+| A, Scope, bullet 2 sub-bullet; JT property tests; DG visual checks | new | testing/never-weaken-a-check | three sources, one decision |
 | A, Scope, bullet 3 | new | workflow/fix-forward-ask-before-rollback | |
 | A, Scope, bullet 4; openspec rules.design | new | workflow/ask-before-structural-churn | |
 | A, Scope, "Rules go in this repo"; Execution, "fix it in the actual project file" | merged | meta/rules-live-in-the-repo-not-agent-memory | |
 | A, Scope, "each rule is stated once"; openspec context | new | meta/state-each-rule-once | |
-| A, Documentation, "audience and authority" | new | meta/human-guides-own-shared-conventions | pattern |
+| A, Documentation, "audience and authority" | new | meta/human-guides-own-conventions | pattern |
 | A, Scope, "retiring or consolidating a skill or doc" | new | meta/carry-standing-rules-when-retiring-a-doc | |
 | A, Scope, "Preserve existing and imported documentation" | merged | writing/smallest-diff-no-churn | |
 | A, Code Style, checklist opening ("do not reformat older lines") | merged | writing/smallest-diff-no-churn | |
 | A, Execution, "Complete requested batches" | new | workflow/finish-the-batch-not-a-slice | |
 | A, Execution, "Do not stage or unstage…" | merged | git/user-owns-the-index | adds cherry-pick/merge approval and the merge-tree incident |
-| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-before-describing-it | |
+| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-first | |
 | A, Execution, last bullet; Code reviews, first paragraph | merged | workflow/no-subagents-without-permission | milder variant recorded |
 | A, Execution, Docker run first bullet; Docker, exec/run bullets | new | tooling/run-commands-in-the-existing-dev-container | `stack: docker` |
 | A, Execution, start/stop bullets; Docker, "Check before starting"; branch-ui-diff steps 1, 7 | new | workflow/leave-the-dev-server-running | |
 | A, Docker, port bind error; multiple servers | new | safety/a-conflict-is-not-permission-to-stop-things | |
-| A, Execution, "Do not change developer scripts…" | new | workflow/dont-change-dev-tooling-to-fit-agent-mistakes | |
-| A, Docker, "Keep app immediately after docker compose exec" | new | tooling/shape-commands-to-match-the-allow-list | |
-| A, Docker, permission denied, one elevated retry | merged | safety/a-hook-refusal-is-not-an-error-to-work-around | as a variant |
+| A, Execution, "Do not change developer scripts…" | new | workflow/fix-the-call-not-the-tooling | |
+| A, Docker, "Keep app immediately after docker compose exec" | new | tooling/match-the-allowlist | |
+| A, Docker, permission denied, one elevated retry | merged | safety/respect-hook-refusals | as a variant |
 | A, Docker, rebuild commands after CSS/JS | skipped | | project commands |
 | A, Shared agent skills | new | meta/one-skills-folder-for-every-tool | pattern |
 | CLAUDE.md, .claude/commands/review-chat.md | merged | meta/one-rules-file-imported-per-tool | |
 | A, Frontend, bullets 1-3; styleguide §10 | new | web/server-render-static-markup | |
-| A, Frontend, per-surface bullet; openspec context | new | workflow/dont-unify-deliberate-differences | level 3 |
+| A, Frontend, per-surface bullet; openspec context | new | workflow/keep-deliberate-differences | level 3 |
 | A, Backend (versions, Solr JSONP, Turbo) | skipped | | project facts |
 | A, JavaScript, Node 26 everywhere | new | tooling/one-runtime-version-everywhere | |
 | A, JavaScript, yarn not npm | new | tooling/use-the-projects-package-manager | user, incident |
@@ -126,58 +126,58 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Tests, missing native dependency | new | testing/reinstall-locked-dependencies-before-reporting-a-blocker | related to, and in tension with, testing/environment-failure-is-not-a-product-failure |
 | JT PR policy; stryker.config.mjs header | new | testing/new-logic-ships-with-its-test | the Stryker comment cites the policy as "CLAUDE.md § Tests", which no longer holds it |
 | JT, nightly mutation workflow | new | testing/mutation-score-floor-in-ci | guard |
-| A, Tests, property-based tests; JT | new | testing/property-tests-for-crisp-invariants | |
+| A, Tests, property-based tests; JT | new | testing/property-based-tests | |
 | A, property tests "break the code"; JT; DG visual suite | new | testing/prove-a-new-check-can-fail | |
 | A, Tests, cross-language contracts | new | testing/shared-fixture-for-cross-language-contracts | |
-| A, Tests, Stryker and Mutant incremental | new | testing/mutation-testing-runs-incrementally | |
+| A, Tests, Stryker and Mutant incremental | new | testing/incremental-mutation-testing | |
 | A, Rails, concurrent suites; E2E, concurrent invocations; DG serial | new | testing/concurrent-runs-share-no-writable-state | |
-| A, Rails, RAILS_ENV for scratch checks | new | testing/set-and-verify-the-test-environment-before-fixtures | |
+| A, Rails, RAILS_ENV for scratch checks | new | testing/verify-the-test-environment | |
 | A, E2E, key action; manual-testing skill, Driving scenarios | new | testing/checks-perform-the-key-action | |
-| A, E2E, afterAll; DG cleanup; screenshot_review ledger | new | testing/tests-on-shared-data-clean-up-after-themselves | the leaked-users incident comes from the "state the rule" bullet |
-| DG, "Screenshot only what the static fixture controls", fixture id drift, baseline updates | new | testing/screenshot-tests-capture-only-fixture-controlled-content | |
-| A, Manual testing tracker, bullets 1-4; manual-testing skill | new | testing/keep-manual-scenarios-mapped-to-code | |
+| A, E2E, afterAll; DG cleanup; screenshot_review ledger | new | testing/clean-up-shared-test-data | the leaked-users incident comes from the "state the rule" bullet |
+| DG, "Screenshot only what the static fixture controls", fixture id drift, baseline updates | new | testing/screenshot-only-fixture-content | |
+| A, Manual testing tracker, bullets 1-4; manual-testing skill | new | testing/map-scenarios-to-code | |
 | A, Manual testing tracker, "Feature parity"; openspec rules.tasks | merged | docs/code-change-updates-its-docs-in-the-same-change | |
-| manual-testing skill, Recording results; gallery; screenshot_review | new | testing/record-only-the-coverage-actually-run | |
+| manual-testing skill, Recording results; gallery; screenshot_review | new | testing/record-only-what-ran | |
 | manual-testing skill, Sampling; DG tracker; branch-ui-diff steps 3-4 | new | testing/sample-browser-checks-per-batch | |
-| manual-testing skill, When behavior differs | new | testing/compare-with-the-old-version-before-calling-it-a-regression | |
+| manual-testing skill, When behavior differs | new | testing/check-the-old-version-first | |
 | manual-testing skill, the AngularJS source commit | skipped | | project history |
 | A, Documentation, docs folder, data model and structure pointers | skipped | | project layout |
 | A, Documentation, backlog items rated P I C | skipped | | project's backlog format |
-| A, Documentation, remove done entries | merged | docs/completed-work-moves-to-the-archive | |
-| A, Documentation, archive plans after acceptance criteria | merged | docs/completed-work-moves-to-the-archive | |
+| A, Documentation, remove done entries | merged | docs/archive-completed-work | |
+| A, Documentation, archive plans after acceptance criteria | merged | docs/archive-completed-work | |
 | A, Documentation, NOT-DOING; openspec rules.proposal | new | docs/keep-a-not-doing-list | |
 | A, Documentation, "State the rule, not the incident" | new | meta/state-the-rule-not-the-incident | `personal`; conflicts with meta/a-rule-carries-its-incident |
 | A, Code Style, project helper, predicate naming, no SCSS | skipped | | project conventions; predicate naming is a linter's job |
-| A, Code Style, relative URLs | new | web/relative-urls-for-subpath-mounting | |
+| A, Code Style, relative URLs | new | web/subpath-safe-urls | |
 | A, Code Style, BS5 spacing; styleguide §10 colors | new | web/design-tokens-not-literals | |
 | styleguide §10, accessibility | new | web/new-ui-meets-wcag-aa | |
 | A, Code Style, Agent checklist | new | code/style-from-config-then-guidelines-then-code | |
 | A, Code Style, run lint yourself before finishing | new | testing/run-the-commit-hook-checks-before-handing-over | |
-| .githooks/pre-commit, .pre-commit-config.yaml, DG Pre-commit hooks | new | tooling/versioned-pre-commit-hook-installed-by-setup | guard |
+| .githooks/pre-commit, .pre-commit-config.yaml, DG Pre-commit hooks | new | tooling/versioned-pre-commit-hook | guard |
 | A, Code Style, importmap paths, Vitest stubs, RuboCop options | skipped | | project tooling |
-| A, Bootstrap 5 on core, root font size and layer bleed | skipped | | project CSS; kept as the incident in web/check-rendered-visibility-not-presence |
-| A, Bootstrap 5 on core, "Verify visually" | new | web/check-rendered-visibility-not-presence | |
-| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/check-rendered-visibility-not-presence | first filed as a guard of its own, merged 2026-12-26; specs cite "CLAUDE.md trap #5", now stale |
-| A, UI changes, Playwright MCP isolation and browser_close; branch-ui-diff browser concurrency | new | tooling/one-isolated-browser-per-agent-session | |
+| A, Bootstrap 5 on core, root font size and layer bleed | skipped | | project CSS; kept as the incident in web/check-rendered-visibility |
+| A, Bootstrap 5 on core, "Verify visually" | new | web/check-rendered-visibility | |
+| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/check-rendered-visibility | first filed as a guard of its own, merged 2026-12-26; specs cite "CLAUDE.md trap #5", now stale |
+| A, UI changes, Playwright MCP isolation and browser_close; branch-ui-diff browser concurrency | new | tooling/isolated-browser-per-session | |
 | A, UI changes, "prove the behavior with Playwright MCP screenshots" | new | testing/prove-ui-changes-with-screenshots | |
-| screenshot_review, "Capturing a screenshot is not verifying it"; A, PR screenshots; gallery | new | testing/look-at-every-screenshot-you-cite | |
+| screenshot_review, "Capturing a screenshot is not verifying it"; A, PR screenshots; gallery | new | testing/look-at-your-screenshots | |
 | gallery, matching state; screenshot_review, settling and diff boxes | new | testing/match-state-before-comparing-screenshots | |
 | screenshot_review, "Never overwrite a capture", pair halves; gallery originals | new | testing/never-overwrite-evidence | |
 | A, UI changes, visual suite and capture history | skipped | | project procedure |
-| A, UI changes, deferred Playwright tools | new | tooling/search-deferred-tools-before-calling-one-missing | |
+| A, UI changes, deferred Playwright tools | new | tooling/search-deferred-tools-first | |
 | A, UI changes, sandbox login | skipped | | project fixture; credentials not copied |
 | A, Screenshots in pull requests; screenshot_review branch comparison | new | skills/pr-screenshots | procedure |
 | A, Code reviews, perspectives | merged | review/role-played-review-panel | |
 | A, Code reviews, report format | new | review/findings-first-by-severity | |
-| branch-ui-diff, two instances vs flipping files; gallery separate worktree | new | testing/compare-versions-side-by-side-not-in-place | |
-| branch-ui-diff, concurrency guardrail; screenshot_review | new | safety/check-other-sessions-before-resetting-shared-state | |
+| branch-ui-diff, two instances vs flipping files; gallery separate worktree | new | testing/compare-versions-side-by-side | |
+| branch-ui-diff, concurrency guardrail; screenshot_review | new | safety/check-before-resetting-shared-state | |
 | branch-ui-diff step 5, "read that log, don't retry blindly" | merged | testing/read-the-log-never-rerun-to-read | |
 | branch-ui-diff, mtime and `find -newermt` | skipped | | shell detail |
 | screenshot_review, `git diff HEAD` includes staged changes | skipped | | git detail |
 | screenshot_review, viewer, recapture, history registry | skipped | | project tooling |
-| styleguide §1 | new | code/reuse-the-helper-that-exists | |
+| styleguide §1 | new | code/reuse-existing-helpers | |
 | styleguide §2 | new | rails/query-through-active-record | |
-| styleguide §3 | new | rails/record-rules-are-model-validations | |
+| styleguide §3 | new | rails/validate-in-the-model | |
 | styleguide §4 | new | rails/permitted-params-live-in-controllers | |
 | styleguide §5 | skipped | | generic "share code"; too general to act on |
 | styleguide §6 | new | code/one-word-per-concept | |
@@ -187,8 +187,8 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |
 | styleguide preamble; openspec rules.design | split | code/follow-an-existing-pattern-and-name-it, meta/each-style-rule-names-an-example | split in review |
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |
-| openspec/config.yaml, as evidence of adoption | merged | workflow/use-openspec-for-significant-work | added 2026-12-21 |
-| DG, perf benchmark | new | testing/benchmark-with-interleaved-runs | |
+| openspec/config.yaml, as evidence of adoption | merged | workflow/use-openspec | added 2026-12-21 |
+| DG, perf benchmark | new | testing/interleaved-benchmarks | |
 | JT, clear lint caches after plugin changes | skipped | | tool detail |
 | docs/todo/NOT-DOING.md | skipped | | decision log; used only as the example for docs/keep-a-not-doing-list |
 
@@ -196,25 +196,25 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| scripts/eslint/stimulus_conventions.mjs, its baseline; DG Stimulus conventions, closing paragraph | new | tooling/lint-ratchet-with-a-per-file-baseline | guard; enforces part of web/server-render-static-markup |
-| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; DG Stimulus HTTP conventions, opening | new | tooling/encode-a-house-convention-as-a-lint-rule | pattern, level 3 |
-| .git-blame-ignore-revs; JT Formatting conventions | new | git/bulk-reformat-in-its-own-commit | |
-| bin/pre-commit-rubocop; DG Pre-commit hooks | new | tooling/pick-the-instance-that-belongs-to-this-checkout | level 3, from the hook's container choice |
-| .github/workflows/test.yml `--network none`, Ollama job; mutation.yml | new | testing/unit-tests-run-with-the-network-off | guard |
+| scripts/eslint/stimulus_conventions.mjs, its baseline; DG Stimulus conventions, closing paragraph | new | tooling/lint-ratchet | guard; enforces part of web/server-render-static-markup |
+| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; DG Stimulus HTTP conventions, opening | new | tooling/conventions-as-lint-rules | pattern, level 3 |
+| .git-blame-ignore-revs; JT Formatting conventions | new | git/separate-reformat-commit | |
+| bin/pre-commit-rubocop; DG Pre-commit hooks | new | tooling/use-this-checkouts-instance | level 3, from the hook's container choice |
+| .github/workflows/test.yml `--network none`, Ollama job; mutation.yml | new | testing/unit-tests-without-network | guard |
 | JT "Spec rule sets"; DG Turbo navigation, last bullet; DG baseline increases; CONTRIBUTING rubocop bullets | new | code/every-exception-carries-its-reason | four passages, one decision |
 | DG Stimulus HTTP, "No injected transports"; JT Controller test fixtures, last paragraph | new | code/no-test-hooks-in-production-code | `stack: javascript` |
-| DG dependency checklist, step 5 | new | testing/smoke-test-the-app-after-a-dependency-bump | |
-| config/javascript_lint_scope.mjs; JT Scope; test.yml lint-security comment | new | tooling/one-definition-of-what-gets-checked | pattern |
-| DG Partial inputs | new | rails/partials-declare-their-locals | converts touched partials: a narrow exception to writing/smallest-diff-no-churn |
+| DG dependency checklist, step 5 | new | testing/smoke-test-dependency-bumps | |
+| config/javascript_lint_scope.mjs; JT Scope; test.yml lint-security comment | new | tooling/one-definition-of-checks | pattern |
+| DG Partial inputs | new | rails/strict-locals | converts touched partials: a narrow exception to writing/smallest-diff-no-churn |
 | DG Turbo navigation, paragraphs one and two | new | code/fix-the-fault-not-the-mechanism | level 3 |
 | eslint.config.mjs `vitest/no-focused-tests`; JT Spec rule sets | new | testing/focused-tests-fail-lint | guard |
 | test/mutation/nightly.config.mjs; mutation.yml | merged | testing/mutation-score-floor-in-ci | adds: threshold a little under the current score |
 | JT, "run the full yarn lint:js command before finishing" | merged | testing/run-the-commit-hook-checks-before-handing-over | adds: the hook sees staged files only |
-| test/playwright/case_helpers.ts, fixture comment | merged | testing/screenshot-tests-capture-only-fixture-controlled-content | adds: recorded responses, not the live service |
+| test/playwright/case_helpers.ts, fixture comment | merged | testing/screenshot-only-fixture-content | adds: recorded responses, not the live service |
 | DG Modifying the database | merged | docs/code-change-updates-its-docs-in-the-same-change | adds: derived artifacts |
 | DG dependency checklist, step 1 | merged | tooling/one-runtime-version-everywhere | source and variant |
 | DG Stimulus conventions, bullets 4-5 | merged | web/server-render-static-markup | adds: browser-built rows clone a server template |
-| bin/install-git-hooks | merged | tooling/versioned-pre-commit-hook-installed-by-setup | source only |
+| bin/install-git-hooks | merged | tooling/versioned-pre-commit-hook | source only |
 | test.yml, push vs fork pull_request split | skipped | | CI plumbing for one host |
 | test.yml lint-security, Brakeman and gem audits | skipped | | standard security scanning, not an agent practice |
 | PULL_REQUEST_TEMPLATE.md | skipped | | stock template |

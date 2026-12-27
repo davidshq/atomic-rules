@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - testing/read-the-log-never-rerun-to-read
-  - testing/confirm-a-red-before-blaming-the-code
+  - testing/confirm-a-red-first
 enforced_by: []
 status: draft
 ---

@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/outside-ids-are-a-cache-not-an-identity
-  - code/a-missing-record-is-not-a-delete
+  - code/outside-ids-are-a-cache
+  - code/missing-is-not-deleted
 enforced_by: []
 status: draft
 ---

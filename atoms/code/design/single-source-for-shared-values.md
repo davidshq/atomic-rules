@@ -13,7 +13,7 @@ conflicts: []
 related:
   - testing/drift-checks-read-both-sides
   - testing/shared-fixture-for-cross-language-contracts
-  - code/centralize-shared-copy-not-every-label
+  - code/centralize-shared-copy
 enforced_by: []
 status: draft
 ---

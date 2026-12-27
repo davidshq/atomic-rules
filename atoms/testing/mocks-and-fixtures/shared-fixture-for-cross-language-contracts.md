@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/property-tests-for-crisp-invariants
+  - testing/property-based-tests
 enforced_by: []
 status: draft
 ---

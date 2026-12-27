@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/outside-ids-are-a-cache-not-an-identity
+  - code/outside-ids-are-a-cache
   - testing/drift-checks-read-both-sides
   - docs/keep-a-not-doing-list
 enforced_by: []

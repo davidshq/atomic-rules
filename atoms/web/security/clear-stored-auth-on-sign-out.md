@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - supabase/ask-the-server-who-the-user-is-before-sensitive-work
+  - supabase/confirm-the-user-on-the-server
   - code/validate-at-the-boundary
-  - web/a-route-guard-waits-for-the-sign-in-check
+  - web/wait-for-the-sign-in-check
 enforced_by: []
 status: draft
 ---
@@ -59,7 +59,7 @@ Merged in review (2026-12-26): `web/never-restore-permissions-from-storage` was 
 atom.
 
 Corrected in review (2026-12-26): that atom had `isLoading` start as "no" as well, which contradicted
-`web/a-route-guard-waits-for-the-sign-in-check`.
+`web/wait-for-the-sign-in-check`.
 
 ## Further reading
 

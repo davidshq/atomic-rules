@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - workflow/check-the-existing-tool-before-building-a-new-check
+  - workflow/check-existing-tools-first
 enforced_by: []
 status: draft
 ---

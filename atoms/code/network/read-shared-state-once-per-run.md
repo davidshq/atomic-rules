@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/check-the-real-state-before-a-critical-action
-  - code/one-rate-budget-for-all-callers
+  - code/shared-rate-budget
   - code/write-the-new-value-after-its-readers-are-done
 enforced_by: []
 status: draft

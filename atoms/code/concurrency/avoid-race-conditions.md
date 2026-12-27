@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/check-the-real-state-before-a-critical-action
-  - web/cancel-the-request-that-was-overtaken
+  - web/cancel-overtaken-requests
 enforced_by: []
 status: draft
 ---

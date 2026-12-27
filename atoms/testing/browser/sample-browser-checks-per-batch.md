@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/keep-manual-scenarios-mapped-to-code
-  - testing/large-runs-once-at-the-end-of-a-change
+  - testing/map-scenarios-to-code
+  - testing/large-runs-at-the-end
   - testing/three-tiers-of-checks
 enforced_by: []
 status: draft

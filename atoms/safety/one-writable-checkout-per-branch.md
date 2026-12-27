@@ -11,11 +11,11 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - git/hook-refuses-writes-in-a-marked-clone
+  - git/read-only-clone-hook
   - safety/never-discard-changes-you-did-not-make
   - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by:
-  - git/hook-refuses-writes-in-a-marked-clone
+  - git/read-only-clone-hook
 status: draft
 ---
 

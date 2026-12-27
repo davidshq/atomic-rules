@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - meta/guard-messages-say-what-to-do-instead
-  - meta/a-guard-has-tests-and-listed-limits
-  - git/hook-refuses-writes-in-a-marked-clone
+  - meta/guard-tests-and-limits
+  - git/read-only-clone-hook
 enforced_by: []
 status: draft
 ---

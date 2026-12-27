@@ -17,11 +17,11 @@ through files. A "constitution" holds the rules for all of them.
 
 | Theirs | Ours |
 |---|---|
-| Mutation testing finds weak tests | [fix only mutants that show a real gap](../atoms/testing/mutation/fix-only-mutants-that-show-a-real-gap.md), [run it incrementally](../atoms/testing/mutation/mutation-testing-runs-incrementally.md) |
+| Mutation testing finds weak tests | [fix only mutants that show a real gap](../atoms/testing/mutation/fix-only-mutants-that-show-a-real-gap.md), [run it incrementally](../atoms/testing/mutation/incremental-mutation-testing.md) |
 | Generated manifests are not edited | [never edit generated files by hand](../atoms/docs/never-hand-edit-generated-files.md) |
 | One worktree for each agent | [one writable checkout per branch](../atoms/safety/one-writable-checkout-per-branch.md) |
 | Heavy tools run one at a time, with few workers | [cap the memory of risky runs](../atoms/safety/cap-the-memory-of-risky-runs.md) |
-| Test at the right place | [test at the layer that can see the behavior](../atoms/testing/writing-tests/test-at-the-layer-that-can-see-the-behavior.md) |
+| Test at the right place | [test at the layer that can see the behavior](../atoms/testing/writing-tests/test-at-the-right-layer.md) |
 
 ## Where it differs
 

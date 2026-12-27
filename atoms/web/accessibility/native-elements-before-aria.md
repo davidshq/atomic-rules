@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - web/new-ui-meets-wcag-aa
-  - web/dialogs-hold-the-focus-and-give-it-back
+  - web/dialog-focus-trap
 enforced_by: []
 status: draft
 ---

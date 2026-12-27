@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - docs/completed-work-moves-to-the-archive
+  - docs/archive-completed-work
 enforced_by: []
 status: draft
 ---

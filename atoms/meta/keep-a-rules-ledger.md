@@ -14,7 +14,7 @@ conflicts:
 related:
   - meta/state-the-rule-not-the-incident
   - meta/every-rule-records-who-and-when
-  - meta/place-each-convention-by-when-it-must-fire
+  - meta/place-rules-by-timing
 enforced_by: []
 status: draft
 ---

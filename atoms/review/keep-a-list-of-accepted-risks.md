@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - commands/codebase-review
-  - review/verify-a-finding-before-reporting-or-fixing-it
+  - review/verify-findings
 enforced_by: []
 status: draft
 ---

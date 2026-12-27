@@ -10,11 +10,11 @@ tags: [structure, agents-md, imports]
 params: {}
 requires: []
 conflicts:
-  - meta/generate-tool-copies-from-one-canonical-tree
+  - meta/generate-tool-copies
 related:
-  - meta/topic-files-imported-by-the-root
+  - meta/split-rules-by-topic
   - meta/one-skills-folder-for-every-tool
-  - meta/human-guides-own-shared-conventions
+  - meta/human-guides-own-conventions
 enforced_by: []
 status: draft
 ---

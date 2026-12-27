@@ -13,7 +13,7 @@ conflicts: []
 related:
   - review/ask-for-premises-before-judging
   - code/yagni
-  - workflow/weigh-build-refuse-wait-and-reuse-equally
+  - workflow/weigh-build-refuse-wait-reuse
   - commands/prioritize
   - review/role-played-review-panel
 enforced_by: []

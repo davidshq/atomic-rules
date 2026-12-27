@@ -15,9 +15,9 @@ params:
 requires: []
 conflicts: []
 related:
-  - database/migrations-are-immutable-once-created
-  - database/migrations-harden-when-another-database-runs-them
-  - postgres/one-lock-target-per-migration-file
+  - database/immutable-migrations
+  - database/migrations-harden-when-shared
+  - postgres/one-lock-per-migration
   - database/commit-a-stamped-schema-snapshot
   - skills/find-rule-checks
   - commands/promote-schema
@@ -58,7 +58,7 @@ rebuild. Another forbids any edit once the file exists.
 ## Notes
 
 Corrected in review (2026-12-26): step 3 took for granted that a file that has run locally may be
-edited, which `database/migrations-are-immutable-once-created` forbids.
+edited, which `database/immutable-migrations` forbids.
 
 ## In other rule sets
 

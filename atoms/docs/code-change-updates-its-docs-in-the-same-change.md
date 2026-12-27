@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/map-scenarios-to-code
 enforced_by: []
 status: draft
 ---

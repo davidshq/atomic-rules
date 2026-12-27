@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - meta/a-guard-has-tests-and-listed-limits
+  - meta/guard-tests-and-limits
 enforced_by: []
 status: draft
 ---

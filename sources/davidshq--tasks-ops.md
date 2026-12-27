@@ -20,6 +20,6 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| README.md, Why a separate repo instead of a gitignored file; Conventions | new | safety/private-notes-in-a-sibling-private-repo |  |
+| README.md, Why a separate repo instead of a gitignored file; Conventions | new | safety/private-notes-repo |  |
 | README.md, Conventions, first bullet | merged | docs/append-only-histories-are-never-rewritten |  |
 | README.md, contents and where the main repo points | skipped | | facts about one project |

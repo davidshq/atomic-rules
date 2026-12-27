@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - react/server-state-stays-out-of-the-ui-store
+  - react/server-data-out-of-ui-store
   - web/optimistic-updates-roll-back
 enforced_by: []
 status: draft

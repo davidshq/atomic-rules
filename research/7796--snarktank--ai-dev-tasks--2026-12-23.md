@@ -16,10 +16,10 @@ a list of tasks, which the agent then works through.
 
 | Theirs | Ours |
 |---|---|
-| Ask before writing the requirements | [ask when a product choice is open](../atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md) |
+| Ask before writing the requirements | [ask when a product choice is open](../atoms/workflow/ask-about-product-choices.md) |
 | State what is not a goal | [proposals state their non-goals](../atoms/workflow/proposals-state-their-non-goals.md) |
 | Work on a branch | [work on a branch](../atoms/git/fork-work-on-a-branch-push-only-when-asked.md) |
-| Tick off each task as it is done | [todo files hold only open work](../atoms/docs/todo-files-hold-only-open-work.md), which removes it instead |
+| Tick off each task as it is done | [completed work moves to the archive](../atoms/docs/archive-completed-work.md), which moves it out of the list instead |
 
 ## Where it differs
 

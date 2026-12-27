@@ -42,7 +42,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursorrules, fourth and fifth bullets | merged | docs/keep-a-lessons-file |  |
 | .cursor/commands/commit-message.md, first line | merged | git/commit-only-on-an-explicit-request |  |
 | .cursor/commands/review-code.md, whole command | merged | commands/review-changes |  |
-| .cursorrules, first bullet | merged | writing/use-todays-date-from-the-system |  |
+| .cursorrules, first bullet | merged | writing/use-the-system-date |  |
 | .cursorrules, keep dependencies current; follow best practices | skipped | | too general to act on |
 | .cursorrules, lint, format, add tests on critical paths | skipped | | covered by existing atoms |
 
@@ -51,9 +51,9 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/DEVELOPMENT.md, Event Registration Best Practices; Interval Registration | new | code/release-what-you-register |  |
-| docs/DEVELOPMENT.md, AbortController for Async Cancellation | new | web/cancel-the-request-that-was-overtaken |  |
+| docs/DEVELOPMENT.md, AbortController for Async Cancellation | new | web/cancel-overtaken-requests |  |
 | docs/DEVELOPMENT.md, XSS Prevention | new | web/prevent-xss | also from davidshq/chatgpt-better, davidshq/tasks-api |
-| docs/css-styling-best-practices.md, Core Principles; Naming Conventions | new | web/plugins-use-the-hosts-style-variables |  |
+| docs/css-styling-best-practices.md, Core Principles; Naming Conventions | new | web/host-style-variables |  |
 | docs/DEVELOPMENT.md, setup, manifest, build configuration, settings tab | skipped | | facts about one platform |
 | docs/e2e-testing-electron-apps.md | skipped | | tool reference |
 
@@ -65,10 +65,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/adr/0007-error-handling-and-rate-limiting.md, Error Caching | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adr/0007-error-handling-and-rate-limiting.md, User Feedback | new | code/report-a-repeated-problem-once | also from davidshq/mac-store-crawler |
 | docs/adr/0007-error-handling-and-rate-limiting.md, Graceful Degradation; docs/adr/0002-caching-strategy.md, Decision | new | code/serve-the-last-good-copy-and-say-so |  |
-| docs/adr/0004-testing-strategy.md, Mocking Strategy | new | testing/mock-only-the-part-you-replace |  |
+| docs/adr/0004-testing-strategy.md, Mocking Strategy | new | testing/partial-mocks |  |
 | docs/adr/0005-accessibility-implementation.md, Semantic HTML | new | web/native-elements-before-aria | also from davidshq/mac |
 | docs/adr/0005-accessibility-implementation.md, Screen Reader Support | new | web/status-messages-are-announced | also from davidshq/mac |
-| docs/adr/0006-configuration-management.md, Decision | merged | code/read-settings-through-one-module |  |
+| docs/adr/0006-configuration-management.md, Decision | merged | code/one-config-module |  |
 | docs/adr/0007-error-handling-and-rate-limiting.md, Retry Logic | merged | code/retry-with-backoff |  |
 | docs/adr/0005-accessibility-implementation.md, Keyboard Navigation; Focus Indicators | merged | web/new-ui-meets-wcag-aa |  |
 | docs/adr, 0001 and 0003, services and views | skipped |  | architecture of one plugin |

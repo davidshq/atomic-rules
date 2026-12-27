@@ -13,7 +13,7 @@ conflicts: []
 related:
   - meta/enforce-a-rule-that-text-did-not-hold
   - testing/prove-a-new-check-can-fail
-  - workflow/check-the-existing-tool-before-building-a-new-check
+  - workflow/check-existing-tools-first
 enforced_by: []
 status: draft
 ---

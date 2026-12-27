@@ -12,8 +12,8 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/encode-a-house-convention-as-a-lint-rule
-  - supabase/quote-values-in-postgrest-filters
+  - tooling/conventions-as-lint-rules
+  - supabase/quote-postgrest-filters
 enforced_by: []
 status: draft
 ---

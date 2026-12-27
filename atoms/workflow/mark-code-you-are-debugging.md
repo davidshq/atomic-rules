@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - workflow/files-may-change-while-you-work
-  - code/remove-debug-code-do-not-comment-it-out
+  - code/remove-debug-code
 enforced_by: []
 status: draft
 ---

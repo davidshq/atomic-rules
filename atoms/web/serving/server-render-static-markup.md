@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/encode-a-house-convention-as-a-lint-rule
+  - tooling/conventions-as-lint-rules
 enforced_by:
-  - tooling/lint-ratchet-with-a-per-file-baseline
+  - tooling/lint-ratchet
 status: draft
 ---
 

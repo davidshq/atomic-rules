@@ -12,10 +12,10 @@ params:
 requires: []
 conflicts: []
 related:
-  - safety/scan-release-artifacts-before-publishing
+  - safety/scan-release-artifacts
 enforced_by:
-  - safety/scan-tracked-files-for-private-paths
-  - safety/mask-local-paths-when-recording-output
+  - safety/scan-for-private-paths
+  - safety/mask-paths-in-recorded-output
   - safety/scan-ci-output-before-it-enters-the-repo
 status: draft
 ---

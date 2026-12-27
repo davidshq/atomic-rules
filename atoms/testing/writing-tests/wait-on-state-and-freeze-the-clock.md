@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/confirm-a-red-before-blaming-the-code
-  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/confirm-a-red-first
+  - testing/never-weaken-a-check
 enforced_by: []
 status: draft
 ---

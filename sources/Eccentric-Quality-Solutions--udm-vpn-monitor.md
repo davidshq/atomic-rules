@@ -53,28 +53,28 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 28, Avoid Over-Engineering Edge Case Protections; .cursor/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, davidshq/QB64Fresh, davidshq/chronicle |
 | .cursor/rules/documenting-knowledge.mdc, last two bullets | new | code/doc-comments-say-what-the-name-does-not | also from davidshq/QB64Fresh |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 16, Don't Log Success When Operations Fail; lessons 14, 20a and 29 | new | code/no-success-message-after-a-failure | also from Eccentric-Quality-Solutions/interactive-review |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 16, Don't Log Success When Operations Fail; lessons 14, 20a and 29 | new | code/no-success-after-failure | also from Eccentric-Quality-Solutions/interactive-review |
 | .cursor/rules/no-new-dependencies.mdc, whole rule; openspec/config.yaml, rules.design, first and last items | new | code/only-tools-the-target-machine-has |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 3, Verify Function Signatures Match Calls | new | code/read-the-definition-before-using-it | also from davidshq/QB64Fresh |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 4, Remove Debug Code, Don't Just Comment It | new | code/remove-debug-code-do-not-comment-it-out |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 3, Verify Function Signatures Match Calls | new | code/read-the-definition-first | also from davidshq/QB64Fresh |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 4, Remove Debug Code, Don't Just Comment It | new | code/remove-debug-code |  |
 | .cursor/rules/code-patterns.mdc, first bullet; CLAUDE.md, Atomic File Writes | new | code/atomic-file-writes | also from davidshq/chronicle |
-| .cursor/commands/code-review.md, "Are there any TODOs"; .cursor/rules/project-conventions.mdc, "add suggestions to FUTURE.md" | new | docs/keep-needed-work-apart-from-ideas | also from davidshq/forgetfulme |
+| .cursor/commands/code-review.md, "Are there any TODOs"; .cursor/rules/project-conventions.mdc, "add suggestions to FUTURE.md" | new | docs/separate-needs-from-ideas | also from davidshq/forgetfulme |
 | .cursor/commands/codebase-review.md, whole command | new | commands/codebase-review | also from davidshq/QB64Fresh, davidshq/chronicle |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 5, Verify Findings Before Documenting | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
-| .cursor/commands/analyze-vpn.md, whole command | new | safety/anonymize-a-log-before-reading-it |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 5, Verify Findings Before Documenting | new | review/verify-findings | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
+| .cursor/commands/analyze-vpn.md, whole command | new | safety/anonymize-logs-first |  |
 | .cursor/rules/linting-formatting.mdc, "Never run shellcheck with -x"; scripts/shellcheck-safe.sh, header comment | new | safety/cap-the-memory-of-risky-runs | also from davidshq/QB64Fresh |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 47 | new | testing/a-test-that-cannot-load-its-code-fails |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 47 | new | testing/load-failures-fail-the-test |  |
 | .cursor/rules/testing.mdc, "Use a timeout"; "Per-test duration limit" | new | testing/every-test-run-has-a-timeout |  |
 | docs/testing/RELEVANT_TESTS.md, whole file; .cursor/rules/testing.mdc, "Run relevant tests for your changes"; openspec/config.yaml, rules.tasks, first item | new | testing/keep-a-code-to-test-table |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 7, Test Coverage Should Match Code Paths | new | testing/tests-call-code-the-way-production-does |  |
-| .cursor/rules/update-related-tests.mdc, whole rule; .cursor/rules/testing.mdc, "When code behavior changes, update related tests" | new | testing/update-every-test-of-changed-behavior |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 7, Test Coverage Should Match Code Paths | new | testing/call-code-like-production |  |
+| .cursor/rules/update-related-tests.mdc, whole rule; .cursor/rules/testing.mdc, "When code behavior changes, update related tests" | new | testing/update-every-affected-test |  |
 | .cursor/rules/debugging.mdc, whole rule; CLAUDE.md, Important Guidelines, item 7 | new | workflow/mark-code-you-are-debugging |  |
-| .cursor/commands/prep-for-commit.md, second and third bullets | new | workflow/suggest-a-version-bump-but-ask | also from Eccentric-Quality-Solutions/interactive-review |
+| .cursor/commands/prep-for-commit.md, second and third bullets | new | workflow/suggest-version-bumps | also from Eccentric-Quality-Solutions/interactive-review |
 | .cursor/rules/project-conventions.mdc, "If a change does not fix the problem, revert it"; .cursor/commands/code-review.md, "In the process of debugging..." | new | workflow/undo-a-fix-that-did-not-help | also from davidshq/chronicle |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 43 | merged | code/no-dead-code |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 14, Track Error State When Functions Log But Don't Exit | merged | code/errors-keep-their-cause-and-are-never-swallowed |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 6, Check for Code Duplication Across Files | merged | code/reuse-the-helper-that-exists |  |
-| .cursor/commands/prep-for-commit.md, first bullet | merged | docs/changelog-entry-ships-with-the-change |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 14, Track Error State When Functions Log But Don't Exit | merged | code/never-swallow-errors |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 6, Check for Code Duplication Across Files | merged | code/reuse-existing-helpers |  |
+| .cursor/commands/prep-for-commit.md, first bullet | merged | docs/changelog-with-the-change |  |
 | .cursor/commands/lessons-learned.md, whole command; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, whole file | merged | docs/keep-a-lessons-file |  |
 | openspec/config.yaml, context and rules | merged | meta/planning-tool-config-carries-artifact-rules |  |
 | .cursor/rules/documenting-knowledge.mdc, second bullet | merged | meta/rules-live-in-the-repo-not-agent-memory |  |
@@ -84,11 +84,11 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/rules/project-conventions.mdc, "DO NOT FIT CODE TO TESTS"; .cursor/rules/update-related-tests.mdc, What to update, item 3 | merged | testing/do-not-weaken-the-product-to-pass-a-test |  |
 | .cursor/rules/testing.mdc, "Run relevant tests for your changes" | merged | testing/three-tiers-of-checks |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 41 | merged | tooling/no-pipe-before-and-and-when-the-next-step-mutates |  |
-| .cursor/rules/testing.mdc, first bullet; "Ensure tests stream output" | merged | tooling/tee-dont-hide-command-output |  |
-| .cursor/rules/project-conventions.mdc, "When git commit hooks or associated scripts are updated" | merged | tooling/versioned-pre-commit-hook-installed-by-setup |  |
-| .cursor/rules/project-conventions.mdc, "When multiple equally valid implementation paths exist" | merged | workflow/ask-when-a-request-leaves-a-product-choice-open |  |
+| .cursor/rules/testing.mdc, first bullet; "Ensure tests stream output" | merged | tooling/show-command-output |  |
+| .cursor/rules/project-conventions.mdc, "When git commit hooks or associated scripts are updated" | merged | tooling/versioned-pre-commit-hook |  |
+| .cursor/rules/project-conventions.mdc, "When multiple equally valid implementation paths exist" | merged | workflow/ask-about-product-choices |  |
 | .cursor/rules/minimize-churn.mdc, whole rule; .cursor/rules/code-patterns.mdc, last bullet | merged | writing/smallest-diff-no-churn |  |
-| .cursor/rules/documenting-knowledge.mdc, first bullet | merged | writing/use-todays-date-from-the-system |  |
+| .cursor/rules/documenting-knowledge.mdc, first bullet | merged | writing/use-the-system-date |  |
 | error-handling.mdc; CLAUDE.md error handling, logging, exit codes | skipped | | project helpers |
 | project-conventions.mdc, one platform, no backwards compatibility | skipped | | project decision |
 | testing.mdc, "a subset of tests" means test cases | skipped | | project wording |
@@ -106,7 +106,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lessons 20, 21 and 21a; Summary, item 38; docs/reference/BASH_CODING_GUIDE.md, Cleanup Functions and EXIT Traps; EXIT Traps Must Disable `set -e` | new | bash/exit-traps-finish-and-keep-the-exit-code |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, items 34 and 42; docs/reference/BASH_CODING_GUIDE.md, Directory Setup | new | bash/find-the-script-folder-from-bash-source |  |
 | docs/reference/BASH_CODING_GUIDE.md, Common Strict Mode Pitfalls; Capture Exit Codes to Survive `set -e` | new | bash/know-where-set-e-does-not-stop |  |
-| docs/reference/BASH_CODING_GUIDE.md, ShellCheck; shfmt; Project enforcement | new | bash/lint-with-shellcheck-and-format-with-shfmt |  |
+| docs/reference/BASH_CODING_GUIDE.md, ShellCheck; shfmt; Project enforcement | new | bash/shellcheck-and-shfmt |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Interactive User Input; Pattern: Command-Line Argument Parsing | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Do Not Parse `ls`, `find`, or Command Output as Filename Lists | skipped |  | atom deleted in review by the owner, 2026-12-25 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 49; docs/reference/BASH_CODING_GUIDE.md, Post-Increment with `set -e` Pitfall; `set -e` + `[[ condition ]] && command` in sourced libraries | new | bash/know-where-set-e-does-not-stop | first filed as an atom of its own, merged 2026-12-26 |
@@ -115,22 +115,22 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/reference/CODE_PATTERNS.md, Pattern: Quote Heredoc Delimiters Appropriately | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/reference/BASH_CODING_GUIDE.md, Reading Files Line by Line; Process Substitution; docs/reference/CODE_PATTERNS.md, Pattern: Read File Line by Line; Pattern: Process Substitution for Reading Function Output | new | bash/read-every-line-and-keep-the-loop-in-this-shell |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Avoid Masking Command Failures in Pipelines; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 41 | new | bash/run-a-critical-command-before-filtering-its-output |  |
-| docs/reference/BASH_CODING_GUIDE.md, Platform-Specific Considerations; docs/reference/CODE_PATTERNS.md, Pattern: Check Command Availability Before Use | new | bash/scheduled-scripts-do-not-rely-on-path |  |
+| docs/reference/BASH_CODING_GUIDE.md, Platform-Specific Considerations; docs/reference/CODE_PATTERNS.md, Pattern: Check Command Availability Before Use | new | bash/set-path-in-scheduled-scripts |  |
 | docs/reference/BASH_CODING_GUIDE.md, Enable Strict Mode; Error Handling in Library Modules; docs/reference/CODE_PATTERNS.md, Pattern: Use Strict Mode in Main Scripts | new | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
 | docs/reference/BASH_CODING_GUIDE.md, Temporary File Creation; Security Checklist | new | code/temporary-files | first filed as a Bash atom, merged into the general one 2026-12-26 |
-| docs/reference/BASH_CODING_GUIDE.md, Validate Numeric Input | new | bash/validate-a-number-before-arithmetic |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 29, Log Messages Must Accurately Reflect the Operation Performed | new | code/no-success-message-after-a-failure | folded in from a-log-line-says-what-was-done 2026-12-23 |
+| docs/reference/BASH_CODING_GUIDE.md, Validate Numeric Input | new | bash/validate-before-arithmetic |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 29, Log Messages Must Accurately Reflect the Operation Performed | new | code/no-success-after-failure | folded in from a-log-line-says-what-was-done 2026-12-23 |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 25, Always Re-Check Critical State; lesson 15, Handle Race Conditions in Process Management Operations | new | code/check-the-real-state-before-a-critical-action |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 30; lesson 26, Handle Hash Collisions in Anonymization Functions | new | code/deduplicate-on-every-identifying-attribute |  |
-| docs/reference/CODE_PATTERNS.md, Pattern: Wrap Network Commands with Timeout | new | code/every-network-call-has-a-timeout |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 30; lesson 26, Handle Hash Collisions in Anonymization Functions | new | code/deduplicate-on-full-identity |  |
+| docs/reference/CODE_PATTERNS.md, Pattern: Wrap Network Commands with Timeout | new | code/network-timeouts |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Early Returns and Guard Clauses | new | code/guard-clauses | also from opensearch-project/OpenSearch-Dashboards |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 10, Use Character-by-Character Parsing for Complex Syntax; Summary, item 48 | new | code/parse-quoted-text-with-a-parser |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 11, Always Persist Corrected Values After Validation | new | code/save-the-value-you-corrected |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 10, Use Character-by-Character Parsing for Complex Syntax; Summary, item 48 | new | code/parse-quoted-text |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, lesson 11, Always Persist Corrected Values After Validation | new | code/use-the-corrected-value |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Defer State Writes When Same-Run Logic Depends on Previous Value | new | code/write-the-new-value-after-its-readers-are-done |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Validate Paths Before Deletion Operations; Pattern: Protect Against Symlink Attacks in Deletion Operations | new | safety/check-the-path-before-a-recursive-delete |  |
 | docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 44 | new | testing/test-isolation | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 53 | new | tooling/a-package-ships-the-files-its-scripts-load |  |
-| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 50 | new | tooling/batch-commands-never-wait-for-a-person |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 53 | new | tooling/package-every-loaded-file |  |
+| docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, Summary, item 50 | new | tooling/batch-commands-never-ask |  |
 | .cursor/rules/testing.mdc, "Per-test duration limit"; docs/testing/BATS_GUIDE.md, Slow Test Tagging, Running Tests | new | testing/mark-slow-tests-and-leave-them-out-of-quick-runs | also from davidshq/dev-principles |
 | docs/reference/ACCEPTABLE_RISKS.md, whole file | new | review/keep-a-list-of-accepted-risks |  |
 | docs/reference/CODE_PATTERNS.md, Pattern: Atomic File Writes | merged | code/atomic-file-writes |  |
@@ -138,7 +138,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | BASH_CODING_GUIDE.md, naming, function comments, formatting | skipped | | house style; shfmt and ShellCheck cover the rest |
 | BASH_CODING_GUIDE.md, performance, floating point, debugging with `set -x`, file locking | skipped | | reference material, not a rule |
 | BASH_CODING_GUIDE.md, `sshpass` with `ssh -f`; awk has no ceiling function | skipped | | facts about one tool |
-| BASH_CODING_GUIDE.md, "Numeric compare when value may be non-numeric" | skipped | | wrong: both forms evaluate the value as code; see the note in bash/validate-a-number-before-arithmetic |
+| BASH_CODING_GUIDE.md, "Numeric compare when value may be non-numeric" | skipped | | wrong: both forms evaluate the value as code; see the note in bash/validate-before-arithmetic |
 | CODE_PATTERNS.md, state file names, fake mode, cron and keepalive control, platform limits | skipped | | facts about one codebase |
 | CODE_REVIEW_LESSONS_LEARNED.md, lessons 12, 13, 17 to 19, 22 to 24, 27; items 31, 32, 35 to 37, 39, 51, 52 | skipped | | project helpers or details, or too small for an atom |
 
@@ -146,36 +146,36 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | code/every-network-call-has-a-timeout | first filed as a Bash atom, merged into the general one 2026-12-26 |
-| docs/adr/0011-security-measures-ip-validation-fixed-string-matching.md, Context; Decision | new | bash/match-literal-text-as-literal-text |  |
-| docs/adr/0026-detection-reliability-safeguard.md, Decision; docs/adr/0025-network-partition-detection.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, False positives — environment | new | code/a-check-that-could-not-run-is-not-a-failure |  |
+| docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | code/network-timeouts | first filed as a Bash atom, merged into the general one 2026-12-26 |
+| docs/adr/0011-security-measures-ip-validation-fixed-string-matching.md, Context; Decision | new | bash/grep-literal-text |  |
+| docs/adr/0026-detection-reliability-safeguard.md, Decision; docs/adr/0025-network-partition-detection.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, False positives — environment | new | code/unknown-is-not-down |  |
 | docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | bash/reset-counter-baseline |  |
-| docs/adr/0003-tiered-recovery-system.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/automatic-recovery-goes-from-narrow-to-wide |  |
-| docs/adr/0008-rate-limiting-and-cooldown-periods.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/limit-how-often-recovery-acts |  |
-| docs/adr/0031-system-wide-failure-detection-and-coordination.md, Decision | new | code/many-failures-at-once-have-one-cause |  |
+| docs/adr/0003-tiered-recovery-system.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/recover-narrow-to-wide |  |
+| docs/adr/0008-rate-limiting-and-cooldown-periods.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/limit-restarts |  |
+| docs/adr/0031-system-wide-failure-detection-and-coordination.md, Decision | new | code/many-failures-one-cause |  |
 | docs/adr/0028-state-passing-pattern-for-detection-functions.md, Decision | new | code/read-shared-state-once-per-run |  |
 | docs/adr/0002-lockfile-protection-mechanism.md, Context; Decision; docs/ISSUES_AND_TECH_DECISIONS.md, State, locking, and persistence | new | code/scheduled-runs-hold-a-lock | also from davidshq/mac-store-crawler |
 | docs/testing/TEST_PATTERNS.md, 6. Mock Setup and Cleanup; 19. Mock All Commands Used by Recovery Verification; 24. Mock Counter Design: Account for All Phases When Testing Specific Behavior; docs/testing/TEST_MAINTENANCE.md, Common Mock Pattern Issues | new | testing/a-fake-command-answers-every-call |  |
-| docs/reference/VERSIONING.md, Version Number Locations; Automated Version Update | new | tooling/one-script-sets-the-version-everywhere |  |
+| docs/reference/VERSIONING.md, Version Number Locations; Automated Version Update | new | tooling/one-version-script |  |
 | docs/reference/DRY_OPPORTUNITIES.md, 2. Install file manifest in two places; Highest-ROI Next Step | skipped |  | atom deleted in review by the owner, 2026-12-24 |
 | DEVELOPER.md, Error Code Constants | new | code/exit-codes-say-what-failed |  |
-| DEVELOPER.md, 8. Git Pre-commit Hook; docs/reference/VERSIONING.md, Best Practices | new | tooling/release-packages-are-built-by-ci-not-committed |  |
+| DEVELOPER.md, 8. Git Pre-commit Hook; docs/reference/VERSIONING.md, Best Practices | new | tooling/ci-builds-release-packages |  |
 | docs/testing/TEST_PATTERNS.md, 22. Test Setup: Heredoc Variable Expansion | skipped |  | atom deleted in review by the owner, 2026-12-23 |
-| docs/adr/0027-enhanced-command-availability-checking.md, Decision | merged | bash/scheduled-scripts-do-not-rely-on-path |  |
-| docs/ISSUES_AND_TECH_DECISIONS.md, Recovery failures | merged | code/deduplicate-on-every-identifying-attribute |  |
-| docs/adr/0010-configuration-schema-validation.md, Decision | merged | code/read-settings-through-one-module |  |
+| docs/adr/0027-enhanced-command-availability-checking.md, Decision | merged | bash/set-path-in-scheduled-scripts |  |
+| docs/ISSUES_AND_TECH_DECISIONS.md, Recovery failures | merged | code/deduplicate-on-full-identity |  |
+| docs/adr/0010-configuration-schema-validation.md, Decision | merged | code/one-config-module |  |
 | docs/adr/0012-atomic-file-operations.md, Decision | merged | code/atomic-file-writes |  |
 | docs/ISSUES_AND_TECH_DECISIONS.md, Patterns We Keep Relearning | merged | code/write-the-new-value-after-its-readers-are-done |  |
-| docs/adr/0022-phase-1-detection-deferred.md, Future Consideration | merged | docs/keep-a-monitor-for-worth-list |  |
-| docs/testing/TEST_MAINTENANCE.md, Common Fixture Parameter Mistakes | merged | testing/a-test-that-cannot-load-its-code-fails |  |
+| docs/adr/0022-phase-1-detection-deferred.md, Future Consideration | merged | docs/list-deferred-options |  |
+| docs/testing/TEST_MAINTENANCE.md, Common Fixture Parameter Mistakes | merged | testing/load-failures-fail-the-test |  |
 | docs/testing/TEST_STRATEGY.md, Test Execution Best Practices | merged | testing/mark-slow-tests-and-leave-them-out-of-quick-runs |  |
 | docs/testing/TEST_PATTERNS.md, 5. Test Setup and Teardown | merged | testing/test-isolation | folded in from restore-global-state-even-when-a-test-fails 2026-12-23 |
 | docs/reference/DRY_OPPORTUNITIES.md, Acceptable Duplication (Do Not Chase) | merged | docs/keep-a-not-doing-list |  |
 | DEVELOPER.md, Error Handling | merged | bash/strict-mode-in-scripts-explicit-checks-in-libraries |  |
-| DEVELOPER.md, 8. Git Pre-commit Hook | merged | tooling/versioned-pre-commit-hook-installed-by-setup |  |
+| DEVELOPER.md, 8. Git Pre-commit Hook | merged | tooling/versioned-pre-commit-hook |  |
 | docs/adr, 0001, 0004, 0005, 0007, 0009, 0014 to 0017, 0019, 0023, 0024, 0029, 0032 | skipped |  | design of one product, or general practice without a rule |
 | docs/adr, 0013 and 0030 | skipped |  | superseded: checksums on state files and central fallback functions were both removed |
-| docs/adr, 0006, multi-method detection with fallback | skipped |  | an ordered fallback of one product; the part that travels is in code/a-check-that-could-not-run-is-not-a-failure |
+| docs/adr, 0006, multi-method detection with fallback | skipped |  | an ordered fallback of one product; the part that travels is in code/unknown-is-not-down |
 | docs/adr, 0018, one logging module; 0021, choice of test framework | skipped |  | covered by the project-pattern atoms, or a choice of tool |
 | TEST_PATTERNS.md, fake mode, fixtures, tags, location names, state helpers (sections 1 to 4, 8 to 13, 21, 23, 25 to 29) | skipped |  | helpers of one test suite |
 | TEST_PATTERNS.md, 16 and 20, order of validation and valid test settings | skipped |  | too small for an atom, and tied to one start-up order |
@@ -197,4 +197,4 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | .cursor/commands/evaluate-code-patterns.md, whole command | new | commands/check-patterns |  |
 | .cursor/commands/review-tests.md, whole command | new | commands/review-tests | also from davidshq/forgetfulme |
 | code-review, codebase-review commands | skipped |  | covered by the review atoms, which already cite it |
-| analyze-vpn command | skipped |  | covered by safety/anonymize-a-log-before-reading-it |
+| analyze-vpn command | skipped |  | covered by safety/anonymize-logs-first |

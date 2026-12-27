@@ -13,8 +13,8 @@ conflicts: []
 related:
   - typescript/eslint-and-prettier
   - typescript/no-any-in-typescript
-  - tooling/lint-ratchet-with-a-per-file-baseline
-  - testing/never-weaken-a-check-to-make-it-pass
+  - tooling/lint-ratchet
+  - testing/never-weaken-a-check
 enforced_by: []
 status: draft
 ---

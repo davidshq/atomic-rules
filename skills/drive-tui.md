@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - safety/try-writing-commands-on-a-clone-first
+  - safety/try-writes-on-a-clone
   - testing/wait-on-state-and-freeze-the-clock
 enforced_by: []
 status: draft

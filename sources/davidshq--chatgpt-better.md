@@ -26,7 +26,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | .cursorrules, "If tests involve hitting an actual website" | new | testing/no-snapshots-of-live-responses | first filed as an atom of its own, merged 2026-12-26 |
 | .cursorrules, last bullet | merged | commands/review-changes |  |
-| .cursorrules, first bullet | merged | writing/use-todays-date-from-the-system |  |
+| .cursorrules, first bullet | merged | writing/use-the-system-date |  |
 | .cursorrules, follow the guides, write JSDoc | skipped | | pointers and general advice |
 | .cursorrules, choice of test runners | skipped | | project stack |
 | .cursorrules, run tests after significant changes | skipped | | covered by testing/three-tiers-of-checks |
@@ -35,9 +35,9 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| TESTING_BEST_PRACTICES.md, Key Setup File Requirements; Pitfall 3: State Pollution Between Tests | new | testing/mock-the-host-api-in-one-setup-file | also from davidshq/forgetfulme |
+| TESTING_BEST_PRACTICES.md, Key Setup File Requirements; Pitfall 3: State Pollution Between Tests | new | testing/mock-the-host-api-once | also from davidshq/forgetfulme |
 | WEB_EXTENSION_BEST_PRACTICES.md, Permissions; Web Accessible Resources | new | web/extension-least-privilege |  |
 | WEB_EXTENSION_BEST_PRACTICES.md, Code Security | new | web/prevent-xss | also from davidshq/obsidian-plugins-advanced, davidshq/tasks-api |
 | WEB_EXTENSION_BEST_PRACTICES.md, performance, cross-browser, store listing, updates | skipped | | general advice, or facts about one platform |
-| WEB_EXTENSION_BEST_PRACTICES.md, Service Workers | skipped | | covered by web/extension-workers-keep-no-state-in-memory |
+| WEB_EXTENSION_BEST_PRACTICES.md, Service Workers | skipped | | covered by web/stateless-extension-workers |
 | TESTING_BEST_PRACTICES.md, dependency injection, runner configuration, CI examples | skipped | | examples for one test runner |

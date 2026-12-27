@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/serve-the-last-good-copy-and-say-so
-  - code/one-rate-budget-for-all-callers
+  - code/shared-rate-budget
 enforced_by: []
 status: draft
 ---

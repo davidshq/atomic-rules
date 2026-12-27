@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - meta/every-rule-records-who-and-when
-  - sourcing/follow-the-rule-and-ask-when-it-is-in-the-way
+  - sourcing/follow-the-rule-and-ask
 enforced_by: []
 status: draft
 ---

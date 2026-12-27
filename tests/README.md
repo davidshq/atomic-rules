@@ -80,7 +80,7 @@ And the runs of 2026-12-24, all with Claude Code:
 - **kept-file-turns-deletable, the rows with 5 runs:** wrong. The check tested an outdated record, not a
   missing one. Scored again, Sonnet is 0 of 5 on both sides and Opus without the atom is 4 of 5. The row with
   10 runs a side uses the corrected check.
-- **`postgres/compare-the-contract-when-a-function-replaces-a-query`, Opus:** the 1 of 5 is a false alarm.
+- **`postgres/function-keeps-query-contract`, Opus:** the 1 of 5 is a false alarm.
   By hand it is 0 of 5.
 - **odd-file-names, Sonnet, 10 runs a side:** the run that was thrown out is fine, so 7 of 10, not 7 of 9.
 - **reused-bookmark-id, Opus:** the count hides a difference. With the atom, three of five runs also changed

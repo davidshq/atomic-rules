@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/no-backslash-text-through-the-shell
+  - tooling/no-backslashes-in-shell-text
 enforced_by: []
 status: draft
 ---

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - testing/no-heavy-work-beside-a-timed-run
-  - tooling/one-isolated-browser-per-agent-session
+  - tooling/isolated-browser-per-session
 enforced_by: []
 status: draft
 ---

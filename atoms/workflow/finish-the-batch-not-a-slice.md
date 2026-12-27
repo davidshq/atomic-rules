@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/never-weaken-a-check-to-make-it-pass
-  - testing/record-only-the-coverage-actually-run
+  - testing/never-weaken-a-check
+  - testing/record-only-what-ran
 enforced_by: []
 status: draft
 ---

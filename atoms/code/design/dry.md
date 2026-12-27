@@ -11,10 +11,10 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/reuse-the-helper-that-exists
+  - code/reuse-existing-helpers
   - code/single-responsibility
   - code/no-drip-conversions
-  - workflow/dont-unify-deliberate-differences
+  - workflow/keep-deliberate-differences
 enforced_by: []
 status: draft
 ---

@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/record-only-the-coverage-actually-run
-  - testing/tests-on-shared-data-clean-up-after-themselves
+  - testing/record-only-what-ran
+  - testing/clean-up-shared-test-data
 enforced_by: []
 status: draft
 ---

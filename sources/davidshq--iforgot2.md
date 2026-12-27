@@ -22,10 +22,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/rules/keep-changelog.mdc, whole rule | merged | docs/changelog-entry-ships-with-the-change |  |
+| .cursor/rules/keep-changelog.mdc, whole rule | merged | docs/changelog-with-the-change |  |
 | .cursor/rules/keep-changelog.mdc, COMMON-PROBLEMS.md | merged | docs/keep-a-lessons-file |  |
 | .cursor/rules/general.mdc, "If you fail at fixing an issue 2 times" | merged | workflow/two-fix-rounds-then-rethink |  |
-| .cursor/rules/general.mdc, last line | merged | writing/use-todays-date-from-the-system |  |
+| .cursor/rules/general.mdc, last line | merged | writing/use-the-system-date |  |
 | CLAUDE.md, stack, commands, architecture decisions, navigation | skipped | | facts about one app |
 | CLAUDE.md, code quality | skipped | | project thresholds |
 | .cursor/rules/general.mdc, no Android Studio; code comments | skipped | | one project's tool choice, and general advice |

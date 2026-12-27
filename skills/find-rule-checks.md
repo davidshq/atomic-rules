@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - postgres/set-function-options-in-the-definition
+  - postgres/function-options-in-definition
   - testing/guard-non-behavioral-code-structurally
   - database/commit-a-stamped-schema-snapshot
 enforced_by: []

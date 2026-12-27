@@ -20,7 +20,7 @@ says "go", the agent takes the next one, makes it fail, makes it pass, and tidie
 |---|---|
 | A new test fails before the code exists | [new logic ships with its test](../atoms/testing/what-to-test/new-logic-ships-with-its-test.md) |
 | A defect gets a test that fails without the fix | [a fix lands with a test](../atoms/testing/what-to-test/regression-test.md) |
-| Changes of structure apart from changes of behavior | [refactors ship as their own changes](../atoms/code/refactoring/refactors-ship-as-their-own-changes.md) |
+| Changes of structure apart from changes of behavior | [refactors ship as their own changes](../atoms/code/refactoring/separate-refactors.md) |
 | Remove dead code at once | [delete what loses its last caller](../atoms/code/refactoring/no-dead-code.md) |
 
 ## Where it differs

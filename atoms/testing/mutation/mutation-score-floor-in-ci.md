@@ -12,9 +12,9 @@ requires: []
 conflicts:
   - testing/mutation-testing-stays-out-of-ci
 related:
-  - testing/mutation-testing-runs-incrementally
+  - testing/incremental-mutation-testing
   - testing/new-logic-ships-with-its-test
-  - testing/unit-tests-run-with-the-network-off
+  - testing/unit-tests-without-network
 enforced_by: []
 status: draft
 ---

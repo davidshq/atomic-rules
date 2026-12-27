@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/users-see-a-plain-message-not-the-raw-error
-  - code/errors-keep-their-cause-and-are-never-swallowed
+  - code/plain-error-messages
+  - code/never-swallow-errors
   - code/report-a-repeated-problem-once
 enforced_by: []
 status: draft

@@ -12,12 +12,12 @@ requires: []
 conflicts: []
 related:
   - writing/smallest-diff-no-churn
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
   - web/design-tokens-not-literals
-  - meta/human-guides-own-shared-conventions
+  - meta/human-guides-own-conventions
   - code/follow-an-existing-pattern-and-name-it
 enforced_by:
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
 status: draft
 ---
 

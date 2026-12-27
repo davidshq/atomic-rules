@@ -14,7 +14,7 @@ conflicts: []
 related:
   - testing/heavy-runs-off-the-workstation
 enforced_by:
-  - testing/mark-and-skip-tests-that-disturb-the-user
+  - testing/skip-disruptive-tests
 status: draft
 ---
 

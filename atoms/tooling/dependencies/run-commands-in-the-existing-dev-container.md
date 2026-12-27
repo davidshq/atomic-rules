@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - workflow/leave-the-dev-server-running
-  - tooling/shape-commands-to-match-the-allow-list
+  - tooling/match-the-allowlist
 enforced_by: []
 status: draft
 ---

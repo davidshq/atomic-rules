@@ -19,8 +19,8 @@ token cost. Small task skills of about 100 words each came along with it.
 |---|---|
 | One idea per sentence, short words, answer first | [write plainly and specifically](../atoms/writing/write-plainly-and-specifically.md) |
 | Fix at the narrowest responsible layer | [fix the fault, not the mechanism around it](../atoms/code/diagnosis/fix-the-fault-not-the-mechanism.md) |
-| Refactors keep features out | [refactors ship as their own changes](../atoms/code/refactoring/refactors-ship-as-their-own-changes.md) |
-| Hooks never block a session | [a monitoring hook never blocks the session](../atoms/tooling/agent-tools/a-monitoring-hook-never-blocks-the-session.md) |
+| Refactors keep features out | [refactors ship as their own changes](../atoms/code/refactoring/separate-refactors.md) |
+| Hooks never block a session | [a monitoring hook never blocks the session](../atoms/tooling/agent-tools/monitoring-hooks-never-block.md) |
 | No private details or local paths in the repo | [nothing private in the repo](../atoms/safety/nothing-private-in-the-repo.md) |
 | Edit sources, never mirrors | [never hand-edit generated files](../atoms/docs/never-hand-edit-generated-files.md) |
 

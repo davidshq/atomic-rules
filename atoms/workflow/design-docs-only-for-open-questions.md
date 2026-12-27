@@ -61,7 +61,7 @@ The user objected to an agent proposing a new plan for every small interaction c
   date: 2026-11-02
 - repo: davidshq/tasks-api
   commit: e0bd83ff0bc8
-  path: .cursor/rules/use-openspec-for-significant-work.mdc
+  path: .cursor/rules/use-openspec.mdc
   locator: whole rule
   origin: user
   backed_by: incident
@@ -69,7 +69,7 @@ The user objected to an agent proposing a new plan for every small interaction c
 - repo: davidshq/tasks-api
   commit: e0bd83ff0bc8
   path: docs/agent-rules-ledger.md
-  locator: use-openspec-for-significant-work entry
+  locator: use-openspec entry
   origin: user
   backed_by: incident
   date: 2026-11-02

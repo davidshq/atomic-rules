@@ -25,11 +25,11 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/rules/GENERAL.md, "If you are finding a specific portion of code difficult to understand" | new | workflow/say-when-code-is-hard-to-work-with |  |
+| .cursor/rules/GENERAL.md, "If you are finding a specific portion of code difficult to understand" | new | workflow/say-when-code-is-hard |  |
 | .cursor/rules/GENERAL.md, "Review your code for errors" | merged | commands/review-changes |  |
 | .cursor/rules/GENERAL.md, "Create tests when you write new code" | merged | testing/new-logic-ships-with-its-test |  |
 | .cursor/rules/GENERAL.md, first bullet | merged | workflow/no-unrequested-hardening |  |
-| .cursor/rules/GENERAL.md, last bullet | merged | workflow/preserve-behavior-unless-authorized |  |
-| GENERAL.md, "Use the web to find best practices" | skipped |  | no trigger; sourcing/check-outside-facts-in-their-source says when |
+| .cursor/rules/GENERAL.md, last bullet | merged | workflow/preserve-behavior |  |
+| GENERAL.md, "Use the web to find best practices" | skipped |  | no trigger; sourcing/check-outside-facts says when |
 | GENERAL.md, "Prioritize clarity over conciseness"; "Run tests on the code you change" | skipped |  | too general, or covered by the testing atoms |
 | CLAUDE.md | skipped |  | a pointer to the Cursor rules |

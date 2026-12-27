@@ -13,7 +13,7 @@ conflicts: []
 related:
   - web/ids-are-unique-per-instance
   - web/status-messages-are-announced
-  - web/status-is-never-shown-by-color-alone
+  - web/status-not-by-color-alone
 enforced_by: []
 status: draft
 ---

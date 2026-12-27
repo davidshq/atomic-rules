@@ -14,7 +14,7 @@ requires: []
 conflicts: []
 related:
   - safety/no-runs-that-interrupt-the-user
-  - testing/large-runs-once-at-the-end-of-a-change
+  - testing/large-runs-at-the-end
 enforced_by: []
 status: draft
 ---

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/validate-at-the-boundary
-  - react/server-state-stays-out-of-the-ui-store
+  - react/server-data-out-of-ui-store
   - web/clear-stored-auth-on-sign-out
 enforced_by: []
 status: draft

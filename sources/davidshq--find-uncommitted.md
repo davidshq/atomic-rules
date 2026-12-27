@@ -27,5 +27,5 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/rules/binaries-output.mdc, whole rule | new | tooling/build-outputs-go-in-one-folder |  |
+| .cursor/rules/binaries-output.mdc, whole rule | new | tooling/one-build-folder |  |
 | .github/workflows/ci.yml | skipped | | ordinary build matrix |

@@ -17,9 +17,9 @@ reviewing a pull request, building a feature in stages, and keeping the rules fi
 
 | Theirs | Ours |
 |---|---|
-| Validate each issue before reporting it | [verify a finding first](../atoms/review/verify-a-finding-before-reporting-or-fixing-it.md) |
-| An error is never swallowed | [errors keep their cause](../atoms/code/errors/errors-keep-their-cause-and-are-never-swallowed.md) |
-| No message of success after a failure | [no success message after a failure](../atoms/code/errors/no-success-message-after-a-failure.md) |
+| Validate each issue before reporting it | [verify a finding first](../atoms/review/verify-findings.md) |
+| An error is never swallowed | [errors keep their cause](../atoms/code/errors/never-swallow-errors.md) |
+| No message of success after a failure | [no success message after a failure](../atoms/code/errors/no-success-after-failure.md) |
 | Comments are checked against the code | [doc comments say what the name does not](../atoms/code/readability/doc-comments-say-what-the-name-does-not.md) |
 | No mocks in production code | [no test hooks in production code](../atoms/code/design/no-test-hooks-in-production-code.md) |
 

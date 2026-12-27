@@ -13,7 +13,7 @@ requires: []
 conflicts:
   - testing/mutation-score-floor-in-ci
 related:
-  - testing/mutation-testing-runs-incrementally
+  - testing/incremental-mutation-testing
 enforced_by: []
 status: draft
 ---

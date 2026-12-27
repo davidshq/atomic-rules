@@ -41,28 +41,28 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | CLAUDE.md, Pragmatic Engineering | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
 | CLAUDE.md, Documentation, Best Practices, items 1, 4 and 6; Documentation Requirements by Item Type; .cursor/rules/qb64fresh-rust-docs.mdc, whole rule | new | code/doc-comments-say-what-the-name-does-not | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| CLAUDE.md, Common Pitfalls, "API assumptions"; .cursor/rules/qb64fresh-rust-patterns.mdc, last paragraph | new | code/read-the-definition-before-using-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| CLAUDE.md, Common Pitfalls, "API assumptions"; .cursor/rules/qb64fresh-rust-patterns.mdc, last paragraph | new | code/read-the-definition-first | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Logging System; .cursor/rules/qb64fresh-logging.mdc, whole rule | new | docs/log-each-session-as-it-happens |  |
 | CLAUDE.md, Tier 2: AgenticLogs/IndividualProblems/; .cursor/rules/qb64fresh-logging.mdc, Session start, item 4 | new | docs/write-up-a-hard-problem-while-solving-it |  |
 | .claude/hooks/load-context.sh, whole file; .claude/settings.json, hooks.SessionStart; CLAUDE.md, Critical Codebase Knowledge, opening | new | meta/load-key-definitions-at-session-start |  |
-| CLAUDE.md, Adding a New Language Feature; .cursor/rules/qb64fresh-compiler-knowledge.mdc, Adding a language feature | new | meta/recipes-for-changes-that-cross-layers | also from davidshq/forgetfulme |
-| .claude/commands/refactor.md, last paragraph | new | review/a-review-request-means-report-and-stop | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
+| CLAUDE.md, Adding a New Language Feature; .cursor/rules/qb64fresh-compiler-knowledge.mdc, Adding a language feature | new | meta/cross-layer-recipes | also from davidshq/forgetfulme |
+| .claude/commands/refactor.md, last paragraph | new | review/review-means-report | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
 | .claude/commands/codebase-review.md, whole command | new | commands/codebase-review | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
 | CLAUDE.md, Safety: Memory Limits; .cursor/rules/qb64pe-compile.mdc, item 3 | new | safety/cap-the-memory-of-risky-runs | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| .cursor/rules/qb64pe-compile.mdc, item 1 | new | workflow/check-which-build-is-running-before-diagnosing | also from Eccentric-Quality-Solutions/interactive-review |
+| .cursor/rules/qb64pe-compile.mdc, item 1 | new | workflow/check-the-running-build | also from Eccentric-Quality-Solutions/interactive-review |
 | CLAUDE.md, Tooling, second bullet | new | workflow/use-the-projects-own-tools-on-it |  |
-| CLAUDE.md, TODO and Completed Item Maintenance | merged | docs/completed-work-moves-to-the-archive |  |
+| CLAUDE.md, TODO and Completed Item Maintenance | merged | docs/archive-completed-work |  |
 | .cursor/rules/qb64fresh-codegen.mdc, whole rule | merged | docs/never-hand-edit-generated-files |  |
 | .claude/commands/review.md, whole command | merged | commands/review-changes |  |
 | CLAUDE.md, Logging Best Practices, first bullet | merged | safety/nothing-private-in-the-repo |  |
 | .cursor/rules/qb64fresh-core.mdc, Directory context | merged | safety/reference-clones-are-read-only |  |
-| CLAUDE.md, Lessons Learned, "When recommending tools" | merged | sourcing/check-outside-facts-in-their-source |  |
+| CLAUDE.md, Lessons Learned, "When recommending tools" | merged | sourcing/check-outside-facts |  |
 | CLAUDE.md, educational value | skipped | | goal of this project |
 | CLAUDE.md, architecture decisions, key files, project structure, type definitions | skipped | | facts about one codebase |
 | CLAUDE.md and qb64fresh-rust-patterns.mdc, borrow checker and Range patterns | skipped | | the compiler reports these |
 | CLAUDE.md, permission to use sed | skipped | | one tool permission |
 | CLAUDE.md, Rust style and naming | skipped | | standard language conventions |
-| qb64fresh-testing.mdc, dollar signs and the shell | skipped | | shell detail; close to tooling/no-backslash-text-through-the-shell |
+| qb64fresh-testing.mdc, dollar signs and the shell | skipped | | shell detail; close to tooling/no-backslashes-in-shell-text |
 | .claude/commands/docs.md, explain.md, test.md | skipped | | generic prompts with no rule of their own |
 
 ## Candidates, second pass
@@ -72,7 +72,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/prevent-command-injection |  |
 | docs/TESTING.md, Error Recovery Tests | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/TESTING.md, Golden Tests | new | testing/golden-files-change-only-on-purpose |  |
-| docs/TESTING.md, Property-Based Tests | merged | testing/property-tests-for-crisp-invariants |  |
+| docs/TESTING.md, Property-Based Tests | merged | testing/property-based-tests |  |
 | docs/DEVELOPMENT.md, setup and tools; docs/KEY_LEARNINGS.md | skipped | | setup steps, and facts about one codebase |
 
 ## Candidates, third pass

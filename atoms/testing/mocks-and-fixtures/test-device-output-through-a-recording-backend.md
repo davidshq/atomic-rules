@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - code/no-test-hooks-in-production-code
-  - testing/unit-tests-run-with-the-network-off
-  - testing/test-at-the-layer-that-can-see-the-behavior
+  - testing/unit-tests-without-network
+  - testing/test-at-the-right-layer
 enforced_by: []
 status: draft
 ---

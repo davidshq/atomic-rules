@@ -12,8 +12,8 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/gate-on-an-allowlist-of-expected-findings
-  - sourcing/check-maintenance-before-adding-a-dependency
+  - tooling/expected-findings-allowlist
+  - sourcing/check-dependency-maintenance
 enforced_by: []
 status: draft
 ---

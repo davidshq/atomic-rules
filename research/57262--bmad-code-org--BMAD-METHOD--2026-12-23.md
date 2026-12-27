@@ -18,7 +18,7 @@ user from an idea to code. Version 7 adjusts the amount of process to the size o
 |---|---|
 | No credit to a tool or a model | [no agent attribution](../atoms/git/no-agent-attribution.md) |
 | Write the action, not the story behind it | [state the rule, not the incident](../atoms/meta/state-the-rule-not-the-incident.md) |
-| Requirements before code | [ask when a product choice is open](../atoms/workflow/ask-when-a-request-leaves-a-product-choice-open.md) |
+| Requirements before code | [ask when a product choice is open](../atoms/workflow/ask-about-product-choices.md) |
 | Small changes need little process | [design docs only for open questions](../atoms/workflow/design-docs-only-for-open-questions.md) |
 
 ## Where it differs

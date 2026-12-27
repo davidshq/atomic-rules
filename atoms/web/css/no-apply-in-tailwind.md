@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/write-tailwind-class-names-in-full
+  - web/full-tailwind-class-names
   - code/dry
 enforced_by: []
 status: draft

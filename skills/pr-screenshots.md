@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - testing/prove-ui-changes-with-screenshots
-  - testing/look-at-every-screenshot-you-cite
+  - testing/look-at-your-screenshots
 enforced_by: []
 status: draft
 ---

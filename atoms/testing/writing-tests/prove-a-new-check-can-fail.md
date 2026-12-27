@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/never-weaken-a-check-to-make-it-pass
-  - testing/property-tests-for-crisp-invariants
-  - testing/mutation-testing-runs-incrementally
+  - testing/never-weaken-a-check
+  - testing/property-based-tests
+  - testing/incremental-mutation-testing
 enforced_by: []
 status: draft
 ---

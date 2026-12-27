@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/verify-the-bundle-holds-its-settings
+  - tooling/verify-bundle-settings
   - safety/deploy-only-the-commit-ci-passed
 enforced_by: []
 status: draft

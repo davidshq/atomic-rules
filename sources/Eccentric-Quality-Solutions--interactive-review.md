@@ -34,26 +34,26 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/test-strategy.md, The rules, rule 2; Lessons from the defects, "Fixes regress too"; CLAUDE.md, Writing in the repo, last bullet | new | code/a-comment-that-claims-an-invariant-names-its-test |  |
-| docs/test-strategy.md, Lessons from the defects, "A missing record must read as the safe value" | new | code/a-missing-record-is-not-a-delete | also from davidshq/bookmarks-raindrop-sync |
+| docs/test-strategy.md, The rules, rule 2; Lessons from the defects, "Fixes regress too"; CLAUDE.md, Writing in the repo, last bullet | new | code/invariant-comments-name-a-test |  |
+| docs/test-strategy.md, Lessons from the defects, "A missing record must read as the safe value" | new | code/missing-is-not-deleted | also from davidshq/bookmarks-raindrop-sync |
 | CLAUDE.md, Building, "Build the smallest thing that meets the ask" | new | code/yagni | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh, davidshq/chronicle |
-| docs/test-strategy.md, Lessons from the defects, "A failure must reach the caller" | new | code/no-success-message-after-a-failure | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| docs/test-strategy.md, Lessons from the defects, "A failure must reach the caller" | new | code/no-success-after-failure | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Building, last bullet | new | meta/state-each-rule-once | folded in from a-new-rule-replaces-or-tightens-an-old-one 2026-12-23 |
-| CLAUDE.md, Scope, first bullet | new | review/a-review-request-means-report-and-stop | also from davidshq/QB64Fresh, davidshq/forgetfulme |
-| CLAUDE.md, Building, "Review findings are hypotheses, not facts" | new | review/verify-a-finding-before-reporting-or-fixing-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/forgetfulme |
+| CLAUDE.md, Scope, first bullet | new | review/review-means-report | also from davidshq/QB64Fresh, davidshq/forgetfulme |
+| CLAUDE.md, Building, "Review findings are hypotheses, not facts" | new | review/verify-findings | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/forgetfulme |
 | CLAUDE.md, Verification, "A fix lands with a test that fails on the code before it"; docs/test-strategy.md, The diagnosis; The rules, rule 1; openspec/config.yaml, rules.tasks, first item | new | testing/regression-test |  |
 | docs/test-strategy.md, Waiting in integration tests, second and third bullets | new | testing/prove-idle-before-asserting-nothing-happened |  |
 | scripts/mutation-check.mjs, header comment; .github/workflows/ci.yml, unit job, "Mutation check" | new | testing/reintroduce-each-fixed-bug-in-ci |  |
 | docs/test-strategy.md, The rules, "Build stamp"; CLAUDE.md, Verification, last bullet | new | tooling/stamp-each-build |  |
-| CLAUDE.md, Verification, "When <user> reports extension behaviour..."; CLAUDE.md, Verification, "After a source change, rebuild and reinstall" | new | workflow/check-which-build-is-running-before-diagnosing | also from davidshq/QB64Fresh |
+| CLAUDE.md, Verification, "When <user> reports extension behaviour..."; CLAUDE.md, Verification, "After a source change, rebuild and reinstall" | new | workflow/check-the-running-build | also from davidshq/QB64Fresh |
 | CLAUDE.md, Scope, last bullet | new | workflow/files-may-change-while-you-work |  |
 | CLAUDE.md, Building, "Before a source change, list what it touches and check each" | new | workflow/list-what-a-change-touches-first |  |
 | openspec/config.yaml, rules.proposal, first item; CLAUDE.md, Building, first bullet | new | workflow/proposals-state-their-non-goals |  |
-| CLAUDE.md, Verification, last bullet | new | workflow/suggest-a-version-bump-but-ask | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| CLAUDE.md, Verification, last bullet | new | workflow/suggest-version-bumps | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Building, "At most two review-and-fix rounds per change"; docs/test-strategy.md, Lessons from the defects, "Fixes regress too" | new | workflow/two-fix-rounds-then-rethink |  |
-| CLAUDE.md, Building, first bullet; openspec/config.yaml, rules.specs | new | workflow/update-the-plan-when-the-request-changes |  |
+| CLAUDE.md, Building, first bullet; openspec/config.yaml, rules.specs | new | workflow/change-the-plan-first |  |
 | docs/test-strategy.md, Deliberately not building | merged | docs/keep-a-not-doing-list |  |
-| CLAUDE.md, Writing in the repo, "todo.md holds open items only" | merged | docs/completed-work-moves-to-the-archive |  |
+| CLAUDE.md, Writing in the repo, "todo.md holds open items only" | merged | docs/archive-completed-work |  |
 | CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/commit-only-on-an-explicit-request |  |
 | CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/user-owns-the-index |  |
 | openspec/config.yaml, rules | merged | meta/planning-tool-config-carries-artifact-rules |  |
@@ -61,13 +61,13 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | CLAUDE.md, Scope, "A short approval covers only the named items" | merged | safety/a-yes-covers-one-action |  |
 | CLAUDE.md, Writing in the repo, "Do not paste subagent or persona output into the repo as fact" | merged | sourcing/agent-text-is-not-a-user-ruling |  |
 | CLAUDE.md, Verification, "A user-visible feature is done only after it has been used end to end" | merged | testing/checks-perform-the-key-action |  |
-| docs/test-strategy.md, The integration suite on this machine | merged | testing/confirm-a-red-before-blaming-the-code |  |
-| docs/test-strategy.md, The rules, rule 3 | merged | testing/property-tests-for-crisp-invariants |  |
+| docs/test-strategy.md, The integration suite on this machine | merged | testing/confirm-a-red-first |  |
+| docs/test-strategy.md, The rules, rule 3 | merged | testing/property-based-tests |  |
 | docs/test-strategy.md, Lessons from the defects, "A test of the watcher must be able to fail without it" | merged | testing/prove-a-new-check-can-fail |  |
 | CLAUDE.md, Verification, first two bullets | merged | testing/three-tiers-of-checks |  |
 | docs/test-strategy.md, Waiting in integration tests, first bullet | merged | testing/wait-on-state-and-freeze-the-clock |  |
-| CLAUDE.md, Building, first bullet | merged | workflow/use-openspec-for-significant-work |  |
-| CLAUDE.md, rebuild and reinstall the package after a source change | skipped | | project procedure; the general part is in workflow/check-which-build-is-running-before-diagnosing |
+| CLAUDE.md, Building, first bullet | merged | workflow/use-openspec |  |
+| CLAUDE.md, rebuild and reinstall the package after a source change | skipped | | project procedure; the general part is in workflow/check-the-running-build |
 | CLAUDE.md, integration suite at most once per turn and only for two files | skipped | | project test policy; testing/three-tiers-of-checks covers the principle |
 | test-strategy, lessons on git path arguments, splices, queue order, rescans | skipped | | facts about this extension |
 | test-strategy, no coverage targets, no pixel tests | skipped | | project decisions; used only as an example for docs/keep-a-not-doing-list |
@@ -78,5 +78,5 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/test-strategy.md, Lessons from the defects | new | code/avoid-race-conditions |  |
-| docs/test-strategy.md, Lessons from the defects, first bullet | new | git/read-a-file-from-the-index-by-its-exact-path |  |
+| docs/test-strategy.md, Lessons from the defects, first bullet | new | git/exact-index-paths |  |
 | docs/review-ui-legibility.md | skipped | | analysis of one interface |

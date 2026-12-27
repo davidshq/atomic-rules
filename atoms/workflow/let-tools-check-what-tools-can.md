@@ -12,9 +12,9 @@ requires: []
 conflicts: []
 related:
   - meta/enforce-a-rule-that-text-did-not-hold
-  - workflow/check-the-existing-tool-before-building-a-new-check
+  - workflow/check-existing-tools-first
   - workflow/no-unrequested-hardening
-  - tooling/encode-a-house-convention-as-a-lint-rule
+  - tooling/conventions-as-lint-rules
   - testing/fix-only-mutants-that-show-a-real-gap
 enforced_by: []
 status: draft

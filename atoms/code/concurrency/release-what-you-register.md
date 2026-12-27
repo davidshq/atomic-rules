@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - web/cancel-the-request-that-was-overtaken
+  - web/cancel-overtaken-requests
 enforced_by: []
 status: draft
 ---

@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - meta/enforce-a-rule-that-text-did-not-hold
-  - safety/a-hook-refusal-is-not-an-error-to-work-around
+  - safety/respect-hook-refusals
 enforced_by: []
 status: draft
 ---

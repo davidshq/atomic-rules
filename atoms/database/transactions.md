@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/batch-jobs-state-their-failure-strategy
+  - code/batch-failure-strategy
 enforced_by: []
 status: draft
 ---

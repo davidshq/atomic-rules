@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - docs/changelog-entry-ships-with-the-change
+  - docs/changelog-with-the-change
 enforced_by: []
 status: draft
 ---

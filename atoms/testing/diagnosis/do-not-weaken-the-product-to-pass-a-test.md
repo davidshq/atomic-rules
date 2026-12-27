@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/never-weaken-a-check
   - code/no-test-hooks-in-production-code
 enforced_by: []
 status: draft
@@ -45,7 +45,7 @@ as a comment said, so the test was corrected and not the code.
 
 ## Notes
 
-The other half of `testing/never-weaken-a-check-to-make-it-pass`: that one protects the test from
+The other half of `testing/never-weaken-a-check`: that one protects the test from
 the code, this one the code from the test.
 
 ## Sources

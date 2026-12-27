@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/reuse-the-helper-that-exists
+  - code/reuse-existing-helpers
   - meta/each-style-rule-names-an-example
   - code/style-from-config-then-guidelines-then-code
 enforced_by: []

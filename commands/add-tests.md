@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - testing/new-logic-ships-with-its-test
-  - testing/test-at-the-layer-that-can-see-the-behavior
-  - testing/update-every-test-of-changed-behavior
+  - testing/test-at-the-right-layer
+  - testing/update-every-affected-test
   - testing/regression-test
   - commands/review-tests
 enforced_by: []

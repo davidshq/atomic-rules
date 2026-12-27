@@ -17,11 +17,11 @@ and notes for 23 stacks in local tables, and can write a design system for the p
 | Theirs | Ours |
 |---|---|
 | Contrast, keyboard, labels | [new UI meets WCAG AA](../atoms/web/accessibility/new-ui-meets-wcag-aa.md) |
-| Do not rely on hover; targets of 44 by 44 | [actions shown on hover stay visible on touch](../atoms/web/css/actions-shown-on-hover-stay-visible-on-touch.md) |
+| Do not rely on hover; targets of 44 by 44 | [actions shown on hover stay visible on touch](../atoms/web/css/hover-actions-on-touch.md) |
 | Reserve space for images | [images get a reserved slot](../atoms/web/css/images-get-a-reserved-slot.md) |
 | Tokens, not raw hex values | [design tokens, not literals](../atoms/web/css/design-tokens-not-literals.md) |
 | Errors beside their field | [errors are tied to their field](../atoms/web/accessibility/errors-are-tied-to-their-field.md) |
-| Not by color alone; reduced motion | [status is never shown by color alone](../atoms/web/accessibility/status-is-never-shown-by-color-alone.md), [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
+| Not by color alone; reduced motion | [status is never shown by color alone](../atoms/web/accessibility/status-not-by-color-alone.md), [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
 
 ## Where it differs
 

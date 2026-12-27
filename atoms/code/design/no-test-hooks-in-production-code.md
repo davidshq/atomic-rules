@@ -3,7 +3,7 @@ number: 60
 id: code/no-test-hooks-in-production-code
 title: No test-only hooks in production code
 kind: rule
-summary: Production modules import their dependencies directly; tests replace them with module mocks or stubbed globals kept in test code, not injection points.
+summary: Where the test runner can replace modules, production code imports its dependencies directly; tests use module mocks or stubbed globals, not injection.
 scope: stack
 applies_to: [javascript, typescript, python, ruby]
 tags: [testing, mocking, design]
@@ -18,6 +18,9 @@ status: draft
 ---
 
 ## Rule
+
+When the test runner can replace a module or a global, as JavaScript's can, keep test-only hooks out of
+production code. Where it cannot, pass dependencies in; that is the normal design there.
 
 - Do not add parameters, setters or registries to a production module only so a test can swap a
   dependency (an "injected transport", a `setClientForTesting`). The one exception is a helper that resets
@@ -36,16 +39,15 @@ runner can replace a module, it can test the code as it is written.
 
 ## Notes
 
-This fits languages whose test runners can replace modules or globals, as JavaScript's can. Where
-replacing a module is not possible, passing dependencies in is the normal design, and this atom does
-not apply.
-
 Added in review (2026-12-21), not in the source: TypeScript, Python and Ruby in `applies_to`; the source
 is JavaScript.
 
 Corrected in review (2026-12-26): the source keeps each fake in the spec that uses it; shared test
 helpers are now allowed. Added in the same review, not in the source: the reset helper, and the
 recording version of a device.
+
+Corrected in review (2026-12-27): the limit to test runners that can replace modules moved from these notes to
+the rule.
 
 ## Further reading
 

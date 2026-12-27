@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/gate-on-an-allowlist-of-expected-findings
+  - tooling/expected-findings-allowlist
   - meta/enforce-a-rule-that-text-did-not-hold
-  - tooling/encode-a-house-convention-as-a-lint-rule
+  - tooling/conventions-as-lint-rules
 enforced_by: []
 status: draft
 ---

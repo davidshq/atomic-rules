@@ -19,9 +19,9 @@ short, dense and personal, and many carry the date of the incident that caused t
 |---|---|
 | No credit to an agent | [no agent attribution](../atoms/git/no-agent-attribution.md) |
 | Unknown changes belong to another agent | [never discard changes you did not make](../atoms/safety/never-discard-changes-you-did-not-make.md), [files may change while you work](../atoms/workflow/files-may-change-while-you-work.md) |
-| Look at the health of a dependency first | [check maintenance before adding a dependency](../atoms/sourcing/check-maintenance-before-adding-a-dependency.md) |
-| A limit on parallel calls to GitHub, after an incident | [one rate budget for all callers](../atoms/code/network/one-rate-budget-for-all-callers.md) |
-| One set of rules for many repos | [share rules between repos from one source](../atoms/meta/share-rules-between-repos-from-one-source.md) |
+| Look at the health of a dependency first | [check maintenance before adding a dependency](../atoms/sourcing/check-dependency-maintenance.md) |
+| A limit on parallel calls to GitHub, after an incident | [one rate budget for all callers](../atoms/code/network/shared-rate-budget.md) |
+| One set of rules for many repos | [share rules between repos from one source](../atoms/meta/share-rules-between-repos.md) |
 
 ## Where it differs
 

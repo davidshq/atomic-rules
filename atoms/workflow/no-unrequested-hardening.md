@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - workflow/check-the-existing-tool-before-building-a-new-check
-  - workflow/preserve-behavior-unless-authorized
+  - workflow/check-existing-tools-first
+  - workflow/preserve-behavior
   - workflow/ask-before-structural-churn
 enforced_by: []
 status: draft

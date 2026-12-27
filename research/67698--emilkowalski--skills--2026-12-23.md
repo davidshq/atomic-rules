@@ -18,9 +18,9 @@ and the details of an interface: whether to animate at all, how fast, and how to
 |---|---|
 | Honor the setting for reduced motion | [respect reduced motion](../atoms/web/accessibility/respect-reduced-motion.md) |
 | Find what moves the layout, and reserve its space | [images get a reserved slot](../atoms/web/css/images-get-a-reserved-slot.md) |
-| Hover effects only where a pointer can hover | [actions shown on hover stay visible on touch](../atoms/web/css/actions-shown-on-hover-stay-visible-on-touch.md) |
+| Hover effects only where a pointer can hover | [actions shown on hover stay visible on touch](../atoms/web/css/hover-actions-on-touch.md) |
 | Turn the user's corrections into rules | [record the lessons of a session](../commands/lessons-learned.md) |
-| See what is installed before choosing a library | [the existing stack comes first](../atoms/code/design/existing-stack-before-preferred-stack.md) |
+| See what is installed before choosing a library | [the existing stack comes first](../atoms/code/design/existing-stack-first.md) |
 
 ## Where it differs
 

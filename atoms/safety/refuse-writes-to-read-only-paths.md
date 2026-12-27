@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - safety/reference-clones-are-read-only
-  - git/hook-refuses-writes-in-a-marked-clone
+  - git/read-only-clone-hook
 enforced_by: []
 status: draft
 ---

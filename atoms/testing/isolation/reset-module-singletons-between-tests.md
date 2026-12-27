@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - code/no-test-hooks-in-production-code
-  - testing/confirm-a-red-before-blaming-the-code
+  - testing/confirm-a-red-first
 enforced_by: []
 status: draft
 ---
@@ -21,7 +21,8 @@ status: draft
 
 A module that holds a database connection, a client, a store or a cache at module level exports a
 reset helper, and every suite that uses the module calls it in `afterEach`. When you add such a
-singleton, add its reset in the same change.
+singleton, add its reset in the same change. Where the test runner can reload modules between tests, you
+can do that instead of adding a helper.
 
 ## Why
 
@@ -36,8 +37,9 @@ a memoization cache.
 ## Notes
 
 A reset helper is an export that only tests use. It is the exception that
-`code/no-test-hooks-in-production-code` allows. Where the test runner can reload modules between tests,
-that avoids the helper.
+`code/no-test-hooks-in-production-code` allows.
+
+Corrected in review (2026-12-27): reloading modules instead moved from these notes to the rule.
 
 ## Further reading
 

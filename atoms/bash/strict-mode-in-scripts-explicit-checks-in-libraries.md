@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - bash/know-where-set-e-does-not-stop
-  - bash/lint-with-shellcheck-and-format-with-shfmt
+  - bash/shellcheck-and-shfmt
 enforced_by: []
 status: draft
 ---

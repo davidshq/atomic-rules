@@ -12,12 +12,12 @@ params:
 requires: []
 conflicts: []
 related:
-  - testing/compare-versions-side-by-side-not-in-place
+  - testing/compare-versions-side-by-side
   - testing/match-state-before-comparing-screenshots
-  - testing/look-at-every-screenshot-you-cite
-  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/look-at-your-screenshots
+  - testing/map-scenarios-to-code
   - skills/pr-screenshots
-  - safety/check-other-sessions-before-resetting-shared-state
+  - safety/check-before-resetting-shared-state
 enforced_by: []
 status: draft
 ---

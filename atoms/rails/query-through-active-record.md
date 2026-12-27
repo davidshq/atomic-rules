@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/reuse-the-helper-that-exists
+  - code/reuse-existing-helpers
 enforced_by: []
 status: draft
 ---

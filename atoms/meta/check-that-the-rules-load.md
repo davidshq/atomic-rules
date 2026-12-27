@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - meta/topic-files-imported-by-the-root
+  - meta/split-rules-by-topic
   - meta/one-rules-file-imported-per-tool
   - meta/one-skills-folder-for-every-tool
 enforced_by: []

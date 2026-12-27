@@ -12,7 +12,7 @@ check, and writes `INDEX.md`. The rest of the house style is for whoever writes 
 ````markdown
 ---
 number: 153
-id: git/read-the-diff-before-describing-it
+id: git/read-the-diff-first
 title: Read the diff before describing it
 kind: rule
 summary: Write a commit message or review from the diff's content, never from file names or a diffstat.
@@ -151,6 +151,8 @@ there with nothing else. That means:
   a rule that says when to run a `skill` names it by the last part of its id, and lists it in `requires`.
   A rule never tells the agent to run a `command`;
 - imperative, specific, and with the trigger stated: *when* does this apply;
+- every limit that decides whether or how the rule applies, such as a case where it does not hold. Adopters
+  never get `## Notes`. When the limit decides whether to adopt the atom at all, the summary says it too;
 - a `{{placeholder}}` wherever an adopter must fill in their own value, each one listed in `params`.
 
 The other sections each hold one thing:
@@ -160,7 +162,8 @@ The other sections each hold one thing:
 - `## Seen in practice`: the incident that prompted the rule, or how the source applies it, retold
   without names, quotes or project nouns unless they are needed to understand it.
 - `## Variants`: the source's value for a placeholder, or another source's different form of the rule.
-- `## Notes`: limits, relations to other atoms, why an atom is `personal`, and what a review changed.
+- `## Notes`: background on the limits that the payload states, relations to other atoms, why an
+  atom is `personal`, and what a review changed.
 - `## Further reading`: links to trustworthy pages that explain why the rule is good, or that argue
   against it: official documentation, a standard, a well-known style guide. One list item per page:
   `- [title](https://...): what the page says about the rule.` Link only a page that was read and
@@ -244,7 +247,7 @@ manifest that gives the atom's `number` still finds it.
 ## What a linter or formatter covers
 
 Each stack has one atom that names the linter and formatter every project on it uses, such as
-`bash/lint-with-shellcheck-and-format-with-shfmt`. A rule those tools report or fix gets no atom of its
+`bash/shellcheck-and-shfmt`. A rule those tools report or fix gets no atom of its
 own:
 
 - If the check is off by default, the stack's atom says to turn it on.

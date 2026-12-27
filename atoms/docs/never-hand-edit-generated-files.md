@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - docs/describe-the-present-not-the-history
-  - meta/generate-tool-copies-from-one-canonical-tree
+  - docs/describe-the-present
+  - meta/generate-tool-copies
 enforced_by: []
 status: draft
 ---

@@ -13,7 +13,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - database/migrations-harden-when-another-database-runs-them
+  - database/migrations-harden-when-shared
   - docs/dev-log-only-what-changes-a-later-decision
   - code/kiss
 enforced_by: []

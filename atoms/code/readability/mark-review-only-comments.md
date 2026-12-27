@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - code/kiss
-  - docs/describe-the-present-not-the-history
+  - docs/describe-the-present
 enforced_by: []
 status: draft
 ---
@@ -23,7 +23,8 @@ status: draft
 A comment that explains the pull request to its reviewer (what the code did before, why it changed)
 starts with `{{marker}}`, as in `# {{marker}}` or `// {{marker}}`. Remove every such comment before the
 pull request merges: before you say a pull request is ready to merge, search its diff for `{{marker}}`
-and report or remove what you find. A comment without the marker is permanent, and describes the code
+and report or remove what you find. Where a new commit dismisses an approval, remove them before asking
+for the final approval. A comment without the marker is permanent, and describes the code
 as it is.
 
 ## Why
@@ -41,8 +42,11 @@ The source uses `PR:`.
 Added in review (2026-12-21), not in the source: the search of the diff for the marker before saying a
 pull request is ready.
 
-Added in review (2026-12-23), not in the source: removing the comments is a new commit. Where a new
-commit dismisses an approval, remove them before asking for the final approval.
+Added in review (2026-12-23), not in the source: removing the comments is a new commit, which can
+dismiss an approval.
+
+Corrected in review (2026-12-27): when to remove the comments, where a new commit dismisses an approval,
+moved from these notes to the rule.
 
 ## Further reading
 

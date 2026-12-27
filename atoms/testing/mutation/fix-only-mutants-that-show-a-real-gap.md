@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/mutation-testing-runs-incrementally
+  - testing/incremental-mutation-testing
   - testing/mutation-testing-stays-out-of-ci
   - testing/mutation-score-floor-in-ci
 enforced_by: []

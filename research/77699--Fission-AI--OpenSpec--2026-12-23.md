@@ -17,10 +17,10 @@ were added, modified or removed.
 
 | Theirs | Ours |
 |---|---|
-| The whole method | [use OpenSpec for significant work](../atoms/workflow/use-openspec-for-significant-work.md) |
+| The whole method | [use OpenSpec for significant work](../atoms/workflow/use-openspec.md) |
 | Project rules go into the tool's config | [the planning tool's config carries artifact rules](../atoms/meta/planning-tool-config-carries-artifact-rules.md) |
 | A proposal lists what it leaves out | [proposals state their non-goals](../atoms/workflow/proposals-state-their-non-goals.md) |
-| Finished changes move to an archive | [completed work moves to the archive](../atoms/docs/completed-work-moves-to-the-archive.md) |
+| Finished changes move to an archive | [completed work moves to the archive](../atoms/docs/archive-completed-work.md) |
 
 ## Where it differs
 

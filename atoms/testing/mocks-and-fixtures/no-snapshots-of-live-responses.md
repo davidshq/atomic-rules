@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/live-api-tests-are-scheduled-and-do-not-block
-  - testing/unit-tests-run-with-the-network-off
+  - testing/live-api-tests-do-not-block
+  - testing/unit-tests-without-network
 enforced_by: []
 status: draft
 ---
@@ -40,7 +40,7 @@ the code is right.
 ## Notes
 
 A saved copy cannot show that the original has changed.
-`testing/live-api-tests-are-scheduled-and-do-not-block` covers a separate check for that. Removing personal
+`testing/live-api-tests-do-not-block` covers a separate check for that. Removing personal
 content and writing down the origin were added in extraction.
 
 Merged in review (2026-12-26): `testing/test-against-a-saved-copy-of-a-website` was folded into this

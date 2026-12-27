@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - web/design-tokens-not-literals
-  - web/check-rendered-visibility-not-presence
+  - web/check-rendered-visibility
 enforced_by: []
 status: draft
 ---

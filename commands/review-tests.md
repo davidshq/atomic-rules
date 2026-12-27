@@ -15,7 +15,7 @@ related:
   - commands/review-changes
   - commands/add-tests
   - testing/mocks-match-the-real-shape
-  - testing/never-weaken-a-check-to-make-it-pass
+  - testing/never-weaken-a-check
   - testing/mark-slow-tests-and-leave-them-out-of-quick-runs
 enforced_by: []
 status: draft

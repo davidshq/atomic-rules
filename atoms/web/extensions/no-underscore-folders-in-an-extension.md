@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/build-outputs-go-in-one-folder
+  - tooling/one-build-folder
 enforced_by: []
 status: draft
 ---

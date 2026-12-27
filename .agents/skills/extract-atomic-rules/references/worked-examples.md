@@ -26,7 +26,7 @@ message body names specific behaviors.
 Three directives sit under one number. Ask of each: could a project adopt this one and decline the
 others?
 
-- `git/read-the-diff-before-describing-it`: before any statement about what is staged, run the status
+- `git/read-the-diff-first`: before any statement about what is staged, run the status
   commands in that turn; and a diffstat is not the change. These were two atoms at first. One needed the
   other and both apply at the same moment, so they were merged.
 - `writing/commit-body-names-specifics`: about wording, not git state. It goes in another domain,
@@ -94,7 +94,7 @@ this import: `@AGENTS.md`") and the `@docs/rules/<name>.md` lines in `AGENTS.md`
 
 Nothing here tells an agent how to behave. It is how the rules are arranged:
 `meta/one-rules-file-imported-per-tool` (keep the rules in the cross-tool file, and let each tool's
-own file import it) and `meta/topic-files-imported-by-the-root` (move a long topic to its own file,
+own file import it) and `meta/split-rules-by-topic` (move a long topic to its own file,
 keep a one-line pointer with the import).
 
 Other patterns in this repo, each visible only by reading across many rules:
@@ -140,7 +140,7 @@ The rest is `skipped: project procedure` in the report.
 ```markdown
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/rules/git.md rule 13 | split | git/read-the-diff-before-describing-it, writing/commit-body-names-specifics | |
+| docs/rules/git.md rule 13 | split | git/read-the-diff-first, writing/commit-body-names-specifics | |
 | docs/rules/git.md rule 12 | new | git/new-branch-tracks-itself | no reason given in source |
 | AGENTS.md working rule 22 | skipped | | project layout |
 | .claude/skills/openspec-*/ (6), .claude/commands/opsx/ (6) | skipped | | vendored (OpenSpec 1.14.0) |

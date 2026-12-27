@@ -13,7 +13,7 @@ requires: []
 conflicts:
   - docs/log-each-session-as-it-happens
 related:
-  - docs/changelog-entry-ships-with-the-change
+  - docs/changelog-with-the-change
   - database/migration-comments-state-the-decision
 enforced_by: []
 status: draft

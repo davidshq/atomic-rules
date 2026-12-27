@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - supabase/fast-row-level-security-policies
+  - supabase/fast-rls-policies
 enforced_by: []
 status: draft
 ---

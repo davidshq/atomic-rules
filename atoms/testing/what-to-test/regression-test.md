@@ -13,7 +13,7 @@ conflicts: []
 related:
   - testing/prove-a-new-check-can-fail
   - testing/new-logic-ships-with-its-test
-  - review/verify-a-finding-before-reporting-or-fixing-it
+  - review/verify-findings
 enforced_by:
   - testing/reintroduce-each-fixed-bug-in-ci
 status: draft

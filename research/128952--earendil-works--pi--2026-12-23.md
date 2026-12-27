@@ -46,4 +46,4 @@ written from experience with many agents in one checkout.
 ## What not to take
 
 - One long file for everything. Our rule is [to load each part when it is
-  needed](../atoms/meta/place-each-convention-by-when-it-must-fire.md).
+  needed](../atoms/meta/place-rules-by-timing.md).

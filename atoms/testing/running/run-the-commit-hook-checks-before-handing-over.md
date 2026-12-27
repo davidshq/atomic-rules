@@ -12,12 +12,12 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
   - code/style-from-config-then-guidelines-then-code
   - testing/three-tiers-of-checks
-  - tooling/one-definition-of-what-gets-checked
+  - tooling/one-definition-of-checks
 enforced_by:
-  - tooling/versioned-pre-commit-hook-installed-by-setup
+  - tooling/versioned-pre-commit-hook
 status: draft
 ---
 

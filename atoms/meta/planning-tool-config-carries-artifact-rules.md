@@ -9,11 +9,11 @@ applies_to: [openspec]
 tags: [planning, structure]
 params: {}
 requires:
-  - workflow/use-openspec-for-significant-work
+  - workflow/use-openspec
 conflicts: []
 related:
   - meta/state-each-rule-once
-  - meta/generate-tool-copies-from-one-canonical-tree
+  - meta/generate-tool-copies
 enforced_by: []
 status: draft
 ---

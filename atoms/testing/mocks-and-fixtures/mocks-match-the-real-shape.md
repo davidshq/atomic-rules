@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - testing/mocks-return-a-fresh-object-per-call
+  - testing/fresh-mock-objects
 enforced_by: []
 status: draft
 ---

@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - rails/record-rules-are-model-validations
+  - rails/validate-in-the-model
 enforced_by: []
 status: draft
 ---

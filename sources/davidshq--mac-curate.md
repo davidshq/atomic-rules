@@ -31,9 +31,9 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | source | disposition | atom | note |
 |---|---|---|---|
 | CLAUDE.md, Mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
-| CLAUDE.md, Mutation Testing | merged | testing/mutation-testing-runs-incrementally |  |
-| project-local, Layering | new | web/only-the-data-layer-calls-the-backend | with davidshq/mac |
-| project-local, Shared Cursor rules | new | meta/share-rules-between-repos-from-one-source | with mac-ai |
+| CLAUDE.md, Mutation Testing | merged | testing/incremental-mutation-testing |  |
+| project-local, Layering | new | web/backend-only-via-data-layer | with davidshq/mac |
+| project-local, Shared Cursor rules | new | meta/share-rules-between-repos | with mac-ai |
 | project-local, the rest; react-local | skipped |  | stack, layout and routes of one app |
 | eslint.config.js; ci.yml | skipped |  | standard set-up |
 
@@ -41,7 +41,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/DECOUPLING.md, KV is eventually consistent | new | code/a-cache-does-not-decide-who-is-locked-out |  |
+| docs/DECOUPLING.md, KV is eventually consistent | new | code/no-lockout-from-a-cache |  |
 | docs/DECOUPLING.md, Decisions; Move curation schema ownership to mac-curate | new | code/single-writer |  |
 | docs/TEST_SUITE_REVIEW.md, Edit (weak / over-mocked) | new | testing/test-path-checks-on-a-real-folder |  |
 | docs/TEST_SUITE_REVIEW.md, Headline; Edit (weak / over-mocked); Notes | new | testing/test-sql-against-a-real-database |  |

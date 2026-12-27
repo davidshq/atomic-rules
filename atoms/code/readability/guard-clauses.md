@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/name-a-condition-that-is-not-obvious
+  - code/name-complex-conditions
 enforced_by: []
 status: draft
 ---

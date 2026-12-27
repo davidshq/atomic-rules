@@ -38,7 +38,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .claude/commands/code-review.md, "Are you overarchitecting"; "We want to write good code but also pragmatic code" | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
 | CLAUDE.md, Key Design Decisions, "Restart-safe capture" | new | code/atomic-file-writes | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .claude/commands/codebase-review.md, whole command | new | commands/codebase-review | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/QB64Fresh |
-| CLAUDE.md, Watchdog; Key Design Decisions, "Fail-safe watchdog" | new | tooling/a-monitoring-hook-never-blocks-the-session |  |
+| CLAUDE.md, Watchdog; Key Design Decisions, "Fail-safe watchdog" | new | tooling/monitoring-hooks-never-block |  |
 | .claude/commands/code-review.md, "In the process of debugging..." | new | workflow/undo-a-fix-that-did-not-help | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .claude/commands/codebase-review.md, first bullet | merged | commands/prioritize |  |
 | .claude/commands/code-review.md, whole command | merged | commands/review-changes |  |
@@ -53,8 +53,8 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/DEVELOPMENT.md, Rebuild derived layers from raw; Check raw integrity | new | code/keep-the-raw-data-and-rebuild-the-rest |  |
 | docs/DEVELOPMENT.md, Getting Started, "--store <dir> is the key development flag"; Development Workflow | new | testing/development-runs-use-a-scratch-store |  |
-| docs/DEVELOPMENT.md, Note, "Claude Code caches plugins by version" | new | tooling/raise-the-version-with-every-plugin-change |  |
-| docs/PLUGIN-BEST-PRACTICES.md, manifest, commands, skills, servers | skipped | | reference for one plugin system; hooks that must not block are in tooling/a-monitoring-hook-never-blocks-the-session |
+| docs/DEVELOPMENT.md, Note, "Claude Code caches plugins by version" | new | tooling/bump-plugin-version |  |
+| docs/PLUGIN-BEST-PRACTICES.md, manifest, commands, skills, servers | skipped | | reference for one plugin system; hooks that must not block are in tooling/monitoring-hooks-never-block |
 
 ## Candidates, command pass
 
@@ -62,5 +62,5 @@ The code-review commands and the rest of CLAUDE.md gave nothing new.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md, The capture engine; src/capture/engine.rs, `sync_file` | new | code/read-a-growing-file-up-to-its-last-full-line | the first pass took only the atomic save from this passage |
+| CLAUDE.md, The capture engine; src/capture/engine.rs, `sync_file` | new | code/tail-only-full-lines | the first pass took only the atomic save from this passage |
 | run-tests command | skipped |  | one line; covered by the testing atoms |

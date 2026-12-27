@@ -11,9 +11,9 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - review/verify-a-finding-before-reporting-or-fixing-it
+  - review/verify-findings
   - commands/prioritize
-  - review/a-review-request-means-report-and-stop
+  - review/review-means-report
   - docs/keep-a-not-doing-list
 enforced_by: []
 status: draft

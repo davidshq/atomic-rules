@@ -25,7 +25,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | AGENTS.md, Do not build a package manager, "the installed file is the record"; TODO.md, Deliberately not doing, first item | new | code/derive-the-state-do-not-keep-a-second-ledger |  |
-| AGENTS.md, Never run a writing command against the live store; .claude/skills/ruledex-sandbox-run/SKILL.md, opening; sections 1 to 3; Reporting | new | safety/try-writing-commands-on-a-clone-first |  |
+| AGENTS.md, Never run a writing command against the live store; .claude/skills/ruledex-sandbox-run/SKILL.md, opening; sections 1 to 3; Reporting | new | safety/try-writes-on-a-clone |  |
 | .claude/skills/ruledex-sandbox-run/SKILL.md, Driving the TUI headlessly; Reporting | new | skills/drive-tui |  |
 | AGENTS.md, Store writes go through `internal/fsx` | merged | code/atomic-file-writes |  |
 | TODO.md, Deliberately not doing | merged | docs/keep-a-not-doing-list |  |

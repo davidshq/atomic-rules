@@ -12,7 +12,7 @@ requires: []
 conflicts:
   - meta/a-rule-carries-its-incident
 related:
-  - docs/describe-the-present-not-the-history
+  - docs/describe-the-present
 enforced_by: []
 status: draft
 ---

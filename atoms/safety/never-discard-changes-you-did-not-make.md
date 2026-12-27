@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - git/user-owns-the-index
-  - safety/check-other-sessions-before-resetting-shared-state
+  - safety/check-before-resetting-shared-state
   - workflow/files-may-change-while-you-work
 enforced_by: []
 status: draft

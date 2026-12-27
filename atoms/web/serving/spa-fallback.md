@@ -12,9 +12,9 @@ requires: []
 conflicts: []
 related:
   - tooling/health-check-after-a-deploy
-  - web/relative-urls-for-subpath-mounting
+  - web/subpath-safe-urls
   - web/cache-hashed-files-for-good-and-the-page-never
-  - testing/try-the-production-build-before-deploying
+  - testing/try-the-production-build
 enforced_by: []
 status: draft
 ---

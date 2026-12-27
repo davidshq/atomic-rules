@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - review/findings-first-by-severity
-  - review/a-review-request-means-report-and-stop
+  - review/review-means-report
   - docs/keep-a-not-doing-list
   - review/keep-a-list-of-accepted-risks
 enforced_by: []

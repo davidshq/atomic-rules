@@ -17,11 +17,11 @@ model.
 
 | Theirs | Ours |
 |---|---|
-| `audit`: contrast, keyboard, headings, labels | [new UI meets WCAG AA](../atoms/web/accessibility/new-ui-meets-wcag-aa.md), [axe check in tests](../atoms/testing/browser/axe-check-in-component-and-page-tests.md), [headings do not skip levels](../atoms/web/accessibility/headings-do-not-skip-levels.md) |
-| Audit writes a report and fixes nothing | [a review request means report and stop](../atoms/review/a-review-request-means-report-and-stop.md) |
+| `audit`: contrast, keyboard, headings, labels | [new UI meets WCAG AA](../atoms/web/accessibility/new-ui-meets-wcag-aa.md), [axe check in tests](../atoms/testing/browser/axe-checks.md), [headings do not skip levels](../atoms/web/accessibility/headings-do-not-skip-levels.md) |
+| Audit writes a report and fixes nothing | [a review request means report and stop](../atoms/review/review-means-report.md) |
 | `DESIGN.md` records the existing look | [design tokens, not literals](../atoms/web/css/design-tokens-not-literals.md) |
-| Refining keeps behavior; only a redesign replaces it | [preserve behavior unless authorized](../atoms/workflow/preserve-behavior-unless-authorized.md) |
-| One source folder, 20 or so generated copies | [generate tool copies from one canonical tree](../atoms/meta/generate-tool-copies-from-one-canonical-tree.md) |
+| Refining keeps behavior; only a redesign replaces it | [preserve behavior unless authorized](../atoms/workflow/preserve-behavior.md) |
+| One source folder, 20 or so generated copies | [generate tool copies from one canonical tree](../atoms/meta/generate-tool-copies.md) |
 
 ## Where it differs
 
@@ -41,7 +41,7 @@ model.
    result looks better. A general rule, not only for design.
 4. **Say what produced the evidence.** An emulated phone, a synthesized touch or a real device are different
    proofs. It would fit [record only the coverage actually
-   run](../atoms/testing/manual/record-only-the-coverage-actually-run.md).
+   run](../atoms/testing/manual/record-only-what-ran.md).
 5. **Test that the skill's set-up steps really happen.** It has an optional suite that runs models against
    its own instructions.
 

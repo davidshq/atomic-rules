@@ -13,8 +13,8 @@ conflicts: []
 related:
   - code/yagni
   - code/kiss
-  - react/callbacks-stay-out-of-effect-dependencies
-  - testing/benchmark-with-interleaved-runs
+  - react/keep-callbacks-in-refs
+  - testing/interleaved-benchmarks
   - workflow/undo-a-fix-that-did-not-help
 enforced_by: []
 status: draft
@@ -45,7 +45,7 @@ adds a dependency list that can be wrong.
 
 ## Notes
 
-`testing/benchmark-with-interleaved-runs` says how to compare the two measurements fairly.
+`testing/interleaved-benchmarks` says how to compare the two measurements fairly.
 
 Written at the library owner's request, not extracted from a repo, except for the bullet on React. The
 wording and the exceptions are the agent's.

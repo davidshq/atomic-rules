@@ -10,12 +10,12 @@ tags: [refactoring, scope]
 params: {}
 requires: []
 conflicts:
-  - rails/partials-declare-their-locals
+  - rails/strict-locals
 related:
   - workflow/ask-before-structural-churn
   - code/single-responsibility
-  - tooling/lint-ratchet-with-a-per-file-baseline
-  - code/refactors-ship-as-their-own-changes
+  - tooling/lint-ratchet
+  - code/separate-refactors
 enforced_by: []
 status: draft
 ---
@@ -34,8 +34,8 @@ pattern wins: the codebase ends up with both, indefinitely, and every reader mus
 
 ## Notes
 
-This is the opposite answer to `rails/partials-declare-their-locals`, which converts each partial when it
-is touched for another reason. A lint baseline (`tooling/lint-ratchet-with-a-per-file-baseline`) is a
+This is the opposite answer to `rails/strict-locals`, which converts each partial when it
+is touched for another reason. A lint baseline (`tooling/lint-ratchet`) is a
 middle way: it stops new uses without forcing a sweep.
 
 Changed in review (2026-12-23), on the library owner's decision: the exception for a line that is

@@ -15,8 +15,8 @@ conflicts: []
 related:
   - skills/verify-backup
   - safety/promote-only-a-tip-ci-passed
-  - safety/change-one-production-setting-not-the-whole-config
-  - tooling/gate-on-an-allowlist-of-expected-findings
+  - safety/change-one-production-setting
+  - tooling/expected-findings-allowlist
   - workflow/fix-forward-ask-before-rollback
 enforced_by: []
 status: draft

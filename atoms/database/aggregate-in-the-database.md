@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/page-long-lists-with-a-cursor
-  - postgres/compare-the-contract-when-a-function-replaces-a-query
+  - database/cursor-pagination
+  - postgres/function-keeps-query-contract
 enforced_by: []
 status: draft
 ---

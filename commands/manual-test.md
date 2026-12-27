@@ -13,11 +13,11 @@ params:
 requires: []
 conflicts: []
 related:
-  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/map-scenarios-to-code
   - testing/sample-browser-checks-per-batch
-  - testing/record-only-the-coverage-actually-run
+  - testing/record-only-what-ran
   - testing/checks-perform-the-key-action
-  - testing/compare-with-the-old-version-before-calling-it-a-regression
+  - testing/check-the-old-version-first
 enforced_by: []
 status: draft
 ---

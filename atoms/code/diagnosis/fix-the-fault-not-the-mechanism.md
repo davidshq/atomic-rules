@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - code/every-exception-carries-its-reason
-  - workflow/dont-change-dev-tooling-to-fit-agent-mistakes
-  - testing/never-weaken-a-check-to-make-it-pass
+  - workflow/fix-the-call-not-the-tooling
+  - testing/never-weaken-a-check
 enforced_by: []
 status: draft
 ---

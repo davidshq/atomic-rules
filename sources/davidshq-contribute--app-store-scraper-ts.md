@@ -38,9 +38,9 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| AGENTS.md, Sync shared rules | new | meta/share-rules-between-repos-from-one-source | with mac-ai |
+| AGENTS.md, Sync shared rules | new | meta/share-rules-between-repos | with mac-ai |
 | project-standards, External data; Security | new | code/validate-at-the-boundary |  |
-| project-standards, Documentation | merged | docs/changelog-entry-ships-with-the-change | skip minor changes |
+| project-standards, Documentation | merged | docs/changelog-with-the-change | skip minor changes |
 | project-standards, Design decisions; DEV-DECISIONS.md | merged | docs/keep-a-dated-decision-log |  |
 | project-standards, Postponed work | merged | docs/keep-a-not-doing-list |  |
 | project-standards, Stack and layout | skipped |  | facts about one package |
@@ -51,7 +51,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | skill review-changes | new | commands/review-changes | with mac-ai |
 | skill typescript-conventions, validation, numbers, URLs | new | code/validate-at-the-boundary, typescript/no-parseint-on-input |  |
 | skill typescript-conventions, != null; ensureArray | skipped |  | style; mac-store-crawler forbids `!= null` |
-| ci.yml, integration job; weekly-tests.yml | new | testing/live-api-tests-are-scheduled-and-do-not-block | guard |
+| ci.yml, integration job; weekly-tests.yml | new | testing/live-api-tests-do-not-block | guard |
 | security-audit.yml | new | tooling/scheduled-dependency-audit | guard |
 | coverage.yml, publish.yml.disabled, the rest of ci.yml | skipped |  | standard set-up |
 | eslint.config.js | skipped |  | standard set-up |
@@ -61,9 +61,9 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/DEV-DECISIONS.md, App page consolidation: single fetch for privacy, similar, version history | merged | code/read-shared-state-once-per-run |  |
-| docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make; Don’t rename `App.reviews` to `App.ratingsCount` | new | code/keep-a-misleading-public-name-and-document-it |  |
+| docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make; Don’t rename `App.reviews` to `App.ratingsCount` | new | code/document-misleading-names |  |
 | docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make | merged | docs/keep-a-not-doing-list |  |
-| docs/POSTPONED.md, 4.1 [Low] HTML Scraping Tests Rely on Static Fixtures | merged | testing/live-api-tests-are-scheduled-and-do-not-block |  |
+| docs/POSTPONED.md, 4.1 [Low] HTML Scraping Tests Rely on Static Fixtures | merged | testing/live-api-tests-do-not-block |  |
 | DEV-DECISIONS.md, API or HTML, search endpoint, date fields, score sentinel | skipped |  | decisions about one outside service or one package |
 | DEV-DECISIONS.md, npm lifecycle: keep `prepare` | skipped |  | a fact about packages installed from a Git address without built files |
 | POSTPONED.md, the other items; mutation-testing-analysis.md | skipped |  | a work list, and the scores of one suite |

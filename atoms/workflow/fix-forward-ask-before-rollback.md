@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - workflow/preserve-behavior-unless-authorized
+  - workflow/preserve-behavior
 enforced_by: []
 status: draft
 ---

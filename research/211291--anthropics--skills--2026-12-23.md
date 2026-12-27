@@ -21,7 +21,7 @@ Little. The overlap is in how instructions are kept, not in what they say.
 | Theirs | Ours |
 |---|---|
 | Explain why instead of writing MUST in capitals | every atom has a `## Why` |
-| Load detail only when needed | [place each convention by when it must fire](../atoms/meta/place-each-convention-by-when-it-must-fire.md) |
+| Load detail only when needed | [place each convention by when it must fire](../atoms/meta/place-rules-by-timing.md) |
 | Name what a control does, in the user's words | [one word per concept](../atoms/code/design/one-word-per-concept.md) |
 | Take screenshots and criticize them | [critique the design of a visible change](../atoms/web/interface/critique-the-design-of-a-visible-change.md) |
 

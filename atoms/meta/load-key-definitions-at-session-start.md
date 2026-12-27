@@ -11,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/read-the-definition-before-using-it
-  - meta/place-each-convention-by-when-it-must-fire
+  - code/read-the-definition-first
+  - meta/place-rules-by-timing
 enforced_by: []
 status: draft
 ---

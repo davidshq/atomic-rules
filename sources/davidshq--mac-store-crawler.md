@@ -46,24 +46,24 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md and database-safety-local, rules 1, 2, 3, 5 | new | safety/name-the-production-database-even-when-it-is-local | incident; prints name and host only, since a connection URL holds the password |
+| CLAUDE.md and database-safety-local, rules 1, 2, 3, 5 | new | safety/name-the-production-database | incident; prints name and host only, since a connection URL holds the password |
 | the same, rule 4 | new | testing/skip-and-say-so-when-the-test-service-is-missing |  |
 | pg-integration-env.ts; pg-e2e-db.ts; its unit test | new | safety/destructive-test-helpers-check-the-database-name | guard |
-| CLAUDE.md, Two databases | new | docs/spell-out-names-that-are-easily-confused | level 3: the principle under a project fact |
-| CLAUDE.md, Mutation Testing, incremental | merged | testing/mutation-testing-runs-incrementally |  |
+| CLAUDE.md, Two databases | new | docs/explain-confusing-names | level 3: the principle under a project fact |
+| CLAUDE.md, Mutation Testing, incremental | merged | testing/incremental-mutation-testing |  |
 | CLAUDE.md, Mutation Testing, local only | new | testing/mutation-testing-stays-out-of-ci | `personal`; conflicts with testing/mutation-score-floor-in-ci |
 | CLAUDE.md, Cursor rules mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
 | database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/parameterized-queries |  |
-| eslint.config.js, restricted syntax | merged | tooling/encode-a-house-convention-as-a-lint-rule |  |
+| eslint.config.js, restricted syntax | merged | tooling/conventions-as-lint-rules |  |
 | design-review | merged | review/role-played-review-panel | a panel for interface work |
 | documentation-maintenance | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
 | documentation-local | skipped |  | where one dashboard's patterns are documented |
-| error-handling-local | new | code/errors-keep-their-cause-and-are-never-swallowed | with mac-ai |
-| configuration | new | code/read-settings-through-one-module |  |
-| configuration, Adding New Configuration | new | code/read-settings-through-one-module | first filed as an atom of its own, merged 2026-12-26 |
+| error-handling-local | new | code/never-swallow-errors | with mac-ai |
+| configuration | new | code/one-config-module |  |
+| configuration, Adding New Configuration | new | code/one-config-module | first filed as an atom of its own, merged 2026-12-26 |
 | configuration, dependency injection | skipped |  | one codebase's design |
-| test.mdc, do not remove failing tests | merged | testing/never-weaken-a-check-to-make-it-pass |  |
-| test.mdc, one at a time | new | testing/fix-failing-tests-one-at-a-time |  |
+| test.mdc, do not remove failing tests | merged | testing/never-weaken-a-check |  |
+| test.mdc, one at a time | new | testing/fix-one-test-at-a-time |  |
 | test.mdc, tests before consolidating | merged | code/dry |  |
 | test.mdc, keep tests in sync | skipped |  | covered by testing/new-logic-ships-with-its-test |
 | testing-local, code-style-local, project-standards, engineering-principles | skipped |  | layout, commands and paths of one codebase |
@@ -79,22 +79,22 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | source | disposition | atom | note |
 |---|---|---|---|
 | How to Use; form of the entries | new | docs/keep-a-lessons-file | with mac-ai |
-| Reviews credentials are not the catalog's | new | docs/spell-out-names-that-are-easily-confused |  |
+| Reviews credentials are not the catalog's | new | docs/explain-confusing-names |  |
 | Double cast to validated coercion | new | typescript/no-any-in-typescript |  |
 | Auth validation before protected content | new | web/clear-stored-auth-on-sign-out | incident |
 | WCAG AA contrast and focus | merged | web/new-ui-meets-wcag-aa | incident |
 | Common Crawl 403; errors need statusCode | new | code/retry-with-backoff |  |
-| fetch and res.json(); 302 embeds the login | new | web/check-a-response-before-parsing-it-as-json | incidents |
-| Native fetch | new | sourcing/check-maintenance-before-adding-a-dependency | prefer the platform's own API |
+| fetch and res.json(); 302 embeds the login | new | web/check-before-parsing-json | incidents |
+| Native fetch | new | sourcing/check-dependency-maintenance | prefer the platform's own API |
 | Strict numeric validation | new | code/parse-numbers-strictly, typescript/no-parseint-on-input | incident |
 | Reset singletons | new | testing/reset-module-singletons-between-tests | incident |
-| Never use the production catalog in tests | new | safety/name-the-production-database-even-when-it-is-local | the same rule as CLAUDE.md, not cited again |
+| Never use the production catalog in tests | new | safety/name-the-production-database | the same rule as CLAUDE.md, not cited again |
 | Controller mocks; module relocation | new | testing/mocks-match-the-real-shape | incidents |
 | Expectations against intent | new | testing/do-not-weaken-the-product-to-pass-a-test | incident |
 | runAllTimersAsync | new | testing/assert-outcomes-not-timer-steps |  |
-| Screenshot sync idempotency | new | code/batch-jobs-state-their-failure-strategy | incident |
-| Checkpoints propagate errors | new | code/errors-keep-their-cause-and-are-never-swallowed | incident |
-| List state and back | new | web/list-state-survives-the-detail-page | incident |
+| Screenshot sync idempotency | new | code/batch-failure-strategy | incident |
+| Checkpoints propagate errors | new | code/never-swallow-errors | incident |
+| List state and back | new | web/list-state-survives-back | incident |
 | Child listeners; error and exit | new | code/child-process-handlers-settle-once | two incidents, one handler pair |
 | Strict equality | skipped |  | a lint rule already states it, and app-store-scraper-ts asks for the opposite (`!= null`) |
 | Cooldown tracker; lazy config proxy; module-scoped callbacks; boolean parsing | skipped |  | one component's bug; the general form is a platitude |
@@ -110,17 +110,17 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 |---|---|---|---|
 | docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Rules; Async scripts with a manual `Promise` chain | new | code/clean-up-before-process-exit |  |
 | docs/manual/DATA_QUARANTINE.md, How It Works; Suspicious Data Rules | new | code/hold-back-a-suspicious-update |  |
-| docs/dev/CODE_STANDARDS.md, Boolean-like values for PostgreSQL | new | code/parse-true-and-false-explicitly |  |
+| docs/dev/CODE_STANDARDS.md, Boolean-like values for PostgreSQL | new | code/parse-booleans |  |
 | docs/dev/DASHBOARD_AUTH.md, Session secret | new | code/refuse-to-start-with-a-default-secret |  |
 | docs/manual/DATA_QUARANTINE.md, First occurrence; Repeat occurrences | new | code/report-a-repeated-problem-once | also from davidshq/obsidian-plugins-advanced |
 | docs/manual/ONE_OFF_BACKFILLS.md, Clear ETL lock (`stats.etl_running`) | new | code/scheduled-runs-hold-a-lock | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Signal handling (SIGINT / SIGTERM) | new | code/graceful-shutdown |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 3. Adaptive throttling (batch fetchers); 4. Circuit breaker (batch fetchers) | new | code/circuit-breaker |  |
 | docs/dev/TESTING.md, Pragmatic Approach; Disabling Mutants | new | testing/fix-only-mutants-that-show-a-real-gap |  |
-| docs/dev/TESTING.md, Regression Guards | new | testing/noisy-timings-report-exact-sizes-block | folded in from performance-guards-use-medians-and-wide-limits 2026-12-23 |
-| docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-each-side-of-a-compound-condition |  |
+| docs/dev/TESTING.md, Regression Guards | new | testing/timings-report-sizes-block | folded in from performance-guards-use-medians-and-wide-limits 2026-12-23 |
+| docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-compound-conditions |  |
 | docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/no-magic-numbers |  |
-| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/one-rate-budget-for-all-callers |  |
+| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/shared-rate-budget |  |
 | docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | code/parse-numbers-strictly, typescript/no-parseint-on-input |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retry-with-backoff |  |
 | CODE_STANDARDS.md, naming, imports, formatting, commit types, "Failed to" prefix | skipped |  | house style |

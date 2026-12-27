@@ -12,9 +12,9 @@ params:
 requires: []
 conflicts: []
 related:
-  - docs/completed-work-moves-to-the-archive
-  - docs/describe-the-present-not-the-history
-  - testing/record-only-the-coverage-actually-run
+  - docs/archive-completed-work
+  - docs/describe-the-present
+  - testing/record-only-what-ran
 enforced_by: []
 status: draft
 ---
@@ -46,7 +46,7 @@ Another source corrects a wrong entry with a note in a later entry, never in the
 ## Notes
 
 This marks an exception to the practice of archiving done to-do items
-(`docs/completed-work-moves-to-the-archive`):
+(`docs/archive-completed-work`):
 a file declared a history keeps its ticked rows.
 
 Added in review (2026-12-23), not in the source: the exception for data that may not stay.

@@ -3,7 +3,7 @@ number: 293
 id: testing/keep-a-code-to-test-table
 title: Keep a table from code to its tests
 kind: rule
-summary: Maintain one table that says which tests cover which part of the code; use it to pick the tests to run, and update it when either side moves.
+summary: When neither the test runner nor the file layout shows which tests cover which code, keep a table that does; pick tests by it and keep it current.
 scope: universal
 applies_to: []
 tags: [test-selection, documentation]
@@ -13,16 +13,19 @@ requires: []
 conflicts: []
 related:
   - testing/three-tiers-of-checks
-  - testing/keep-manual-scenarios-mapped-to-code
+  - testing/map-scenarios-to-code
 enforced_by: []
 status: draft
 ---
 
 ## Rule
 
-{{test_table}} maps each file or area of the code to the tests that cover it. When you change code,
-run the tests in its row, and those of its callers when the change reaches them. Do not run the
-whole suite for a small change. When you add, move or split a source or test file, update its row.
+When the test runner cannot select the affected tests itself, and tests do not sit beside their source
+files, keep a table in {{test_table}} that maps each file or area of the code to the tests that cover it.
+
+When you change code, run the tests in its row, and those of its callers when the change reaches them. Do
+not run the whole suite for a small change. When you add, move or split a source or test file, update its
+row.
 
 ## Why
 
@@ -31,8 +34,7 @@ which is slow, or guesses, which misses some.
 
 ## Notes
 
-Not needed where the test runner can select affected tests itself, or where each test sits beside
-its source file.
+Corrected in review (2026-12-27): the limit on where a table is needed moved from these notes to the rule.
 
 ## Further reading
 

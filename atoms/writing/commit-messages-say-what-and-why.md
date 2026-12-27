@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - git/read-the-diff-before-describing-it
+  - git/read-the-diff-first
 enforced_by: []
 status: draft
 ---

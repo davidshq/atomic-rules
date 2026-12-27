@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - supabase/ask-the-server-who-the-user-is-before-sensitive-work
+  - supabase/confirm-the-user-on-the-server
   - supabase/row-level-security-on-every-exposed-table
   - supabase/never-authorize-from-data-the-user-can-edit
 enforced_by: []

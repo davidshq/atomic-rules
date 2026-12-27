@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - review/role-played-review-panel
-  - workflow/ask-when-a-request-leaves-a-product-choice-open
+  - workflow/ask-about-product-choices
 enforced_by: []
 status: draft
 ---

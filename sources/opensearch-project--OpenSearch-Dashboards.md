@@ -49,18 +49,18 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | DEVELOPER_GUIDE.md, Avoid magic numbers/strings | new | code/no-magic-numbers |  |
 | DEVELOPER_GUIDE.md, Avoid mutability and state | new | code/prefer-immutability |  |
 | DEVELOPER_GUIDE.md, Return/throw early from functions | new | code/guard-clauses | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| DEVELOPER_GUIDE.md, Use descriptive conditions; Name regular expressions; Use ternary operators only for small, simple code | new | code/name-a-condition-that-is-not-obvious |  |
-| DEVELOPER_GUIDE.md, Best practices for pull request | new | git/small-pull-requests-that-stand-alone |  |
+| DEVELOPER_GUIDE.md, Use descriptive conditions; Name regular expressions; Use ternary operators only for small, simple code | new | code/name-complex-conditions |  |
+| DEVELOPER_GUIDE.md, Best practices for pull request | new | git/small-pull-requests |  |
 | TESTING.md, Functional tests, Guidelines, second bullet | new | testing/test-isolation |  |
 | TESTING.md, Unit tests, Guidelines, first two bullets | skipped |  | atom deleted in review by the owner, 2026-12-24 |
-| TESTING.md, Functional tests, Guidelines, third bullet | new | testing/prepare-browser-tests-through-the-api |  |
+| TESTING.md, Functional tests, Guidelines, third bullet | new | testing/api-setup-for-browser-tests |  |
 | DEVELOPER_GUIDE.md, Avoid using `var` to declare variables; Use strict equality checks; Prefer modern JavaScript/TypeScript syntax | merged | typescript/eslint-and-prettier |  |
 | DEVELOPER_GUIDE.md, Use native ES2015 module syntax; Use named exports | new | typescript/named-exports-not-default |  |
 | DEVELOPER_GUIDE.md, Avoid non-null assertions | merged | typescript/eslint-and-prettier |  |
 | DEVELOPER_GUIDE.md, Avoid using `@ts-ignore` | merged | typescript/eslint-and-prettier |  |
 | DEVELOPER_GUIDE.md, How to generate ids? | new | web/ids-are-unique-per-instance |  |
-| packages/osd-i18n/GUIDELINE.md, Splitting; Text with plurals | new | web/never-build-a-sentence-from-pieces |  |
-| DEVELOPER_GUIDE.md, Do not comment out code | merged | code/remove-debug-code-do-not-comment-it-out |  |
+| packages/osd-i18n/GUIDELINE.md, Splitting; Text with plurals | new | web/translate-whole-sentences |  |
+| DEVELOPER_GUIDE.md, Do not comment out code | merged | code/remove-debug-code |  |
 | TESTING.md, Functional tests, Guidelines, third bullet | merged | testing/wait-on-state-and-freeze-the-clock |  |
 | DEVELOPER_GUIDE.md, Avoid `any` whenever possible | merged | typescript/no-any-in-typescript |  |
 | DEVELOPER_GUIDE.md, file names, quotes, destructuring, thunks, comment slashes, API paths | skipped | | style of one project |
