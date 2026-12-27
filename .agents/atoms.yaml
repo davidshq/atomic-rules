@@ -1,30 +1,30 @@
 library: https://github.com/davidshq/atomic-rules
 atoms:
-  - git/user-owns-the-index
-  - git/rename-tracked-files-with-git-mv
-  - writing/ascii-only
-  - git/commit-only-on-an-explicit-request
-  - git/no-agent-attribution
-  - safety/never-discard-changes-you-did-not-make
-  - id: safety/nothing-private-in-the-repo
+  - 157 git/user-owns-the-index
+  - 155 git/rename-tracked-files-with-git-mv
+  - 500 writing/ascii-only
+  - 142 git/commit-only-on-an-explicit-request
+  - 150 git/no-agent-attribution
+  - 235 safety/never-discard-changes-you-did-not-make
+  - id: 238 safety/nothing-private-in-the-repo
     params:
       allowed_identity: >-
         the GitHub owner and repo names used in `sources` and in the library's URL, and the author
         name in git history
-  - meta/rules-live-in-the-repo-not-agent-memory
-  - meta/state-each-rule-once
-  - writing/smallest-diff-no-churn
-  - workflow/no-subagents-without-permission
-  - safety/no-secrets-get-committed
-  - id: safety/scan-the-diff-for-secrets-before-committing
+  - 176 meta/rules-live-in-the-repo-not-agent-memory
+  - 178 meta/state-each-rule-once
+  - 505 writing/smallest-diff-no-churn
+  - 481 workflow/no-subagents-without-permission
+  - 237 safety/no-secrets-get-committed
+  - id: 246 skills/scan-for-secrets
     params:
       secret_pattern: >-
         `-----BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]|gh[pousr]_[A-Za-z0-9]|github_pat_[A-Za-z0-9]|sk-(ant|proj)-[A-Za-z0-9]|sk_live_[A-Za-z0-9]|AIza[A-Za-z0-9]|xox[abeprs]-[A-Za-z0-9]|(password|passwd|secret|token|api_?key)[^A-Za-z0-9 ]?(=| *[:=] *[^A-Za-z0-9 <{$(])[A-Za-z0-9]`
         (`grep -nEi -e`, with the pattern in single quotes)
-  - meta/one-rules-file-imported-per-tool
-  - id: meta/one-skills-folder-for-every-tool
+  - 170 meta/one-rules-file-imported-per-tool
+  - id: 171 meta/one-skills-folder-for-every-tool
     params:
       skills_dir: .agents/skills
-  - docs/never-hand-edit-generated-files
-  - meta/check-that-the-rules-load
-  - tooling/put-content-inside-the-question-dialog
+  - 129 docs/never-hand-edit-generated-files
+  - 161 meta/check-that-the-rules-load
+  - 380 tooling/put-content-inside-the-question-dialog

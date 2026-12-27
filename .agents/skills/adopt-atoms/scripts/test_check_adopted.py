@@ -112,6 +112,21 @@ class CheckFiles(unittest.TestCase):
         self.write(".agents/atoms/git/old.md", "")
         self.assert_problem("old.md is not in the manifest")
 
+    def list_a_guard(self, path):
+        self.write(".agents/atoms.yaml", "atoms:\n  - git/one\n  - id: git/steps\n  - 9 web/guard\n")
+        self.write(".agents/atoms.md", "- One: @atoms/git/one.md\n- `.agents/skills/steps/SKILL.md`: x\n\n"
+                   f"## Guards to install by hand\n\n- Guard: x (`{path}`)\n")
+
+    def test_a_guard_may_be_in_a_group_folder(self):
+        for path in ("atoms/web/guard.md", "atoms/web/css/guard.md"):
+            self.list_a_guard(path)
+            self.assertEqual(check_files(self.root)[0], [])
+
+    def test_guard_not_listed(self):
+        for path in ("atoms/web/other.md", "atoms/web/css/other-guard.md", "atoms/git/guard.md"):
+            self.list_a_guard(path)
+            self.assert_problem("web/guard is in the manifest but is not rendered")
+
     def test_skills_link_checked_out_as_a_text_file(self):
         (self.root / ".claude/skills").unlink()
         self.write(".claude/skills", "../.agents/skills")

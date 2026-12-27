@@ -86,7 +86,9 @@ def check_files(root: Path) -> tuple[list[str], set[Path], set[str]]:
         elif skill.is_file() and marker in skill.read_text(encoding="utf-8"):
             if f"`{skill.relative_to(root).as_posix()}`" not in index_text:
                 problems.append(f"{atom} is a skill, but .agents/atoms.md does not list it")
-        elif f"atoms/{atom}.md" not in index_text.partition("## Guards to install by hand")[2]:
+        # A guard is listed by its library path, which may have a group folder that the id leaves out.
+        elif not re.search(rf"\batoms/{re.escape(atom).replace('/', '/(?:[^/`]+/)?', 1)}\.md\b",
+                           index_text.partition("## Guards to install by hand")[2]):
             problems.append(f"{atom} is in the manifest but is not rendered")
 
     for path in sorted((agents / "atoms").rglob("*.md")):

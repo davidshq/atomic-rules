@@ -2,12 +2,14 @@
      change the manifest, or the atom in the library, and render again. -->
 <!-- atom: meta/state-each-rule-once - draft -->
 
-# State each rule once, and link to it elsewhere
+# Single source of truth for rules: state each once, and link to it elsewhere
 
 Before adding a rule to any rules file, skill, guide or tool config, search the existing ones for it.
 
 - If it is already stated, link to that place instead of writing it again. Extend the original if the
   new case needs more.
+- Keep the rules file short. If the new rule can replace an existing one, or a few words would make an
+  existing one cover the new case, do that. Append a new rule only when neither is possible.
 - If it is new, write it in the one place it belongs, and link to it from anywhere else that needs it.
 - A file that points at others for its rules says which one wins when they disagree.
 - A plan or a task list does not restate the standing rules, such as the testing cadence or the git rules.
@@ -15,4 +17,5 @@ Before adding a rule to any rules file, skill, guide or tool config, search the 
 
 **Why:** Two copies of a rule drift apart as each is edited on its own, and an agent follows whichever copy it
 happened to read. One copy has one place to review and one place to fix. In
-a plan, restated rules also bury the few things specific to the change.
+a plan, restated rules also bury the few things specific to the change. Every rule is also read in every
+session, so a file that only grows ends with rules that overlap, contradict each other and are skipped.
