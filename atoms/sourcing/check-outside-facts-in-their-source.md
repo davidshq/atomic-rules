@@ -1,4 +1,5 @@
 ---
+number: 252
 id: sourcing/check-outside-facts-in-their-source
 title: Check outside facts that a recommendation rests on
 kind: rule
@@ -45,6 +46,14 @@ standards vote from memory, with only a note that they were unchecked.
 
 A claim about how a chat app separates its panels was wrong, with the app's screenshot already on the
 page.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/source-driven-development/SKILL.md#L212)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-pov/references/agents/external-evidence-researcher.md#L20)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/write-openspec-docs/SKILL.md#L27)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-project-researcher.md#L66)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-deep-recon/references/web.md#L26) (part)
 
 ## Sources
 

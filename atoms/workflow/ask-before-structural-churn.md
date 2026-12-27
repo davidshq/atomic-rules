@@ -1,4 +1,5 @@
 ---
+number: 464
 id: workflow/ask-before-structural-churn
 title: Ask before renames, moves and broad rewrites
 kind: rule
@@ -40,6 +41,11 @@ work is done, with the cheaper option beside it.
 
 "Specific approval persists" means one approved change can be carried through many edits. It does not
 extend to the next rename of the same kind, which still needs its own yes.
+
+## Further reading
+
+- [Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html): Google keeps
+  refactorings, moves and renames apart from features and fixes.
 
 ## Sources
 

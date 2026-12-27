@@ -1,4 +1,5 @@
 ---
+number: 133
 id: docs/recurring-chores-show-when-they-are-due
 title: Recurring chores show when they are due
 kind: rule
@@ -10,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - meta/review-the-rules-and-dependencies-periodically
+  - skills/review-rules
   - testing/keep-manual-scenarios-mapped-to-code
 enforced_by: []
 status: draft

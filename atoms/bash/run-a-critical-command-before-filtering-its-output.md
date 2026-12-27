@@ -1,4 +1,5 @@
 ---
+number: 14
 id: bash/run-a-critical-command-before-filtering-its-output
 title: Run a critical command first, then filter its output
 kind: rule
@@ -48,6 +49,16 @@ in Bash 5.3.
 
 Corrected in review (2026-12-23): the example ended in a bare `grep`, which stopped a script under
 `set -e` when nothing was found.
+
+## Further reading
+
+- [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): `pipefail` can report a failure that depends on timing when `head` stops
+  reading early.
+
+## In other rule sets
+
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-test.md#L244), in a workflow that tests bug fixes: "For all commands, capture the original
+  exit code before filtering output; successful log filtering must not hide command failure."
 
 ## Sources
 

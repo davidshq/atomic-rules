@@ -19,7 +19,7 @@ In short:
   your own uses `repo: local`, `commit: none`.
 - **New atoms are `status: draft`.** Only the library's owner marks an atom `reviewed`.
 
-Before adding an atom, search [INDEX.md](INDEX.md) and `atoms/` for the same decision. If it is
+Before adding an atom, search [INDEX.md](INDEX.md), `atoms/`, `commands/` and `skills/` for the same decision. If it is
 already there, add your source to that atom instead of writing a second one. If yours reaches the
 opposite conclusion, add it and list each atom in the other's `conflicts`.
 

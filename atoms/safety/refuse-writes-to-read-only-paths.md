@@ -1,4 +1,5 @@
 ---
+number: 243
 id: safety/refuse-writes-to-read-only-paths
 title: Refuse writes into a read-only folder
 kind: guard
@@ -23,8 +24,9 @@ project root, symlinks followed). If a declared read-only folder is among its pa
 2 with: "`<folder>` is the read-only reference clone."
 
 Without a hook, the agent tool's permission settings can deny edits under the path, and `sed -i` on it.
-Shell redirects and `tee` are matched by command, not by path, so they slip through: write that gap
-down, and keep a git hook as the backstop.
+Shell redirects and `tee` are matched by command, not by path, so they slip through, unless the tool runs
+shell commands in a sandbox that denies writes to the folder. Without one, write that gap down, and keep
+a git hook as the backstop.
 
 ## Why
 
@@ -34,6 +36,19 @@ without the agent noticing.
 ## Notes
 
 Only the Write and Edit tools are checked. A shell command that writes there is not caught.
+
+Added in review (2026-12-23), not in the source: the sandbox. It follows Claude Code's documentation and
+was not tested.
+
+## Further reading
+
+- [Claude Code, settings reference](https://code.claude.com/docs/en/settings-reference):
+  `sandbox.filesystem.denyWrite`, to which `Edit` deny rules are added.
+- [Claude Code, hooks](https://code.claude.com/docs/en/hooks): what exit code 2 does for each event.
+
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/freeze/SKILL.md#L62) (part)
 
 ## Sources
 

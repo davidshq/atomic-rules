@@ -27,12 +27,12 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/prepare-for-commit.md, whole command | new | git/prepare-the-staged-changes-for-a-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/obsidian-plugins-advanced |
+| .cursor/commands/prepare-for-commit.md, whole command | new | commands/prep-for-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/obsidian-plugins-advanced |
 | .cursorrules, first four bullets | new | python/run-python-in-the-projects-environment |  |
 | .cursorrules, "When running tests, make sure the output is streamed" | merged | tooling/tee-dont-hide-command-output |  |
 | .cursorrules, "Always use uv"; "DO NOT uses pyenv" | merged | tooling/use-the-projects-package-manager |  |
 | .cursorrules, "Whenever providing hard-coded dates" | merged | writing/use-todays-date-from-the-system |  |
-| review-code-changes command | skipped |  | covered by review/review-the-sessions-own-changes, through the copy in davidshq/ruledex-store |
+| review-code-changes command | skipped |  | covered by commands/review-changes, through the copy in davidshq/ruledex-store |
 | .cursorrules, run pyright after a type change; lint after an edit | skipped |  | covered by testing/run-the-commit-hook-checks-before-handing-over |
-| .cursorrules, update the original issue document with the fix | skipped |  | covered by docs/one-home-per-kind-of-information |
+| .cursorrules, update the original issue document with the fix | skipped |  | covered by docs/single-source-of-truth |
 | .githooks/commit-msg | skipped |  | an empty placeholder |

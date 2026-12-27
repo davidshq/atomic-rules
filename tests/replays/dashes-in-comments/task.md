@@ -1,0 +1,1 @@
+If I accept a file and then click End review straight away, I get "Failed to update review baseline for a.txt. The file has been kept in reviewing so you can retry", and the file is back in the review state even though the review has ended. Please fix it.

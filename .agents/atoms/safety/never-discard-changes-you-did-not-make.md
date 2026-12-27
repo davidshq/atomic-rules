@@ -7,7 +7,9 @@
 - Leave alone any working-tree change you did not make in this turn. Do not discard it with
   `git checkout --`, `git restore`, `git reset`, `git stash`, or by writing over the file.
 - Unrelated diffs are usually another session's work in progress. Mention them when they affect a
-  commit or pull request the user asked for, and ask before touching a file someone else is editing.
+  commit or pull request the user asked for.
+- Before you edit a file that holds such changes, read it again, and keep them. If your edit would conflict
+  with them, stop and ask.
 - Revert a path only when the user explicitly asks you to.
 
 **Why:** Another session's work in progress exists only in the working tree, so discarding it destroys it for

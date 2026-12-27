@@ -1,4 +1,5 @@
 ---
+number: 147
 id: git/judge-trunk-by-the-remote-branch
 title: Judge the trunk by the remote branch, not local main
 kind: rule
@@ -31,6 +32,15 @@ can be weeks behind without anyone noticing.
 
 A review once reported trunk as frozen since July and overstated the branch's debt, from a stale local
 `main`; `origin/main` was current.
+
+## Further reading
+
+- [git fetch](https://git-scm.com/docs/git-fetch): it updates the remote-tracking branches.
+
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-worktree/SKILL.md#L46) (part)
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack/blob/b4260d887cf22bd26617cdf86847138577d46414/skills/babysit-pr/SKILL.md#L43) (part)
 
 ## Sources
 

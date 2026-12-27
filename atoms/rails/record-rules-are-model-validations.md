@@ -1,4 +1,5 @@
 ---
+number: 199
 id: rails/record-rules-are-model-validations
 title: Rules about what a record may hold are model validations
 kind: rule
@@ -35,6 +36,16 @@ saves the same record skips it, and the bad data gets in anyway.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the database constraint as a backstop.
+
+## Further reading
+
+- [Rails Guides, Active Record validations](https://guides.rubyonrails.org/active_record_validations.html): model validations
+  compared with database constraints and controller checks.
+
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-compound/references/agents/data-integrity-guardian.md#L20) (part)
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/layered-rails/skills/layered-rails/references/patterns/form-objects.md#L37) (part)
 
 ## Sources
 

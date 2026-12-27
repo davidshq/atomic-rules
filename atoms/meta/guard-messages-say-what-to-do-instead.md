@@ -1,4 +1,5 @@
 ---
+number: 166
 id: meta/guard-messages-say-what-to-do-instead
 title: A guard's message says what to do instead
 kind: pattern
@@ -31,6 +32,16 @@ enforces, and what to do instead ("Move or rename it with `git mv`", "Scratch fi
 A refusal that only says "blocked" sends the agent looking for another route to the same end. One that
 names the alternative turns the refusal into the next step. Asking instead of refusing keeps a
 legitimate action possible without handing the agent a way around the rule.
+
+## Further reading
+
+- [Writing tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents): an error should
+  say what to do better, not only give a code.
+
+## In other rule sets
+
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/managed-agents-client-patterns.md#L110) (part)
 
 ## Sources
 

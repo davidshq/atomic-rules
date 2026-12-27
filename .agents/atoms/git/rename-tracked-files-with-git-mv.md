@@ -7,5 +7,8 @@
 Move or rename a file that git tracks with `git mv`, never with a plain `mv` or by writing a new file
 and deleting the old one. Deleting a tracked file is the user's call: say which file and why.
 
-**Why:** `git mv` records the change as a rename, so `git log --follow` and blame keep working. A plain move
-shows as a deletion and an unrelated new file, and a reviewer cannot see what changed inside it.
+When the content must change a lot as well, leave that for a later commit.
+
+**Why:** Git does not record renames: it recognizes one when a deleted and a new file in the same commit are
+alike. `git mv` stages both halves together. After a plain move they show as a deletion and an untracked
+file, and staging only one of them loses the link, and `git log --follow` with it.

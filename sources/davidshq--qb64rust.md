@@ -93,7 +93,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | archive: when a study is archived, numbering | skipped | | project procedure |
 | what is completed moves to the archive | new | docs/completed-work-moves-to-the-archive | one-file archive kept as a variant |
 | an answer moves only after the live text says it | new | docs/completed-work-moves-to-the-archive | folded in from live-text-says-the-answer-before-archiving 2026-12-22 |
-| todo files hold what is still to do; a done item is removed | new | docs/todo-files-hold-only-open-work | two bullets, one atom |
+| todo files hold what is still to do; a done item is removed | new | docs/completed-work-moves-to-the-archive | two bullets; first filed as an atom of its own, merged 2026-12-26 |
 | a document describes things as they are now | new | docs/describe-the-present-not-the-history | |
 | paperwork at the merge cadence | new | workflow/paperwork-at-merge-cadence | |
 | QB64pe's new commits reviewed at each merge | new | workflow/review-upstream-commits-at-each-release | with release skill section 2 |
@@ -103,7 +103,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | source | disposition | atom | note |
 |---|---|---|---|
 | rule 12 | new | git/new-branch-tracks-itself | source gives no reason; the atom's reason is inferred and says so |
-| rule 13 | split | git/check-the-index-each-turn, git/read-the-diff-before-describing-it, writing/commit-messages-say-what-and-why | |
+| rule 13 | split | git/read-the-diff-before-describing-it, writing/commit-messages-say-what-and-why | the status check was first filed as an atom of its own, merged 2026-12-26 |
 | rule 18 | new | git/hand-over-in-the-main-checkout | |
 
 ### docs/rules/openspec.md
@@ -206,7 +206,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | source | disposition | atom | note |
 |---|---|---|---|
 | rules.tasks, entry 1: do not restate the standing rules | new | meta/state-each-rule-once | folded in from plans-name-standing-rules-once 2026-12-22 |
-| rules.tasks, entries 2 and 3; rules.design | new | docs/one-home-per-kind-of-information | pattern, several entries |
+| rules.tasks, entries 2 and 3; rules.design | new | docs/single-source-of-truth | pattern, several entries |
 | rules.tasks, entry 2: counts written by a tool, never by hand | new | docs/never-hand-edit-generated-files | folded in from generated-numbers-never-by-hand 2026-12-22 |
 | rules.tasks, entry 4: name the reference pages | merged | docs/code-change-updates-its-docs-in-the-same-change | same rule as working rule 16; no source entry added, same repo |
 | the file as a whole | new | meta/planning-tool-config-carries-artifact-rules | pattern |
@@ -220,7 +220,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 | tools/legacy_tests/mask.py | new | safety/mask-local-paths-when-recording-output | guard |
 | tools/check/fetch_merge.py; macos-suites.yml header | new | safety/scan-ci-output-before-it-enters-the-repo | guard |
 | run_legacy_tests.py host_skip (network, clipboard) | new | testing/mark-and-skip-tests-that-disturb-the-user | guard; the clipboard case also added to safety/no-runs-that-interrupt-the-user |
-| ruff.toml, .pylintrc.toml | new | python/lint-enforces-docstrings | guard |
+| ruff.toml, .pylintrc.toml | merged | python/ruff | guard |
 | deny.toml | new | sourcing/dependency-license-policy-in-ci | guard |
 | tools/linux/build_qb64pe.sh: reference clone cloned with --no-checkout | skipped | | a technique for one script, covered by safety/reference-clones-are-read-only |
 | tools/winvm/suites.ps1: refuses without the SDK folder | skipped | | project tooling |

@@ -1,4 +1,5 @@
 ---
+number: 489
 id: workflow/settle-the-version-before-the-merge
 title: Settle the version before the merge starts
 kind: rule
@@ -34,6 +35,11 @@ and the release ships with two versions in it.
 
 A merge left one package manifest at the previous version, because the plan put the change at a later
 step and the agent waited for it.
+
+## Further reading
+
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): collects changes under "Unreleased" until a
+  version takes them.
 
 ## Sources
 

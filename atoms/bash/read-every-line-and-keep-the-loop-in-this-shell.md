@@ -1,4 +1,5 @@
 ---
+number: 13
 id: bash/read-every-line-and-keep-the-loop-in-this-shell
 title: Read every line, in a loop that runs in this shell
 kind: rule
@@ -9,8 +10,7 @@ tags: [loops, files]
 params: {}
 requires: []
 conflicts: []
-related:
-  - bash/never-parse-ls-or-find-output
+related: []
 enforced_by: []
 status: draft
 ---
@@ -38,6 +38,13 @@ a subshell, so its counters and flags are gone when it ends. Neither prints an e
 ## Notes
 
 The last bullet was added in extraction and checked with a command that reads standard input.
+
+## Further reading
+
+- [BashFAQ/001](https://mywiki.wooledge.org/BashFAQ/001): reading a file line by line, a last line without a line break, and
+  commands such as `ssh` that take the loop's input.
+- [Google Shell Style Guide, pipes to while](https://google.github.io/styleguide/shellguide.html#s6.8-pipes-to-while): use process substitution or
+  `readarray` in preference to a pipe.
 
 ## Sources
 

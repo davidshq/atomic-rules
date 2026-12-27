@@ -1,4 +1,5 @@
 ---
+number: 168
 id: meta/keep-a-rules-ledger
 title: Keep rules short and their reasons in a ledger
 kind: pattern
@@ -45,6 +46,15 @@ there.
 This conflicts with `meta/a-rule-carries-its-incident`, which keeps the incident in the rule's own
 body. The source is not fully consistent itself: two of its newest rules still end with a dated
 **Why** paragraph.
+
+## Further reading
+
+- [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): in this study, rules files raised cost by over
+  20% without generally raising success.
+
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/write-skill/references/diet.md#L35) (part)
 
 ## Sources
 

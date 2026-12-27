@@ -1,4 +1,5 @@
 ---
+number: 99
 id: database/aggregate-in-the-database
 title: Aggregate in the database
 kind: rule
@@ -11,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - database/page-long-lists-with-a-cursor
-  - database/compare-the-contract-when-a-function-replaces-a-query
+  - postgres/compare-the-contract-when-a-function-replaces-a-query
 enforced_by: []
 status: draft
 ---

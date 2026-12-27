@@ -1,4 +1,5 @@
 ---
+number: 499
 id: workflow/weigh-build-refuse-wait-and-reuse-equally
 title: Weigh build, refuse, wait and reuse as equal options
 kind: rule

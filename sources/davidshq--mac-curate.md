@@ -42,7 +42,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/DECOUPLING.md, KV is eventually consistent | new | code/a-cache-does-not-decide-who-is-locked-out |  |
-| docs/DECOUPLING.md, Decisions; Move curation schema ownership to mac-curate | new | code/one-program-writes-each-field |  |
+| docs/DECOUPLING.md, Decisions; Move curation schema ownership to mac-curate | new | code/single-writer |  |
 | docs/TEST_SUITE_REVIEW.md, Edit (weak / over-mocked) | new | testing/test-path-checks-on-a-real-folder |  |
 | docs/TEST_SUITE_REVIEW.md, Headline; Edit (weak / over-mocked); Notes | new | testing/test-sql-against-a-real-database |  |
 | docs/DESIGN_REVIEW.md, 6. Some control semantics and accessibility details still need work | new | web/buttons-state-their-type |  |

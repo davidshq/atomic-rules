@@ -1,4 +1,5 @@
 ---
+number: 256
 id: sourcing/reproduce-a-mechanism-before-asserting-it
 title: Reproduce a mechanism before asserting it
 kind: rule
@@ -31,6 +32,10 @@ A plausible explanation, once written, gets cited.
 
 One paragraph of a decision record explaining a database setting was rewritten three times in one day,
 as each confident explanation turned out wrong.
+
+## In other rule sets
+
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/skills/open-code-review/SKILL.md#L95) (part)
 
 ## Sources
 

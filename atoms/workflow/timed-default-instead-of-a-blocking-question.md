@@ -1,4 +1,5 @@
 ---
+number: 492
 id: workflow/timed-default-instead-of-a-blocking-question
 title: A timed default instead of a question that blocks
 kind: rule
@@ -30,6 +31,15 @@ and wait for the answer without a time limit.
 A blocking question holds a long procedure for hours when the user has stepped away, over a choice
 they would have waved through. A default with a short window keeps things moving and still lets them
 steer. The costly fallback is different: taking it unasked spends hours of their machine.
+
+## Further reading
+
+- [Tools reference](https://code.claude.com/docs/en/tools-reference): Claude Code can also close an
+  unanswered question itself after 60 seconds, 5 or 10 minutes, if the user turns that on.
+
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/skills/claude-security/role.md#L72)
 
 ## Sources
 

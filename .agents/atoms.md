@@ -2,7 +2,7 @@
      change the manifest, or the atom in the library, and render again. -->
 # Adopted rules
 
-From https://github.com/davidshq/atomic-rules at commit 41da42b1ca6c4fd63799316de9cc684cf90075aa, rendered 2026-12-23.
+From https://github.com/davidshq/atomic-rules at commit f37a25d39158816229d9a8ebede1e99482182e10, rendered 2026-12-27.
 These rules come from the atomic-rules library and are licensed CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Placeholders are filled in from the
 manifest; the text is otherwise unchanged.
@@ -19,7 +19,7 @@ does not follow `@` imports, open and read each file before you start; the paths
 - Never discard working-tree changes you did not make: @atoms/safety/never-discard-changes-you-did-not-make.md - Do not checkout, restore, reset or overwrite changes you did not make this turn; they are usually another session's work. Revert only on request.
 - Nothing private, personal or secret goes into the repo: @atoms/safety/nothing-private-in-the-repo.md - No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders.
 - Rules live in the repo, not in the agent's memory: @atoms/meta/rules-live-in-the-repo-not-agent-memory.md - Any rule, decision or fact worth keeping is written into the repo; the agent's private memory may hold a copy, never the only copy.
-- State each rule once, and link to it elsewhere: @atoms/meta/state-each-rule-once.md - Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
+- Single source of truth for rules: state each once, and link to it elsewhere: @atoms/meta/state-each-rule-once.md - Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
 - Keep diffs small; do not churn: @atoms/writing/smallest-diff-no-churn.md - Fix what is wrong or missing and leave correct text and surrounding code as they are, even where they could be better worded.
 - No subagents unless the user allows it for that task: @atoms/workflow/no-subagents-without-permission.md - Do the work inline and in order; spawn a subagent only when the user has allowed it for that task, and tell it not to spawn its own.
 - Scan for secrets before finishing or committing: @atoms/safety/no-secrets-get-committed.md - Before finishing a change, and again before a commit or pull request, run the secret-scan skill; never stage or commit a secret, even when told to commit all.
@@ -29,8 +29,8 @@ does not follow `@` imports, open and read each file before you start; the paths
 - Check that the rules still load after changing them: @atoms/meta/check-that-the-rules-load.md - After changing rules files, their imports or skill links, check that the agent tool really loads each one; a broken import fails without an error.
 - Put the content to decide on inside the question dialog: @atoms/tooling/put-content-inside-the-question-dialog.md - When asking for a decision with the question tool, show the content, such as before and after, inside the dialog, never only in chat text before it.
 
-## Procedures
+## Skills
 
-Each of these is a skill. When its occasion comes up, read the file and follow it.
+Start these yourself. When the occasion of one comes up, read its file and follow it.
 
-- `.agents/skills/scan-the-diff-for-secrets-before-committing/SKILL.md`: Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all.
+- `.agents/skills/scan-for-secrets/SKILL.md`: Before finishing or committing, grep the working diff and review every staged path for keys and tokens; never stage a secret, even when told to commit all.

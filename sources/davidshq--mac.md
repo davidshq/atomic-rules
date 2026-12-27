@@ -60,7 +60,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | testing-local, MailSlurp | new | testing/signup-tests-use-inboxes-that-exist |  |
 | security-local, Auth persistence | new | web/clear-stored-auth-on-sign-out |  |
 | supabase-local, Entry points and boundaries | new | web/only-the-data-layer-calls-the-backend |  |
-| supabase-local, sanitizer | new | database/quote-values-in-postgrest-filters |  |
+| supabase-local, sanitizer | new | supabase/quote-values-in-postgrest-filters |  |
 | responsive-layout-local, Verification | new | web/fix-overflow-at-the-flex-item | the overflow assertion; the header layout is one app's |
 | project-local, commit subject | merged | writing/commit-messages-say-what-and-why |  |
 | project-local, the rest | skipped |  | layout, commands, branches and conventions of one app |
@@ -84,9 +84,9 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | source | disposition | atom | note |
 |---|---|---|---|
 | any; as unknown as with runtime validation | new | typescript/no-any-in-typescript |  |
-| Validate localStorage; sort fields per table | new | code/validate-data-where-it-enters |  |
+| Validate localStorage; sort fields per table | new | code/validate-at-the-boundary |  |
 | Narrowing in async, dynamic select, discriminated unions, cause lib option | skipped |  | compiler details |
-| @ts-expect-error | new | typescript/expect-type-errors-do-not-ignore-them |  |
+| @ts-expect-error | merged | typescript/eslint-and-prettier |  |
 | Form submit typing | merged | code/no-new-uses-of-deprecated-apis | through mac-ai |
 | Form fields, app shell, search sync, useWatch | skipped |  | one app's components |
 | E2E: never copy env files | new | testing/test-setup-never-writes-env-files | incident |
@@ -100,15 +100,15 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | Other mocking, coverage and typing notes for Vitest | skipped |  | details of one test runner's version |
 | Auth sign-in messages | new | web/generic-message-only-for-wrong-credentials |  |
 | Error wrapper, duplicate notifications, null results, mutation factory | skipped |  | one app's helpers |
-| URL protocol for href | new | web/check-a-links-protocol-before-rendering-it |  |
+| URL protocol for href | new | web/prevent-xss | first filed as an atom of its own, merged 2026-12-26 |
 | Sentry on withdrawal; marketing preferences | new | web/tracking-waits-for-consent-and-stops-with-it |  |
 | ESLint with Prettier; underscore parameters | skipped |  | tool configuration |
 | prefers-reduced-motion | new | web/respect-reduced-motion |  |
 | Query key structure | new | web/query-keys-hold-every-input |  |
 | When to centralize invalidation | skipped |  | one app's balance |
 | Recursive CTEs | skipped |  | one query's performance |
-| Atomic multi-step mutations | new | database/multi-step-writes-are-atomic |  |
-| State separation; state per context | new | web/server-state-stays-out-of-the-ui-store |  |
+| Atomic multi-step mutations | new | database/transactions |  |
+| State separation; state per context | new | react/server-state-stays-out-of-the-ui-store |  |
 | Convert types at the data layer | new | web/only-the-data-layer-calls-the-backend |  |
 | Optimistic updates | new | web/optimistic-updates-roll-back |  |
 | Hook composition, circular stores, layout components, date library, null-safe rendering | skipped |  | general React practice |
@@ -116,50 +116,50 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | Cross-tab lock, verify after write | skipped |  | one feature's algorithm; the Web Locks API is the general answer |
 | Client-side rate limiting | skipped |  | one app's helper |
 | Full-text search, direction of a comparison | new | code/show-an-example-beside-a-directional-comparison | incident |
-| Full-text search, the other entries | new | database/compare-the-contract-when-a-function-replaces-a-query | five incidents, one decision |
+| Full-text search, the other entries | new | postgres/compare-the-contract-when-a-function-replaces-a-query | five incidents, one decision |
 
 ## Candidates, second pass
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Verify Database Mutations | new | database/a-write-confirms-the-row-it-changed |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Verify Database Mutations | new | supabase/a-write-confirms-the-row-it-changed |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Use RPC Functions for Aggregations | new | database/aggregate-in-the-database |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Use BEFORE UPDATE triggers for unforgeable audit attribution | new | database/audit-columns-are-stamped-by-the-database |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Audit All Queries When Changing RLS Policies | new | database/check-every-query-when-a-policy-changes |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Enforce fine-grained column scope with BEFORE UPDATE triggers | new | database/limit-which-columns-a-role-may-change |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Dedup Before Creating Case-Insensitive Unique Indexes; min(uuid) Not Available — Use array_agg Instead | new | database/merge-duplicates-before-a-stricter-unique-index |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Audit log RLS must match RBAC moderators | new | database/roles-that-act-can-write-the-audit-log |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Use BEFORE UPDATE triggers for unforgeable audit attribution | new | postgres/audit-columns-are-stamped-by-the-database |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Audit All Queries When Changing RLS Policies | new | postgres/check-every-query-when-a-policy-changes |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Enforce fine-grained column scope with BEFORE UPDATE triggers | new | postgres/limit-which-columns-a-role-may-change |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Dedup Before Creating Case-Insensitive Unique Indexes; min(uuid) Not Available — Use array_agg Instead | new | postgres/merge-duplicates-before-a-stricter-unique-index |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Audit log RLS must match RBAC moderators | new | postgres/roles-that-act-can-write-the-audit-log |  |
 | docs/manual/MAINTENANCE.md, Quarterly Documentation Review | new | docs/recurring-chores-show-when-they-are-due |  |
 | docs/dev/TESTING.md, E2E skips: pragmatic triage | new | testing/find-the-cause-behind-many-skips |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Use `createTestQueryClient` for Test Isolation | new | testing/fresh-query-client-per-test |  |
 | src/test/performance/README.md, Bundle Size Tests (Required); Performance Benchmarks (Optional); docs/dev/TESTING.md, Performance Thresholds | new | testing/noisy-timings-report-exact-sizes-block |  |
 | docs/dev/TESTING.md, E2E test IDs and flaky tests | new | testing/test-ids-change-with-the-interface |  |
 | docs/dev/CODE_STYLE.md, Pre-commit hook (Husky) | new | tooling/run-the-installed-tool-not-a-bare-npx |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Invalidate All Affected Queries After Mutations | new | web/a-change-refreshes-every-query-it-touches |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Invalidate All Affected Queries After Mutations | new | web/query-keys-hold-every-input | folded in from a-change-refreshes-every-query-it-touches 2026-12-23 |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Skip Links for Keyboard Navigation | new | web/a-skip-link-comes-first |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Object Literals in useEffect Dependencies; Avoid Callback Functions in useEffect Dependencies; docs/dev/REALTIME_PATTERNS.md, Key Design Decisions | new | web/callbacks-stay-out-of-effect-dependencies |  |
-| docs/dev/REALTIME_PATTERNS.md, Key Design Decisions; Connection Health; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Monitor Real-time Subscription Health | new | web/each-subscription-has-a-name-and-a-watched-status |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Object Literals in useEffect Dependencies; Avoid Callback Functions in useEffect Dependencies; docs/dev/REALTIME_PATTERNS.md, Key Design Decisions | new | react/callbacks-stay-out-of-effect-dependencies |  |
+| docs/dev/REALTIME_PATTERNS.md, Key Design Decisions; Connection Health; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Monitor Real-time Subscription Health | new | supabase/each-subscription-has-a-name-and-a-watched-status |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Form Error Handling with ARIA | new | web/errors-are-tied-to-their-field |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Logical Levels; Typically One Main Title, No Skipped Levels | new | web/headings-do-not-skip-levels |  |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Use Fixed Aspect-Ratio Containers and object-fit | new | web/images-get-a-reserved-slot |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, React.memo, useCallback, and useMemo | new | web/memoize-only-after-measuring |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, React.memo, useCallback, and useMemo | new | code/measure-before-optimizing | first filed as a React atom, merged into the general one 2026-12-26 |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Always Use Semantic HTML First; Landmark Regions with aria-labelledby | new | web/native-elements-before-aria | also from davidshq/obsidian-plugins-advanced |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Exclude Sensitive Auth Fields from Persistence Hydration; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Session Expiration in Type Guards | new | web/never-restore-permissions-from-storage |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Exclude Sensitive Auth Fields from Persistence Hydration; docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Session Expiration in Type Guards | new | web/clear-stored-auth-on-sign-out | first filed as an atom of its own, merged 2026-12-26 |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Prefer Utilities in Markup Over @apply | new | web/no-apply-in-tailwind |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Avoid duplicate error toasts (`withErrorHandling` + `onError`); docs/best-practices/SUPABASE_BEST_PRACTICES.md, Avoid Duplicate Error Notifications | new | web/one-place-reports-an-error |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Stale Closures in Rapid State Updates | new | web/rapid-handlers-read-the-latest-state |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Avoid Stale Closures in Rapid State Updates | new | react/rapid-handlers-read-the-latest-state |  |
 | docs/dev/REALTIME_PATTERNS.md, Why invalidate instead of setQueryData?; docs/best-practices/TANSTACK_BEST_PRACTICES.md, Use `invalidateQueries` Over `setQueryData` When Unsure | new | web/refetch-when-a-live-event-arrives |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, Loading States Need Screen Reader Announcements | new | web/status-messages-are-announced | also from davidshq/obsidian-plugins-advanced |
-| docs/dev/CODE_STYLE.md, Authorization (RBAC) | new | web/the-server-enforces-what-the-interface-hides |  |
-| docs/best-practices/REACT_BEST_PRACTICES.md, Extract Repeated UI Patterns into Reusable Components | merged | code/extract-on-the-second-copy |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Customize Retry Logic for Non-Retryable Errors | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Supabase Data at Runtime | merged | code/validate-data-where-it-enters |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Optimize RLS Policies for Query Plan Caching | merged | database/fast-row-level-security-policies |  |
+| docs/dev/CODE_STYLE.md, Authorization (RBAC) | new | web/never-trust-the-client |  |
+| docs/best-practices/REACT_BEST_PRACTICES.md, Extract Repeated UI Patterns into Reusable Components | merged | code/dry |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, Customize Retry Logic for Non-Retryable Errors | merged | code/retry-with-backoff |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Validate Supabase Data at Runtime | merged | code/validate-at-the-boundary |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Optimize RLS Policies for Query Plan Caching | merged | supabase/fast-row-level-security-policies |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Never Modify Applied Migrations | merged | database/migrations-are-immutable-once-created |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Sanitize User Input in PostgREST Filters | merged | database/quote-values-in-postgrest-filters |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Storage RLS for avatars (`user-content`) | merged | database/row-level-security-on-every-exposed-table |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Set search_path on All Functions | merged | database/set-function-options-in-the-definition |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Admin Operations Require Service Role | merged | database/the-service-key-never-reaches-a-client |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Sanitize User Input in PostgREST Filters | merged | supabase/quote-values-in-postgrest-filters |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Storage RLS for avatars (`user-content`) | merged | supabase/row-level-security-on-every-exposed-table |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Set search_path on All Functions | merged | postgres/set-function-options-in-the-definition |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Admin Operations Require Service Role | merged | supabase/the-service-key-never-reaches-a-client |  |
 | docs/dev/TESTING.md, Accessibility Testing | merged | testing/axe-check-in-component-and-page-tests |  |
 | docs/dev/TESTING.md, CI visual review workflow | merged | testing/golden-files-change-only-on-purpose |  |
 | docs/dev/TESTING.md, Mutation Testing | merged | testing/mutation-testing-runs-incrementally |  |
@@ -173,7 +173,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Never Call Supabase Directly from Components | merged | web/only-the-data-layer-calls-the-backend |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Optimistic Updates: Implement Rollback | merged | web/optimistic-updates-roll-back |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Always Use Query Key Helpers; Include All Variables That Affect Query Results | merged | web/query-keys-hold-every-input |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, TanStack Query Manages Server State | merged | web/server-state-stays-out-of-the-ui-store |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, TanStack Query Manages Server State | merged | react/server-state-stays-out-of-the-ui-store |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, WCAG AA Contrast Requirements | merged | web/status-is-never-shown-by-color-alone |  |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Never Build Class Names with Template Literals | merged | web/write-tailwind-class-names-in-full |  |
 | docs/dev/ONBOARDING.md, Code Quality Checks | merged | tooling/run-the-installed-tool-not-a-bare-npx |  |
@@ -192,11 +192,11 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/rules/project-local-standards.mdc, Database Changes | new | database/write-and-check-a-migration | also from davidshq/tasks-api |
-| .cursor/skills/update-doc/SKILL.md, whole skill | new | docs/bring-a-document-up-to-date | also from davidshq/mac-ai, davidshq/mac-store-crawler |
-| .cursor/skills/chat-lessons/SKILL.md, whole skill | new | docs/record-the-lessons-of-a-session | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
+| .cursor/rules/project-local-standards.mdc, Database Changes | new | skills/write-migration | also from davidshq/tasks-api |
+| .cursor/skills/update-doc/SKILL.md, whole skill | new | commands/update-doc | also from davidshq/mac-ai, davidshq/mac-store-crawler |
+| .cursor/skills/chat-lessons/SKILL.md, whole skill | new | commands/lessons-learned | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .cursor/skills/deployment/SKILL.md, Local Testing Before Deployment; Deployment Checklist | new | testing/try-the-production-build-before-deploying |  |
-| .cursor/skills/deployment/SKILL.md, SPA Routing; Page Not Found Errors | new | web/a-reload-works-on-every-client-side-route |  |
+| .cursor/skills/deployment/SKILL.md, SPA Routing; Page Not Found Errors | new | web/spa-fallback |  |
 | .cursor/rules/security-local-standards.mdc, Protected routes | new | web/a-route-guard-waits-for-the-sign-in-check | also from davidshq/mac-ai |
 | .cursor/skills/deployment/SKILL.md, Caching Strategy | new | web/cache-hashed-files-for-good-and-the-page-never |  |
 | .cursor/skills/deployment/SKILL.md, Security Headers; netlify.toml, headers for "/*" | new | web/send-the-basic-security-headers |  |

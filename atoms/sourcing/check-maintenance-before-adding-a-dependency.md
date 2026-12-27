@@ -1,4 +1,5 @@
 ---
+number: 251
 id: sourcing/check-maintenance-before-adding-a-dependency
 title: Check that a dependency is maintained before adding it
 kind: rule
@@ -21,6 +22,8 @@ status: draft
 
 Before adding or recommending a package:
 
+- check that the package exists and is the one you mean, from its page and its source repo. Models make
+  up package names, and an attacker can register such a name or one that looks almost right;
 - check whether the language or the platform already does it (`fetch` in current Node, for example);
 - look up when it was last released and whether issues are answered (`npm view <package> time`, the
   project's page). No release for {{stale_after}} calls for a closer look, and an abandoned package
@@ -42,7 +45,21 @@ The source looks closer after 2 years without a release, and treats 5 years or m
 
 ## Notes
 
-Added here, not in the source: looking it up instead of relying on memory.
+Added here, not in the source: looking it up instead of relying on memory, and (2026-12-23) the check
+of the name.
+
+## Further reading
+
+- [Evaluating Open Source Software](https://best.openssf.org/Concise-Guide-for-Evaluating-Open-Source-Software):
+  a short checklist; unmaintained software is likely to be insecure. It looks for a release within 12 months.
+- [We Have a Package for You!](https://arxiv.org/abs/2406.10279): a study of package names made up by
+  code-generating models.
+
+## In other rule sets
+
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L294) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/laravel-plugin-discovery/SKILL.md#L16) (part)
 
 ## Sources
 

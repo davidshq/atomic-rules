@@ -1,4 +1,5 @@
 ---
+number: 16
 id: bash/strict-mode-in-scripts-explicit-checks-in-libraries
 title: Strict mode in scripts, explicit checks in libraries
 kind: rule
@@ -31,6 +32,25 @@ Do not count on strict mode as the only error handling. Check the commands that 
 Without strict mode a script carries on after a failed command or a misspelled variable name, and
 does the next step on wrong data. A library that sets it can end a caller that was handling its own
 errors.
+
+## Notes
+
+This is contested. Greg's Wiki advises against turning `pipefail` on for a whole script, and its
+authors disagree about `set -e`, because both have exceptions that are easy to miss. The rule holds
+only together with explicit checks.
+
+Added in review (2026-12-23), not in the source: the note on the dispute.
+
+## Further reading
+
+- [BashFAQ/105](https://mywiki.wooledge.org/BashFAQ/105): why `set -e` does not do what people expect,
+  with views for and against using it.
+- [BashPitfalls, number 60](https://mywiki.wooledge.org/BashPitfalls): argues against
+  `set -euo pipefail` as a default.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/opensource-packager.md#L155) (part), in rules for a generated `setup.sh`: "Use `set -euo pipefail` for safety"
 
 ## Sources
 

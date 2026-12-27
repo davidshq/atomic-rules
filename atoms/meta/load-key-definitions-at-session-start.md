@@ -1,4 +1,5 @@
 ---
+number: 169
 id: meta/load-key-definitions-at-session-start
 title: Load key definitions at the start of a session
 kind: pattern
@@ -39,6 +40,19 @@ names. Its hook prints one file whole and the first 200 to 250 lines of two othe
 
 The text is added to every session, so its size is a standing cost. A line range such as "the first
 200 lines" goes stale when the file grows; check it when the file is reorganized.
+
+Added in review (2026-12-23), not in the source: Claude Code shows at most 10,000 characters of a hook's
+output. Past that, the agent gets a preview of up to 2,000 characters and the path of a file with the
+rest. Check the size, or use one hook per file.
+
+## Further reading
+
+- [Hooks reference](https://code.claude.com/docs/en/hooks): the limit on output, and the `SessionStart`
+  hook, which can also run after the context was compacted.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/gemini-cli-setup.md#L96) (part)
 
 ## Sources
 

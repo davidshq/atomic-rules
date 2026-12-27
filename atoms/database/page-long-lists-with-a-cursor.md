@@ -1,11 +1,12 @@
 ---
+number: 107
 id: database/page-long-lists-with-a-cursor
 title: Page long lists with a cursor
 kind: rule
 summary: For lists that can grow long, page by the last row seen, on a unique sort order such as `(created_at, id)`, not by a growing offset.
 scope: universal
 applies_to: []
-tags: [performance, pagination]
+tags: [performance, pagination, keyset]
 params: {}
 requires: []
 conflicts: []
@@ -27,6 +28,16 @@ A row added meanwhile also shifts the pages, and the reader sees an entry twice 
 ## Notes
 
 The effect of rows added meanwhile was added in extraction.
+
+## Further reading
+
+- [Use The Index, Luke, no offset](https://use-the-index-luke.com/no-offset): why a big offset is slow,
+  and what a new row does to the pages.
+- [PostgreSQL, LIMIT and OFFSET](https://www.postgresql.org/docs/current/queries-limit.html): the skipped rows still have to be computed.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/prisma-patterns/SKILL.md#L199)
 
 ## Sources
 

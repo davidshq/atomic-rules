@@ -1,4 +1,5 @@
 ---
+number: 165
 id: meta/generate-tool-copies-from-one-canonical-tree
 title: Generate each tool's copy from one canonical tree
 kind: pattern
@@ -51,6 +52,17 @@ path scoping, which a plain import cannot carry.
 
 Added in review (2026-12-21), not in the source: the condition for using this instead of an import and a
 symlink, and the conflicts with those atoms.
+
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): path-scoped rules, a feature that an import cannot
+  carry.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/skill-anatomy.md#L124)
+- [pbakaus/impeccable](../../research/130167--pbakaus--impeccable--2026-12-23.md)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/skill-host-compat/SKILL.md#L33) (part)
 
 ## Sources
 

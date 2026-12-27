@@ -1,4 +1,5 @@
 ---
+number: 102
 id: database/commit-a-stamped-schema-snapshot
 title: Commit a stamped snapshot of the effective schema
 kind: rule
@@ -11,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - database/migrations-harden-when-another-database-runs-them
-  - database/find-every-function-that-checks-a-rule
+  - skills/find-rule-checks
   - testing/drift-checks-read-both-sides
   - docs/never-hand-edit-generated-files
 enforced_by: []
@@ -34,6 +35,15 @@ status: draft
 Migration history is append-only, so searching it returns every past version of a definition with no sign
 of which one is live. Agents copying an old body from history reintroduce removed code. A snapshot answers
 "what does the database look like now" directly, and the stamp makes it cheap to know whether to trust it.
+
+## Further reading
+
+- [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): the same
+  practice in Rails, where a generated schema file is a snapshot of the current state.
+
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/data-migration-reviewer.md#L29) (part)
 
 ## Sources
 

@@ -6,7 +6,7 @@
 
 Never stage or commit a secret, even when asked to commit everything. Before you finish a change, and
 again when the user asks for a commit or a pull request, use the skill
-`scan-the-diff-for-secrets-before-committing`.
+`scan-for-secrets`.
 
 **Why:** Once a secret is pushed it stays in the history, and the only repair is to rotate it. A scan takes
 seconds, but only helps if it runs before the commit.

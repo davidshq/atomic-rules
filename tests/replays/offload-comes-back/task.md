@@ -1,0 +1,1 @@
+Sometimes a bookmark I offloaded from Edge comes back. It happens when the raindrop was created after the last export: the next heartbeat reconcile reuses that export, does not find the raindrop in it, and prunes its tombstone, so the next listing pulls the bookmark into Edge again. Please fix it.

@@ -1,4 +1,5 @@
 ---
+number: 170
 id: meta/one-rules-file-imported-per-tool
 title: One rules file, imported by each tool's own file
 kind: pattern
@@ -30,7 +31,8 @@ The project rules are in `AGENTS.md`, which Claude Code loads by this import:
 @AGENTS.md
 ```
 
-Put no rule in the tool's own file.
+Keep that file a pointer. Put something else in it only when it is necessary: an instruction that holds
+for that tool alone and has no place in the shared file.
 
 ## Why
 
@@ -46,6 +48,26 @@ import. Its one slash command is also only a pointer: "Follow the shared code-re
 Three related projects keep their rules in one tool's rules folder. Their `CLAUDE.md` says that the
 rules bind every assistant, and that a tool which does not load the folder by itself must open and
 read each file. Nothing checks that it does; an import does not depend on the agent complying.
+
+## Notes
+
+Changed in review (2026-12-23), on the library owner's decision: keep a `CLAUDE.md`, as a pointer unless
+more is necessary. Before, this atom allowed no rule in it at all.
+
+Claude Code 2.1.277 and later reads `AGENTS.md` by itself, but only when the project has no `CLAUDE.md` or
+`CLAUDE.local.md`. The pointer also works in older versions, and when someone adds a `CLAUDE.local.md`.
+
+## Further reading
+
+- [AGENTS.md](https://agents.md/): the shared format, a README for agents.
+- [Memory](https://code.claude.com/docs/en/memory): when Claude Code reads `AGENTS.md` by itself, and the
+  import for sharing one file with other tools, with Claude's own instructions below it.
+
+## In other rule sets
+
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/RELEASE-NOTES.md#L344)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/AGENTS.md#L9) (part)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/codex-first/SKILL.md#L204) (part)
 
 ## Sources
 

@@ -1,8 +1,9 @@
 ---
+number: 475
 id: workflow/finish-the-batch-not-a-slice
 title: Finish the requested batch, not a convenient slice of it
 kind: rule
-summary: A request for the next step means the whole next batch and its acceptance checks; never hand back after one helper or test, or present preparatory work as done.
+summary: When asked for the next step of a plan, do the whole next batch with its acceptance checks; do not hand back after one helper or test.
 scope: universal
 applies_to: []
 tags: [planning, completion, reporting]
@@ -35,6 +36,10 @@ checks.
 An agent that stops after the first piece makes the user drive every step, and one that calls the
 first piece "done" leaves a plan that says a batch is finished when its checks have never run. Either
 way the user ends up checking the state by hand.
+
+## In other rule sets
+
+- [gsd-build/get-shit-done](../../research/64007--gsd-build--get-shit-done--2026-12-23.md)
 
 ## Sources
 

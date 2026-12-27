@@ -1,4 +1,5 @@
 ---
+number: 224
 id: safety/anonymize-a-log-before-reading-it
 title: Anonymize a log before reading it
 kind: rule

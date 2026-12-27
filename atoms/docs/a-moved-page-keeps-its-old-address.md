@@ -1,4 +1,5 @@
 ---
+number: 111
 id: docs/a-moved-page-keeps-its-old-address
 title: A moved page keeps its old address
 kind: rule
@@ -29,6 +30,18 @@ Other sites, bookmarks and search engines keep the old address, and nobody sees 
 ## Variants
 
 The source uses 24 hours, and the alias field of its static site generator.
+
+## Further reading
+
+- [Cool URIs](https://www.w3.org/Provider/Style/URI): why an address should outlive a
+  reorganization.
+- [Redirects](https://developers.google.com/search/docs/crawling-indexing/301-redirects): search engines read
+  a permanent server-side redirect most reliably.
+
+## In other rule sets
+
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/perfect-docs/links.md#L23)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/redirect-chains/SKILL.md#L22)
 
 ## Sources
 

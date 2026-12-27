@@ -14,7 +14,8 @@ The project rules are in `AGENTS.md`, which Claude Code loads by this import:
 @AGENTS.md
 ```
 
-Put no rule in the tool's own file.
+Keep that file a pointer. Put something else in it only when it is necessary: an instruction that holds
+for that tool alone and has no place in the shared file.
 
 **Why:** With two files that each hold rules, the copies drift, and an agent follows whichever one its tool
 loaded. One file with imports has one place to edit and one place to review.

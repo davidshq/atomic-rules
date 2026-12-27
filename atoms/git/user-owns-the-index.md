@@ -1,4 +1,5 @@
 ---
+number: 157
 id: git/user-owns-the-index
 title: The user owns the index
 kind: rule
@@ -60,6 +61,11 @@ source's planning config says so in its rules for task lists.
 Restored in review (2026-12-21) from the source: the `git mv` exception, which extraction had moved to
 `git/rename-tracked-files-with-git-mv`. Added in review, not in the source: that deleting a tracked
 file is the user's call.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/orch-review.md#L32) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-dev/references/finalize.md#L37) (part)
 
 ## Sources
 

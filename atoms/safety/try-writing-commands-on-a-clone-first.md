@@ -1,4 +1,5 @@
 ---
+number: 248
 id: safety/try-writing-commands-on-a-clone-first
 title: Try writing commands on a clone of the live data first
 kind: rule
@@ -11,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - safety/a-yes-covers-one-action
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - skills/verify-backup
   - safety/live-tests-use-only-the-test-account
 enforced_by: []
 status: draft

@@ -39,7 +39,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md, Pragmatic Engineering | new | code/build-the-smallest-thing-that-meets-the-request | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
+| CLAUDE.md, Pragmatic Engineering | new | code/yagni | also from Eccentric-Quality-Solutions/interactive-review, Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
 | CLAUDE.md, Documentation, Best Practices, items 1, 4 and 6; Documentation Requirements by Item Type; .cursor/rules/qb64fresh-rust-docs.mdc, whole rule | new | code/doc-comments-say-what-the-name-does-not | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Common Pitfalls, "API assumptions"; .cursor/rules/qb64fresh-rust-patterns.mdc, last paragraph | new | code/read-the-definition-before-using-it | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | CLAUDE.md, Logging System; .cursor/rules/qb64fresh-logging.mdc, whole rule | new | docs/log-each-session-as-it-happens |  |
@@ -47,13 +47,13 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .claude/hooks/load-context.sh, whole file; .claude/settings.json, hooks.SessionStart; CLAUDE.md, Critical Codebase Knowledge, opening | new | meta/load-key-definitions-at-session-start |  |
 | CLAUDE.md, Adding a New Language Feature; .cursor/rules/qb64fresh-compiler-knowledge.mdc, Adding a language feature | new | meta/recipes-for-changes-that-cross-layers | also from davidshq/forgetfulme |
 | .claude/commands/refactor.md, last paragraph | new | review/a-review-request-means-report-and-stop | also from Eccentric-Quality-Solutions/interactive-review, davidshq/forgetfulme |
-| .claude/commands/codebase-review.md, whole command | new | review/check-the-whole-codebase-and-its-direction | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
+| .claude/commands/codebase-review.md, whole command | new | commands/codebase-review | also from Eccentric-Quality-Solutions/udm-vpn-monitor, davidshq/chronicle |
 | CLAUDE.md, Safety: Memory Limits; .cursor/rules/qb64pe-compile.mdc, item 3 | new | safety/cap-the-memory-of-risky-runs | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
 | .cursor/rules/qb64pe-compile.mdc, item 1 | new | workflow/check-which-build-is-running-before-diagnosing | also from Eccentric-Quality-Solutions/interactive-review |
 | CLAUDE.md, Tooling, second bullet | new | workflow/use-the-projects-own-tools-on-it |  |
 | CLAUDE.md, TODO and Completed Item Maintenance | merged | docs/completed-work-moves-to-the-archive |  |
 | .cursor/rules/qb64fresh-codegen.mdc, whole rule | merged | docs/never-hand-edit-generated-files |  |
-| .claude/commands/review.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .claude/commands/review.md, whole command | merged | commands/review-changes |  |
 | CLAUDE.md, Logging Best Practices, first bullet | merged | safety/nothing-private-in-the-repo |  |
 | .cursor/rules/qb64fresh-core.mdc, Directory context | merged | safety/reference-clones-are-read-only |  |
 | CLAUDE.md, Lessons Learned, "When recommending tools" | merged | sourcing/check-outside-facts-in-their-source |  |
@@ -69,8 +69,8 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/pass-arguments-as-a-list-not-a-shell-string |  |
-| docs/TESTING.md, Error Recovery Tests | new | code/report-every-error-not-just-the-first |  |
+| docs/SECURITY_MODEL.md, Security Considerations; Recommendations for Programmers | new | code/prevent-command-injection |  |
+| docs/TESTING.md, Error Recovery Tests | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/TESTING.md, Golden Tests | new | testing/golden-files-change-only-on-purpose |  |
 | docs/TESTING.md, Property-Based Tests | merged | testing/property-tests-for-crisp-invariants |  |
 | docs/DEVELOPMENT.md, setup and tools; docs/KEY_LEARNINGS.md | skipped | | setup steps, and facts about one codebase |
@@ -80,16 +80,16 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/adrs/ADR-0012-preprocessor-architecture.md, Cycle Detection; Safety Limits; Error Types | new | code/bound-recursion-over-user-input |  |
-| docs/adrs/ADR-0010-parser-modularization.md, Decision | new | code/group-modules-by-feature-not-by-kind |  |
+| docs/adrs/ADR-0010-parser-modularization.md, Decision | new | code/package-by-feature |  |
 | docs/adrs/ADR-0016-intentional-behavioral-differences.md, Policy; docs/adrs/ADR-0014-scope-and-excluded-features.md, Context; Positive | new | docs/list-the-intentional-differences |  |
 | docs/adrs/ADR-0006-graphics-system.md, Rationale; Backend Selection via Feature Flags; docs/adrs/ADR-0007-audio-system.md, Decision | new | testing/test-device-output-through-a-recording-backend |  |
-| docs/adrs/ADR-0011-error-handling.md, Error Recovery; Rationale | merged | code/report-every-error-not-just-the-first |  |
+| docs/adrs/ADR-0011-error-handling.md, Error Recovery; Rationale | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adrs/ADR-0014-scope-and-excluded-features.md, Decision | merged | docs/keep-a-not-doing-list |  |
 | docs/adrs/ADR-0017-generated-code-is-ephemeral.md, Rule | merged | docs/never-hand-edit-generated-files |  |
 | docs/adrs/ADR-0018-compiler-execution-resource-limits.md, Policy | merged | safety/cap-the-memory-of-risky-runs |  |
 | docs/MEMORY_LIMITS.md, Critical: Always Set Memory Limits; Built-in Source Size Limits | merged | safety/cap-the-memory-of-risky-runs |  |
 | ADR-0001 to 0005, 0008, 0009, 0013, 0015 | skipped |  | choices of language, tools and architecture for one compiler |
-| ADR-0002, one code generator behind a narrow interface | skipped |  | a layer for a second backend that does not exist; see code/build-the-smallest-thing-that-meets-the-request |
+| ADR-0002, one code generator behind a narrow interface | skipped |  | a layer for a second backend that does not exist; see code/yagni |
 
 ## Candidates, command pass
 
@@ -97,8 +97,8 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .claude/commands/refactor.md, whole command | new | code/suggest-refactorings-and-let-the-user-pick |  |
-| .claude/commands/test.md, whole command | new | testing/cover-a-change-with-the-right-tests |  |
+| .claude/commands/refactor.md, whole command | new | commands/suggest-refactorings |  |
+| .claude/commands/test.md, whole command | new | commands/add-tests |  |
 | codebase-review, review commands | skipped |  | covered by the review atoms, which already cite it |
-| docs command | skipped |  | covered by code/doc-comments-say-what-the-name-does-not and docs/bring-a-document-up-to-date |
+| docs command | skipped |  | covered by code/doc-comments-say-what-the-name-does-not and commands/update-doc |
 | explain command | skipped |  | an outline for an explanation; an agent asked to explain code does this without it |

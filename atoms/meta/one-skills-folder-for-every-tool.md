@@ -1,4 +1,5 @@
 ---
+number: 171
 id: meta/one-skills-folder-for-every-tool
 title: One skills folder, shared by every tool
 kind: pattern
@@ -44,6 +45,17 @@ Added in review (2026-12-22), not in the source: Git for Windows checks a symlin
 unless `core.symlinks` is on and the user may create symlinks (Developer Mode, or Git run as an
 administrator). The tool then finds no skills and reports no error. A project with contributors on Windows
 should document the setting, and how to repair a clone made without it.
+
+## Further reading
+
+- [Agent Skills specification](https://agentskills.io/specification): the portable format.
+- [Codex skills](https://developers.openai.com/codex/skills) and
+  [Cursor skills](https://cursor.com/docs/skills): both read `.agents/skills`.
+- [Skills](https://code.claude.com/docs/en/skills): a skill folder in Claude Code may be a symlink.
+
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/AGENTS.md#L110)
 
 ## Sources
 

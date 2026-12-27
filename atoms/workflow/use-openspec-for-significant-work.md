@@ -1,4 +1,5 @@
 ---
+number: 497
 id: workflow/use-openspec-for-significant-work
 title: Use OpenSpec for work that needs a design
 kind: rule
@@ -55,6 +56,17 @@ OpenSpec change that the user has approved. Only a one-line fix goes without.
 This atom picks a tool. It is not the rule about which work needs a design: that threshold is
 `workflow/design-docs-only-for-open-questions`, required here. The workflow is advisory.
 Nothing stops a feature from shipping without a change folder unless a check is added.
+
+## Further reading
+
+- [OpenSpec](https://github.com/Fission-AI/OpenSpec): the package name and the setup.
+- [OpenSpec CLI](https://github.com/Fission-AI/OpenSpec/blob/main/docs/cli.md): `openspec new change` and
+  `openspec list`.
+
+## In other rule sets
+
+- [Fission-AI/OpenSpec](../../research/77699--Fission-AI--OpenSpec--2026-12-23.md)
+- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md)
 
 ## Sources
 

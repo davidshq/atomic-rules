@@ -1,4 +1,5 @@
 ---
+number: 4
 id: bash/exit-traps-finish-and-keep-the-exit-code
 title: An exit trap finishes its clean-up and keeps the exit code
 kind: rule
@@ -10,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - bash/temporary-files-come-from-mktemp
+  - code/temporary-files
   - bash/know-where-set-e-does-not-stop
 enforced_by: []
 status: draft
@@ -51,6 +52,11 @@ leaves the files and connections it was there to remove.
 One project hit each of these: a lost exit code, clean-up stopped by an unset variable, a test
 helper whose second trap dropped the first, and "interrupted" messages caused by the script's own
 `kill`.
+
+## Further reading
+
+- [Greg's Wiki, SignalTrap](https://mywiki.wooledge.org/SignalTrap): when an `EXIT` trap runs, and why it is the preferred place
+  for clean-up. It does not cover keeping the exit status.
 
 ## Sources
 

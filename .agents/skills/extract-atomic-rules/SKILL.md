@@ -16,7 +16,10 @@ it. The steps below spend most of their words there.
 **The library root** is the repo that holds this skill. Its layout:
 
 ```
-atoms/<domain>/<slug>.md      one atom each (format: references/atom-format.md)
+atoms/<domain>/<slug>.md      one atom each, in some domains one folder deeper, in a group
+                              (format: references/atom-format.md)
+commands/<slug>.md            steps the user starts by name
+skills/<slug>.md              steps the agent starts itself
 sources/<owner>--<repo>.md    one report per repo: what was read, and what became of each rule
 INDEX.md                      written by scripts/check_library.py
 ```
@@ -129,11 +132,15 @@ when a rule has been generalized to death: nobody can disobey it, so it tells no
 good atom still says **when** it applies and **what to do**, and could be broken by an agent who
 ignored it. If the only general form is a platitude, it is a level-4 skip.
 
+The opposite failure is a rule that kept its detail but lost its setting. Ask: would a reader who has
+never seen the source know when this applies? If not, put the setting back in: name the situation in
+the rule and the summary, or the kind of project in `applies_to`.
+
 The reason and the incident are worth more than the rule's wording. A rule with a real failure
 behind it ("a 24-minute run was proposed after a step that only moved code") tells an adopter
 whether their situation is the same. Carry it over, retold plainly.
 
-Then classify: `kind` (rule, guard, procedure, pattern) and `scope` (universal, stack, personal),
+Then classify: `kind` (rule, guard, command, skill, pattern) and `scope` (universal, stack, personal, repo),
 as `references/atom-format.md` defines them.
 
 Last, look across the candidates for **patterns**: habits of arranging rules that no single rule
@@ -145,8 +152,8 @@ extraction in a session.
 
 ### 5. Check the library before writing
 
-For each candidate that survived, search the library: read `INDEX.md`, and grep `atoms/` for the key
-terms. Then:
+For each candidate that survived, search the library: read `INDEX.md`, and grep `atoms/`,
+`commands/` and `skills/` for the key terms. Then:
 
 - **Same decision, already an atom:** add an entry to its `## Sources`. If the new source has a better
   reason, an incident, or a useful qualification, work that into the atom. Do not add a second atom.
@@ -208,6 +215,9 @@ look at what changed in the inventoried files since then (`git diff <old>..HEAD 
 shallow clone needs `git fetch --depth` deep enough, or a full clone). Run the steps on the changed
 passages only. A rule that was removed from the source keeps its atom: add a note to the report row,
 and mention it to the user, who may know why it was dropped.
+
+Text that adopt-atoms rendered is this library's own: never extract it or count it as a source. A rule that
+the repo replaced with an adopted atom was not dropped, so it needs no note.
 
 ## A single file, not a repo
 

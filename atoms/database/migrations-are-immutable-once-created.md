@@ -1,4 +1,5 @@
 ---
+number: 105
 id: database/migrations-are-immutable-once-created
 title: A migration file is immutable once it exists
 kind: rule
@@ -36,6 +37,17 @@ about who has run what.
 `personal`, because it is the stricter of two defensible answers.
 `database/migrations-harden-when-another-database-runs-them` lets a file be edited until another
 database has run it, which keeps the history shorter and asks for more judgment.
+
+## Further reading
+
+- [Flyway, versioned
+  migrations](https://documentation.red-gate.com/flyway/flyway-concepts/migrations/versioned-migrations):
+  each runs exactly once, and a checksum detects a later change. It asks for a new migration only once
+  the old one has reached a permanent environment, which is less strict than this rule.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md#L26) (part)
 
 ## Sources
 

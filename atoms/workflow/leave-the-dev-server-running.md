@@ -1,4 +1,5 @@
 ---
+number: 478
 id: workflow/leave-the-dev-server-running
 title: Leave the dev server running
 kind: rule
@@ -44,6 +45,13 @@ before every start costs a round trip for a step that is always wanted.
 
 The source's commit that added "do not stop the environment" was written by a maintainer, which is the
 `user` origin here.
+
+## In other rule sets
+
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/references/checkpoints.md#L470)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/generate.md#L37)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/gan-generator.md#L31) (part)
+- [kentcdodds/kcd-skills](https://github.com/kentcdodds/kcd-skills/blob/b970f8e8c325c8c37b176696fe4e8f55da630c7b/skills/autopilot/references/verification.md#L46) (part)
 
 ## Sources
 

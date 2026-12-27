@@ -7,8 +7,8 @@
 - extracted: 2026-12-22
 - result: cited by 8 new atoms, some shared with the other mac-project repos; 3 existing atoms
   gained a source; 6 rows skipped
-- second pass (2026-12-23, same commit), of guides and decision records: 2 atoms new or first attested here,
-  2 existing atoms gained a source, 3 rows skipped.
+- second pass (2026-12-23, same commit), of guides and decision records: 1 atom new or first attested here,
+  3 existing atoms gained a source, 3 rows skipped.
 
 ## Origin
 
@@ -39,7 +39,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | source | disposition | atom | note |
 |---|---|---|---|
 | AGENTS.md, Sync shared rules | new | meta/share-rules-between-repos-from-one-source | with mac-ai |
-| project-standards, External data; Security | new | code/validate-data-where-it-enters |  |
+| project-standards, External data; Security | new | code/validate-at-the-boundary |  |
 | project-standards, Documentation | merged | docs/changelog-entry-ships-with-the-change | skip minor changes |
 | project-standards, Design decisions; DEV-DECISIONS.md | merged | docs/keep-a-dated-decision-log |  |
 | project-standards, Postponed work | merged | docs/keep-a-not-doing-list |  |
@@ -47,9 +47,9 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 | testing, no snapshot tests | new | testing/no-snapshots-of-live-responses |  |
 | testing, structure, naming, edge cases, assertions | skipped |  | general test style |
 | testing, no mandatory 100% coverage; no E2E framework | skipped |  | choices for one package |
-| skill pragmatic-rating | new | review/rate-each-item-for-priority | with mac-store-crawler |
-| skill review-changes | new | review/review-the-sessions-own-changes | with mac-ai |
-| skill typescript-conventions, validation, numbers, URLs | new | code/validate-data-where-it-enters, code/parse-numbers-strictly |  |
+| skill pragmatic-rating | new | commands/prioritize | with mac-store-crawler |
+| skill review-changes | new | commands/review-changes | with mac-ai |
+| skill typescript-conventions, validation, numbers, URLs | new | code/validate-at-the-boundary, typescript/no-parseint-on-input |  |
 | skill typescript-conventions, != null; ensureArray | skipped |  | style; mac-store-crawler forbids `!= null` |
 | ci.yml, integration job; weekly-tests.yml | new | testing/live-api-tests-are-scheduled-and-do-not-block | guard |
 | security-audit.yml | new | tooling/scheduled-dependency-audit | guard |
@@ -60,7 +60,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/DEV-DECISIONS.md, App page consolidation: single fetch for privacy, similar, version history | new | code/fetch-a-page-once-and-take-everything |  |
+| docs/DEV-DECISIONS.md, App page consolidation: single fetch for privacy, similar, version history | merged | code/read-shared-state-once-per-run |  |
 | docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make; Don’t rename `App.reviews` to `App.ratingsCount` | new | code/keep-a-misleading-public-name-and-document-it |  |
 | docs/DEV-DECISIONS.md, v3.0.0: Changes we decided not to make | merged | docs/keep-a-not-doing-list |  |
 | docs/POSTPONED.md, 4.1 [Low] HTML Scraping Tests Rely on Static Fixtures | merged | testing/live-api-tests-are-scheduled-and-do-not-block |  |

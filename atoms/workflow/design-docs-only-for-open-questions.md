@@ -1,4 +1,5 @@
 ---
+number: 469
 id: workflow/design-docs-only-for-open-questions
 title: A design document only for a change that needs a design
 kind: rule
@@ -35,6 +36,18 @@ row and the spec edit carry the same facts.
 ## Seen in practice
 
 The user objected to an agent proposing a new plan for every small interaction change.
+
+## Further reading
+
+- [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/): what a design
+  document holds, and when not to write one.
+
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](../../research/57262--bmad-code-org--BMAD-METHOD--2026-12-23.md)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/comparison.md#L90) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/ask-matt.md#L13) (part)
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md#L250) (part)
 
 ## Sources
 

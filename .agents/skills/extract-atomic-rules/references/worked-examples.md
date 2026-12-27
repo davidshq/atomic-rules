@@ -26,15 +26,14 @@ message body names specific behaviors.
 Three directives sit under one number. Ask of each: could a project adopt this one and decline the
 others?
 
-- `git/check-the-index-each-turn`: before any statement about what is staged, run the status
-  commands in that turn. Stands alone.
-- `git/read-the-diff-before-describing-it`: a diffstat is not the change. Stands alone, and
-  `requires` the first.
+- `git/read-the-diff-before-describing-it`: before any statement about what is staged, run the status
+  commands in that turn; and a diffstat is not the change. These were two atoms at first. One needed the
+  other and both apply at the same moment, so they were merged.
 - `writing/commit-body-names-specifics`: about wording, not git state. It goes in another domain,
   and it will probably merge with the plain-writing atom's commit bullet.
 
-The one incident (a vague message written from a diffstat) backs the second atom. The first is
-`backed_by: stated`.
+The one incident (a vague message written from a diffstat) backs the first atom. Its entry for the
+status commands is `backed_by: stated`.
 
 ## 2. A rule with its hook: a rule and a guard
 
@@ -127,7 +126,7 @@ to build directly. That generalizes to `workflow/design-docs-only-for-open-quest
 
 Source, `.claude/skills/release/SKILL.md`, eight ordered sections for a merge into `main`.
 
-Most steps name this project's files. Do not make one `procedure` atom out of the whole skill: it
+Most steps name this project's files. Do not make one `command` or `skill` atom out of the whole skill: it
 would be a template nobody can adopt. Take the steps that carry a lesson:
 
 - "Ask which version the merge brings, first, before anything else", with its incident (a version
@@ -141,7 +140,7 @@ The rest is `skipped: project procedure` in the report.
 ```markdown
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/rules/git.md rule 13 | split | git/check-the-index-each-turn, git/read-the-diff-before-describing-it, writing/commit-body-names-specifics | |
+| docs/rules/git.md rule 13 | split | git/read-the-diff-before-describing-it, writing/commit-body-names-specifics | |
 | docs/rules/git.md rule 12 | new | git/new-branch-tracks-itself | no reason given in source |
 | AGENTS.md working rule 22 | skipped | | project layout |
 | .claude/skills/openspec-*/ (6), .claude/commands/opsx/ (6) | skipped | | vendored (OpenSpec 1.14.0) |

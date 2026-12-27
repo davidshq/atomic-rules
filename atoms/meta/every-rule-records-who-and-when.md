@@ -1,4 +1,5 @@
 ---
+number: 164
 id: meta/every-rule-records-who-and-when
 title: Every rule records who made it and when
 kind: pattern
@@ -28,6 +29,10 @@ own mark on the sentence it adds.
 Rules pile up, and months later someone must decide whether one still applies. The mark shows whether
 it is the user's ruling or the agent's own suggestion, and how old it is. Without it an agent treats
 its own earlier text as the user's decision.
+
+## In other rule sets
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md#L111) (part)
 
 ## Sources
 

@@ -1,4 +1,5 @@
 ---
+number: 496
 id: workflow/update-the-plan-when-the-request-changes
 title: When the request changes, change the plan first
 kind: rule
@@ -28,6 +29,11 @@ A new plan names any existing requirement it touches, and does not break one wit
 
 A design is a set of choices that fit one request. Patched toward another, it keeps the old
 structure with exceptions added, and the written plan no longer describes what was built.
+
+## In other rule sets
+
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/skills/openspec-update-change/SKILL.md#L1)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/multi-plan.md#L249) (part)
 
 ## Sources
 

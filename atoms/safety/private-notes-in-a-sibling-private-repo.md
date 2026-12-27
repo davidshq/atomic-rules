@@ -1,4 +1,5 @@
 ---
+number: 240
 id: safety/private-notes-in-a-sibling-private-repo
 title: Keep private project notes in a private repo beside the public one
 kind: pattern
@@ -37,6 +38,12 @@ hash and each link to a removed file.
 ## Seen in practice
 
 A history rewrite left recorded deploy hashes pointing at commits that no longer existed.
+
+## Further reading
+
+- [GitHub Docs, removing sensitive
+  data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  the side effects of rewriting a history.
 
 ## Sources
 

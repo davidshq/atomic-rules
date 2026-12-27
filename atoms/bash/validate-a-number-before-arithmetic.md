@@ -1,4 +1,5 @@
 ---
+number: 18
 id: bash/validate-a-number-before-arithmetic
 title: Check that a value is a number before doing arithmetic with it
 kind: rule
@@ -10,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/validate-data-where-it-enters
+  - code/validate-at-the-boundary
   - code/parse-numbers-strictly
 enforced_by: []
 status: draft
@@ -37,6 +38,13 @@ invalid octal number, and a value such as `a[$(command)]` runs the command.
 The source also advises `(( value > limit ))` as the safe way to compare a value that may not be a
 number. That is wrong: in Bash 5.3 both `(( ))` and `[[ -gt ]]` ran a command hidden in the value.
 The advice on leading zeros was added in extraction.
+
+## Further reading
+
+- [NCC Group, shell arithmetic expansion and evaluation
+  abuse](https://www.nccgroup.com/research/shell-arithmetic-expansion-and-evaluation-abuse/): how an
+  array index in an arithmetic value runs a command, and why quoting does not help.
+- [BashPitfalls, number 46](https://mywiki.wooledge.org/BashPitfalls): validate input before using it in arithmetic.
 
 ## Sources
 

@@ -1,4 +1,5 @@
 ---
+number: 234
 id: safety/name-the-production-database-even-when-it-is-local
 title: Name the production database, even when it is local
 kind: rule
@@ -48,6 +49,10 @@ was a development copy.
 
 Changed from the source: it says to echo the connection variables. A connection URL holds the
 password, so this atom prints only the name and host.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L39)
 
 ## Sources
 

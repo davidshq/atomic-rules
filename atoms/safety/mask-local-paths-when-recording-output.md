@@ -1,4 +1,5 @@
 ---
+number: 233
 id: safety/mask-local-paths-when-recording-output
 title: Mask local paths at the moment output is recorded
 kind: guard
@@ -34,6 +35,15 @@ fixtures independent of where the repo is checked out.
 
 Keep the masking in one module that every recorder imports. A second recorder that masks on its own
 will miss a spelling.
+
+## Further reading
+
+- [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): the same problem in
+  build output, where tools record the path of the source files.
+
+## In other rule sets
+
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/specs/cli-feedback/spec.md#L185) (part)
 
 ## Sources
 

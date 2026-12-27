@@ -27,12 +27,12 @@ incidents, mostly by agents, and commit authorship proves nothing here. So most 
 the date is the ledger's "added" date. `user` is used where the ledger records a user or maintainer
 correction or request:
 
-- `code/extract-on-the-second-copy` (the maintainer's DRY ruling, 2026-12-06);
+- `code/dry` (the maintainer's DRY ruling, 2026-12-06);
 - `workflow/weigh-build-refuse-wait-and-reuse-equally` (two corrections, 2026-10-03);
 - `testing/offer-a-signed-in-view-of-the-change` (the user asked for it, 2026-11-01);
 - `writing/ascii-only` (the user caught curly quotes and a math symbol, 2026-09-08/09);
 - `web/critique-the-design-of-a-visible-change` (split in review from `testing/prove-ui-changes-with-screenshots`),
-  `sourcing/check-outside-facts-in-their-source` and `web/ui-mockups-as-dated-html-files` (2026-11-02);
+  `sourcing/check-outside-facts-in-their-source` and `skills/ui-mockups` (2026-11-02);
 - the "small tweaks need no plan" addition to `workflow/design-docs-only-for-open-questions` (2026-11-02).
 
 ## Files read
@@ -72,7 +72,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R no-revert-unrelated-work | new | safety/never-discard-changes-you-did-not-make | |
 | R no-vm-mutation-without-permission, pipe trap | new | tooling/no-pipe-before-and-and-when-the-next-step-mutates | |
 | R no-vm-mutation-without-permission, rest | merged | safety/check-other-sessions-before-resetting-shared-state, safety/a-yes-covers-one-action | |
-| R no-secrets-in-git | split | safety/no-secrets-get-committed, safety/scan-the-diff-for-secrets-before-committing | rule and procedure; the rule split out in review |
+| R no-secrets-in-git | split | safety/no-secrets-get-committed, skills/scan-for-secrets | rule and procedure; the rule split out in review |
 | R edit-in-the-vm-not-the-host | split | safety/one-writable-checkout-per-branch, git/hook-refuses-writes-in-a-marked-clone | rule and guard |
 | Ledger, three layers | merged | meta/enforce-a-rule-that-text-did-not-hold | |
 | agent-vm/host-claude-settings.json | merged | safety/refuse-writes-to-read-only-paths | variant without a hook |
@@ -85,13 +85,13 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R guidance-in-repo-not-memory (first paragraph) | merged | meta/rules-live-in-the-repo-not-agent-memory | |
 | R monitor-for-worth; MONITOR-FOR-WORTH.md | new | docs/keep-a-monitor-for-worth-list | pattern |
 | R not-doing | merged | docs/keep-a-not-doing-list | near-miss clause |
-| R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/todo-files-hold-only-open-work |
+| R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/completed-work-moves-to-the-archive |
 | R living-histories, Ran / Excluded | merged | testing/record-only-the-coverage-actually-run | |
 | R changelogs; changelog README | split | docs/changelog-entry-ships-with-the-change, docs/dev-log-only-what-changes-a-later-decision, docs/one-changelog-per-audience | the last split out in review |
-| changelog README, related histories | merged | docs/one-home-per-kind-of-information | |
+| changelog README, related histories | merged | docs/single-source-of-truth | |
 | R chat-prompts-when-ask-unavailable | new | tooling/ask-in-chat-when-the-question-tool-is-missing | |
 | R code-review; review-code command | merged | review/findings-first-by-severity | |
-| R copy-centralization | split | code/centralize-shared-copy-not-every-label, code/no-translation-catalog-before-a-second-language | split in review |
+| R copy-centralization | new | code/centralize-shared-copy-not-every-label | code/no-translation-catalog-before-a-second-language, split out in review, was deleted in review by the owner, 2026-12-25 |
 | R design-system, before changing UI | merged | web/design-tokens-not-literals | |
 | R design-system, after a visible change | split | testing/prove-ui-changes-with-screenshots, web/critique-the-design-of-a-visible-change | critique pass split out in review |
 | R design-system, reference app | merged | sourcing/check-outside-facts-in-their-source | |
@@ -112,24 +112,24 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R no-deprecated-apis; R react-19-event-types | new | code/no-new-uses-of-deprecated-apis | the second is its example |
 | R offer-browser-review | new | testing/offer-a-signed-in-view-of-the-change | |
 | R openspec-generated-files; openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | |
-| R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | web/ui-mockups-as-dated-html-files | procedure |
-| R pragmatic-refactoring, DRY default | new | code/extract-on-the-second-copy | |
+| R openspec-ui-scratchpad-mockups; scratchpad-mockups skill | new | skills/ui-mockups | procedure |
+| R pragmatic-refactoring, DRY default | new | code/dry | |
 | R pragmatic-refactoring, drip conversions | new | code/no-drip-conversions | conflicts with rails/partials-declare-their-locals |
 | R pragmatic-refactoring, refactor-only changes | new | code/refactors-ship-as-their-own-changes | split from code/no-drip-conversions in review |
-| R pragmatic-refactoring, first paragraphs | new | code/extract-when-responsibilities-pile-up | qualifies writing/smallest-diff-no-churn |
+| R pragmatic-refactoring, first paragraphs | new | code/single-responsibility | qualifies writing/smallest-diff-no-churn |
 | R pragmatic-refactoring, feature folders | skipped | | project layout |
 | R pr-creation-gate | new | tooling/open-pull-requests-through-the-gate-script | |
-| R production-cloud-promotion; production skill, phase 2 | new | database/classify-each-migration-before-promoting | |
-| production skill, phases 1 and 4; backup command | new | safety/verify-the-backup-on-disk-before-a-production-change | |
+| R production-cloud-promotion; production skill, phase 2 | new | commands/promote-schema | first filed as an atom of its own, merged 2026-12-26 |
+| production skill, phases 1 and 4; backup command | new | skills/verify-backup | |
 | R production-cloud-promotion, CI clause | new | safety/promote-only-a-tip-ci-passed | |
 | production skill, advisors; Ledger, public-table-grant-shapes | new | tooling/gate-on-an-allowlist-of-expected-findings | guard |
 | R project-overview, Playwright MCP sandbox | merged | testing/environment-failure-is-not-a-product-failure | |
 | Ledger, CLI upgrade version split | merged | tooling/one-runtime-version-everywhere | |
-| R sql-expert-review, predicate drift | new | database/find-every-function-that-checks-a-rule | |
+| R sql-expert-review, predicate drift | new | skills/find-rule-checks | |
 | R sql-expert-review, planner-only predicates | new | testing/guard-non-behavioral-code-structurally | |
-| R sql-expert-review, DDL | new | database/one-lock-target-per-migration-file | `stack: postgres` |
+| R sql-expert-review, DDL | new | postgres/one-lock-target-per-migration-file | `stack: postgres` |
 | R sql-expert-review, references, pgls, mega-RPC helpers | skipped | | tool and project detail |
-| R supabase-patterns, search_path | new | database/set-function-options-in-the-definition | `stack: postgres` |
+| R supabase-patterns, search_path | new | postgres/set-function-options-in-the-definition | `stack: postgres` |
 | R supabase-patterns, API import boundary | merged | tooling/encode-a-house-convention-as-a-lint-rule | |
 | R supabase-patterns, rest | skipped | | Supabase specifics |
 | migration skill, immutable; Ledger immutability scope | new | database/migrations-harden-when-another-database-runs-them | |
@@ -218,12 +218,12 @@ whole. They had been missed; the skills and commands had not.
 | source | disposition | atom | note |
 |---|---|---|---|
 | docs/design-system/accessibility.md, Modals and dialogs (2.4.3) | new | web/dialogs-hold-the-focus-and-give-it-back |  |
-| docs/security-input-xss.md, Default web client: XSS-safe rendering | new | web/never-put-untrusted-text-into-html | also from davidshq/chatgpt-better, davidshq/obsidian-plugins-advanced |
+| docs/security-input-xss.md, Default web client: XSS-safe rendering | new | web/prevent-xss | also from davidshq/chatgpt-better, davidshq/obsidian-plugins-advanced |
 | docs/security-input-xss.md, Default web client: XSS-safe rendering, items 5 and 6 | new | web/outside-links-and-images-do-not-leak-the-page |  |
 | docs/design-system/accessibility.md, Color and non-text cues; Forms and labels | new | web/status-is-never-shown-by-color-alone |  |
 | docs/security-input-xss.md, Summary; Allowed task Markdown (description + comment body) | new | web/store-formatted-text-as-source-not-html |  |
 | docs/design-system/accessibility.md, Document defaults | new | web/the-page-title-names-the-view |  |
-| docs/security-input-xss.md, Default web client: XSS-safe rendering, item 4 | merged | web/check-a-links-protocol-before-rendering-it |  |
+| docs/security-input-xss.md, Default web client: XSS-safe rendering, item 4 | merged | web/prevent-xss |  |
 | docs/design-system/accessibility.md, Color and non-text cues; Focus visible; Verification checklist | merged | web/new-ui-meets-wcag-aa |  |
 | docs/design-system/accessibility.md, Motion (2.3.3) | merged | web/respect-reduced-motion |  |
 | docs/design-system, colors, components, spacing, responsive layout | skipped | | values and components of one product |
@@ -235,17 +235,17 @@ Where this table and an earlier one disagree about a passage, this one holds. `.
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursor/skills/extensions/SKILL.md, The two rules everything else follows; Putting extension items into a core surface; docs/adr/0030-extensions-capability-gate.md, Decision; Absence from the catalog is what makes something core | new | code/the-core-does-not-know-its-extensions |  |
-| .cursor/skills/supabase-migration/SKILL.md, 2. Write SQL in `supabase/migrations/`, "Every new `public` table"; SECURITY DEFINER RPCs, RPC checklist | new | database/grant-access-in-the-migration-itself |  |
-| .cursor/skills/production-cloud-promotion/SKILL.md, Phase 1 to Phase 4; Final checklist; .cursor/commands/backup.md, whole command | new | database/promote-a-schema-change-to-production |  |
-| .cursor/rules/sql-expert-review.mdc, pgls, "A predicate that exists to reach a PARTIAL index must be inline in the query" | new | database/repeat-a-partial-indexs-condition-in-the-query |  |
-| .cursor/skills/supabase-migration/SKILL.md, Migration Workflow; Migration Checklist | new | database/write-and-check-a-migration | also from davidshq/mac |
-| .cursor/commands/ccm.md, whole command | new | git/draft-a-commit-message-from-the-staged-changes | also from davidshq/obsidian-plugins-advanced |
+| .cursor/skills/supabase-migration/SKILL.md, 2. Write SQL in `supabase/migrations/`, "Every new `public` table"; SECURITY DEFINER RPCs, RPC checklist | new | postgres/grant-access-in-the-migration-itself |  |
+| .cursor/skills/production-cloud-promotion/SKILL.md, Phase 1 to Phase 4; Final checklist; .cursor/commands/backup.md, whole command | new | commands/promote-schema |  |
+| .cursor/rules/sql-expert-review.mdc, pgls, "A predicate that exists to reach a PARTIAL index must be inline in the query" | new | postgres/repeat-a-partial-indexs-condition-in-the-query |  |
+| .cursor/skills/supabase-migration/SKILL.md, Migration Workflow; Migration Checklist | new | skills/write-migration | also from davidshq/mac |
+| .cursor/commands/ccm.md, whole command | new | commands/commit-message | also from davidshq/obsidian-plugins-advanced |
 | .cursor/skills/production-cloud-promotion/SKILL.md, Auth URL changes on linked projects | new | safety/change-one-production-setting-not-the-whole-config |  |
-| .cursor/rules/manual-testing-timestamps.mdc, whole rule | new | testing/run-the-manual-scenarios-that-are-due | also from o19s/quepid |
+| .cursor/rules/manual-testing-timestamps.mdc, whole rule | new | commands/manual-test | also from o19s/quepid |
 | .cursor/rules/design-system.mdc, Traps lint does not catch, "hover-hidden actions stay visible" | new | web/actions-shown-on-hover-stay-visible-on-touch |  |
 | .cursor/rules/design-system.mdc, Traps lint does not catch, "user-resized panes reflow" | new | web/panes-respond-to-their-own-width |  |
 | .cursor/commands/review-code.md, whole command | merged | review/findings-first-by-severity | it cited the command already |
 | supabase-migration skill, policy templates, RLS helpers, DRY helper table, CLI version notes | skipped |  | helpers and versions of one project |
 | review-clients skill and command | skipped |  | one project's start scripts; the general part is in testing/offer-a-signed-in-view-of-the-change |
-| scratchpad-mockups skill | skipped |  | already a procedure: web/ui-mockups-as-dated-html-files |
+| scratchpad-mockups skill | skipped |  | already a procedure: skills/ui-mockups |
 | R methodology-agnostic-product; R react-19-event-types; R project-overview | skipped |  | one product's identity, one library's renamed types, facts about one environment |

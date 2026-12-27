@@ -1,4 +1,5 @@
 ---
+number: 196
 id: rails/partials-declare-their-locals
 title: Partials declare their locals
 kind: rule
@@ -36,6 +37,10 @@ raises an error, and an unknown one is rejected.
 The second bullet deliberately converts code the task did not need to touch. It is a standing
 exception to `writing/smallest-diff-no-churn` for this one migration. A project that adopts both
 should keep the exception as narrow as this one: one known migration, not general tidying.
+
+## Further reading
+
+- [Rails Guides, Action View](https://guides.rubyonrails.org/action_view_overview.html): the section on strict locals.
 
 ## Sources
 

@@ -1,0 +1,78 @@
+---
+number: 409
+id: typescript/no-parseint-on-input
+title: No parseInt on input
+kind: rule
+summary: Match the whole text against a number pattern before `Number()`; `parseInt` turns "250abc" into 250, and `Number("")` is 0.
+scope: stack
+applies_to: [javascript, typescript]
+tags: [validation, silent-failures]
+params: {}
+requires: []
+conflicts: []
+related:
+  - code/parse-numbers-strictly
+  - code/validate-at-the-boundary
+enforced_by: []
+status: draft
+---
+
+## Rule
+
+Do not convert numeric text from a user or another program with `parseInt` or `parseFloat`. Trim the
+text, match it against `/^-?\d+(\.\d+)?$/`, or `/^-?\d+$/` where a whole number is needed, and reject it
+if it does not match. Only then convert it with
+`Number()` and check the result with `Number.isFinite`, or `Number.isSafeInteger` for a whole number:
+`9007199254740993` otherwise becomes `9007199254740992` without an error.
+
+`Number()` alone is not enough: it reads empty or blank text as 0, and accepts `0x10` and `1e3`.
+
+## Why
+
+`parseInt` reads digits until it meets something else and discards the rest. A malformed value is
+then stored and used as if the user had entered it.
+
+## Seen in practice
+
+A codebase review found forms and API parameters that could save a value the user never meant,
+because the input was read with `parseInt`.
+
+## Notes
+
+Corrected in review (2026-12-23): the rule relied on `Number()` and rejected only the empty string, so
+that a value of spaces was saved as 0. The patterns are not in the source.
+
+Added in review (2026-12-23), not in the source: the check for whole numbers that are too large.
+
+The general rule, for any language, is `code/parse-numbers-strictly`. Moved there in review (2026-12-26):
+one helper for all input, the error that names the field, no silent default, and ids kept as text.
+
+## Further reading
+
+- [parseInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt):
+  ignores the first character that does not fit, and everything after it.
+- [Number.isSafeInteger](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isSafeInteger):
+  which whole numbers a JavaScript number can hold exactly.
+
+## Sources
+
+```yaml
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: docs/dev/CHAT_LESSONS_KB.md
+  locator: Settings - Strict numeric validation for user input
+  origin: unknown
+  backed_by: incident
+- repo: davidshq-contribute/app-store-scraper-ts
+  commit: 92a697bd1e84
+  path: .cursor/skills/typescript-conventions/SKILL.md
+  locator: Numbers from external data
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: docs/dev/CODE_STANDARDS.md
+  locator: User-Supplied Numeric Input
+  origin: unknown
+  backed_by: stated
+```

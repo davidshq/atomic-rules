@@ -1,4 +1,5 @@
 ---
+number: 401
 id: typescript/check-what-an-index-returns
 title: Check what an index returns
 kind: rule
@@ -10,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - typescript/no-non-null-assertions
+  - typescript/eslint-and-prettier
   - typescript/no-any-in-typescript
   - tooling/lint-ratchet-with-a-per-file-baseline
   - testing/never-weaken-a-check-to-make-it-pass
@@ -36,6 +37,18 @@ one of the few places where strict code still fails at run time with "undefined 
 
 In an existing codebase the option can report hundreds of places at once. Introduce it as a change
 of its own.
+
+## Further reading
+
+- [TSConfig, noUncheckedIndexedAccess](https://www.typescriptlang.org/tsconfig/noUncheckedIndexedAccess.html): what the option
+  adds to the type.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/typescript-patterns/SKILL.md#L45): "`noUncheckedIndexedAccess` makes array and record access
+  possibly-undefined ... If it produces too much noise, this is the pattern to add, not the flag to remove"
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/no-unchecked-indexed-access/references/rule.md#L3): "Enable noUncheckedIndexedAccess in tsconfig.json to
+  make array and object index access return T | undefined, forcing explicit null checks"
 
 ## Sources
 

@@ -1,4 +1,5 @@
 ---
+number: 177
 id: meta/share-rules-between-repos-from-one-source
 title: Share rules between repos from one source
 kind: pattern
@@ -49,6 +50,15 @@ the file says so and names the original.
 A link that leaves the repo is broken for anyone who clones only that repo, for CI, and on Windows
 without symlinks turned on. Where that matters, render copies that carry the source's version, and
 re-render to update; this library's `adopt-atoms` skill does that.
+
+## Further reading
+
+- [Memory](https://code.claude.com/docs/en/memory): Claude Code does not load rules linked from outside
+  the working folder until the user approves it.
+
+## In other rule sets
+
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
 
 ## Sources
 

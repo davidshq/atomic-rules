@@ -53,24 +53,24 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | CLAUDE.md, Mutation Testing, incremental | merged | testing/mutation-testing-runs-incrementally |  |
 | CLAUDE.md, Mutation Testing, local only | new | testing/mutation-testing-stays-out-of-ci | `personal`; conflicts with testing/mutation-score-floor-in-ci |
 | CLAUDE.md, Cursor rules mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
-| database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/keep-sql-static-and-bind-the-values |  |
+| database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/parameterized-queries |  |
 | eslint.config.js, restricted syntax | merged | tooling/encode-a-house-convention-as-a-lint-rule |  |
 | design-review | merged | review/role-played-review-panel | a panel for interface work |
 | documentation-maintenance | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
 | documentation-local | skipped |  | where one dashboard's patterns are documented |
 | error-handling-local | new | code/errors-keep-their-cause-and-are-never-swallowed | with mac-ai |
 | configuration | new | code/read-settings-through-one-module |  |
-| configuration, Adding New Configuration | new | docs/document-each-new-environment-variable |  |
+| configuration, Adding New Configuration | new | code/read-settings-through-one-module | first filed as an atom of its own, merged 2026-12-26 |
 | configuration, dependency injection | skipped |  | one codebase's design |
 | test.mdc, do not remove failing tests | merged | testing/never-weaken-a-check-to-make-it-pass |  |
 | test.mdc, one at a time | new | testing/fix-failing-tests-one-at-a-time |  |
-| test.mdc, tests before consolidating | merged | code/extract-on-the-second-copy |  |
+| test.mdc, tests before consolidating | merged | code/dry |  |
 | test.mdc, keep tests in sync | skipped |  | covered by testing/new-logic-ships-with-its-test |
 | testing-local, code-style-local, project-standards, engineering-principles | skipped |  | layout, commands and paths of one codebase |
 | CODE conventions in CONTRIBUTING.md | skipped |  | Conventional Commits and set-up steps, with no reason given |
-| command recurring-checks | new | meta/review-the-rules-and-dependencies-periodically | with mac-ai |
+| command recurring-checks | new | skills/review-rules | with mac-ai |
 | command recurring-checks, comment on alwaysApply | skipped |  | a quirk of one tool |
-| skill pragmatic-doc-review | new | review/rate-each-item-for-priority | with app-store-scraper-ts |
+| skill pragmatic-doc-review | new | commands/prioritize | with app-store-scraper-ts |
 | skill database-ops | skipped |  | scripts and folders of one codebase |
 | ci.yml, dependabot.yml | skipped |  | standard set-up |
 
@@ -83,10 +83,10 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | Double cast to validated coercion | new | typescript/no-any-in-typescript |  |
 | Auth validation before protected content | new | web/clear-stored-auth-on-sign-out | incident |
 | WCAG AA contrast and focus | merged | web/new-ui-meets-wcag-aa | incident |
-| Common Crawl 403; errors need statusCode | new | code/retries-are-bounded-and-only-for-transient-errors |  |
+| Common Crawl 403; errors need statusCode | new | code/retry-with-backoff |  |
 | fetch and res.json(); 302 embeds the login | new | web/check-a-response-before-parsing-it-as-json | incidents |
 | Native fetch | new | sourcing/check-maintenance-before-adding-a-dependency | prefer the platform's own API |
-| Strict numeric validation | new | code/parse-numbers-strictly | incident |
+| Strict numeric validation | new | code/parse-numbers-strictly, typescript/no-parseint-on-input | incident |
 | Reset singletons | new | testing/reset-module-singletons-between-tests | incident |
 | Never use the production catalog in tests | new | safety/name-the-production-database-even-when-it-is-local | the same rule as CLAUDE.md, not cited again |
 | Controller mocks; module relocation | new | testing/mocks-match-the-real-shape | incidents |
@@ -114,15 +114,15 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | docs/dev/DASHBOARD_AUTH.md, Session secret | new | code/refuse-to-start-with-a-default-secret |  |
 | docs/manual/DATA_QUARANTINE.md, First occurrence; Repeat occurrences | new | code/report-a-repeated-problem-once | also from davidshq/obsidian-plugins-advanced |
 | docs/manual/ONE_OFF_BACKFILLS.md, Clear ETL lock (`stats.etl_running`) | new | code/scheduled-runs-hold-a-lock | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
-| docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Signal handling (SIGINT / SIGTERM) | new | code/shut-down-cleanly-on-a-signal |  |
-| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 3. Adaptive throttling (batch fetchers); 4. Circuit breaker (batch fetchers) | new | code/stop-calling-a-service-that-keeps-failing |  |
+| docs/dev/STANDALONE_SCRIPT_LIFECYCLE.md, Signal handling (SIGINT / SIGTERM) | new | code/graceful-shutdown |  |
+| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 3. Adaptive throttling (batch fetchers); 4. Circuit breaker (batch fetchers) | new | code/circuit-breaker |  |
 | docs/dev/TESTING.md, Pragmatic Approach; Disabling Mutants | new | testing/fix-only-mutants-that-show-a-real-gap |  |
-| docs/dev/TESTING.md, Regression Guards | new | testing/performance-guards-use-medians-and-wide-limits |  |
+| docs/dev/TESTING.md, Regression Guards | new | testing/noisy-timings-report-exact-sizes-block | folded in from performance-guards-use-medians-and-wide-limits 2026-12-23 |
 | docs/dev/TESTING.md, Pragmatic Approach | new | testing/test-each-side-of-a-compound-condition |  |
-| docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/a-number-shows-where-it-comes-from |  |
+| docs/dev/CODE_STANDARDS.md, Magic Numbers | merged | code/no-magic-numbers |  |
 | docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 5. Per-endpoint isolation; Multi-process warning | merged | code/one-rate-budget-for-all-callers |  |
-| docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | code/parse-numbers-strictly |  |
-| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
+| docs/dev/CODE_STANDARDS.md, User-Supplied Numeric Input | merged | code/parse-numbers-strictly, typescript/no-parseint-on-input |  |
+| docs/dev/RATE_LIMIT_BEST_PRACTICES.md, 1. Treat 403 as rate limiting; 2. Exponential backoff with jitter | merged | code/retry-with-backoff |  |
 | CODE_STANDARDS.md, naming, imports, formatting, commit types, "Failed to" prefix | skipped |  | house style |
 | DB_FACADE.md; DEPENDENCY_INJECTION.md | skipped |  | the interface of one module; an injection container, which code/no-test-hooks-in-production-code argues against |
 | TESTING.md, set-up, mocks, factories, commands | skipped |  | how to use one test set-up |
@@ -134,6 +134,6 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/update-doc.mdc, whole command | new | docs/bring-a-document-up-to-date | also from davidshq/mac, davidshq/mac-ai |
-| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: meta/review-the-rules-and-dependencies-periodically, review/rate-each-item-for-priority |
+| .cursor/commands/update-doc.mdc, whole command | new | commands/update-doc | also from davidshq/mac, davidshq/mac-ai |
+| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: skills/review-rules, commands/prioritize |
 | database-ops skill | skipped |  | scripts and folders of one codebase |

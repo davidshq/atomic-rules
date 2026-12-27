@@ -1,4 +1,5 @@
 ---
+number: 486
 id: workflow/removing-a-user-facing-control-needs-a-yes
 title: Removing a user-facing control needs a yes and a callout
 kind: rule
@@ -37,6 +38,10 @@ spelled out because "control" otherwise reads as "button".
 An agent removed a control the user still wanted. The first fix, asking before removing, then failed
 silently: removals were mentioned only in docs or at the end of a summary, where nobody read them, so the
 callout half was added.
+
+## In other rule sets
+
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L29)
 
 ## Sources
 

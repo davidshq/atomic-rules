@@ -1,4 +1,5 @@
 ---
+number: 124
 id: docs/keep-a-monitor-for-worth-list
 title: Keep deferred bets with their flip criteria
 kind: rule

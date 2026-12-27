@@ -1,4 +1,5 @@
 ---
+number: 480
 id: workflow/mark-code-you-are-debugging
 title: Mark code you are debugging
 kind: rule

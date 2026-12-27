@@ -1,4 +1,5 @@
 ---
+number: 130
 id: docs/one-changelog-per-audience
 title: One changelog per audience
 kind: rule

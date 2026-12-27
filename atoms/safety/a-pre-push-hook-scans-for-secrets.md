@@ -1,4 +1,5 @@
 ---
+number: 222
 id: safety/a-pre-push-hook-scans-for-secrets
 title: A pre-push hook scans for secrets
 kind: guard
@@ -11,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - safety/no-secrets-get-committed
-  - safety/scan-the-diff-for-secrets-before-committing
+  - skills/scan-for-secrets
   - tooling/versioned-pre-commit-hook-installed-by-setup
   - testing/prove-a-new-check-can-fail
   - meta/guard-messages-say-what-to-do-instead
@@ -28,8 +29,9 @@ commits being pushed, and refuses the push if it finds something.
   reachable from it.
 - It fails closed: if the scanner is not installed, the push is refused, and the message says how to
   install it.
-- The one way around it is an environment variable set for that push, and the hook prints that the
-  scan was skipped.
+- To skip it on purpose, set an environment variable for that push; the hook then prints that the scan
+  was skipped. `git push --no-verify` skips it too, without a word, so add a scan on the server where
+  the host offers one, such as GitHub's push protection.
 - The scanner redacts what it finds, so that the secret does not end up in a log as well.
 - Setup points `core.hooksPath` at the versioned folder, because git does not turn such hooks on by
   itself.
@@ -49,6 +51,25 @@ is cheap. That nothing in the repo is supposed to be a secret is an expectation,
 The source chose push over commit because a tool commits there on the user's behalf, and a failing
 pre-commit hook would stop that tool halfway with files left staged. Where people make the commits,
 a pre-commit scan finds the secret earlier, and the two can be combined.
+
+Corrected in review (2026-12-23): the check called the variable the one way around the hook. Added in
+review, not in the source: the scan on the server.
+
+## Further reading
+
+- [git push](https://git-scm.com/docs/git-push): with `--no-verify`, the pre-push hook is bypassed
+  completely.
+- [GitHub Docs, push
+  protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection): blocks a push that
+  holds a secret before it reaches the repo.
+- [gitleaks](https://github.com/gitleaks/gitleaks): the scanner, and its `--redact` option.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/docs/security-guide.md#L422) (part)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/SECURITY.md#L58) (part)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/crew/docs/troubleshooting.md#L2818) (part)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/leaked-secrets/SKILL.md#L31) (part)
 
 ## Sources
 

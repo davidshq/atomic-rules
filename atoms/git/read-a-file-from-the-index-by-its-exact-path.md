@@ -1,4 +1,5 @@
 ---
+number: 152
 id: git/read-a-file-from-the-index-by-its-exact-path
 title: Read a stored file by its exact path
 kind: rule
@@ -10,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - code/pass-arguments-as-a-list-not-a-shell-string
+  - code/prevent-command-injection
 enforced_by: []
 status: draft
 ---
@@ -39,6 +40,11 @@ An editor extension met both cases in its own review feature.
 
 Both cases were run before this was written. `--literal-pathspecs` and the form for a commit were
 added in extraction.
+
+## Further reading
+
+- [gitrevisions](https://git-scm.com/docs/gitrevisions): what `:<n>:<path>` means, and that 0 is the default stage.
+- [gitglossary, pathspec](https://git-scm.com/docs/gitglossary): the special meaning of a leading colon.
 
 ## Sources
 

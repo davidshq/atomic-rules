@@ -1,4 +1,5 @@
 ---
+number: 468
 id: workflow/count-effort-in-agent-time
 title: Count effort in the agent's time, not a person's
 kind: rule
@@ -31,6 +32,12 @@ for. Say which of these applies, or recommend doing it.
 An agent's sense of effort comes from text written by people, for whom a refactor is a week. Carried
 over unchanged, it argues against work that would cost minutes, and the user gets advice calibrated to
 someone else's costs.
+
+## In other rule sets
+
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/CLAUDE.md#L400) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/tools/skill-validator.md#L282) (opposite): give no time estimates, because the speed of an agent
+  varies too much.
 
 ## Sources
 

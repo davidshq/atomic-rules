@@ -1,4 +1,5 @@
 ---
+number: 255
 id: sourcing/follow-the-rule-and-ask-when-it-is-in-the-way
 title: When a rule stands in the way, follow it and ask
 kind: rule

@@ -1,4 +1,5 @@
 ---
+number: 502
 id: writing/no-profanity
 title: No profanity
 kind: rule
@@ -12,7 +13,7 @@ conflicts: []
 related:
   - writing/smallest-diff-no-churn
 enforced_by: []
-status: draft
+status: reviewed
 ---
 
 ## Rule

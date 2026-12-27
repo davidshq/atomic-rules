@@ -1,4 +1,5 @@
 ---
+number: 221
 id: safety/a-hook-refusal-is-not-an-error-to-work-around
 title: A hook's refusal is not an error to work around
 kind: rule
@@ -32,6 +33,14 @@ A second source allows one sanctioned retry for a sandbox refusal: when connecti
 is denied, rerun the same command once with the execution tool's elevated permission. Do not reach for
 another container or route. If that also fails, report the blocker and continue only with checks that
 do not need it.
+
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/skills/attack-surface-analysis/SKILL.md#L53)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-work/references/execution-strategy.md#L49)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.github/prompts/build-fix.prompt.md#L45) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/AGENTS.md#L10) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/execute-plan.md#L258) (part)
 
 ## Sources
 

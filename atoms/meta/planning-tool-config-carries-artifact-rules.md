@@ -1,4 +1,5 @@
 ---
+number: 173
 id: meta/planning-tool-config-carries-artifact-rules
 title: The planning tool's config carries the rules for its artifacts
 kind: pattern
@@ -47,6 +48,10 @@ behavior a user or operator can observe. A design names the existing files it fo
 renames and moves for approval. Tasks include tests for each layer, updates to manual test scenarios
 and configuration examples, a final task listing the exact test and lint commands, and nothing about
 staging, committing or merging.
+
+## In other rule sets
+
+- [Fission-AI/OpenSpec](../../research/77699--Fission-AI--OpenSpec--2026-12-23.md)
 
 ## Sources
 

@@ -1,4 +1,5 @@
 ---
+number: 245
 id: safety/scan-release-artifacts-before-publishing
 title: Scan release artifacts before publishing them
 kind: rule
@@ -27,6 +28,15 @@ and the candidate is built again.
 A build embeds things the source does not show: the build machine's paths in debug information,
 bundled third-party files with their own licenses. The only way to see what will be published is to
 look at the files that will be published.
+
+## Further reading
+
+- [Reproducible Builds, build path](https://reproducible-builds.org/docs/build-path/): most compilers
+  write the path of the source into the debug information, and some flags prevent it.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/releases/2.0.0-rc.1/publication-readiness.md#L134) (part)
 
 ## Sources
 

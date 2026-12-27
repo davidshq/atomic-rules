@@ -1,4 +1,5 @@
 ---
+number: 217
 id: review/role-played-review-panel
 title: A named panel of reviewers, role-played inline
 kind: rule
@@ -43,6 +44,10 @@ accessibility and usability.
 
 Another source has the panel write one document with only its conclusions, not the voices. Its roles
 are a network engineer, a software architect, a tester, a platform expert and a senior engineer.
+
+## In other rule sets
+
+- [garrytan/gstack](../../research/145557--garrytan--gstack--2026-12-23.md)
 
 ## Sources
 

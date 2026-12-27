@@ -1,4 +1,5 @@
 ---
+number: 118
 id: docs/describe-the-present-not-the-history
 title: A document describes things as they are now
 kind: rule
@@ -37,6 +38,19 @@ must replay the whole sequence to learn the present state, and the next agent co
 
 A dozen design studies were brought up to date by adding "since then" and "as of <date>" notes through
 the prose, instead of correcting the prose and archiving what was done.
+
+## Further reading
+
+- [Timeless documentation](https://developers.google.com/style/timeless-documentation): avoid words that
+  tie a text to a point in time.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/references/definition-of-done.md#L45)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-toolsmith/shapes/memory-agent/assets/HOW-I-REMEMBER-template.md#L44)
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/templates/commands/clarify.md#L195) (part)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/ea/SKILL.md#L47) (opposite): in an assistant's notes, add a new dated claim and mark the old
+  one superseded.
 
 ## Sources
 

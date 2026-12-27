@@ -1,4 +1,5 @@
 ---
+number: 507
 id: writing/write-plainly-and-specifically
 title: Write plainly and specifically
 kind: rule
@@ -35,6 +36,23 @@ This covers new text: documents, comments, commit messages and replies.
 
 Dense documents breed dense documents: each session copies the style it reads. The rule asks for
 specifics so that plain writing does not turn vague; clarity and precision go together.
+
+## Further reading
+
+- [Writing for a global audience](https://developers.google.com/style/translation): simple words and short
+  sentences.
+- [Top 10 tips](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice): lead with what
+  matters most.
+
+## In other rule sets
+
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/agents/finding-explainer.md#L23)
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L2528)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/_STYLE_GUIDE.md#L13)
+- [JuliusBrussee/caveman](../../research/128438--JuliusBrussee--caveman--2026-12-23.md)
+- [Leonxlnx/taste-skill](../../research/132901--Leonxlnx--taste-skill--2026-12-23.md)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/perfect-docs/style.md#L3)
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/plain-language/references/rule.md#L47) (part)
 
 ## Sources
 

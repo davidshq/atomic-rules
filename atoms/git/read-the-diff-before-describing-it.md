@@ -1,14 +1,14 @@
 ---
+number: 153
 id: git/read-the-diff-before-describing-it
 title: Read the diff before describing it
 kind: rule
-summary: Write a commit message or a review from the diff's content, never from file names, a diffstat or recent commit titles.
+summary: Check what is staged in the same turn, and write a commit message or a review from the diff itself, never from file names, a diffstat or memory.
 scope: universal
 applies_to: []
-tags: [commit-messages, review]
+tags: [commit-messages, review, staging]
 params: {}
-requires:
-  - git/check-the-index-each-turn
+requires: []
 conflicts: []
 related:
   - writing/commit-messages-say-what-and-why
@@ -18,12 +18,16 @@ status: draft
 
 ## Rule
 
+Before a commit message, a review of the staged changes, or any statement about what is staged, run
+`git status --short` and `git diff --cached --stat` in that same turn. Never rely on an earlier listing,
+a snapshot from the start of the session, or your memory of it.
+
 Before writing a commit message or reviewing staged changes, read the diff itself: `git diff --cached`,
 in pieces if it is long. A diffstat lists files and line counts only. If the diff is too long to read
 in full, say which parts you read and which you did not.
 
-Include staged renames and deletions. Do not infer what the commit holds from the task you just
-finished or from changes that are not staged: the staged patch is what gets committed.
+Include staged renames and deletions. Do not infer what the commit holds from recent commit titles,
+from the task you just finished or from changes that are not staged: the staged patch is what gets committed.
 
 A commit message describes the staged changes only. If nothing is staged, say so instead of inventing
 a message.
@@ -31,12 +35,31 @@ a message.
 ## Why
 
 A message written from file names says "update specs". The diff says which behaviors changed, and that
-is what a reader of the log needs.
+is what a reader of the log needs. The user may commit, stage or unstage between turns, so what was staged
+five minutes ago may not be what is staged now.
 
 ## Seen in practice
 
 A message for eight staged spec files was written from the diffstat alone and came out vague. The diff
 held a list of specific measured behaviors.
+
+## Notes
+
+Merged in review (2026-12-26): `git/check-the-index-each-turn` was folded into this
+atom.
+
+## Further reading
+
+- [Google, writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html): a description says what is changed and
+  why, for readers who will not read the code.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/commit-reviewer.md#L52)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L17)
+- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
+- [simonwillison/agentic-engineering-patterns](../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L93) (part)
 
 ## Sources
 
@@ -60,4 +83,11 @@ held a list of specific measured behaviors.
   locator: steps 1 and 2
   origin: unknown
   backed_by: stated
+- repo: davidshq/qb64rust
+  commit: 4511b75e40a1
+  path: docs/rules/git.md
+  locator: rule 13, first three bullets
+  origin: user
+  backed_by: stated
+  date: 2026-11-09
 ```

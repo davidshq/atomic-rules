@@ -1,4 +1,5 @@
 ---
+number: 128
 id: docs/log-each-session-as-it-happens
 title: Log each session as it happens
 kind: rule

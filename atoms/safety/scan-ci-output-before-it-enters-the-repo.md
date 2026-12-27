@@ -1,4 +1,5 @@
 ---
+number: 244
 id: safety/scan-ci-output-before-it-enters-the-repo
 title: Scan files from CI before they enter the repo
 kind: guard

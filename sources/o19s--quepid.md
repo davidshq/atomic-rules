@@ -105,7 +105,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Code Style, checklist opening ("do not reformat older lines") | merged | writing/smallest-diff-no-churn | |
 | A, Execution, "Complete requested batches" | new | workflow/finish-the-batch-not-a-slice | |
 | A, Execution, "Do not stage or unstage…" | merged | git/user-owns-the-index | adds cherry-pick/merge approval and the merge-tree incident |
-| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-before-describing-it, git/check-the-index-each-turn | |
+| A, Execution, "Commit messages must describe the staged patch" | merged | git/read-the-diff-before-describing-it | |
 | A, Execution, last bullet; Code reviews, first paragraph | merged | workflow/no-subagents-without-permission | milder variant recorded |
 | A, Execution, Docker run first bullet; Docker, exec/run bullets | new | tooling/run-commands-in-the-existing-dev-container | `stack: docker` |
 | A, Execution, start/stop bullets; Docker, "Check before starting"; branch-ui-diff steps 1, 7 | new | workflow/leave-the-dev-server-running | |
@@ -121,7 +121,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Backend (versions, Solr JSONP, Turbo) | skipped | | project facts |
 | A, JavaScript, Node 26 everywhere | new | tooling/one-runtime-version-everywhere | |
 | A, JavaScript, yarn not npm | new | tooling/use-the-projects-package-manager | user, incident |
-| A, JavaScript, last caller | new | code/delete-what-loses-its-last-caller | |
+| A, JavaScript, last caller | new | code/no-dead-code | |
 | A, Tests, run and lint commands (several) | skipped | | project commands |
 | A, Tests, missing native dependency | new | testing/reinstall-locked-dependencies-before-reporting-a-blocker | related to, and in tension with, testing/environment-failure-is-not-a-product-failure |
 | JT PR policy; stryker.config.mjs header | new | testing/new-logic-ships-with-its-test | the Stryker comment cites the policy as "CLAUDE.md § Tests", which no longer holds it |
@@ -143,7 +143,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | manual-testing skill, the AngularJS source commit | skipped | | project history |
 | A, Documentation, docs folder, data model and structure pointers | skipped | | project layout |
 | A, Documentation, backlog items rated P I C | skipped | | project's backlog format |
-| A, Documentation, remove done entries | merged | docs/todo-files-hold-only-open-work | |
+| A, Documentation, remove done entries | merged | docs/completed-work-moves-to-the-archive | |
 | A, Documentation, archive plans after acceptance criteria | merged | docs/completed-work-moves-to-the-archive | |
 | A, Documentation, NOT-DOING; openspec rules.proposal | new | docs/keep-a-not-doing-list | |
 | A, Documentation, "State the rule, not the incident" | new | meta/state-the-rule-not-the-incident | `personal`; conflicts with meta/a-rule-carries-its-incident |
@@ -157,7 +157,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Code Style, importmap paths, Vitest stubs, RuboCop options | skipped | | project tooling |
 | A, Bootstrap 5 on core, root font size and layer bleed | skipped | | project CSS; kept as the incident in web/check-rendered-visibility-not-presence |
 | A, Bootstrap 5 on core, "Verify visually" | new | web/check-rendered-visibility-not-presence | |
-| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/e2e-asserts-real-visibility | guard; specs cite "CLAUDE.md trap #5", now stale |
+| test/playwright/core_smoke.spec.ts, core_pages.spec.ts; DG popover_visibility | new | web/check-rendered-visibility-not-presence | first filed as a guard of its own, merged 2026-12-26; specs cite "CLAUDE.md trap #5", now stale |
 | A, UI changes, Playwright MCP isolation and browser_close; branch-ui-diff browser concurrency | new | tooling/one-isolated-browser-per-agent-session | |
 | A, UI changes, "prove the behavior with Playwright MCP screenshots" | new | testing/prove-ui-changes-with-screenshots | |
 | screenshot_review, "Capturing a screenshot is not verifying it"; A, PR screenshots; gallery | new | testing/look-at-every-screenshot-you-cite | |
@@ -166,7 +166,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, UI changes, visual suite and capture history | skipped | | project procedure |
 | A, UI changes, deferred Playwright tools | new | tooling/search-deferred-tools-before-calling-one-missing | |
 | A, UI changes, sandbox login | skipped | | project fixture; credentials not copied |
-| A, Screenshots in pull requests; screenshot_review branch comparison | new | review/pr-screenshots-for-visible-changes | procedure |
+| A, Screenshots in pull requests; screenshot_review branch comparison | new | skills/pr-screenshots | procedure |
 | A, Code reviews, perspectives | merged | review/role-played-review-panel | |
 | A, Code reviews, report format | new | review/findings-first-by-severity | |
 | branch-ui-diff, two instances vs flipping files; gallery separate worktree | new | testing/compare-versions-side-by-side-not-in-place | |
@@ -181,9 +181,9 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | styleguide §4 | new | rails/permitted-params-live-in-controllers | |
 | styleguide §5 | skipped | | generic "share code"; too general to act on |
 | styleguide §6 | new | code/one-word-per-concept | |
-| styleguide §7 | new | code/one-constant-for-values-two-layers-share | |
+| styleguide §7 | new | code/single-source-for-shared-values | |
 | styleguide §8 | skipped | | taste, linter territory |
-| styleguide §9, bullets 1-2 | new | code/written-to-be-read-once | |
+| styleguide §9, bullets 1-2 | new | code/kiss | |
 | styleguide §9, `PR:` comments | new | code/mark-review-only-comments | |
 | styleguide preamble; openspec rules.design | split | code/follow-an-existing-pattern-and-name-it, meta/each-style-rule-names-an-example | split in review |
 | openspec/config.yaml | merged | meta/planning-tool-config-carries-artifact-rules | variants listed |
@@ -235,7 +235,7 @@ Where this table and an earlier one disagree about a passage, this one holds. Th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .agents/skills/branch-ui-diff/SKILL.md, Steps | new | testing/compare-a-branch-with-its-base-on-screen |  |
-| .agents/skills/manual-testing/SKILL.md, whole skill | new | testing/run-the-manual-scenarios-that-are-due | also from davidshq/tasks-api |
+| .agents/skills/branch-ui-diff/SKILL.md, Steps | new | commands/compare-ui |  |
+| .agents/skills/manual-testing/SKILL.md, whole skill | new | commands/manual-test | also from davidshq/tasks-api |
 | review-chat command | skipped |  | a pointer to AGENTS.md |
 | branch-ui-diff, concurrency guardrail, mtime comparison | skipped |  | covered by the atoms the first pass took from it |

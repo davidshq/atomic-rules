@@ -1,4 +1,5 @@
 ---
+number: 195
 id: python/run-python-in-the-projects-environment
 title: Run Python in the project's environment
 kind: rule
@@ -35,6 +36,18 @@ project never declared. The second is worse: it works on this machine only.
 ## Variants
 
 The source uses `uv` and rules out `pyenv`.
+
+## Further reading
+
+- [Python Packaging User Guide, pip and virtual
+  environments](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/):
+  recommends a virtual environment whenever third-party packages are used.
+- [uv, managing dependencies](https://docs.astral.sh/uv/concepts/projects/dependencies/): `uv add` writes
+  the dependency to `pyproject.toml`.
+
+## In other rule sets
+
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
 
 ## Sources
 

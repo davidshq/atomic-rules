@@ -1,4 +1,5 @@
 ---
+number: 149
 id: git/new-branch-tracks-itself
 title: A new branch tracks itself, never the main branch
 kind: rule
@@ -29,6 +30,12 @@ work straight to main.
 ## Notes
 
 Added in review (2026-12-21), not in the source: the Why; the source gives no reason.
+
+## Further reading
+
+- [git switch](https://git-scm.com/docs/git-switch): `--no-track`.
+- [git config](https://git-scm.com/docs/git-config): `push.default`, and `push.autoSetupRemote`, which sets the upstream on the
+  first push.
 
 ## Sources
 

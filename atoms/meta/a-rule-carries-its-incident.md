@@ -1,4 +1,5 @@
 ---
+number: 159
 id: meta/a-rule-carries-its-incident
 title: A rule carries the incident that prompted it
 kind: pattern
@@ -29,6 +30,13 @@ specifics (the run took 24 minutes, the step only moved code). A rule with no in
 A bare rule is followed to the letter and misapplied at its edges. The incident shows what the rule is
 for, so that an agent can tell a case the rule was written for from one that only looks alike. It also
 lets the user retire a rule once its cause is gone.
+
+## In other rule sets
+
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/prompt-audit.md#L229) (opposite): the rule stands alone, and the incident goes in the commit
+  message.
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/write-skill/SKILL.md#L92) (opposite): the rule stands alone, and the incident goes in the commit
+  message.
 
 ## Sources
 

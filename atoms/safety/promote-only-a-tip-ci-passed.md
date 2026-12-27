@@ -1,4 +1,5 @@
 ---
+number: 241
 id: safety/promote-only-a-tip-ci-passed
 title: Promote only a commit that CI passed
 kind: rule
@@ -10,8 +11,8 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - database/classify-each-migration-before-promoting
-  - safety/verify-the-backup-on-disk-before-a-production-change
+  - commands/promote-schema
+  - skills/verify-backup
 enforced_by:
   - safety/deploy-only-the-commit-ci-passed
 status: draft
@@ -30,6 +31,10 @@ status: draft
 Where CI runs only on pull requests and the main branch, a long-lived working branch can reach a
 production push with no CI result on the commit that will touch production. The rule closes that gap
 without making CI run on every branch push.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/github-ops/references/ecc-release-checklist.md#L108)
 
 ## Sources
 

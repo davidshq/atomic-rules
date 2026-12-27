@@ -1,4 +1,5 @@
 ---
+number: 237
 id: safety/no-secrets-get-committed
 title: Scan for secrets before finishing or committing
 kind: rule
@@ -8,7 +9,7 @@ applies_to: []
 tags: [secrets, git, security]
 params: {}
 requires:
-  - safety/scan-the-diff-for-secrets-before-committing
+  - skills/scan-for-secrets
 conflicts: []
 related:
   - safety/nothing-private-in-the-repo
@@ -21,7 +22,7 @@ status: draft
 
 Never stage or commit a secret, even when asked to commit everything. Before you finish a change, and
 again when the user asks for a commit or a pull request, use the skill
-`scan-the-diff-for-secrets-before-committing`.
+`scan-for-secrets`.
 
 ## Why
 
@@ -30,10 +31,23 @@ seconds, but only helps if it runs before the commit.
 
 ## Notes
 
-The rule says when to scan, and `safety/scan-the-diff-for-secrets-before-committing` holds the steps, so
+The rule says when to scan, and `skills/scan-for-secrets` holds the steps, so
 that only the rule takes up context in every session.
 
 Added in review (2026-12-22), not in the source: the split into a rule and a procedure, and the Why.
+
+## Further reading
+
+- [GitHub Docs, removing sensitive
+  data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository):
+  if the data is a secret, first revoke or rotate it. Once that is done, rewriting the history
+  is generally not needed.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/SKILL.md#L129)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/map-codebase.md#L342)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/document-generate/SKILL.md#L448) (part)
 
 ## Sources
 

@@ -1,4 +1,5 @@
 ---
+number: 126
 id: docs/keep-needed-work-apart-from-ideas
 title: Keep needed work apart from ideas
 kind: rule
@@ -12,7 +13,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - docs/todo-files-hold-only-open-work
+  - docs/completed-work-moves-to-the-archive
   - docs/keep-a-monitor-for-worth-list
   - docs/keep-a-not-doing-list
 enforced_by: []

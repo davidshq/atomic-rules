@@ -1,4 +1,5 @@
 ---
+number: 163
 id: meta/enforce-a-rule-that-text-did-not-hold
 title: Enforce by a check what a program can check
 kind: pattern
@@ -67,6 +68,20 @@ A check is code: a second source's first security-hygiene regex shipped unable t
 was written for, because it had never rejected anything.
 
 Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was folded into this atom.
+
+## Further reading
+
+- [Hooks guide](https://code.claude.com/docs/en/hooks-guide): a hook always runs, rather than relying on
+  the model to choose to.
+
+## In other rule sets
+
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-project-context/references/best-practices.md#L33)
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md#L18)
+- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md)
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/retro.md#L29)
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
+- [shanraisshan/claude-code-best-practice](../../research/75431--shanraisshan--claude-code-best-practice--2026-12-23.md)
 
 ## Sources
 

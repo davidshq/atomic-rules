@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Other people's repos compared in research/, cloned for searching
+/research/repos/

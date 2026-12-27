@@ -9,8 +9,14 @@ behind it and the repository it was found in. Most come from real agent setups, 
 failure that prompted them. You pick the atoms you want, and they are rendered into a rules file your
 agents read.
 
-Browse the rules in [INDEX.md](INDEX.md), by domain: git, testing, code, review, safety, workflow,
-writing, docs, sourcing, tooling, meta (how rules are kept), and a few stacks.
+New here? [START-HERE.md](START-HERE.md) is a short list of the atoms to look at first.
+
+Beside the rules there are [commands](commands/), which you start by name, such as `/prep-for-commit`, and
+[skills](skills/), which the agent starts itself when their occasion comes up.
+
+Browse them all in [INDEX.md](INDEX.md): commands and skills first, then the rules by domain: git, testing, code, review, safety, workflow,
+writing, docs, sourcing, tooling, meta (how rules are kept), and a few stacks. Its last section lists
+the atoms by stack.
 
 ## What an atom looks like
 
@@ -34,10 +40,11 @@ The index is where the user reviews work and decides what goes into a commit. ..
 ... the repo, commit and file it came from ...
 ```
 
-- **kind**: `rule` (always in mind), `procedure` (steps for one occasion), `pattern` (how rules files
-  are arranged), or `guard` (a hook or check that enforces a rule).
-- **scope**: `universal`, `stack` (needs a certain language or tool), or `personal` (a matter of
-  taste; adopt it only if it is yours).
+- **kind**: `rule` (always in mind), `command` (steps only you start), `skill` (steps the agent starts
+  itself), `pattern` (how rules files are arranged), or `guard` (a hook or check that enforces a rule).
+- **scope**: `universal`, `stack` (needs a certain language, tool or kind of project), `personal`
+  (a matter of taste; adopt it only if it is yours), or `repo` (rests on a design decision of one repo;
+  listed apart in the index).
 - **status**: `draft` until the library's owner has reviewed it. All atoms are currently drafts,
   and a rendered rules file marks each one.
 
@@ -54,7 +61,11 @@ The full format is in
    atoms:
      - git/user-owns-the-index
      - review/ask-for-premises-before-judging
-     - id: meta/one-skills-folder-for-every-tool   # an atom with placeholders
+     - skills/verify-backup
+     - id: commands/prep-for-commit                # an atom with placeholders
+       params:
+         changelog: CHANGELOG.md
+     - id: meta/one-skills-folder-for-every-tool
        params:
          skills_dir: .agents/skills
    ```
@@ -68,8 +79,9 @@ The full format is in
 
 The agent checks the list (missing atoms, unfilled placeholders, required or conflicting atoms) and
 writes each rule to a file of its own under `.agents/atoms/`, listed in `.agents/atoms.md`.
-Each `procedure` becomes a skill of its own in
-`.agents/skills/`, so that its steps load only when they are needed. The agent
+Each command and each skill gets a folder of its own in
+`.agents/skills/`, so that its steps load only when they are needed. A command is marked so that the
+agent cannot start it (`disable-model-invocation: true`). The agent
 then points your `AGENTS.md` at `.agents/atoms.md`, with an `@` import for Claude Code and a sentence
 for every other agent. It leaves the changes unstaged for you to review.
 
@@ -96,10 +108,14 @@ request: it covers what makes a good atom, and the licensing terms a contributio
 ## Layout
 
 ```
-atoms/<domain>/<slug>.md    the atoms
+atoms/<domain>/<slug>.md    the atoms; long domains have group folders in between
+commands/<slug>.md          steps you start by name, as slash commands
+skills/<slug>.md            steps the agent starts itself
 sources/<owner>--<repo>.md  one report per repository read
+START-HERE.md               short list of the atoms to look at first, kept by hand
 INDEX.md                    generated list of atoms
-.agents/skills/             the skills, shared by every agent (.claude/skills links here)
+DELETED.md                  why each deleted atom was deleted
+.agents/skills/             the skills this repo itself uses, shared by every agent (.claude/skills links here)
 AGENTS.md                   instructions for agents working on this library
 ```
 
@@ -109,7 +125,7 @@ On Windows, enable Git symlinks before cloning; see the Windows setup in [AGENTS
 
 - **Software** is licensed under [MIT](LICENSE-MIT): source code in any language, such as the
   skills' scripts and any code files kept beside an atom (`atoms/**/*.files/`).
-- **Everything else** is licensed under [CC BY 4.0](LICENSE): the atoms, source reports, skills'
+- **Everything else** is licensed under [CC BY 4.0](LICENSE): the atoms, commands and skills, source reports, skills'
   instructions and documentation, including code examples inside them. You may copy and adapt it,
   including into your own rules files, with attribution. A rendered `.agents/atoms.md` carries that
   attribution in its header, for itself and the files in `.agents/atoms/`, and a rendered skill at its end.

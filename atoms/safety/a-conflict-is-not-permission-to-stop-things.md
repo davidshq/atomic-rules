@@ -1,6 +1,7 @@
 ---
+number: 220
 id: safety/a-conflict-is-not-permission-to-stop-things
-title: A conflict is not permission to stop things
+title: A taken port is not permission to stop things
 kind: rule
 summary: When a port is taken or several servers are running, find out exactly what holds it and report it; do not stop, retry or start another instance.
 scope: universal
@@ -31,6 +32,13 @@ expected one:
 What holds the port is usually the user's own server or another session's. Killing it to free the
 port, or quietly starting a second app elsewhere, solves the agent's problem by creating one for
 someone else.
+
+## In other rule sets
+
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-polish/references/run.md#L53)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-preview-a-frontend.md#L30) (part)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/architecture.md#L118) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/references/checkpoints.md#L468) (opposite): kill the stale process on the port, or use another port.
 
 ## Sources
 

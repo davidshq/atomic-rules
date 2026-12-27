@@ -1,4 +1,5 @@
 ---
+number: 470
 id: workflow/dont-change-dev-tooling-to-fit-agent-mistakes
 title: Do not change the dev tooling to fit the agent's mistakes
 kind: rule

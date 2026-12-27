@@ -1,4 +1,5 @@
 ---
+number: 115
 id: docs/changelog-entry-ships-with-the-change
 title: The changelog entry ships with the change
 kind: rule
@@ -12,7 +13,7 @@ conflicts: []
 related:
   - docs/dev-log-only-what-changes-a-later-decision
   - docs/code-change-updates-its-docs-in-the-same-change
-  - docs/one-home-per-kind-of-information
+  - docs/single-source-of-truth
   - docs/one-changelog-per-audience
   - meta/place-each-convention-by-when-it-must-fire
 enforced_by: []
@@ -43,6 +44,20 @@ the changelog of the one whose files changed.
 
 Load this rule always, not only for changelog paths: its trigger is an action, not a file. In the source,
 scoped to paths, a code-only commit never loaded it.
+
+## Further reading
+
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): a changelog is for people. It disagrees on
+  append-only: improving old entries is fine.
+
+## In other rule sets
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md#L316)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docker/context-profiles/complex-eval/cases3/production-ready/files/docs/production-bar.md#L21)
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/CLAUDE.md#L385)
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/AGENTS.MD#L23)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/pr.md#L12) (opposite): pull requests must leave the changelog alone; the maintainer
+  adds the entry when merging.
 
 ## Sources
 

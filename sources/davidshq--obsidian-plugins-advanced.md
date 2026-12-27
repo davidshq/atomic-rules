@@ -41,7 +41,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursorrules, sixth bullet | merged | code/no-new-uses-of-deprecated-apis |  |
 | .cursorrules, fourth and fifth bullets | merged | docs/keep-a-lessons-file |  |
 | .cursor/commands/commit-message.md, first line | merged | git/commit-only-on-an-explicit-request |  |
-| .cursor/commands/review-code.md, whole command | merged | review/review-the-sessions-own-changes |  |
+| .cursor/commands/review-code.md, whole command | merged | commands/review-changes |  |
 | .cursorrules, first bullet | merged | writing/use-todays-date-from-the-system |  |
 | .cursorrules, keep dependencies current; follow best practices | skipped | | too general to act on |
 | .cursorrules, lint, format, add tests on critical paths | skipped | | covered by existing atoms |
@@ -52,7 +52,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/DEVELOPMENT.md, Event Registration Best Practices; Interval Registration | new | code/release-what-you-register |  |
 | docs/DEVELOPMENT.md, AbortController for Async Cancellation | new | web/cancel-the-request-that-was-overtaken |  |
-| docs/DEVELOPMENT.md, XSS Prevention | new | web/never-put-untrusted-text-into-html | also from davidshq/chatgpt-better, davidshq/tasks-api |
+| docs/DEVELOPMENT.md, XSS Prevention | new | web/prevent-xss | also from davidshq/chatgpt-better, davidshq/tasks-api |
 | docs/css-styling-best-practices.md, Core Principles; Naming Conventions | new | web/plugins-use-the-hosts-style-variables |  |
 | docs/DEVELOPMENT.md, setup, manifest, build configuration, settings tab | skipped | | facts about one platform |
 | docs/e2e-testing-electron-apps.md | skipped | | tool reference |
@@ -61,15 +61,15 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/adr/0002-caching-strategy.md, ETag Implementation | new | code/ask-whether-it-changed-before-downloading |  |
-| docs/adr/0007-error-handling-and-rate-limiting.md, Error Caching | new | code/cache-a-failed-lookup-briefly |  |
+| docs/adr/0002-caching-strategy.md, ETag Implementation | new | code/conditional-requests |  |
+| docs/adr/0007-error-handling-and-rate-limiting.md, Error Caching | skipped |  | atom deleted in review by the owner, 2026-12-23 |
 | docs/adr/0007-error-handling-and-rate-limiting.md, User Feedback | new | code/report-a-repeated-problem-once | also from davidshq/mac-store-crawler |
 | docs/adr/0007-error-handling-and-rate-limiting.md, Graceful Degradation; docs/adr/0002-caching-strategy.md, Decision | new | code/serve-the-last-good-copy-and-say-so |  |
 | docs/adr/0004-testing-strategy.md, Mocking Strategy | new | testing/mock-only-the-part-you-replace |  |
 | docs/adr/0005-accessibility-implementation.md, Semantic HTML | new | web/native-elements-before-aria | also from davidshq/mac |
 | docs/adr/0005-accessibility-implementation.md, Screen Reader Support | new | web/status-messages-are-announced | also from davidshq/mac |
 | docs/adr/0006-configuration-management.md, Decision | merged | code/read-settings-through-one-module |  |
-| docs/adr/0007-error-handling-and-rate-limiting.md, Retry Logic | merged | code/retries-are-bounded-and-only-for-transient-errors |  |
+| docs/adr/0007-error-handling-and-rate-limiting.md, Retry Logic | merged | code/retry-with-backoff |  |
 | docs/adr/0005-accessibility-implementation.md, Keyboard Navigation; Focus Indicators | merged | web/new-ui-meets-wcag-aa |  |
 | docs/adr, 0001 and 0003, services and views | skipped |  | architecture of one plugin |
 | docs/plugin-development.md; tests/README.md | skipped |  | facts about one platform; how to run the tests |
@@ -80,6 +80,6 @@ Where this table and an earlier one disagree about a passage, this one holds.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| .cursor/commands/commit-message.md, first line | new | git/draft-a-commit-message-from-the-staged-changes | also from davidshq/tasks-api |
-| .cursor/commands/commit-message.md, second line | new | git/prepare-the-staged-changes-for-a-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, o19s/hello-ltr |
+| .cursor/commands/commit-message.md, first line | new | commands/commit-message | also from davidshq/tasks-api |
+| .cursor/commands/commit-message.md, second line | new | commands/prep-for-commit | also from Eccentric-Quality-Solutions/udm-vpn-monitor, o19s/hello-ltr |
 | review-code command | skipped |  | covered by the review atoms, which already cite it |

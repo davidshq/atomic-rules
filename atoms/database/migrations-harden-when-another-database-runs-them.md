@@ -1,4 +1,5 @@
 ---
+number: 106
 id: database/migrations-harden-when-another-database-runs-them
 title: A migration hardens once another database has run it
 kind: rule
@@ -42,6 +43,18 @@ read too loosely, it invites editing files others have run. Naming the hardening
 
 Added in review (2026-12-21), not in the source: the limit on comment-only edits for tools that
 checksum applied files.
+
+## Further reading
+
+- [Flyway, versioned
+  migrations](https://documentation.red-gate.com/flyway/flyway-concepts/migrations/versioned-migrations):
+  do not change a migration once it has been applied to a permanent downstream environment.
+- [Rails Guides, migrations](https://guides.rubyonrails.org/active_record_migrations.html): editing a
+  migration that is already committed is not a good idea in general.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md#L26)
 
 ## Sources
 

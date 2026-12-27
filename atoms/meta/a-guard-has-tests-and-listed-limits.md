@@ -1,4 +1,5 @@
 ---
+number: 158
 id: meta/a-guard-has-tests-and-listed-limits
 title: A guard has tests and a list of what it misses
 kind: pattern

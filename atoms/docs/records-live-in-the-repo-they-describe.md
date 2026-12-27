@@ -1,4 +1,5 @@
 ---
+number: 132
 id: docs/records-live-in-the-repo-they-describe
 title: Records live in the repo they describe
 kind: rule
@@ -25,6 +26,10 @@ case, a lesson) goes in A.
 
 Someone who opens B later looks in B. Records kept in the repo where the agent happened to be sitting
 are found by nobody, and they fill that repo with another project's history.
+
+## In other rule sets
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/docs/HERMES-OPENCLAW-MIGRATION.md#L49) (part)
 
 ## Sources
 
