@@ -76,6 +76,9 @@ section "From one repo" only when they name one of those repos or say that their
 Ask which atoms to adopt, and write the manifest from their answer, with `library` set to the URL above
 and no `ref`.
 
+If the repo already has rules, commands or skills of its own, follow "A repo that already has rules" below
+as well.
+
 ### 2. Fetch the library
 
 Clone `library` into a new, empty scratch folder. If the manifest has a `ref`, check it out:
@@ -278,3 +281,27 @@ Show the diff of `.agents/atoms.md`, `.agents/atoms/` and the rendered skills, a
 - the files changed, left unstaged.
 
 Delete the scratch clone.
+
+## A repo that already has rules
+
+Here atoms replace rules that people already rely on, so nothing may get lost on the way. Do 1 to 3 before
+the manifest is written, and the rest before the report.
+
+1. **Confirm the checkout and the branch.** Look for other checkouts of the repo and for branches newer than
+   the default one. Ask the user which to work on if there is any doubt.
+2. **Account for every old rule.** List each rule, command and skill in the repo with what becomes of it:
+   replaced by an atom (name it), kept because it is specific to the repo, or dropped, with the reason. If
+   the library has a report for the repo, `sources/<owner>--<repo>.md`, start from its table. Where an atom
+   says less than the old rule, keep the difference as a rule of the repo. Show the user the list, and delete
+   an old file only after they agree.
+3. **Keep the enforcement.** List the hooks, CI checks and lint settings that enforce the old rules, and
+   check that each still works after the switch. In the report, say which rules are enforced and which are
+   only text.
+4. **Search the whole repo for what the old rules left behind**: links to moved or deleted files, old command
+   names, and docs that disagree with the new rules. Run every example command you change.
+5. **Fix a general problem in the library, not in the repo.** If an atom is wrong or missing for any project,
+   tell the user, so that it can be changed in the library as separate work and rendered again. Only what is
+   specific to the repo stays in its own rules.
+6. **Pin only a commit that is on the library's default branch.** A commit that is only on another branch can
+   disappear from later clones when that branch is squashed, rebased or deleted, and the repo can then no
+   longer be rendered.

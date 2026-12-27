@@ -216,6 +216,9 @@ shallow clone needs `git fetch --depth` deep enough, or a full clone). Run the s
 passages only. A rule that was removed from the source keeps its atom: add a note to the report row,
 and mention it to the user, who may know why it was dropped.
 
+Text that adopt-atoms rendered is this library's own: never extract it or count it as a source. A rule that
+the repo replaced with an adopted atom was not dropped, so it needs no note.
+
 ## A single file, not a repo
 
 For a pasted file or one path, skip the inventory. Use `repo: local` and the file's name in
