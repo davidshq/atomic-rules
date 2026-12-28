@@ -42,8 +42,9 @@ Added in review (2026-12-23), not in the source: the new key names. Supabase say
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/healthcare-phi-compliance/SKILL.md#L81)
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/leaked-secrets/SKILL.md#L15) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/healthcare-phi-compliance/SKILL.md#L81), in a guide to health data: "Never use the service_role key in client-side code."
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/leaked-secrets/SKILL.md#L15) (part):
+  "An API key embedded in client-side JavaScript gives anyone with a browser devtools tab full access"
 
 ## Sources
 

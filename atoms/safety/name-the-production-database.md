@@ -52,7 +52,8 @@ password, so this atom prints only the name and host.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L39)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L39):
+  "If the test configuration points at a shared or production database or API, stop and"
 
 ## Sources
 

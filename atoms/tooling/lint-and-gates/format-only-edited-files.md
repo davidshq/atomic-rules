@@ -44,9 +44,10 @@ everything.
 
 ## In other rule sets
 
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/CONTRIBUTING.md#L133)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/AGENTS.md#L50)
-- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/build-and-test-workflow.md#L145) (part)
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/CONTRIBUTING.md#L133): "don't reformat code unrelated to your change"
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/AGENTS.md#L50): "do not reformat unrelated modules"
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/build-and-test-workflow.md#L146) (part), in a guide to Node.js core:
+  "It only formats the diff, not the entire codebase."
 
 ## Sources
 

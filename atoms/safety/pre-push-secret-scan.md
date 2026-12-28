@@ -66,10 +66,11 @@ review, not in the source: the scan on the server.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/docs/security-guide.md#L422) (part)
-- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/SECURITY.md#L58) (part)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/crew/docs/troubleshooting.md#L2818) (part)
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/leaked-secrets/SKILL.md#L31) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.kiro/docs/security-guide.md#L422) (part): "Update .gitignore and pre-commit hooks"
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/SECURITY.md#L58) (part): "Enabled on the repository, including push protection"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/crew/docs/troubleshooting.md#L2821) (part): "the early secrets scan"
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/leaked-secrets/SKILL.md#L31) (part):
+  "Implement git-secrets or a pre-commit hook to prevent future leaks."
 
 ## Sources
 

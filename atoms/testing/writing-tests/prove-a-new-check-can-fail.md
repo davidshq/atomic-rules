@@ -14,6 +14,7 @@ related:
   - testing/never-weaken-a-check
   - testing/property-based-tests
   - testing/incremental-mutation-testing
+  - safety/never-discard-changes-you-did-not-make
 enforced_by: []
 status: draft
 ---
@@ -25,7 +26,9 @@ assertion suite or visual comparison:
 
 - temporarily break the code it guards (flip a condition, change a constant, add a visible CSS
   regression) and confirm the check fails;
-- restore the code, rebuild if needed, and confirm it passes again;
+- restore the code, rebuild if needed, and confirm it passes again. Restore it from a copy that you made
+  before you broke it, or undo that one edit, never with `git checkout` or `git restore`: they also remove
+  the file's other changes that are not staged;
 - for a suite that compares against baselines, also run it twice unchanged to confirm it is stable.
 
 After upgrading a test runner or a mutation-testing tool, confirm that it still detects a known
@@ -37,6 +40,10 @@ A check can pass for the wrong reason: it asserts "one of the errors" instead of
 selector matches nothing, its tolerance swallows the change. Breaking the code once is the cheapest way
 to find out.
 
+## Notes
+
+Added in review (2026-12-27), not in the sources: how to restore the code.
+
 ## Further reading
 
 - [Google: Mutation Testing](https://testing.googleblog.com/2021/04/mutation-testing.html): the same idea done
@@ -44,13 +51,15 @@ to find out.
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L164)
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-modernization/commands/modernize-transform.md#L81)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-work/references/implementation-loop.md#L34)
-- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/writing-good-tests.md#L168)
-- [simonwillison/agentic-engineering-patterns](../../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md)
-- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/diagnosing-bugs/SKILL.md#L125) (part)
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/mutation-testing/SKILL.md#L20) (part)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L164): "Invert one condition the change adds"
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-modernization/commands/modernize-transform.md#L81):
+  "Temporarily break the new code in one small way that matters"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-work/references/implementation-loop.md#L34):
+  "confirm after implementing that the test fails when each guard alone is removed"
+- [obra/superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/writing-good-tests.md#L168): "A mutation nothing catches marks the behavior as unprotected"
+- [simonwillison/agentic-engineering-patterns](../../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md): "See a new test fail"
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/diagnosing-bugs/SKILL.md#L125) (part): "Watch it fail."
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/mutation-testing/SKILL.md#L20) (part): "checks whether tests fail"
 
 ## Sources
 

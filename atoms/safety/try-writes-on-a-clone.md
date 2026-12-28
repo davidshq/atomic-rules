@@ -28,6 +28,9 @@ work there until the result is right.
   you copy.
 - Making the result in the copy needs no approval. Putting it into the live data does: show what
   would land, and ask.
+- A copy protects only the data in it. Before you run the command, check whether it also sends e-mail, calls
+  an outside service or pushes to a remote. Turn that off or point it at a test account; if you cannot, ask
+  first.
 - When the data is a git repo, hand the finished work over as commits pulled from the clone instead
   of doing it again.
 - At the end, check that the live data is unchanged, or name exactly what landed, and say so.
@@ -42,6 +45,10 @@ and nothing done in it is lost.
 
 The source is a tool that commits into a store of collected files. Its commands take an option that
 names the store, so the same command runs on the clone or on the real one.
+
+## Notes
+
+Added in review (2026-12-27), not in the source: effects outside the copy.
 
 ## Sources
 

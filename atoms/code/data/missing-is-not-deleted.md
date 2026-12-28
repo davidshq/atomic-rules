@@ -55,7 +55,8 @@ more, and asks the user to allow or drop the rest.
 
 ## In other rule sets
 
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/skills/supplier-quote-request/SKILL.md#L295) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/skills/supplier-quote-request/SKILL.md#L297) (part), in a skill for supplier quotes:
+  "not found by search, not proof the document does not exist."
 
 ## Sources
 

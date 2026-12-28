@@ -85,8 +85,19 @@ def id_at(path):
     return f"{parts[0]}/{path.stem}"
 
 
+def merged_into(atom):
+    """The atom that DELETED.md names as covering a deleted one now; None if it names none or several."""
+    for line in (LIBRARY / "DELETED.md").read_text().splitlines():
+        cells = [cell.strip() for cell in line.split("|")]
+        if len(cells) > 4 and cells[2] == atom:
+            covering = re.findall(r"`([^`]+)`", cells[-2])
+            return covering[0] if len(covering) == 1 else None
+    return None
+
+
 def current_file(atom):
-    """The file of an atom that may have been renamed since, found through git's renames; None if it is gone."""
+    """The file of an atom that may have been renamed or merged since, found through git's renames and
+    DELETED.md; None if it is gone."""
     seen = set()
     while atom not in seen:
         seen.add(atom)
@@ -94,6 +105,10 @@ def current_file(atom):
         found = find_file(atom)
         if found:
             return found
+        merged = merged_into(atom)
+        if merged:
+            atom = merged
+            continue
         places = [f":(glob)atoms/{domain}/**/{slug}.md", f":(glob){domain}/{slug}.md"]
         commit = git(LIBRARY, "log", "-1", "--format=%H", "--", *places).strip()
         if not commit:

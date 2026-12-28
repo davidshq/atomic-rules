@@ -37,10 +37,10 @@ real change and hides the real change among the noise.
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](../../research/126488--addyosmani--agent-skills--2026-12-23.md)
-- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/CLAUDE.md#L34)
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/AGENTS.md#L32)
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/build-fix.md#L66) (part)
+- [addyosmani/agent-skills](../../research/126488--addyosmani--agent-skills--2026-12-23.md): "Touch only what you are asked to"
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/CLAUDE.md#L34): "Don't 'improve' adjacent code, comments, or formatting."
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/AGENTS.md#L32): "with no unrelated refactors, renames or reformatting"
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/build-fix.md#L66) (part): "Prefer minimal diffs over refactoring."
 
 ## Sources
 

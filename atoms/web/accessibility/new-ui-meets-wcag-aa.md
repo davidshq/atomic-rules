@@ -3,7 +3,7 @@ number: 439
 id: web/new-ui-meets-wcag-aa
 title: New UI meets WCAG AA and works by keyboard
 kind: rule
-summary: Every new piece of interface meets WCAG AA contrast, can be operated by keyboard alone, and gives icon-only controls an accessible label.
+summary: Every new piece of interface meets WCAG AA contrast, can be operated by keyboard alone, and labels its icon-only controls and form fields.
 scope: stack
 applies_to: [web]
 tags: [accessibility, ui]
@@ -12,6 +12,7 @@ requires: []
 conflicts: []
 related:
   - web/design-tokens-not-literals
+  - web/errors-are-tied-to-their-field
 enforced_by:
   - testing/axe-checks
 status: draft
@@ -23,7 +24,9 @@ New interface you add:
 
 - meets WCAG AA contrast;
 - can be reached and operated with the keyboard alone, with a visible focus indicator;
-- gives every icon-only control an `aria-label`.
+- gives every icon-only control an `aria-label`;
+- gives every form field a visible label that is tied to it (`<label for>`, or a label around the field). A
+  placeholder is not a label.
 
 ## Why
 
@@ -39,6 +42,8 @@ and lighter shades replaced them.
 
 The source also keeps an automated accessibility smoke test on a dialog in its end-to-end suite.
 
+Added in review (2026-12-27), not in the sources: the labels of form fields.
+
 ## Further reading
 
 - [WCAG: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): 4.5:1 for text,
@@ -48,12 +53,14 @@ The source also keeps an automated accessibility smoke test on a dialog in its e
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md#L55)
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/react-native/accessibility.md#L43)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-ux-designer/assets/experience-example-shadcn.md#L87)
-- [Nutlope/hallmark](../../../research/72350--Nutlope--hallmark--2026-12-23.md)
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/templates/base/quick-reference.md#L75) (part)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/audit.md#L22) (part)
+- [Nutlope/hallmark](../../../research/72350--Nutlope--hallmark--2026-12-23.md): "Visible focus, enough contrast"
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md#L55) (part), in a launch checklist:
+  "Color contrast meets WCAG 2.1 AA (4.5:1 for text)"
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-ux-designer/assets/experience-example-shadcn.md#L87) (part), in an example design document:
+  "WCAG 2.2 AA across the responsive web surface."
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/96cb393334889490f551333ebbc0257852df712e/cli/assets/templates/base/quick-reference.md#L75) (part):
+  "must not hide the keyboard-focused control (WCAG 2.2 AA)"
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/audit.md#L22) (part): "3=Good (WCAG AA mostly met, minor gaps)"
 
 ## Sources
 

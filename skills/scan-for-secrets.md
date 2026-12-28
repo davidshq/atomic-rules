@@ -21,11 +21,13 @@ status: draft
 
 ## Steps
 
-1. Before finishing a change, scan everything that is not committed yet: staged and unstaged edits
-   (`git diff HEAD -U0`), and the whole of each new file (`git ls-files --others --exclude-standard`
-   lists them). Scan with {{secret_pattern}}, for
-   example service keys, private key headers, live API key prefixes and `password=` assignments. Match
-   on prefixes; length assertions make the regex slow and add little.
+1. Before finishing a change, scan everything that is not committed yet: the files on disk
+   (`git diff HEAD -U0`), the staged versions (`git diff --cached -U0`), and the whole of each new file
+   (`git ls-files --others --exclude-standard` lists them). A secret that was staged and then removed from
+   the file on disk shows only in the staged version, and would still be committed.
+   Scan with {{secret_pattern}}, for example service keys, private key headers, live API key
+   prefixes and `password=` assignments. Match on prefixes; length assertions make the regex slow
+   and add little.
    Print only the line numbers of the matches (`| cut -d: -f1`, or `-f1,2` where file names come first),
    so that a secret does not end up in the transcript. If a scanner such as `gitleaks` is installed, run
    it as well, with `--redact`: it knows many more formats than a pattern does.
@@ -52,6 +54,8 @@ files.
 
 Added in review (2026-12-23), not in the source: hiding the match, and the scanner.
 
+Added in review (2026-12-27), not in the source: the scan of the staged versions.
+
 ## Further reading
 
 - [gitleaks](https://github.com/gitleaks/gitleaks): what it scans for, and its `--redact` option.
@@ -61,10 +65,12 @@ Added in review (2026-12-23), not in the source: hiding the match, and the scann
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/references/security-checklist.md#L32)
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L51)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/document-generate/SKILL.md#L448)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/map-codebase.md#L342)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/references/security-checklist.md#L32): "any output means review those files before committing"
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/get-shit-done/workflows/map-codebase.md#L343), in a step that writes docs:
+  "Scan output files for accidentally leaked secrets before committing."
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/verification-loop/SKILL.md#L51) (part): "Print file names and line numbers only, never the matching text"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/document-generate/SKILL.md#L449) (part), in a skill that writes docs:
+  "scan the staged doc content and block on a HIGH credential"
 
 ## Sources
 

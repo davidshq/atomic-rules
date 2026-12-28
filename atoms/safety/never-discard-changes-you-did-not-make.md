@@ -21,7 +21,8 @@ status: draft
 ## Rule
 
 - Leave alone any working-tree change you did not make in this turn. Do not discard it with
-  `git checkout --`, `git restore`, `git reset`, `git stash`, or by writing over the file.
+  `git checkout --`, `git restore`, `git reset`, `git stash`, `git clean` (which deletes new files), or by
+  writing over the file.
 - Unrelated diffs are usually another session's work in progress. Mention them when they affect a
   commit or pull request the user asked for.
 - Before you edit a file that holds such changes, read it again, and keep them. If your edit would conflict
@@ -44,13 +45,15 @@ or a plain overwrite.
 Corrected in review (2026-12-26): the source asks before touching any file someone else is editing. That
 contradicted `workflow/files-may-change-while-you-work`, so the agent now asks only on a conflict.
 
+Added in review (2026-12-27), not in the source: `git clean`.
+
 ## In other rule sets
 
-- [earendil-works/pi](../../research/128952--earendil-works--pi--2026-12-23.md)
-- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
-- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/skills.md#L1550) (part)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-executor.md#L543) (part)
+- [earendil-works/pi](../../research/128952--earendil-works--pi--2026-12-23.md): "Several sessions share one folder: no stash, no reset"
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md): "Unknown changes belong to another agent"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/skills.md#L1550) (part): "only when the tree really has uncommitted work they would discard"
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-executor.md#L543) (part): "blanket working-tree resets that discard files"
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md) (part): "Never delete files that were never committed"
 
 ## Sources
 

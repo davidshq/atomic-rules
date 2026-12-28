@@ -22,7 +22,8 @@ status: draft
 
 Before writing code that uses a type, function or module of this project, open its definition. Check
 the exact names, the order and number of the arguments, what is optional, and who owns the data. Do
-not infer them from the name or from a similar project.
+not infer them from the name or from a similar project. For a dependency, open the installed version's
+types or source, not a memory of another version.
 
 When you change a signature, find every call and update it. In a language that does not check calls,
 a missing argument is not reported.
@@ -38,11 +39,15 @@ A parser was written on the assumption that a token type borrowed its data. It o
 first build gave more than 34 errors. In a shell project, a call that left out one argument ran
 without any error.
 
+## Notes
+
+Added in review (2026-12-27), not in the sources: the sentence on dependencies.
+
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md#L98)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-review/references/lens-edge-case-hunter.md#L22)
-- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L24)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md#L98): "Read any type definitions or interfaces involved"
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-review/references/lens-edge-case-hunter.md#L22): "read the callee's declaration and check the call against it"
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L24) (part): "Check node_modules for external API types; don't guess."
 
 ## Sources
 

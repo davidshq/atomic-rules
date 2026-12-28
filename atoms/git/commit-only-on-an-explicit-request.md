@@ -35,13 +35,15 @@ committing when asked for a message is a misreading.
 
 ## In other rule sets
 
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-dev/references/finalize.md#L37)
-- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L73)
-- [ghostty-org/ghostty](../../research/65428--ghostty-org--ghostty--2026-12-23.md)
-- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md)
-- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/CLAUDE.md#L115)
-- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/domain-dns-ops/SKILL.md#L49)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L9) (part)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-agent-dev/references/finalize.md#L37):
+  "Leave verified changes uncommitted in the working tree unless the user asks to commit locally"
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L73): "Never commit unless the user asks."
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/CLAUDE.md#L115): "Don't commit/push without explicit ask."
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L9) (part):
+  "do not edit, commit or push anything unless the user asks you to fix something"
+- [ghostty-org/ghostty](../../research/65428--ghostty-org--ghostty--2026-12-23.md) (part): "An agent never opens an issue or a pull request"
+- [mitsuhiko/agent-stuff](../../research/3270--mitsuhiko--agent-stuff--2026-12-23.md) (part): "A commit is only a commit, with no push"
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/domain-dns-ops/SKILL.md#L49) (part), in a skill for DNS changes: "Push only when explicitly asked"
 
 ## Sources
 

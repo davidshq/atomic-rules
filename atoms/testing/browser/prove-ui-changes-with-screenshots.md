@@ -48,13 +48,16 @@ The rule arrived in a maintainer's commit titled as adding browser notes for the
 
 ## In other rule sets
 
-- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/references/visual-evidence.md#L1)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-commit-push-pr.md#L89)
-- [Leonxlnx/taste-skill](../../../research/132901--Leonxlnx--taste-skill--2026-12-23.md)
-- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/pr.md#L22)
-- [simonwillison/agentic-engineering-patterns](../../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/design-review/SKILL.md#L772) (part)
-- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/browser-use/SKILL.md#L38) (part)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/references/visual-evidence.md#L3): "Capture before/after screenshots of user-visible UI changes"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/docs/guides/ce-commit-push-pr.md#L89):
+  "When a PR changes rendered UI that a reviewer would judge by looking, the skill takes screenshots"
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/pr.md#L22): "A screenshot is the strongest evidence when the change is visual"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/design-review/SKILL.md#L772) (part): "Show screenshots to the user."
+- [Leonxlnx/taste-skill](../../../research/132901--Leonxlnx--taste-skill--2026-12-23.md) (part): "Look at the rendered page before finishing"
+- [simonwillison/agentic-engineering-patterns](../../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md) (part):
+  "Small pull requests, with evidence that it works"
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/browser-use/SKILL.md#L38) (part):
+  "For a rendered-browser bug, prove behavior through this real profile."
 
 ## Sources
 

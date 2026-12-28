@@ -46,13 +46,15 @@ specifics so that plain writing does not turn vague; clarity and precision go to
 
 ## In other rule sets
 
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/agents/finding-explainer.md#L23)
-- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L2528)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/_STYLE_GUIDE.md#L13)
-- [JuliusBrussee/caveman](../../research/128438--JuliusBrussee--caveman--2026-12-23.md)
-- [Leonxlnx/taste-skill](../../research/132901--Leonxlnx--taste-skill--2026-12-23.md)
-- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/perfect-docs/style.md#L3)
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/plain-language/references/rule.md#L47) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/agents/finding-explainer.md#L23), for an agent that explains findings:
+  "Short, plain sentences: one idea each, 20 words at most."
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/model-migration.md#L2528), in a guide to changing models:
+  "Write for an intelligent but low-context reader."
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/_STYLE_GUIDE.md#L13): "Prefer concrete, familiar words and short sentences."
+- [JuliusBrussee/caveman](../../research/128438--JuliusBrussee--caveman--2026-12-23.md): "One idea per sentence, short words, answer first"
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/perfect-docs/style.md#L3): "short sentences, one idea each, stated as fact"
+- [Leonxlnx/taste-skill](../../research/132901--Leonxlnx--taste-skill--2026-12-23.md) (part): "Plain words, no slogans"
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/skills/plain-language/references/rule.md#L47) (part): "Short sentences (15-20 words)"
 
 ## Sources
 

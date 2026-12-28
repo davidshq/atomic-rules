@@ -22,10 +22,18 @@ When an action needs several writes that only make sense together (save a rating
 average, delete a record and its children), do them in one transaction, one database function or a
 declared cascade. Never chain them as separate calls from the client.
 
+A transaction cannot undo what happens outside the database, such as an e-mail or a payment. Do that after
+the commit. If it must not be lost, write a row in the same transaction that says it is still to be done,
+and let a job do it and mark it done.
+
 ## Why
 
 Between two calls, the network can drop, the tab can close or the second write can be refused. The
 first one stays, and the data contradicts itself until someone notices.
+
+## Notes
+
+Added in review (2026-12-27), not in the sources: what a transaction cannot undo.
 
 ## Further reading
 
@@ -34,8 +42,10 @@ first one stays, and the data contradicts itself until someone notices.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/mybatis-patterns/SKILL.md#L229)
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/php.md#L37)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/mybatis-patterns/SKILL.md#L229), in a MyBatis guide:
+  "Put transaction boundaries around use cases in the service layer."
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/php.md#L37), in a review guide for PHP:
+  "Missing transaction boundaries when a changed multi-step write must be atomic"
 
 ## Sources
 

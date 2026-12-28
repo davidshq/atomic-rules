@@ -36,8 +36,10 @@ proof turns a check that was never made into one that looks made.
 
 ## In other rule sets
 
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/cursor-plugin/skills/impeccable/reference/new-work.md#L128)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qa/sections/qa-patterns.md#L102) (part)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/cursor-plugin/skills/impeccable/reference/new-work.md#L128), in a visual design guide:
+  "open every image to catch blank, wrong, or half-loaded regions"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qa/sections/qa-patterns.md#L102) (part):
+  "EVERY screenshot: the wrapper prints its `SAVED=` path; then Read it."
 
 ## Sources
 

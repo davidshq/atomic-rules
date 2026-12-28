@@ -64,12 +64,13 @@ Merged in review (2026-12-22): `meta/occasion-procedures-live-in-a-skill` was fo
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/cursor-setup.md#L184)
-- [alibaba/open-code-review](../../research/60339--alibaba--open-code-review--2026-12-23.md)
-- [anthropics/skills](../../research/211291--anthropics--skills--2026-12-23.md)
-- [ghostty-org/ghostty](../../research/65428--ghostty-org--ghostty--2026-12-23.md)
-- [mcollina/skills](../../research/2005--mcollina--skills--2026-12-23.md)
-- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice/blob/dbe0183e0a6aedd34db44ec1bcd9a458644e6b62/CLAUDE.md#L95) (part)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/cursor-setup.md#L184): "Keep always-on rules small"
+- [ghostty-org/ghostty](../../research/65428--ghostty-org--ghostty--2026-12-23.md): "Rules load where they apply"
+- [mcollina/skills](../../research/2005--mcollina--skills--2026-12-23.md): "Only what must always be known goes into `AGENTS.md`"
+- [alibaba/open-code-review](../../research/60339--alibaba--open-code-review--2026-12-23.md) (part): "Rules by file type"
+- [anthropics/skills](../../research/211291--anthropics--skills--2026-12-23.md) (part): "Load detail only when needed"
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice/blob/dbe0183e0a6aedd34db44ec1bcd9a458644e6b62/CLAUDE.md#L95) (part):
+  "are lazy-loaded only when Claude touches matching files"
 
 ## Sources
 

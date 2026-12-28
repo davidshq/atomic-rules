@@ -55,11 +55,11 @@ atom.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/commit-reviewer.md#L52)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L17)
-- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md)
-- [simonwillison/agentic-engineering-patterns](../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md)
-- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L93) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/commit-reviewer.md#L52): "Re-read the drafted message against the diff"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/qm/sandbox/skills/gstack-review/SKILL.md#L17): "read the whole diff and every untracked file before you comment"
+- [kentcdodds/kcd-skills](../../research/93--kentcdodds--kcd-skills--2026-12-23.md): "A summary is made from the diff, not from memory"
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/AGENTS.md#L93) (part): "run `git status` and verify you are only staging your files"
+- [simonwillison/agentic-engineering-patterns](../../research/simonwillison--agentic-engineering-patterns--2026-12-23.md) (part): "Check descriptions that an agent wrote"
 
 ## Sources
 

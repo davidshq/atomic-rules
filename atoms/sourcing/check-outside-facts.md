@@ -31,8 +31,8 @@ Check outside facts that a recommendation rests on; do not rely on memory alone.
 The same holds before you suggest configuration, setup steps, an API call or a version number for an
 outside system: open its current official documentation first.
 
-This covers other products' interfaces too. When the user names a reference app, open its screenshot and
-measure it (tones, separators, spacing); never describe it from memory.
+This covers other products' interfaces too: look at the product or a screenshot of it, and never describe
+it from memory.
 
 ## Why
 
@@ -47,13 +47,21 @@ standards vote from memory, with only a note that they were unchecked.
 A claim about how a chat app separates its panels was wrong, with the app's screenshot already on the
 page.
 
+## Notes
+
+Changed in review (2026-12-27): the paragraph on other products' interfaces was shortened. The source also
+asks to measure a reference app's screenshot: tones, separators and spacing.
+
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/source-driven-development/SKILL.md#L212)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-pov/references/agents/external-evidence-researcher.md#L20)
-- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/write-openspec-docs/SKILL.md#L27)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-project-researcher.md#L66)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-deep-recon/references/web.md#L26) (part)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/source-driven-development/SKILL.md#L212):
+  "All sources are official documentation, not blog posts or training data"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-pov/references/agents/external-evidence-researcher.md#L20):
+  "Every claim that would drive the verdict must be supported by the source you cite"
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-project-researcher.md#L66): "Context7 and official docs trump training data"
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/core-tools/bmad-deep-recon/references/web.md#L26) (part): "Prefer primary sources"
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/write-openspec-docs/SKILL.md#L27) (part), in a skill for writing its docs:
+  "If a claim can't be checked cheaply, still write it, but name it as unchecked"
 
 ## Sources
 

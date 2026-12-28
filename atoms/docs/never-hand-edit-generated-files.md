@@ -61,14 +61,14 @@ Merged in review (2026-12-22): `docs/generated-numbers-never-by-hand` was folded
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/dart/coding-style.md#L158)
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/AGENTS.md#L47)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/TODOS.md#L1330)
-- [JuliusBrussee/caveman](../../research/128438--JuliusBrussee--caveman--2026-12-23.md)
-- [thedaviddias/Front-End-Checklist](../../research/75072--thedaviddias--Front-End-Checklist--2026-12-23.md)
-- [unclebob/swarm-forge](../../research/4134--unclebob--swarm-forge--2026-12-23.md)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/adr/3524-cjs-sdk-hard-seam.md#L75) (part)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/live.md#L209) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/rules/dart/coding-style.md#L158), in a Dart style guide: "Never manually edit generated files"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/TODOS.md#L1330): "never hand-edit generated files."
+- [JuliusBrussee/caveman](../../research/128438--JuliusBrussee--caveman--2026-12-23.md): "Edit sources, never mirrors"
+- [unclebob/swarm-forge](../../research/4134--unclebob--swarm-forge--2026-12-23.md): "Generated manifests are not edited"
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/AGENTS.md#L48) (part): "run `go generate ./internal/llm` from the"
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/adr/3524-cjs-sdk-hard-seam.md#L75) (part): "A top-of-file banner is auto-inserted by each generator"
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable/blob/3c761b60f7ef4c27c8254692b7138b63ff9a90df/skill/reference/live.md#L209) (part): "points to a generator template"
+- [thedaviddias/Front-End-Checklist](../../research/75072--thedaviddias--Front-End-Checklist--2026-12-23.md) (part): "Generated skills with one source"
 
 ## Sources
 

@@ -47,7 +47,7 @@ database has run it, which keeps the history shorter and asks for more judgment.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md#L26) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md#L26) (part): "never edit a migration that has run in production"
 
 ## Sources
 

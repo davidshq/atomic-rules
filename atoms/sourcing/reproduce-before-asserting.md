@@ -35,7 +35,8 @@ as each confident explanation turned out wrong.
 
 ## In other rule sets
 
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/skills/open-code-review/SKILL.md#L95) (part)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/skills/open-code-review/SKILL.md#L95) (part), in a code review skill:
+  "give the trigger, the check performed, and the observed result"
 
 ## Sources
 

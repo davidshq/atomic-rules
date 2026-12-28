@@ -43,9 +43,9 @@ signal.
 
 ## In other rule sets
 
-- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/skills/openspec-explore/references/create-change.md#L5)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/spec/sections/gate-and-file.md#L427)
-- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/github-cache-hygiene/SKILL.md#L64) (part)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/skills/openspec-explore/references/create-change.md#L5): "Before any retry, check what the action already did."
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/spec/sections/gate-and-file.md#L428): "before any worktree operation. If state diverged"
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts/blob/f96095604b87c0541e02d8652237a6d79481a9a6/skills/github-cache-hygiene/SKILL.md#L64) (part): "checking final current state before a maintainer action"
 
 ## Sources
 

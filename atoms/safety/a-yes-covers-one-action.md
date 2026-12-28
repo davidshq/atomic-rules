@@ -10,7 +10,9 @@ tags: [permissions]
 params: {}
 requires: []
 conflicts: []
-related: []
+related:
+  - git/commit-only-on-an-explicit-request
+  - safety/ask-before-a-destructive-command
 enforced_by: []
 status: draft
 ---
@@ -39,10 +41,11 @@ them, and they have not seen it.
 
 ## In other rule sets
 
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/shared/approval-gates.md#L20)
-- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/user-profiles.md#L19)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/capy/skill/gstack/captain.md#L22)
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/WHY.md#L53) (part)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/shared/approval-gates.md#L20):
+  "An approval covers exactly the item that was shown, with its details."
+- [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/user-profiles.md#L19): "anything that leaves the machine or changes shared data needs its own yes"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/capy/skill/gstack/captain.md#L22): "An answer covers the thread and scope it was asked for."
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/WHY.md#L54) (part): "edits are applied one at a time after consent"
 
 ## Sources
 

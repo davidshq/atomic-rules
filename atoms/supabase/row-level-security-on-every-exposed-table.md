@@ -12,6 +12,7 @@ requires: []
 conflicts: []
 related:
   - supabase/fast-rls-policies
+  - supabase/service-key-stays-on-the-server
 enforced_by: []
 status: draft
 ---
@@ -48,7 +49,7 @@ PostgreSQL 18 a plain view returned every row of a table whose policy allowed ha
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/database-reviewer.md#L25)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/database-reviewer.md#L25) (part): "Implement Row Level Security, least privilege access"
 
 ## Sources
 

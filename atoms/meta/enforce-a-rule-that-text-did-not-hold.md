@@ -76,12 +76,14 @@ Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was
 
 ## In other rule sets
 
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-project-context/references/best-practices.md#L33)
-- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md#L18)
-- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md)
-- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/retro.md#L29)
-- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md)
-- [shanraisshan/claude-code-best-practice](../../research/75431--shanraisshan--claude-code-best-practice--2026-12-23.md)
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmad-project-context/references/best-practices.md#L33):
+  "Belongs in a formatter, linter, `.pre-commit-config.yaml`, hook, or CI check"
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md#L18): "A check beats a sentence."
+- [EveryInc/compound-engineering-plugin](../../research/26547--EveryInc--compound-engineering-plugin--2026-12-23.md): "A check is better than a sentence"
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/docs/engineering/retro.md#L29): "because a check can fail and a sentence in a standards file can't"
+- [obra/superpowers](../../research/342894--obra--superpowers--2026-12-23.md): "Automate a rule that a pattern can check"
+- [shanraisshan/claude-code-best-practice](../../research/75431--shanraisshan--claude-code-best-practice--2026-12-23.md):
+  "Use a setting, not a sentence, for what must always hold"
 
 ## Sources
 

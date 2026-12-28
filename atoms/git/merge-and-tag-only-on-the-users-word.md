@@ -11,6 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
+  - git/commit-only-on-an-explicit-request
   - safety/a-yes-covers-one-action
 enforced_by: []
 status: draft
@@ -29,10 +30,10 @@ workflow, the tag is the publication, and the release workflow may not repeat ev
 
 ## In other rule sets
 
-- [antfu/skills](../../research/6173--antfu--skills--2026-12-23.md)
-- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/release-openspec/SKILL.md#L140)
-- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-fix.md#L289) (part)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/issue-driven-orchestration.md#L117) (part)
+- [antfu/skills](../../research/6173--antfu--skills--2026-12-23.md): "Never merge; the maintainer does"
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/.agents/skills/release-openspec/SKILL.md#L140): "merge or enqueue only when the user asked to release or continue"
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/.github/workflows/bug-fix.md#L289) (part): "so a human remains the gatekeeper before merge."
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/issue-driven-orchestration.md#L118) (part): "There is no auto-merge"
 
 ## Sources
 

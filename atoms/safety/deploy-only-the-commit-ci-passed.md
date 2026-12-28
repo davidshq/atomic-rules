@@ -24,6 +24,9 @@ not by the push.
 - It runs only when that CI run succeeded and was itself started by a push, not by a pull request.
 - It checks out the commit that the CI run tested, not the branch's current tip.
 - Deploys queue: a newer one waits for the one in progress and does not cancel it.
+- Right before it deploys, it compares its commit with the one that is live, and stops if its own is older.
+  CI runs can finish in another order than their commits were pushed. Going back to an older version is a
+  separate action that a person starts.
 - The deployed release is labeled with the commit's hash.
 
 ## Why
@@ -47,6 +50,8 @@ applies its own migration.
 Added in review (2026-12-23): the condition that a push started the CI run, and the note on
 waiting runs.
 
+Added in review (2026-12-27), not in the source: the comparison with the live commit.
+
 ## Further reading
 
 - [GitHub Security Lab, preventing pwn
@@ -58,7 +63,7 @@ waiting runs.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/github-ops/references/ecc-release-checklist.md#L107) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/github-ops/references/ecc-release-checklist.md#L108) (part): "`merge -> exact main CI green -> signed tag push`"
 
 ## Sources
 

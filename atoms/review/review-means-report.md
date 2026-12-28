@@ -39,15 +39,19 @@ the user asking for the fixes. This rule covers a plain request for a review.
 
 ## In other rule sets
 
-- [cloudflare/security-audit-skill](../../research/89867--cloudflare--security-audit-skill--2026-12-23.md)
-- [DietrichGebert/ponytail](../../research/218829--DietrichGebert--ponytail--2026-12-23.md)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-simplify-code/SKILL.md#L52)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/canary/SKILL.md#L414)
-- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md)
-- [pbakaus/impeccable](../../research/130167--pbakaus--impeccable--2026-12-23.md)
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/skills/claude-security/SKILL.md#L52) (part)
-- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-ui-checker.md#L24) (part)
-- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/octocat/rules/security-advisory-lifecycle.md#L10) (part)
+- [DietrichGebert/ponytail](../../research/218829--DietrichGebert--ponytail--2026-12-23.md): "A review lists findings and changes no code"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-simplify-code/SKILL.md#L52):
+  "unless the request says to just fix them, report and stop here."
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/canary/SKILL.md#L414), in a skill for watching a deploy:
+  "Don't modify code unless the user explicitly asks to investigate and fix."
+- [github/spec-kit](../../research/156696--github--spec-kit--2026-12-23.md): "`analyze` changes no file"
+- [pbakaus/impeccable](../../research/130167--pbakaus--impeccable--2026-12-23.md): "Audit writes a report and fixes nothing"
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-security/skills/claude-security/SKILL.md#L52) (part): "nothing is auto-applied"
+- [cloudflare/security-audit-skill](../../research/89867--cloudflare--security-audit-skill--2026-12-23.md) (part):
+  "Loading the skill does not authorize an audit or new files"
+- [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/agents/gsd-ui-checker.md#L24) (part): "Report findings, let the researcher fix."
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/octocat/rules/security-advisory-lifecycle.md#L10) (part), in a guide to security advisories:
+  "A request to analyze or triage a report does not by itself authorize"
 
 ## Sources
 

@@ -58,12 +58,14 @@ in behavior, with tests.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/orch-refine-code.md#L2)
-- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L52)
-- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/design/catalogs.md#L371)
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/skills/safe-refactor/SKILL.md#L1)
-- [pbakaus/impeccable](../../research/130167--pbakaus--impeccable--2026-12-23.md)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/agents/amelia-dev.md#L35) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/commands/orch-refine-code.md#L2): "restructure without changing behavior"
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L52): "Preserve intended behavior unless the user explicitly approves a change."
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/skills/safe-refactor/SKILL.md#L12):
+  "Preserve public interfaces, failure behavior, ordering, and compatibility unless explicitly scoped."
+- [pbakaus/impeccable](../../research/130167--pbakaus--impeccable--2026-12-23.md): "Refining keeps behavior; only a redesign replaces it"
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/agents/amelia-dev.md#L35) (part): "refactors in small behavior-preserving steps"
+- [github/spec-kit](https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/design/catalogs.md#L371) (part), in a design for remote catalogs:
+  "Refactoring into the shared layer must be incremental and behavior-preserving"
 
 ## Sources
 

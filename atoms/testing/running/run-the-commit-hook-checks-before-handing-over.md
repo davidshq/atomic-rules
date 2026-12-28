@@ -24,7 +24,8 @@ status: draft
 ## Rule
 
 Before finishing a change, run the checks the pre-commit hook runs, across the tree: {{lint_commands}}.
-Fix what they report.
+Fix what your change caused, and what they report in the files you changed. Tell the user about older
+problems in other files, and leave those as they are.
 
 The hook sees only staged files, and a change can leave files it did not touch failing: an export
 removed while another file still imports it, a change to what the linter covers. So run the full
@@ -40,17 +41,22 @@ or fix the formatting by hand. The checks take seconds for the agent to run befo
 The source runs ESLint and a Prettier check for JavaScript, Stylelint for CSS and RuboCop for Ruby, all
 inside the dev container.
 
+## Notes
+
+Added in review (2026-12-27), not in the sources: which of the reported problems to fix.
+
 ## Further reading
 
 - [Git: hooks](https://git-scm.com/docs/githooks): when the pre-commit hook runs, and how it can be skipped.
 
 ## In other rule sets
 
-- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md#L151)
-- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/contributing.md#L130)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-land-a-fix-in-someone-elses-repo.md#L27) (part)
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/CONTRIBUTING.md#L44) (part)
-- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/CLAUDE.md#L39) (part)
+- [antfu/skills](https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md#L151): "then `nr ci` and make sure it passes"
+- [mcollina/skills](https://github.com/mcollina/skills/blob/80b0da77af6efaed18e8741d9905cac5b95ead08/skills/nodejs-core/rules/contributing.md#L130), in a guide to Node.js core: "Run `make lint` before every commit"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/docs/howto-land-a-fix-in-someone-elses-repo.md#L27) (part): "Run every guard their CI runs, on your final commit."
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/CONTRIBUTING.md#L44) (part):
+  "Run all of them from the repository root before you open a pull request"
+- [palkan/layered-rails-skills](https://github.com/palkan/layered-rails-skills/blob/8fb4b26b674dc01612d582f0328bc6cf9bb0ce85/CLAUDE.md#L39) (part): "Run before committing changes to any plugin file"
 
 ## Sources
 

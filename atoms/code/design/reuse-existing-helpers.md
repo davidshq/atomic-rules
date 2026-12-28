@@ -21,7 +21,8 @@ status: draft
 
 Before writing a parameter conversion, a permission check, a sharing step, a formatting helper or any
 other small utility, search {{helper_dirs}} for one that already does it, and use it. If an existing
-one almost fits, extend it rather than writing a second.
+one almost fits, extend it rather than writing a second. Look first at where it is used, and keep its
+behavior the same there.
 
 ## Why
 
@@ -39,12 +40,15 @@ go through one named helper instead of string comparison.
 The style guide this comes from says it collects the review points that come up most often on pull
 requests, which is the reason for `origin: user`.
 
+Added in review (2026-12-27), not in the sources: keeping the existing uses the same.
+
 ## In other rule sets
 
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L61)
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-review/SKILL.md#L50)
-- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/agents-digest/gstack-AGENTS.md#L18)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-toolsmith/lenses/lens-scripts-tests.md#L17) (part)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md#L61): "reuse the existing canonical helper instead of a near-duplicate"
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-review/SKILL.md#L50): "the repo already has this helper (name the path)"
+- [garrytan/gstack](https://github.com/garrytan/gstack/blob/7759d3ca1944ef68754329adaaa659d7b27ef9e5/agents-digest/gstack-AGENTS.md#L18): "A helper, util, or pattern already in this repo."
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-toolsmith/lenses/lens-scripts-tests.md#L17) (part):
+  "Check existing core and sibling helpers for the same operation."
 
 ## Sources
 

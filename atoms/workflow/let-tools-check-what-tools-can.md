@@ -56,9 +56,10 @@ Written at the library owner's request, not extracted from a repo. The wording i
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/rules-distill/SKILL.md#L264) (part)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmod-method/doc-templates/template-agent-readiness.md#L94) (part)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/project-standards-reviewer.md#L54) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/rules-distill/SKILL.md#L264) (part):
+  "Scripts guarantee exhaustiveness; the LLM guarantees contextual understanding."
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/method/bmod-method/doc-templates/template-agent-readiness.md#L94) (part): "that can be promoted into deterministic linters"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/project-standards-reviewer.md#L54) (part): "Focus on semantic compliance that tools miss."
 
 ## Sources
 

@@ -60,10 +60,6 @@ rebuild. Another forbids any edit once the file exists.
 Corrected in review (2026-12-26): step 3 took for granted that a file that has run locally may be
 edited, which `database/immutable-migrations` forbids.
 
-## In other rule sets
-
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md#L192) (part)
-
 ## Sources
 
 ```yaml

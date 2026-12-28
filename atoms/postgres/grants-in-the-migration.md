@@ -58,7 +58,7 @@ default privileges had granted the function to could still run it after that.
 
 ## In other rule sets
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/security-review/SKILL.md#L223) (part)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/security-review/SKILL.md#L227) (part): "REVOKE INSERT ON TABLE users FROM PUBLIC, anon, authenticated;"
 
 ## Sources
 

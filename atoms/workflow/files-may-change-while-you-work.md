@@ -37,10 +37,10 @@ Added in review (2026-12-26), not in the source: keep the other changes, and ask
 
 ## In other rule sets
 
-- [earendil-works/pi](../../research/128952--earendil-works--pi--2026-12-23.md)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-doc-review/references/open-questions-defer.md#L75)
-- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/writing-fragments/SKILL.md#L75)
-- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md)
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-doc-review/references/open-questions-defer.md#L75): "Before every append, re-read the document from disk"
+- [mattpocock/skills](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/writing-fragments/SKILL.md#L75): "Before every write: re-read the file from disk."
+- [earendil-works/pi](../../research/128952--earendil-works--pi--2026-12-23.md) (part): "Several sessions share one folder: no stash, no reset"
+- [steipete/agent-scripts](../../research/7740--steipete--agent-scripts--2026-12-23.md) (part): "Unknown changes belong to another agent"
 - [anthropics/skills](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/shared/api-version-migration.md#L26) (opposite): an unexpected change means another process is at work: stop and
   investigate.
 

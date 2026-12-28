@@ -13,6 +13,7 @@ params:
 requires: []
 conflicts: []
 related:
+  - postgres/one-lock-per-migration
   - skills/verify-backup
   - safety/promote-only-a-tip-ci-passed
   - safety/change-one-production-setting
@@ -41,6 +42,9 @@ the change looks small.
      rows that violate it, and say the number. If there are any, fix them first.
    - **Destroys something:** a dropped table, column or constraint, a truncate, a narrowed type. Name
      what is lost, and get the user's explicit yes.
+   - **Blocks the app while it runs:** a new index, a changed column type or a constraint check on a large
+     table that is in use. Say how large the table is. Use the database's way of doing it without blocking,
+     if it has one, or agree on a quiet time. This can apply on top of another class.
 3. **Check the commit.** The commit you promote is the one CI passed. If anything was added since,
    run CI again.
 4. **Do a dry run.** `{{push_command}}` must list exactly the migrations from step 2. If it lists
@@ -79,6 +83,8 @@ Added in review (2026-12-25), not in the source: "can fail on existing rows" in 
 Merged in review (2026-12-26): `database/classify-each-migration-before-promoting` was folded into this
 atom, which gave step 2 its details.
 
+Added in review (2026-12-27), not in the source: "blocks the app while it runs" in step 2.
+
 ## Further reading
 
 - [GitLab, avoiding downtime in
@@ -89,9 +95,10 @@ atom, which gave step 2 its details.
 
 ## In other rule sets
 
-- [addyosmani/agent-skills](../research/126488--addyosmani--agent-skills--2026-12-23.md)
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/sql.md#L4) (part)
-- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/data-migration-reviewer.md#L54) (part)
+- [addyosmani/agent-skills](../research/126488--addyosmani--agent-skills--2026-12-23.md) (part): "Add, move over, then remove a column"
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review/blob/a5f10efa1469f3e59fde8b6326e674a8eafb448c/internal/config/rules/rule_docs/sql.md#L4) (part), in a review guide for SQL:
+  "removes production data, with no archive, backfill, or down-migration"
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin/blob/1d2fa0359d54fa43430476b8b444ca40ba6b341a/skills/ce-code-review/references/personas/data-migration-reviewer.md#L54) (part): "rename/drop before all code paths stop reading"
 
 ## Sources
 

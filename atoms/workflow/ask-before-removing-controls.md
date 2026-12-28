@@ -41,7 +41,8 @@ callout half was added.
 
 ## In other rule sets
 
-- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L29)
+- [earendil-works/pi](https://github.com/earendil-works/pi/blob/2792f475002666ecf0cc16ac97d1f8db976778cb/.pi/prompts/deslop.md#L29) (part), in a prompt for simplifying code:
+  "Before making any significant or potentially intentional removal, stop and ask the user for approval."
 
 ## Sources
 
