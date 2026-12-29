@@ -1,7 +1,7 @@
 ---
 number: 55
 id: code/no-dead-code
-title: 'Leave no dead code: delete what your change leaves unused'
+title: 'No dead code: delete what your change leaves unused'
 kind: rule
 summary: When a change removes the last use of a module, service or event, delete it in that change, with its tests and unpaired events; ask before deleting a file.
 scope: universal
@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - git/user-owns-the-index
-  - git/rename-tracked-files-with-git-mv
+  - git/use-git-mv
 enforced_by: []
 status: draft
 ---

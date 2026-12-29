@@ -18,7 +18,7 @@ short, dense and personal, and many carry the date of the incident that caused t
 | Theirs | Ours |
 |---|---|
 | No credit to an agent | [no agent attribution](../atoms/git/no-agent-attribution.md) |
-| Unknown changes belong to another agent | [never discard changes you did not make](../atoms/safety/never-discard-changes-you-did-not-make.md), [files may change while you work](../atoms/workflow/files-may-change-while-you-work.md) |
+| Unknown changes belong to another agent | [never discard changes you did not make](../atoms/safety/never-discard-changes-you-did-not-make.md) |
 | Look at the health of a dependency first | [check maintenance before adding a dependency](../atoms/sourcing/check-dependency-maintenance.md) |
 | A limit on parallel calls to GitHub, after an incident | [one rate budget for all callers](../atoms/code/network/shared-rate-budget.md) |
 | One set of rules for many repos | [share rules between repos from one source](../atoms/meta/share-rules-between-repos.md) |
@@ -28,7 +28,7 @@ short, dense and personal, and many carry the date of the incident that caused t
 - **The nearest to ours in origin.** Rules come from incidents, with dates. But they are written for one
   person, and nobody else could adopt the file as it is.
 - **Much more freedom.** Some phrases permit a commit and a push. Ours ask [each
-  time](../atoms/git/commit-only-on-an-explicit-request.md).
+  time](../atoms/git/commit-only-when-asked.md).
 
 ## What we might learn
 

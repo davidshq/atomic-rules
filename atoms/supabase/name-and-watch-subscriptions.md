@@ -1,7 +1,7 @@
 ---
 number: 259
 id: supabase/name-and-watch-subscriptions
-title: Give each subscription its own name and watch its status
+title: Name each subscription and watch its status
 kind: rule
 summary: Each component instance opens its realtime channel under a unique name, watches its status, and removes the channel on unmount.
 scope: stack

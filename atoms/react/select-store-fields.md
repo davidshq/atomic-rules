@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - react/server-data-out-of-ui-store
+  - web/server-data-out-of-ui-store
   - code/measure-before-optimizing
   - react/handlers-read-latest-state
 enforced_by: []

@@ -1,7 +1,7 @@
 ---
 number: 117
 id: docs/archive-completed-work
-title: What is completed moves to the archive when it is completed
+title: Archive work when it is completed
 kind: rule
 summary: Finished work moves to an archive once the live document says what it decided; only what is open or still in use stays live.
 scope: universal

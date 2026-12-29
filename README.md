@@ -65,7 +65,7 @@ The full format is in
      - id: commands/prep-for-commit                # an atom with placeholders
        params:
          changelog: CHANGELOG.md
-     - id: meta/one-skills-folder-for-every-tool
+     - id: meta/one-skills-folder
        params:
          skills_dir: .agents/skills
    ```

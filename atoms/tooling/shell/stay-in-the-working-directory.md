@@ -1,7 +1,7 @@
 ---
 number: 370
 id: tooling/stay-in-the-working-directory
-title: Never leave the shell parked in another directory
+title: Never leave the shell in another directory
 kind: rule
 summary: Work in other trees with git -C, absolute paths or a subshell; a stray cd retargets every later relative command, the user's own included.
 scope: universal

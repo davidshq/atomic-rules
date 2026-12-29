@@ -1,7 +1,7 @@
 ---
 number: 475
 id: workflow/finish-the-batch-not-a-slice
-title: Finish the requested batch, not a convenient slice of it
+title: Finish the batch, not a slice of it
 kind: rule
 summary: When asked for the next step of a plan, do the whole next batch with its acceptance checks; do not hand back after one helper or test.
 scope: universal

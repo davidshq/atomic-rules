@@ -1,7 +1,7 @@
 ---
 number: 64
 id: code/one-word-per-concept
-title: 'Ubiquitous language: one word per concept, across code, UI and docs'
+title: 'Ubiquitous language: one word per concept'
 kind: rule
 summary: Before naming something new, check what the rest of the app calls the same idea, and use that word in code, interface and documentation alike.
 scope: universal

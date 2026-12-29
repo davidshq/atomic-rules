@@ -1,7 +1,7 @@
 ---
 number: 145
 id: git/hand-over-in-the-main-checkout
-title: Hand work over in the repo's own checkout, one piece at a time
+title: Hand over work in the main checkout, one piece at a time
 kind: rule
 summary: Work done in a worktree is brought into the main folder, unstaged and on the branch in progress, one piece after the last is committed.
 scope: personal

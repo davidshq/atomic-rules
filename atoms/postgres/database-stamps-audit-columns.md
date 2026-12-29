@@ -1,7 +1,7 @@
 ---
 number: 183
 id: postgres/database-stamps-audit-columns
-title: Audit columns are stamped by the database
+title: The database stamps audit columns
 kind: rule
 summary: Columns such as `reviewed_by` are set by a trigger from the signed-in user, and a value the client sends for them is refused or overwritten.
 scope: stack

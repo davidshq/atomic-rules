@@ -1,7 +1,7 @@
 ---
 number: 361
 id: tooling/detach-long-jobs
-title: Detach multi-hour jobs from the agent shell
+title: Detach long jobs from the agent shell
 kind: rule
 summary: Start a job that runs for hours in a session of its own (setsid) with a log the user can tail; never as the agent shell's background child.
 scope: universal

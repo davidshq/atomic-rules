@@ -46,7 +46,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | scripts/mutation-check.mjs, header comment; .github/workflows/ci.yml, unit job, "Mutation check" | new | testing/reintroduce-each-fixed-bug-in-ci |  |
 | docs/test-strategy.md, The rules, "Build stamp"; CLAUDE.md, Verification, last bullet | new | tooling/stamp-each-build |  |
 | CLAUDE.md, Verification, "When <user> reports extension behaviour..."; CLAUDE.md, Verification, "After a source change, rebuild and reinstall" | new | workflow/check-the-running-build | also from davidshq/QB64Fresh |
-| CLAUDE.md, Scope, last bullet | new | workflow/files-may-change-while-you-work |  |
+| CLAUDE.md, Scope, last bullet | new | safety/never-discard-changes-you-did-not-make | first filed as an atom of its own, merged 2026-12-27 |
 | CLAUDE.md, Building, "Before a source change, list what it touches and check each" | new | workflow/list-what-a-change-touches-first |  |
 | openspec/config.yaml, rules.proposal, first item; CLAUDE.md, Building, first bullet | new | workflow/proposals-state-their-non-goals |  |
 | CLAUDE.md, Verification, last bullet | new | workflow/suggest-version-bumps | also from Eccentric-Quality-Solutions/udm-vpn-monitor |
@@ -54,10 +54,10 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | CLAUDE.md, Building, first bullet; openspec/config.yaml, rules.specs | new | workflow/change-the-plan-first |  |
 | docs/test-strategy.md, Deliberately not building | merged | docs/keep-a-not-doing-list |  |
 | CLAUDE.md, Writing in the repo, "todo.md holds open items only" | merged | docs/archive-completed-work |  |
-| CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/commit-only-on-an-explicit-request |  |
+| CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/commit-only-when-asked |  |
 | CLAUDE.md, Scope, "Never commit, push, stage, branch, stash or open PRs" | merged | git/user-owns-the-index |  |
 | openspec/config.yaml, rules | merged | meta/planning-tool-config-carries-artifact-rules |  |
-| CLAUDE.md, Writing in the repo, first bullet | merged | meta/rules-live-in-the-repo-not-agent-memory |  |
+| CLAUDE.md, Writing in the repo, first bullet | merged | meta/rules-in-repo-not-memory |  |
 | CLAUDE.md, Scope, "A short approval covers only the named items" | merged | safety/a-yes-covers-one-action |  |
 | CLAUDE.md, Writing in the repo, "Do not paste subagent or persona output into the repo as fact" | merged | sourcing/agent-text-is-not-a-user-ruling |  |
 | CLAUDE.md, Verification, "A user-visible feature is done only after it has been used end to end" | merged | testing/checks-perform-the-key-action |  |

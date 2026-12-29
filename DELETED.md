@@ -7,6 +7,9 @@ Kept by hand since 2026-12-25; atoms deleted before that are not listed.
 
 | No. | Atom | Deleted | Why | Covered by |
 |---|---|---|---|---|
+| 474 | workflow/files-may-change-while-you-work | 2026-12-27 | Both atoms say to read a file again, keep the other changes and ask on a conflict, so they were merged. | `safety/never-discard-changes-you-did-not-make` |
+| 381 | tooling/bump-plugin-version | 2026-12-27 | The other atom already held it as its exception for agent plugins, so it was merged into it. | `workflow/suggest-version-bumps` |
+| 363 | tooling/conventions-as-lint-rules | 2026-12-27 | It was the lint case of the general atom, so it was merged into it. | `meta/enforce-a-rule-that-text-did-not-hold` |
 | 437 | web/never-restore-permissions-from-storage | 2026-12-26 | Both atoms are about not trusting stored sign-in state, so they were merged. | `web/clear-stored-auth-on-sign-out` |
 | 417 | web/check-a-links-protocol-before-rendering-it | 2026-12-26 | A `javascript:` link is a case of XSS, so it was merged into the general atom. No run in the atom tests broke it, even without the atom. | `web/prevent-xss` |
 | 339 | testing/test-against-a-saved-copy-of-a-website | 2026-12-26 | Both atoms say to test outside content on a saved copy, so they were merged. | `testing/no-snapshots-of-live-responses` |

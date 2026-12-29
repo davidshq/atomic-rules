@@ -42,4 +42,4 @@ says "go", the agent takes the next one, makes it fail, makes it pass, and tidie
 ## What not to take
 
 - Commits that the agent makes by itself after each step. Ours need [a
-  request](../atoms/git/commit-only-on-an-explicit-request.md).
+  request](../atoms/git/commit-only-when-asked.md).

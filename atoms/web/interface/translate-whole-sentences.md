@@ -1,7 +1,7 @@
 ---
 number: 436
 id: web/translate-whole-sentences
-title: Never build a sentence from translated pieces
+title: Translate whole sentences, not pieces
 kind: rule
 summary: Translate a whole sentence as one message with named placeholders and plural forms; never join fragments or add an "s" in code.
 scope: stack

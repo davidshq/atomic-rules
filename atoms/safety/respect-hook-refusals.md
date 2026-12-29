@@ -1,7 +1,7 @@
 ---
 number: 221
 id: safety/respect-hook-refusals
-title: A hook's refusal is not an error to work around
+title: Do not work around a hook's refusal
 kind: rule
 summary: When a hook or a permission refuses an action, do what its message says; do not look for another route to the same end.
 scope: universal

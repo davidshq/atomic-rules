@@ -53,7 +53,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | docs/DEVELOPMENT.md, Rebuild derived layers from raw; Check raw integrity | new | code/keep-the-raw-data-and-rebuild-the-rest |  |
 | docs/DEVELOPMENT.md, Getting Started, "--store <dir> is the key development flag"; Development Workflow | new | testing/development-runs-use-a-scratch-store |  |
-| docs/DEVELOPMENT.md, Note, "Claude Code caches plugins by version" | new | tooling/bump-plugin-version |  |
+| docs/DEVELOPMENT.md, Note, "Claude Code caches plugins by version" | new | workflow/suggest-version-bumps | first filed as an atom of its own, merged 2026-12-27 |
 | docs/PLUGIN-BEST-PRACTICES.md, manifest, commands, skills, servers | skipped | | reference for one plugin system; hooks that must not block are in tooling/monitoring-hooks-never-block |
 
 ## Candidates, command pass

@@ -1,7 +1,7 @@
 ---
 number: 304
 id: testing/mocks-match-the-real-shape
-title: Mocks match the shape of what they replace
+title: Mocks match the real shape
 kind: rule
 summary: Before mocking a query, hook or module, read the real one and return the same names and fields; complete it from a typed factory, not a partial guess.
 scope: universal

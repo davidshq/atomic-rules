@@ -1,7 +1,7 @@
 ---
 number: 238
 id: safety/nothing-private-in-the-repo
-title: Nothing private, personal or secret goes into the repo
+title: Nothing private or secret goes into the repo
 kind: rule
 summary: No full local paths, machine names, network shares, tokens or passwords in committed files, recorded outputs or commit messages; use placeholders.
 scope: universal

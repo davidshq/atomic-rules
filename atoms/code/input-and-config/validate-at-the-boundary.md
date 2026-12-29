@@ -1,7 +1,7 @@
 ---
 number: 94
 id: code/validate-at-the-boundary
-title: 'Validate at the boundary: check outside data where it enters the program'
+title: 'Validate at the boundary: check outside data on entry'
 kind: rule
 summary: Check API responses, parsed JSON, browser storage and user options against a schema or type guard on arrival; never cast them to the expected type.
 scope: universal

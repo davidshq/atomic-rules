@@ -1,7 +1,7 @@
 ---
 number: 374
 id: tooling/isolated-browser-per-session
-title: One isolated browser per agent session
+title: One isolated browser per session
 kind: rule
 summary: Launch the browser-automation server with an isolated profile per session, close the browser when done, and never touch another session's browser.
 scope: stack

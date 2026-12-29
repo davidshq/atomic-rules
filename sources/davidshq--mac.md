@@ -46,9 +46,9 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 |---|---|---|---|
 | AGENTS.md, Learned User Preferences | merged | review/review-the-session-repo | a command applies to the repo that changed |
 | AGENTS.md, Learned Workspace Facts | skipped |  | facts about one app |
-| CLAUDE.md, Mandatory | merged | meta/one-rules-file-imported-per-tool | variant without an import |
+| CLAUDE.md, Mandatory | merged | meta/one-rules-file | variant without an import |
 | CLAUDE.md, External docs | merged | writing/use-the-system-date, sourcing/check-outside-facts |  |
-| CLAUDE.md, Document learnings in the repo | merged | meta/rules-live-in-the-repo-not-agent-memory |  |
+| CLAUDE.md, Document learnings in the repo | merged | meta/rules-in-repo-not-memory |  |
 | CLAUDE.md, Mutation Testing | merged | testing/incremental-mutation-testing |  |
 | ai-local, Postponed Items | merged | docs/keep-a-not-doing-list |  |
 | ai-local and CLAUDE.md, Migrations | new | database/immutable-migrations | stricter than the library's other migration atom; conflict recorded |
@@ -71,7 +71,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | skill troubleshooting | skipped |  | symptoms of one stack |
 | copilot-instructions.md | skipped |  | points to the rules |
 | sync-mac-ai-cursor-rules.sh; .husky/post-checkout | new | meta/share-rules-between-repos | pattern |
-| eslint.config.js, event types | merged | code/no-new-uses-of-deprecated-apis, tooling/conventions-as-lint-rules |  |
+| eslint.config.js, event types | merged | code/no-new-uses-of-deprecated-apis, meta/enforce-a-rule-that-text-did-not-hold |  |
 | eslint.config.js, cast to never | new | testing/mocks-match-the-real-shape |  |
 | eslint.config.js, alias instead of parent imports | skipped |  | import style |
 | ci.yml and deploy.yml, Verify build output | new | tooling/verify-bundle-settings | guard |
@@ -108,7 +108,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | When to centralize invalidation | skipped |  | one app's balance |
 | Recursive CTEs | skipped |  | one query's performance |
 | Atomic multi-step mutations | new | database/transactions |  |
-| State separation; state per context | new | react/server-data-out-of-ui-store |  |
+| State separation; state per context | new | web/server-data-out-of-ui-store |  |
 | Convert types at the data layer | new | web/backend-only-via-data-layer |  |
 | Optimistic updates | new | web/optimistic-updates-roll-back |  |
 | Hook composition, circular stores, layout components, date library, null-safe rendering | skipped |  | general React practice |
@@ -122,7 +122,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Verify Database Mutations | new | supabase/confirm-the-written-row |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Verify Database Mutations | new | database/confirm-the-written-row |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Use RPC Functions for Aggregations | new | database/aggregate-in-the-database |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Use BEFORE UPDATE triggers for unforgeable audit attribution | new | postgres/database-stamps-audit-columns |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Audit All Queries When Changing RLS Policies | new | postgres/check-queries-on-policy-change |  |
@@ -159,7 +159,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Always Sanitize User Input in PostgREST Filters | merged | supabase/quote-postgrest-filters |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Storage RLS for avatars (`user-content`) | merged | supabase/row-level-security-on-every-exposed-table |  |
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Set search_path on All Functions | merged | postgres/function-options-in-definition |  |
-| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Admin Operations Require Service Role | merged | supabase/service-key-stays-on-the-server |  |
+| docs/best-practices/SUPABASE_BEST_PRACTICES.md, Admin Operations Require Service Role | merged | supabase/service-key-stays-on-the-server, web/no-secrets-in-client-code |  |
 | docs/dev/TESTING.md, Accessibility Testing | merged | testing/axe-checks |  |
 | docs/dev/TESTING.md, CI visual review workflow | merged | testing/golden-files-change-only-on-purpose |  |
 | docs/dev/TESTING.md, Mutation Testing | merged | testing/incremental-mutation-testing |  |
@@ -173,7 +173,7 @@ The shared `*-standards.mdc` rules and the six commands come from `davidshq/mac-
 | docs/best-practices/SUPABASE_BEST_PRACTICES.md, Never Call Supabase Directly from Components | merged | web/backend-only-via-data-layer |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Optimistic Updates: Implement Rollback | merged | web/optimistic-updates-roll-back |  |
 | docs/best-practices/TANSTACK_BEST_PRACTICES.md, Always Use Query Key Helpers; Include All Variables That Affect Query Results | merged | web/query-keys-hold-every-input |  |
-| docs/best-practices/TANSTACK_BEST_PRACTICES.md, TanStack Query Manages Server State | merged | react/server-data-out-of-ui-store |  |
+| docs/best-practices/TANSTACK_BEST_PRACTICES.md, TanStack Query Manages Server State | merged | web/server-data-out-of-ui-store |  |
 | docs/best-practices/ACCESSIBILITY_BEST_PRACTICES.md, WCAG AA Contrast Requirements | merged | web/status-not-by-color-alone |  |
 | docs/best-practices/TAILWIND_BEST_PRACTICES.md, Never Build Class Names with Template Literals | merged | web/full-tailwind-class-names |  |
 | docs/dev/ONBOARDING.md, Code Quality Checks | merged | tooling/no-bare-npx |  |

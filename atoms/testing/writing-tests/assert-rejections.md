@@ -1,7 +1,7 @@
 ---
 number: 268
 id: testing/assert-rejections
-title: Assert async errors so that the test cannot pass silently
+title: Assert async errors so they cannot pass silently
 kind: rule
 summary: Test an expected async error with `rejects.toThrow`, never with assertions inside a bare catch block, which pass when nothing is thrown.
 scope: stack

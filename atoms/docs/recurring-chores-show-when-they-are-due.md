@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - skills/review-rules
+  - commands/review-rules
   - testing/map-scenarios-to-code
 enforced_by: []
 status: draft

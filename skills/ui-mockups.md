@@ -1,7 +1,7 @@
 ---
 number: 460
 id: skills/ui-mockups
-title: UI mockups are dated HTML files opened for the user
+title: UI mockups are dated HTML files
 kind: skill
 summary: Make UI mockups as date-prefixed HTML files, screenshot the full page, critique and fix, then offer to open them in the user's browser.
 scope: universal

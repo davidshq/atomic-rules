@@ -12,8 +12,8 @@ requires: []
 conflicts: []
 related:
   - meta/split-rules-by-topic
-  - meta/one-rules-file-imported-per-tool
-  - meta/one-skills-folder-for-every-tool
+  - meta/one-rules-file
+  - meta/one-skills-folder
 enforced_by: []
 status: draft
 ---

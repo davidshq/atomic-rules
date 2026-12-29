@@ -1,7 +1,7 @@
 ---
 number: 499
 id: workflow/weigh-build-refuse-wait-reuse
-title: Weigh build, refuse, wait and reuse as equal options
+title: Weigh build, refuse, wait and reuse equally
 kind: rule
 summary: When asked whether to add a capability, treat building, refusing, waiting and composing existing features as equal options; pick one and say why.
 scope: universal

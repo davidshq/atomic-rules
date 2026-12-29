@@ -1,7 +1,7 @@
 ---
 number: 492
 id: workflow/timed-default
-title: A timed default instead of a question that blocks
+title: A timed default, not a blocking question
 kind: rule
 summary: For a routine choice with a safe default, ask in a plain message, name the default and a 60-second wait, then proceed.
 scope: universal

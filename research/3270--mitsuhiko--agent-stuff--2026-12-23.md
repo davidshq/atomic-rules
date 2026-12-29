@@ -22,7 +22,7 @@ is little general advice in it, and the best is inside the review prompt.
 | Python runs in the project's environment | [run Python in the project's environment](../atoms/python/use-the-project-environment.md) |
 | Errors are not swallowed; fail early | [errors keep their cause](../atoms/code/errors/never-swallow-errors.md) |
 | Clones for reading are kept in one place | [reference clones are read-only](../atoms/safety/reference-clones-are-read-only.md) |
-| A commit is only a commit, with no push | [commit only on an explicit request](../atoms/git/commit-only-on-an-explicit-request.md) |
+| A commit is only a commit, with no push | [commit only on an explicit request](../atoms/git/commit-only-when-asked.md) |
 
 ## Where it differs
 

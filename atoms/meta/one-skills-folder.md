@@ -1,6 +1,6 @@
 ---
 number: 171
-id: meta/one-skills-folder-for-every-tool
+id: meta/one-skills-folder
 title: One skills folder, shared by every tool
 kind: pattern
 summary: Keep project skills in one tool-neutral folder in the portable skill format, and point each tool's own skills path at it with a symlink.
@@ -13,7 +13,7 @@ requires: []
 conflicts:
   - meta/generate-tool-copies
 related:
-  - meta/one-rules-file-imported-per-tool
+  - meta/one-rules-file
   - meta/place-rules-by-timing
 enforced_by: []
 status: draft

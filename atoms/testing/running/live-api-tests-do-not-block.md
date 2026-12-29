@@ -1,7 +1,7 @@
 ---
 number: 296
 id: testing/live-api-tests-do-not-block
-title: Tests against a live outside API are scheduled and do not block
+title: Live API tests are scheduled and do not block
 kind: guard
 summary: When tests call a live service that somebody else runs, run them on a schedule, and in pull requests only as a job that cannot fail the build.
 scope: universal

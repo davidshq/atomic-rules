@@ -1,7 +1,7 @@
 ---
 number: 390
 id: tooling/search-deferred-tools-first
-title: Search the deferred tools before calling a tool missing
+title: Search deferred tools before calling one missing
 kind: rule
 summary: A tool absent from the visible list may be deferred; search the tool catalog for it before reporting that it is unavailable.
 scope: stack

@@ -1,7 +1,7 @@
 ---
 number: 185
 id: postgres/function-keeps-query-contract
-title: Compare the whole contract when a function replaces a query
+title: A function that replaces a query keeps its contract
 kind: rule
 summary: When moving a query into a database function, compare its columns, filters, input normalization, row counts and cancellation with the old call.
 scope: stack

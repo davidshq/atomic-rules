@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - safety/a-yes-covers-one-action
-  - git/rename-tracked-files-with-git-mv
+  - git/use-git-mv
   - testing/compare-versions-side-by-side
 enforced_by:
   - git/ask-before-index-commands
@@ -59,7 +59,7 @@ A plan or task list generated for the user leaves out staging, committing and me
 source's planning config says so in its rules for task lists.
 
 Restored in review (2026-12-21) from the source: the `git mv` exception, which extraction had moved to
-`git/rename-tracked-files-with-git-mv`. Added in review, not in the source: that deleting a tracked
+`git/use-git-mv`. Added in review, not in the source: that deleting a tracked
 file is the user's call.
 
 ## In other rule sets

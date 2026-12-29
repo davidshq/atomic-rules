@@ -1,7 +1,7 @@
 ---
 number: 391
 id: tooling/match-the-allowlist
-title: Shape commands to match the approved permission rule
+title: Shape commands to match the permission rule
 kind: rule
 summary: When a permission rule approves commands by prefix, write commands so they match it, putting options after the approved prefix rather than before it.
 scope: stack

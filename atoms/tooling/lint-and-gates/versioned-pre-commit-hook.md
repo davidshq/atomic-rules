@@ -1,7 +1,7 @@
 ---
 number: 400
 id: tooling/versioned-pre-commit-hook
-title: A versioned pre-commit hook, installed by the setup script
+title: A versioned pre-commit hook, installed by setup
 kind: guard
 summary: Keep the pre-commit hook in the repo, have it lint only staged files by type, and have the setup scripts install it so every checkout runs it.
 scope: universal

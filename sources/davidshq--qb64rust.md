@@ -54,13 +54,13 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| opening: "Never save anything to memory only" | new | meta/rules-live-in-the-repo-not-agent-memory | |
+| opening: "Never save anything to memory only" | new | meta/rules-in-repo-not-memory | |
 | opening: `@docs/rules/<name>.md` imports | new | meta/split-rules-by-topic | pattern |
 | opening: a document named without a folder | skipped | | project shorthand for its own paths |
 | "Start each session by reading STATUS.md" | new | workflow/start-from-the-status-file | |
 | "Read DECISIONS.md before changing direction"; "Project decisions" | new | docs/keep-a-dated-decision-log | two passages, one atom |
 | "Layout" | new | docs/keep-a-layout-map | |
-| human rule 1 | split | git/user-owns-the-index, git/rename-tracked-files-with-git-mv, safety/a-yes-covers-one-action, safety/respect-hook-refusals | |
+| human rule 1 | split | git/user-owns-the-index, git/use-git-mv, safety/a-yes-covers-one-action, safety/respect-hook-refusals | |
 | human rule 2 | new | safety/nothing-private-in-the-repo | |
 | human rule 3 | new | git/no-agent-attribution | |
 | working rule 1 | split | workflow/no-subagents-without-permission, safety/a-yes-covers-one-action | second source passage for the latter |
@@ -83,7 +83,7 @@ The candidates are grouped under a heading for each file. In each table, **sourc
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| whole file | new | meta/one-rules-file-imported-per-tool | pattern |
+| whole file | new | meta/one-rules-file | pattern |
 
 ### docs/rules/documents.md
 

@@ -1,7 +1,7 @@
 ---
 number: 451
 id: web/subpath-safe-urls
-title: Generated URLs keep working when the app lives under a subpath
+title: Generated URLs work under a subpath
 kind: rule
 summary: When the app may be mounted under a path prefix, never generate a URL that leaves the prefix out; use the framework's prefix-aware helpers.
 scope: stack

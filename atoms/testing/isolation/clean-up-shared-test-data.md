@@ -1,7 +1,7 @@
 ---
 number: 349
 id: testing/clean-up-shared-test-data
-title: Tests and checks on shared data clean up after themselves
+title: Tests on shared data clean up after themselves
 kind: rule
 summary: A test that creates rows in a shared database deletes them in an after-all hook and restores changed rows in an after-each hook; manual batches keep a ledger.
 scope: universal

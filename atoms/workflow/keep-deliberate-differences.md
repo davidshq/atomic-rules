@@ -1,7 +1,7 @@
 ---
 number: 471
 id: workflow/keep-deliberate-differences
-title: Do not unify parts of a product that differ on purpose
+title: Do not unify deliberate differences
 kind: rule
 summary: Where two surfaces deliberately behave differently, do not merge them or make one match the other without a product decision; verify each on its own.
 scope: universal

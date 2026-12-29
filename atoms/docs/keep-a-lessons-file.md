@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - meta/rules-live-in-the-repo-not-agent-memory
+  - meta/rules-in-repo-not-memory
   - docs/dev-log-only-what-changes-a-later-decision
   - docs/single-source-of-truth
 enforced_by: []

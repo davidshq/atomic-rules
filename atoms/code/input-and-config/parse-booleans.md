@@ -1,7 +1,7 @@
 ---
 number: 68
 id: code/parse-booleans
-title: Parse true and false explicitly
+title: Parse booleans explicitly
 kind: rule
 summary: 'Text from a form, an environment variable or a scraper is not a boolean: the string "false" counts as true; accept a fixed list of words.'
 scope: universal

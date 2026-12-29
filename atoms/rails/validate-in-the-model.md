@@ -1,7 +1,7 @@
 ---
 number: 199
 id: rails/validate-in-the-model
-title: Rules about what a record may hold are model validations
+title: Put record rules in model validations
 kind: rule
 summary: Put rules about valid data in the model, as validations, enums or concerns, so every save path obeys them; keep controllers thin.
 scope: stack

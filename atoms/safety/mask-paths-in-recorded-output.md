@@ -1,7 +1,7 @@
 ---
 number: 233
 id: safety/mask-paths-in-recorded-output
-title: Mask local paths at the moment output is recorded
+title: Mask local paths when recording output
 kind: guard
 summary: The tools that record expected output replace the machine's local folder with a placeholder before writing, so no path reaches a fixture.
 scope: universal

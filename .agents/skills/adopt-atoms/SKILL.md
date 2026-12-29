@@ -40,7 +40,7 @@ library: https://github.com/davidshq/atomic-rules   # a git URL, or a local path
 ref: main            # optional: a branch, tag or commit; omitted means the default branch's latest
 atoms:
   - 157 git/user-owns-the-index
-  - id: 171 meta/one-skills-folder-for-every-tool
+  - id: 171 meta/one-skills-folder
     params:
       skills_dir: .agents/skills
   - 249 skills/verify-backup

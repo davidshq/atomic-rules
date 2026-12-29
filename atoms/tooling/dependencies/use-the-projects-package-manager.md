@@ -1,7 +1,7 @@
 ---
 number: 398
 id: tooling/use-the-projects-package-manager
-title: Use the project's package manager, and only that one
+title: Use the project's package manager
 kind: rule
 summary: Install, add and run packages with the package manager the project's lockfile belongs to; never another one for the same ecosystem.
 scope: universal

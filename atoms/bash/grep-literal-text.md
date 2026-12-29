@@ -1,7 +1,7 @@
 ---
 number: 9
 id: bash/grep-literal-text
-title: Match literal text as literal text
+title: Match literal text literally
 kind: rule
 summary: 'Use `grep -F --` for a value that is not a pattern, and compare whole fields when only an exact match counts: a plain grep reads dots as wildcards.'
 scope: stack

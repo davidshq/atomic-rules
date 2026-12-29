@@ -67,7 +67,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| R no-auto-commit; R commit-message-only | new | git/commit-only-on-an-explicit-request | two incidents, one decision |
+| R no-auto-commit; R commit-message-only | new | git/commit-only-when-asked | two incidents, one decision |
 | R no-auto-commit, prior approval | merged | safety/a-yes-covers-one-action | |
 | R no-revert-unrelated-work | new | safety/never-discard-changes-you-did-not-make | |
 | R no-vm-mutation-without-permission, pipe trap | new | tooling/no-pipe-before-and-and-when-the-next-step-mutates | |
@@ -82,7 +82,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | ADR-0052, where a convention lives | new | meta/place-rules-by-timing | pattern |
 | ADR-0052, gate, rule, or neither | new | meta/enforce-a-rule-that-text-did-not-hold | folded in from gate-invariants-keep-judgment-in-prose 2026-12-22 |
 | R guidance-in-repo-not-memory (second paragraph); sync script; ADR-0052 | new | meta/generate-tool-copies | pattern; third arrangement in the library |
-| R guidance-in-repo-not-memory (first paragraph) | merged | meta/rules-live-in-the-repo-not-agent-memory | |
+| R guidance-in-repo-not-memory (first paragraph) | merged | meta/rules-in-repo-not-memory | |
 | R monitor-for-worth; MONITOR-FOR-WORTH.md | new | docs/list-deferred-options | pattern |
 | R not-doing | merged | docs/keep-a-not-doing-list | near-miss clause |
 | R living-histories | new | docs/append-only-histories-are-never-rewritten | narrow exception to docs/archive-completed-work |
@@ -130,7 +130,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | R sql-expert-review, DDL | new | postgres/one-lock-per-migration | `stack: postgres` |
 | R sql-expert-review, references, pgls, mega-RPC helpers | skipped | | tool and project detail |
 | R supabase-patterns, search_path | new | postgres/function-options-in-definition | `stack: postgres` |
-| R supabase-patterns, API import boundary | merged | tooling/conventions-as-lint-rules | |
+| R supabase-patterns, API import boundary | merged | meta/enforce-a-rule-that-text-did-not-hold | |
 | R supabase-patterns, rest | skipped | | Supabase specifics |
 | migration skill, immutable; Ledger immutability scope | new | database/migrations-harden-when-shared | |
 | Ledger, migration comments | new | database/migration-comments-state-the-decision | |
@@ -174,7 +174,7 @@ In the **source** column, `R <name>` stands for the rule file `.cursor/rules/<na
 | TESTING.md, Flakiness guardrails, bullets 2-4 | new | testing/wait-on-state-and-freeze-the-clock | |
 | escape annotations in the gate scripts | merged | code/every-exception-carries-its-reason | |
 | check-task-visibility known gap; selftest modes | merged | meta/guard-tests-and-limits | |
-| eslint.config.js, no-restricted-syntax | merged | tooling/conventions-as-lint-rules | |
+| eslint.config.js, no-restricted-syntax | merged | meta/enforce-a-rule-that-text-did-not-hold | |
 | ADR-0053 | merged | code/separate-refactors | small extractions ride along; moved here when split in review |
 | ADR-0063 | merged | workflow/ask-before-removing-controls, workflow/ask-about-product-choices | source only |
 | ADR-0044 | merged | database/migrations-harden-when-shared | source only |

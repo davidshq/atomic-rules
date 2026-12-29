@@ -1,7 +1,7 @@
 ---
 number: 125
 id: docs/keep-a-not-doing-list
-title: Keep a list of what was decided not to change
+title: Keep a not-doing list
 kind: rule
 summary: Record each deliberate decision not to change something, with its reason, in one file; check it before proposing a change and cite what it says.
 scope: universal

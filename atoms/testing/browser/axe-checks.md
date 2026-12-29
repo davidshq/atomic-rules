@@ -1,11 +1,11 @@
 ---
 number: 269
 id: testing/axe-checks
-title: An automated accessibility check in component and page tests
+title: Automated accessibility checks in tests
 kind: guard
 summary: Every new component or page test runs an axe scan on the loaded state and the right root; a disabled rule carries a TODO that says what to fix.
 scope: stack
-applies_to: [react]
+applies_to: [web]
 tags: [accessibility, ui, silent-failures]
 params:
   a11y_helper: the shared helper that runs the accessibility scan

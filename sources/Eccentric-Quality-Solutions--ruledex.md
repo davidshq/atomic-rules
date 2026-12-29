@@ -29,7 +29,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .claude/skills/ruledex-sandbox-run/SKILL.md, Driving the TUI headlessly; Reporting | new | skills/drive-tui |  |
 | AGENTS.md, Store writes go through `internal/fsx` | merged | code/atomic-file-writes |  |
 | TODO.md, Deliberately not doing | merged | docs/keep-a-not-doing-list |  |
-| AGENTS.md, opening | merged | meta/one-rules-file-imported-per-tool |  |
+| AGENTS.md, opening | merged | meta/one-rules-file |  |
 | AGENTS.md, Docs must not name real repos, paths, or hosts | merged | safety/nothing-private-in-the-repo |  |
 | AGENTS.md, "The curation layer must not be single-copy" | skipped | | an uncommitted edit, so there is no commit to cite. Worth an atom once committed: curated data is not finished until it is pushed |
 | AGENTS.md, do not build a package manager | skipped | | a product decision; its principle is code/derive-the-state-do-not-keep-a-second-ledger |

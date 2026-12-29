@@ -1,7 +1,7 @@
 ---
 number: 142
-id: git/commit-only-on-an-explicit-request
-title: Commit only on an explicit request this turn
+id: git/commit-only-when-asked
+title: Commit only when asked this turn
 kind: rule
 summary: Never stage, commit, push or open a pull request unless the user asked for that in this turn; a request for a commit message gets text only.
 scope: universal

@@ -1,7 +1,7 @@
 ---
 number: 41
 id: code/existing-stack-first
-title: Keep an existing project's stack; preferences are for new ones
+title: Keep an existing project's stack
 kind: rule
 summary: In an existing project use the libraries it already uses; the preferred stack applies only to a new project, and there you may suggest something better.
 scope: personal

@@ -1,7 +1,7 @@
 ---
 number: 124
 id: docs/list-deferred-options
-title: Keep deferred bets with their flip criteria
+title: Keep a list of deferred options
 kind: rule
 summary: Record each deliberately deferred option with its baseline and when to revisit it; agents refresh the metrics and raise it in chat, never adopt it.
 scope: universal

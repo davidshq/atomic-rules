@@ -1,7 +1,7 @@
 ---
 number: 149
 id: git/new-branch-tracks-itself
-title: A new branch tracks itself, never the main branch
+title: A new branch tracks itself, not main
 kind: rule
 summary: Create a branch so that its upstream is a branch of the same name, not the main branch.
 scope: universal

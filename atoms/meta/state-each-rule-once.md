@@ -1,7 +1,7 @@
 ---
 number: 178
 id: meta/state-each-rule-once
-title: 'Single source of truth for rules: state each once, and link to it elsewhere'
+title: 'Single source of truth for rules: state each once, then link'
 kind: rule
 summary: Before adding a rule, search the existing rules files and guides; if it is there, link to it, and if it is not, write it in one place only.
 scope: universal

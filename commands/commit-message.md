@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - git/read-the-diff-first
-  - git/commit-only-on-an-explicit-request
+  - git/commit-only-when-asked
   - writing/commit-messages-say-what-and-why
   - commands/prep-for-commit
 enforced_by: []

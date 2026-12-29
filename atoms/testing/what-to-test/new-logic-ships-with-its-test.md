@@ -1,7 +1,7 @@
 ---
 number: 311
 id: testing/new-logic-ships-with-its-test
-title: New logic ships with its test, in the same pull request
+title: New logic ships with its test
 kind: rule
 summary: New or materially changed logic in the strict areas gets a unit test in the same pull request; elsewhere, add tests for real behavior changes only.
 scope: universal

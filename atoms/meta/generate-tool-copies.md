@@ -10,8 +10,8 @@ tags: [rules, multi-tool, ci]
 params: {}
 requires: []
 conflicts:
-  - meta/one-skills-folder-for-every-tool
-  - meta/one-rules-file-imported-per-tool
+  - meta/one-skills-folder
+  - meta/one-rules-file
 related:
   - meta/planning-tool-config-carries-artifact-rules
 enforced_by: []
@@ -46,8 +46,8 @@ The costs the source records: an edit to the generated folder is silently discar
 so; the sync script must follow two upstream frontmatter formats; and the canonical tool's format
 decides what the other can express.
 
-This is the third arrangement in the library, after `meta/one-rules-file-imported-per-tool` and
-`meta/one-skills-folder-for-every-tool`. It suits rule sets that use each tool's own features, such as
+This is the third arrangement in the library, after `meta/one-rules-file` and
+`meta/one-skills-folder`. It suits rule sets that use each tool's own features, such as
 path scoping, which a plain import cannot carry.
 
 Added in review (2026-12-21), not in the source: the condition for using this instead of an import and a

@@ -40,7 +40,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 |---|---|---|---|
 | .cursorrules, sixth bullet | merged | code/no-new-uses-of-deprecated-apis |  |
 | .cursorrules, fourth and fifth bullets | merged | docs/keep-a-lessons-file |  |
-| .cursor/commands/commit-message.md, first line | merged | git/commit-only-on-an-explicit-request |  |
+| .cursor/commands/commit-message.md, first line | merged | git/commit-only-when-asked |  |
 | .cursor/commands/review-code.md, whole command | merged | commands/review-changes |  |
 | .cursorrules, first bullet | merged | writing/use-the-system-date |  |
 | .cursorrules, keep dependencies current; follow best practices | skipped | | too general to act on |

@@ -1,7 +1,7 @@
 ---
 number: 18
 id: bash/validate-before-arithmetic
-title: Check that a value is a number before doing arithmetic with it
+title: Check that a value is a number before arithmetic
 kind: rule
 summary: Match a value from outside against `^[0-9]+$` before it reaches `$(( ))`, `(( ))` or `[[ -gt ]]`, which can run code hidden in it.
 scope: stack

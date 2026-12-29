@@ -1,7 +1,7 @@
 ---
 number: 140
 id: git/separate-reformat-commit
-title: A bulk reformat is its own commit, listed for blame to skip
+title: A bulk reformat gets its own commit
 kind: rule
 summary: Running a formatter across many files is a commit with no other change, and its hash as it lands on main goes into .git-blame-ignore-revs.
 scope: universal

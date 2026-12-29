@@ -1,7 +1,7 @@
 ---
 number: 201
 id: react/error-boundaries
-title: Error boundaries at the page, the section and the list item
+title: Error boundaries at page, section and item
 kind: rule
 summary: Wrap routes, major sections and repeated items in error boundaries, so that one bad record costs one card and not the page.
 scope: stack

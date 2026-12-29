@@ -1,7 +1,7 @@
 ---
 number: 416
 id: web/cancel-overtaken-requests
-title: Cancel the request that was overtaken
+title: Cancel overtaken requests
 kind: rule
 summary: When a new search or filter starts, or the view closes, abort the earlier request, and never show an answer that belongs to older input.
 scope: stack

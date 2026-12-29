@@ -1,7 +1,7 @@
 ---
 number: 450
 id: web/refetch-on-live-events
-title: Refetch when a live event arrives
+title: Refetch on live events
 kind: rule
 summary: Treat a realtime event as a sign that something changed and refetch the query; the payload is one bare row without its joined data.
 scope: stack

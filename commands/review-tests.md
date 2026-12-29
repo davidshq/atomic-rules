@@ -23,9 +23,9 @@ status: draft
 
 ## Steps
 
-After you add or change a test, a mock, a fixture or a test helper:
+When the user asks for a review of the tests, mocks, fixtures or test helpers you added or changed:
 
-1. Compare it with {{testing_guide}}, and document it the way the guide asks.
+1. Compare each one with {{testing_guide}}, and document it the way the guide asks.
 2. Check that each test can fail for the reason in its name, and that no assertion was loosened to
    get a pass.
 3. Look at how long the tests take. If one is much slower than its neighbors, find out why: a real

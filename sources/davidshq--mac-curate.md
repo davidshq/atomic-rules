@@ -30,7 +30,7 @@ The other rules are linked from `davidshq/mac-ai` and are in its report.
 
 | source | disposition | atom | note |
 |---|---|---|---|
-| CLAUDE.md, Mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
+| CLAUDE.md, Mandatory | merged | meta/one-rules-file | variant |
 | CLAUDE.md, Mutation Testing | merged | testing/incremental-mutation-testing |  |
 | project-local, Layering | new | web/backend-only-via-data-layer | with davidshq/mac |
 | project-local, Shared Cursor rules | new | meta/share-rules-between-repos | with mac-ai |

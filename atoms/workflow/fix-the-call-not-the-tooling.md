@@ -1,7 +1,7 @@
 ---
 number: 470
 id: workflow/fix-the-call-not-the-tooling
-title: Do not change the dev tooling to fit the agent's mistakes
+title: Fix the call, not the dev tooling
 kind: rule
 summary: When the agent misuses a developer script or the container config, it fixes how it calls them; it does not edit the scripts or config to make its call work.
 scope: universal

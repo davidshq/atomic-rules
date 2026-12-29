@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - git/commit-only-on-an-explicit-request
+  - git/commit-only-when-asked
   - safety/ask-before-a-destructive-command
 enforced_by: []
 status: draft

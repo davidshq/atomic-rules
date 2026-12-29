@@ -1,7 +1,7 @@
 ---
 number: 118
 id: docs/describe-the-present
-title: A document describes things as they are now
+title: Describe the present, not the history
 kind: rule
 summary: When a fact changes, rewrite the sentence that states it; do not leave the old text and append "since then" or "as of" notes.
 scope: universal

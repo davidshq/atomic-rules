@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - workflow/files-may-change-while-you-work
+  - safety/never-discard-changes-you-did-not-make
   - code/remove-debug-code
 enforced_by: []
 status: draft

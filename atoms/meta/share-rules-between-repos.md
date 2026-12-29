@@ -12,9 +12,9 @@ params:
 requires: []
 conflicts: []
 related:
-  - meta/one-skills-folder-for-every-tool
+  - meta/one-skills-folder
   - meta/state-each-rule-once
-  - meta/one-rules-file-imported-per-tool
+  - meta/one-rules-file
 enforced_by: []
 status: draft
 ---

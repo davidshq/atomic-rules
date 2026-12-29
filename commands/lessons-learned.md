@@ -13,7 +13,7 @@ requires: []
 conflicts: []
 related:
   - docs/keep-a-lessons-file
-  - meta/rules-live-in-the-repo-not-agent-memory
+  - meta/rules-in-repo-not-memory
   - meta/state-each-rule-once
   - docs/write-up-a-hard-problem-while-solving-it
   - meta/enforce-a-rule-that-text-did-not-hold

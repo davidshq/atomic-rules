@@ -77,7 +77,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | .cursor/commands/prep-for-commit.md, first bullet | merged | docs/changelog-with-the-change |  |
 | .cursor/commands/lessons-learned.md, whole command; docs/reference/CODE_REVIEW_LESSONS_LEARNED.md, whole file | merged | docs/keep-a-lessons-file |  |
 | openspec/config.yaml, context and rules | merged | meta/planning-tool-config-carries-artifact-rules |  |
-| .cursor/rules/documenting-knowledge.mdc, second bullet | merged | meta/rules-live-in-the-repo-not-agent-memory |  |
+| .cursor/rules/documenting-knowledge.mdc, second bullet | merged | meta/rules-in-repo-not-memory |  |
 | .cursor/commands/codebase-review.md, "general priority ... as well as the pragmatic priority" | merged | commands/prioritize |  |
 | .cursor/commands/code-review.md, whole command | merged | commands/review-changes |  |
 | .cursor/commands/codebase-review.md, second bullet | merged | review/role-played-review-panel |  |
@@ -149,7 +149,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/ISSUES_AND_TECH_DECISIONS.md, UDM Platform Constraints (What Doesn't Work or Isn't There) | new | code/network-timeouts | first filed as a Bash atom, merged into the general one 2026-12-26 |
 | docs/adr/0011-security-measures-ip-validation-fixed-string-matching.md, Context; Decision | new | bash/grep-literal-text |  |
 | docs/adr/0026-detection-reliability-safeguard.md, Decision; docs/adr/0025-network-partition-detection.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, False positives — environment | new | code/unknown-is-not-down |  |
-| docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | bash/reset-counter-baseline |  |
+| docs/adr/0020-sa-rekey-detection-and-handling.md, Decision | new | code/reset-counter-baseline |  |
 | docs/adr/0003-tiered-recovery-system.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/recover-narrow-to-wide |  |
 | docs/adr/0008-rate-limiting-and-cooldown-periods.md, Decision; docs/ISSUES_AND_TECH_DECISIONS.md, Tiered recovery (log → surgical xfrm → full restart) | new | code/limit-restarts |  |
 | docs/adr/0031-system-wide-failure-detection-and-coordination.md, Decision | new | code/many-failures-one-cause |  |

@@ -1,7 +1,7 @@
 ---
 number: 368
 id: tooling/lint-ratchet
-title: Ratchet a new convention with a per-file baseline
+title: 'Lint ratchet: a per-file baseline that only goes down'
 kind: guard
 summary: A lint rule allows each file its recorded count of an old pattern and fails on any more; new files get zero, and the baseline only goes down.
 scope: universal
@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/conventions-as-lint-rules
+  - meta/enforce-a-rule-that-text-did-not-hold
   - code/every-exception-carries-its-reason
   - testing/never-weaken-a-check
 enforced_by: []

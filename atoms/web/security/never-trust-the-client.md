@@ -1,7 +1,7 @@
 ---
 number: 438
 id: web/never-trust-the-client
-title: 'Never trust the client: the server enforces what the interface hides'
+title: 'Never trust the client: enforce it on the server'
 kind: rule
 summary: Hiding or disabling a control by permission is only a convenience; the same permission is checked on the server for every action it protects.
 scope: stack
@@ -25,6 +25,10 @@ the database refuses the action to the same users. Test it by calling the endpoi
 a user. In the interface, ask for the specific permission (`user:ban`), not for "is an
 administrator".
 
+The server takes the user's role and plan from data that the user cannot write, never from a field that
+the client sends or the user can edit. The client may say which organization it wants; the server checks
+that the user belongs to it.
+
 ## Why
 
 Anyone can call the endpoint without the interface. A check that exists only in the browser protects
@@ -33,6 +37,9 @@ nothing, and the hidden button makes it look protected.
 ## Notes
 
 The test was added in extraction.
+
+Added in review (2026-12-27), not in the source: where the server takes the role from, and the check on the
+organization.
 
 ## Further reading
 

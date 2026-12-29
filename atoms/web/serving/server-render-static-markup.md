@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - tooling/conventions-as-lint-rules
+  - meta/enforce-a-rule-that-text-did-not-hold
 enforced_by:
   - tooling/lint-ratchet
 status: draft

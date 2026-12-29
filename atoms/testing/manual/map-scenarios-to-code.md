@@ -1,7 +1,7 @@
 ---
 number: 294
 id: testing/map-scenarios-to-code
-title: Keep manual test scenarios mapped to the code they exercise
+title: Map manual scenarios to the code they exercise
 kind: rule
 summary: Each manual scenario lists the paths it exercises and when it last ran; a script reports what is due, and the agent runs due scenarios.
 scope: universal

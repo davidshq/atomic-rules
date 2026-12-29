@@ -13,7 +13,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - meta/rules-live-in-the-repo-not-agent-memory
+  - meta/rules-in-repo-not-memory
 enforced_by: []
 status: draft
 ---

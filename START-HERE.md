@@ -12,28 +12,28 @@ under `atoms/` and the file name without `.md`, such as `code/yagni`. A command'
 ## Work is lost, or something happens without your say
 
 - [Never discard working-tree changes you did not make](atoms/safety/never-discard-changes-you-did-not-make.md): uncommitted work that is discarded cannot be recovered.
-- [Commit only on an explicit request this turn](atoms/git/commit-only-on-an-explicit-request.md): an agent that is able to commit often takes that as permission.
+- [Commit only when asked this turn](atoms/git/commit-only-when-asked.md): an agent that is able to commit often takes that as permission.
 - [A yes covers one action](atoms/safety/a-yes-covers-one-action.md): one approval otherwise turns into a standing one.
-- [A hook's refusal is not an error to work around](atoms/safety/respect-hook-refusals.md): a guard is worth nothing if the agent looks for another route.
+- [Do not work around a hook's refusal](atoms/safety/respect-hook-refusals.md): a guard is worth nothing if the agent looks for another route.
 - [Name the production database, even when it is local](atoms/safety/name-the-production-database.md): a test run against the wrong database can wipe real data.
 
 ## Secrets or private details leak
 
 - [Scan for secrets before finishing or committing](atoms/safety/no-secrets-get-committed.md): a pushed secret stays in the history and has to be replaced.
-- [Nothing private, personal or secret goes into the repo](atoms/safety/nothing-private-in-the-repo.md): local paths and machine names slip in through logs and fixtures.
+- [Nothing private or secret goes into the repo](atoms/safety/nothing-private-in-the-repo.md): local paths and machine names slip in through logs and fixtures.
 
 ## The agent does more than you asked
 
 - [YAGNI: build only what the request needs](atoms/code/design/yagni.md): agents tend to add layers and fallbacks nobody needs.
 - [Keep diffs small; do not churn](atoms/writing/smallest-diff-no-churn.md): needless rewording hides the real change from the reviewer.
 - [Preserve behavior unless the user authorizes a change](atoms/workflow/preserve-behavior.md): a cleanup should not change what users see.
-- [Ask when a request leaves a product choice open](atoms/workflow/ask-about-product-choices.md): a short question costs less than building the wrong thing.
+- [Ask when a product choice is open](atoms/workflow/ask-about-product-choices.md): a short question costs less than building the wrong thing.
 - [A review request means report and stop](atoms/review/review-means-report.md): you decide which findings are worth acting on.
 
 ## The agent guesses instead of checking
 
 - [Read the definition before using it](atoms/code/diagnosis/read-the-definition-first.md): names and arguments written from memory are often wrong.
-- [Reuse the helper that already exists](atoms/code/design/reuse-existing-helpers.md): an agent that does not search writes a second copy.
+- [Reuse existing helpers](atoms/code/design/reuse-existing-helpers.md): an agent that does not search writes a second copy.
 - [Check outside facts that a recommendation rests on](atoms/sourcing/check-outside-facts.md): a confident claim about a library may be out of date or wrong.
 - [Read the diff before describing it](atoms/git/read-the-diff-first.md): file names do not say what changed.
 - [Take today's date from the system](atoms/writing/use-the-system-date.md): agents often assume a year from their training data.
@@ -47,8 +47,8 @@ under `atoms/` and the file name without `.md`, such as `code/yagni`. A command'
 
 ## The same things have to be explained again
 
-- [Rules live in the repo, not in the agent's memory](atoms/meta/rules-live-in-the-repo-not-agent-memory.md): a rule in one agent's memory is lost to everyone else.
-- [Keep a list of what was decided not to change](atoms/docs/keep-a-not-doing-list.md): agents propose the same rejected idea again and again.
+- [Rules live in the repo, not in the agent's memory](atoms/meta/rules-in-repo-not-memory.md): a rule in one agent's memory is lost to everyone else.
+- [Keep a not-doing list](atoms/docs/keep-a-not-doing-list.md): agents propose the same rejected idea again and again.
 - [A code change updates the reference documentation in the same change](atoms/docs/code-change-updates-its-docs-in-the-same-change.md): the next session trusts the docs, even when they are wrong.
 - [Change the source of a generated file, never the file](atoms/docs/never-hand-edit-generated-files.md): the next run of the generator overwrites the edit.
 

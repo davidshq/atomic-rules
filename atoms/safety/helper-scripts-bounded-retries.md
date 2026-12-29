@@ -1,7 +1,7 @@
 ---
 number: 231
 id: safety/helper-scripts-bounded-retries
-title: A helper script is tried alone first and never retries without a limit
+title: Helper scripts run alone first, with limited retries
 kind: rule
 summary: A script the agent writes to run beside a check is first run by itself, and it caps its retries, above all its logins.
 scope: universal

@@ -1,7 +1,7 @@
 ---
 number: 494
 id: workflow/two-fix-rounds-then-rethink
-title: After two rounds of fixes, stop patching
+title: Two fix rounds, then rethink
 kind: rule
 summary: Allow at most two review-and-fix rounds per change; if a third still finds real bugs, stop and propose simplifying, cutting scope or reverting.
 scope: universal

@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/conventions-as-lint-rules
+  - meta/enforce-a-rule-that-text-did-not-hold
   - supabase/quote-postgrest-filters
 enforced_by: []
 status: draft

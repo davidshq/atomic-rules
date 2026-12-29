@@ -12,7 +12,7 @@ params:
 requires: []
 conflicts: []
 related:
-  - git/commit-only-on-an-explicit-request
+  - git/commit-only-when-asked
   - testing/run-the-commit-hook-checks-before-handing-over
 enforced_by: []
 status: draft

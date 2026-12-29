@@ -3,10 +3,10 @@ number: 163
 id: meta/enforce-a-rule-that-text-did-not-hold
 title: Enforce by a check what a program can check
 kind: pattern
-summary: Write a mechanical check, not a rule, for what a program can judge without knowing intent, and for a rule that text did not hold; name it in the rule.
+summary: Write a check (lint rule, hook), not a rule, for what a program can judge without knowing intent, and for a rule that text did not hold; name it in the rule.
 scope: universal
 applies_to: []
-tags: [hooks, enforcement, rules, gates]
+tags: [hooks, enforcement, rules, gates, lint, conventions]
 params: {}
 requires: []
 conflicts: []
@@ -14,6 +14,9 @@ related:
   - meta/guard-messages-say-what-to-do-instead
   - meta/guard-tests-and-limits
   - git/read-only-clone-hook
+  - tooling/lint-ratchet
+  - code/reuse-existing-helpers
+  - meta/human-guides-own-conventions
 enforced_by: []
 status: draft
 ---
@@ -33,6 +36,10 @@ When the agent has broken a written rule more than once, stop rewording the rule
 and a program can recognize its trigger, add a check that refuses the action or asks the user: a pre-tool
 hook, a permission, a CI step.
 
+When a convention can be checked from the code's syntax, make the check a lint rule in the repo, one
+convention per rule. Use the linter's built-in restrictions (a banned import, a banned global) before writing
+code, and have the message name what to use instead.
+
 Once a check covers a rule, cut the part it covers down to one line that names the check and says what it
 does: "**Enforced by a hook** (`<path>`, <date>)". Do not keep both the full text and the check.
 
@@ -48,7 +55,7 @@ redirect; a commit hook catches what slips through.
 A rule in text depends on the agent recalling it at the right moment, and the moments it matters most
 are the ones where attention is elsewhere. A check does not forget. The note in the rule tells the
 agent that a refusal it meets is the rule at work, not a fault. A check also leaves the prompt, which
-saves context.
+saves context. A message that names the replacement turns the error into the fix.
 
 ## Seen in practice
 
@@ -57,6 +64,23 @@ and a commit hook were layered under it.
 
 A project's hook was added after the agent staged files against the rule and deleted tracked files
 where a rename was asked for.
+
+A third source routes all HTTP through a small set of JSON helpers, one per verb. One custom rule reports
+a `method` option passed to a verb helper. The linter's built-in banned-globals rule stops a call to
+the raw `fetch` outside the API folder, with a message naming the helpers. The developer guide's
+section says that the linter enforces its first two bullets.
+
+## Variants
+
+One project keeps all database calls in one API folder by banning the client import elsewhere with the
+linter's restricted-imports rule.
+
+The same project bans an inline error-message idiom with the linter's restricted-syntax rule and an AST
+selector, and the message names the helper that maps database and network errors to user-facing text.
+
+Two other projects use the restricted-syntax rule the same way: one bans SQL built from template
+literals in its controllers, the other bans deprecated event types and casts to `never` in its
+mocks.
 
 ## Notes
 
@@ -69,10 +93,15 @@ was written for, because it had never rejected anything.
 
 Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was folded into this atom.
 
+Merged in review (2026-12-27): `tooling/conventions-as-lint-rules` was folded into this atom.
+
 ## Further reading
 
 - [Hooks guide](https://code.claude.com/docs/en/hooks-guide): a hook always runs, rather than relying on
   the model to choose to.
+- [no-restricted-syntax](https://eslint.org/docs/latest/rules/no-restricted-syntax): bans chosen syntax
+  by configuration, without a rule of its own.
+- [Custom rules](https://eslint.org/docs/latest/extend/custom-rules): how to write one for ESLint.
 
 ## In other rule sets
 
@@ -115,4 +144,46 @@ Merged in review (2026-12-22): `meta/gate-invariants-keep-judgment-in-prose` was
   origin: unknown
   backed_by: stated
   date: 2026-08-15
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: scripts/eslint/json_helpers.mjs
+  locator: whole file
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: eslint.config.mjs
+  locator: the `quepid-http` block
+  origin: unknown
+  backed_by: stated
+- repo: o19s/quepid
+  commit: 180f2b209fe1
+  path: DEVELOPER_GUIDE.md
+  locator: Stimulus HTTP conventions, opening line
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: .cursor/rules/supabase-patterns.mdc
+  locator: first sentence
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/tasks-api
+  commit: e0bd83ff0bc8
+  path: app/eslint.config.js
+  locator: no-restricted-syntax block
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac-store-crawler
+  commit: 170bedcc0887
+  path: eslint.config.js
+  locator: no-restricted-syntax blocks
+  origin: unknown
+  backed_by: stated
+- repo: davidshq/mac
+  commit: 27dadf95e08d
+  path: eslint.config.js
+  locator: no-restricted-syntax block
+  origin: unknown
+  backed_by: stated
 ```

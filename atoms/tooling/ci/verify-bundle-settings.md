@@ -1,7 +1,7 @@
 ---
 number: 399
 id: tooling/verify-bundle-settings
-title: Verify that the built bundle holds its settings
+title: Verify the settings in the built bundle
 kind: guard
 summary: 'After a frontend build, search the output: the text of the missing-settings error must be absent, and the expected backend host must be present.'
 scope: stack

@@ -1,7 +1,7 @@
 ---
 number: 275
 id: testing/check-the-old-version-first
-title: Compare with the old version before calling it a regression
+title: Check the old version before calling it a regression
 kind: rule
 summary: When behavior differs from what a scenario expects, replay it on an earlier version first; classify it as regression, old defect or wrong expectation.
 scope: universal

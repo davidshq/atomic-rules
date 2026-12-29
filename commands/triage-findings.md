@@ -1,7 +1,7 @@
 ---
 number: 218
 id: commands/triage-findings
-title: Triage a list of findings before fixing any
+title: Triage findings before fixing any
 kind: command
 summary: Check each review finding against the code, decide fix now, skip or backlog with a one-line reason, and end with the smallest useful follow-up.
 scope: universal

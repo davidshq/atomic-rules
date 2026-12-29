@@ -1,7 +1,7 @@
 ---
 number: 318
 id: testing/property-based-tests
-title: Property-based tests for pure code with a crisp invariant
+title: Property-based tests for clear invariants
 kind: rule
 summary: A pure function with a clear invariant (round trip, aggregation, ordering) gets a property test; each shrunk failure is pinned as an example.
 scope: universal

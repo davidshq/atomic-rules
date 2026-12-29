@@ -1,6 +1,6 @@
 ---
 number: 170
-id: meta/one-rules-file-imported-per-tool
+id: meta/one-rules-file
 title: One rules file, imported by each tool's own file
 kind: pattern
 summary: Keep the project's rules in one tool-neutral file and make each tool's instructions file a short import of it.
@@ -13,7 +13,7 @@ conflicts:
   - meta/generate-tool-copies
 related:
   - meta/split-rules-by-topic
-  - meta/one-skills-folder-for-every-tool
+  - meta/one-skills-folder
   - meta/human-guides-own-conventions
 enforced_by: []
 status: draft

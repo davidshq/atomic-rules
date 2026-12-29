@@ -1,14 +1,13 @@
 ---
 number: 175
-id: skills/review-rules
-title: Review the rules and the dependencies periodically
-kind: skill
-summary: On a schedule, check that rules, commands and docs still match the codebase, and that dependencies are current and safe to update.
+id: commands/review-rules
+title: Review the rules and the dependencies
+kind: command
+summary: On request, check that rules, commands and docs still match the codebase, and that dependencies are current and safe to update.
 scope: universal
 applies_to: []
 tags: [meta, maintenance, dependencies, drift]
-params:
-  interval: how often the review runs
+params: {}
 requires: []
 conflicts: []
 related:
@@ -20,7 +19,7 @@ status: draft
 
 ## Steps
 
-On a schedule, for example every {{interval}}, or between releases:
+When the user asks for a review of the rules and the dependencies:
 
 1. Read the rules files, skills and commands against the code. List each one that names a file,
    command or pattern that no longer exists, or that the code no longer follows.

@@ -1,7 +1,7 @@
 ---
 number: 213
 id: skills/pr-screenshots
-title: A pull request that changes what users see carries screenshots
+title: Screenshots in pull requests for visible changes
 kind: skill
 summary: For a visible change, capture before/after pairs against the merge-base, put them in the pull request without committing images, or state "No UI changes".
 scope: universal

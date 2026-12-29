@@ -1,7 +1,7 @@
 ---
 number: 422
 id: web/design-tokens-not-literals
-title: Use the design's variables and utilities, not literal values
+title: Design tokens, not literal values
 kind: rule
 summary: No color literals in views, scripts or new CSS; use the project's CSS variables and spacing utilities, and ask before adding a new color.
 scope: stack

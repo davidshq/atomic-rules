@@ -33,7 +33,7 @@ short: `grill-me` is 22 words, because it only calls another skill. A few hold t
   subagents without permission](../atoms/workflow/no-subagents-without-permission.md), which this repo
   adopts.
 - **It commits.** `implement` ends with a commit and more commits for the fixes. We [commit only on
-  request](../atoms/git/commit-only-on-an-explicit-request.md).
+  request](../atoms/git/commit-only-when-asked.md).
 - **It says how to write rules**, not only how to file them. `writing-for-agents` covers wording, length and
   when to split. Our `meta` atoms cover where rules live and who made them.
 

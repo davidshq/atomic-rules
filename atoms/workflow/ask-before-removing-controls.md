@@ -1,7 +1,7 @@
 ---
 number: 486
 id: workflow/ask-before-removing-controls
-title: Removing a user-facing control needs a yes and a callout
+title: Ask before removing a user-facing control
 kind: rule
 summary: Ask before removing any button, column, route, setting or keyboard path, unless asked this turn; list removals in a visible block, never buried.
 scope: universal

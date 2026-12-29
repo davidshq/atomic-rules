@@ -1,7 +1,7 @@
 ---
 number: 217
 id: review/role-played-review-panel
-title: A named panel of reviewers, role-played inline
+title: A role-played review panel
 kind: rule
 summary: Define "the panel" as a fixed set of reviewer roles the agent plays itself, and give its view and recommendation with every decision put to the user.
 scope: personal

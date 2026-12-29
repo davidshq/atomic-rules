@@ -1,7 +1,7 @@
 ---
 number: 146
 id: git/read-only-clone-hook
-title: A tracked hook refuses commits in a clone marked read-only
+title: A hook refuses commits in a read-only clone
 kind: guard
 summary: Tracked pre-commit and pre-push hooks refuse when a per-clone git config flag marks it read-only; unmarked clones pass, and the machine is never guessed.
 scope: universal

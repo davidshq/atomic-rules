@@ -1,7 +1,7 @@
 ---
 number: 332
 id: testing/sample-browser-checks-per-batch
-title: Sample browser checks per batch; sweep only before claiming full coverage
+title: Sample browser checks per batch
 kind: rule
 summary: Check a representative sample of affected flows per batch, with success and error paths; ask before big sweeps, and skip what is already verified.
 scope: stack

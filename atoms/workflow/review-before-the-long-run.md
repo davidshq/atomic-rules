@@ -1,7 +1,7 @@
 ---
 number: 472
 id: workflow/review-before-the-long-run
-title: The review comes before the final long run
+title: Review before the final long run
 kind: rule
 summary: When the checks before a merge take hours, wait for the review and commit its fixes before starting them, so that they test the final code once.
 scope: universal

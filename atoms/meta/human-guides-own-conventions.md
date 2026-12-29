@@ -12,7 +12,7 @@ requires: []
 conflicts: []
 related:
   - meta/state-each-rule-once
-  - meta/one-rules-file-imported-per-tool
+  - meta/one-rules-file
 enforced_by: []
 status: draft
 ---

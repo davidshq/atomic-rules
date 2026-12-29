@@ -1,7 +1,7 @@
 ---
 number: 139
 id: git/ask-before-index-commands
-title: Ask the user before a command that touches the index
+title: Ask before a command that touches the index
 kind: guard
 summary: A pre-tool hook on shell tools that raises the permission prompt for commands that stage, stash or reset.
 scope: stack

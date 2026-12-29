@@ -1,11 +1,11 @@
 ---
 number: 204
-id: react/server-data-out-of-ui-store
+id: web/server-data-out-of-ui-store
 title: Server data stays out of the UI store
 kind: rule
 summary: Keep fetched data in the query cache only, shareable view state in the URL, and just interface state in the client store; never copy one into another.
 scope: stack
-applies_to: [react]
+applies_to: [web]
 tags: [state, caching, structure]
 params: {}
 requires: []

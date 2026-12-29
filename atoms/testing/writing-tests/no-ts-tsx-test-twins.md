@@ -1,7 +1,7 @@
 ---
 number: 314
 id: testing/no-ts-tsx-test-twins
-title: No .ts and .tsx test files of the same name side by side
+title: No .ts and .tsx tests of the same name
 kind: rule
 summary: Never create `foo.test.tsx` beside `foo.test.ts`; the resolver takes the `.ts` file, and the other is hidden from the compiler and the linter.
 scope: stack

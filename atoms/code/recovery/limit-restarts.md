@@ -1,7 +1,7 @@
 ---
 number: 51
 id: code/limit-restarts
-title: Limit how often a program restarts a service by itself
+title: Limit automatic restarts
 kind: rule
 summary: When a program restarts or resets a service by itself, limit how often it may do so, and keep checking and logging while the limit holds a restart back.
 scope: universal

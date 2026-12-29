@@ -1,7 +1,7 @@
 ---
 number: 81
 id: code/reuse-existing-helpers
-title: Reuse the helper that already exists
+title: Reuse existing helpers
 kind: rule
 summary: Before writing a parameter cast, permission check, formatting helper or similar, search the project's shared helpers for one and use it.
 scope: universal

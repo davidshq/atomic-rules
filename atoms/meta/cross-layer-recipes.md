@@ -1,7 +1,7 @@
 ---
 number: 174
 id: meta/cross-layer-recipes
-title: Keep a recipe for each change that crosses layers
+title: Keep a recipe for each cross-layer change
 kind: pattern
 summary: For a kind of change made again and again through several layers, list in the agent docs every place to edit, in order.
 scope: universal

@@ -47,7 +47,7 @@ a hook"), `.claude/settings.json`, and `tools/hooks/guard_tool.py`.
   tools that answers "ask" for `git add`, `git stash`, `git reset`, `git restore --staged`,
   `git rm --cached`, `git commit -a`. The hook's README lists its known limits (a `grep "git add"`
   is asked about too); those go in `## Notes`, because an adopter needs them.
-- `git/rename-tracked-files-with-git-mv` (`rule`): the "one exception" is a rule of its own.
+- `git/use-git-mv` (`rule`): the "one exception" is a rule of its own.
 
 A second insight from the same source is a `pattern`: the hook's README says it "exists because rule
 text was not followed". That is `meta/enforce-a-rule-that-text-did-not-hold`: when a written rule is
@@ -93,7 +93,7 @@ Source, `CLAUDE.md` (three lines: "The project rules are in `AGENTS.md`, which C
 this import: `@AGENTS.md`") and the `@docs/rules/<name>.md` lines in `AGENTS.md`.
 
 Nothing here tells an agent how to behave. It is how the rules are arranged:
-`meta/one-rules-file-imported-per-tool` (keep the rules in the cross-tool file, and let each tool's
+`meta/one-rules-file` (keep the rules in the cross-tool file, and let each tool's
 own file import it) and `meta/split-rules-by-topic` (move a long topic to its own file,
 keep a one-line pointer with the import).
 

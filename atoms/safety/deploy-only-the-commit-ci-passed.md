@@ -1,7 +1,7 @@
 ---
 number: 229
 id: safety/deploy-only-the-commit-ci-passed
-title: The deploy job builds only the commit CI passed
+title: Deploy only the commit CI passed
 kind: guard
 summary: The deploy workflow starts from a completed CI run, only if it succeeded, checks out that run's commit, and never cancels a deploy in progress.
 scope: stack

@@ -14,7 +14,7 @@ conflicts: []
 related:
   - safety/no-secrets-get-committed
   - safety/nothing-private-in-the-repo
-  - git/commit-only-on-an-explicit-request
+  - git/commit-only-when-asked
 enforced_by: []
 status: draft
 ---

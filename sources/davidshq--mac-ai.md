@@ -88,7 +88,7 @@ files of their own.
 | testing, the rest | skipped |  | general Testing Library and Playwright practice |
 | accessibility, principles, keyboard, contrast | merged | web/new-ui-meets-wcag-aa | visible focus added |
 | accessibility, ARIA and form examples | skipped |  | a tutorial |
-| react, State Management; zustand, stores and Query | new | react/server-data-out-of-ui-store |  |
+| react, State Management; zustand, stores and Query | new | web/server-data-out-of-ui-store |  |
 | react, Error boundary patterns | new | react/error-boundaries |  |
 | react, callbacks in refs, focus only on open | skipped |  | a framework idiom |
 | react, hooks, performance, router, the rest | skipped |  | a tutorial |
@@ -110,7 +110,7 @@ files of their own.
 | source | disposition | atom | note |
 |---|---|---|---|
 | review-session-changes; no-tests-review; quick-review | new | commands/review-changes | procedure |
-| monthly-review | new | skills/review-rules | procedure |
+| monthly-review | new | commands/review-rules | procedure |
 | update-doc (command and skill) | skipped |  | one sentence, and pointers to the documentation rule |
 
 ## Candidates, command pass
@@ -126,7 +126,7 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | .cursor/rules/react-standards.mdc, Protected Route Patterns | new | web/wait-for-the-sign-in-check | also from davidshq/mac |
 | .cursor/rules/zustand-standards.mdc, Persistence | new | web/give-stored-state-a-version |  |
 | .cursor/rules/troubleshooting-standards.mdc, Component not updating after store state change; .cursor/rules/zustand-standards.mdc, Subscriptions and lifecycle | new | react/select-store-fields |  |
-| github-issues, monthly-review commands | skipped |  | already procedures: commands/file-issue, skills/review-rules |
+| github-issues, monthly-review commands | skipped |  | already procedures: commands/file-issue, commands/review-rules |
 | no-tests-review, quick-review, review-session-changes commands | skipped |  | covered by the review atoms, which already cite it |
 | react, lazy routes, image fallbacks, performance targets, prefetching; tailwind, the rest | skipped |  | general framework advice, with no case where an agent got it wrong |
 | security, client-side rate limiting | skipped |  | the source calls it optional; the server limit is what protects |

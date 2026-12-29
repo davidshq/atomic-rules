@@ -1,7 +1,7 @@
 ---
 number: 45
 id: code/graceful-shutdown
-title: 'Graceful shutdown: on a signal, clean up and then exit'
+title: 'Graceful shutdown: clean up, then exit'
 kind: rule
 summary: 'A program that holds connections or writes files handles SIGINT and SIGTERM: it cleans up, then exits; a second signal makes it exit at once.'
 scope: universal

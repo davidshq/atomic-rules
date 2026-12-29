@@ -1,7 +1,7 @@
 ---
 number: 86
 id: code/example-beside-comparison
-title: Put a worked example beside a comparison that can be read backwards
+title: Show an example beside an easily reversed comparison
 kind: rule
 summary: Where a comparison's direction is easy to invert, such as versions or ranges, add a one-line comment with concrete values and the expected result.
 scope: universal

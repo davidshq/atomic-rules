@@ -1,11 +1,11 @@
 ---
 number: 257
-id: supabase/confirm-the-written-row
+id: database/confirm-the-written-row
 title: A write confirms the row it changed
 kind: rule
 summary: Ask each update, insert or delete to return the affected row; "no row" is a failure, unless a deleted row turns out to be gone already.
-scope: stack
-applies_to: [supabase]
+scope: universal
+applies_to: []
 tags: [silent-failures]
 params: {}
 requires: []
@@ -20,9 +20,12 @@ status: draft
 
 ## Rule
 
-End a write to a single row with `.select().single()`, and throw if there is an error or no data.
-For a write to several rows, compare the number returned with the number expected. In plain SQL, use
-`RETURNING` or check the number of affected rows.
+After a write, check the number of affected rows, or have the write return them (`RETURNING`), and
+compare that with the number expected. One row expected and none matched is a failure. With the Supabase
+client, end a write to a single row with `.select().single()`, and throw if there is an error or no data.
+
+Two cases look the same but are not failures: MySQL by default does not count a row that already held the
+new values, and an insert with `ON CONFLICT DO NOTHING` returns no row when the row exists.
 
 For a delete that returns no row, look whether the row is still there, with rights that can see it. If it is
 gone, the goal is met: report success. If it is still there, the delete was refused: report the failure.
@@ -36,13 +39,16 @@ the database. The user is told that the change was saved.
 
 The advice for several rows and for plain SQL was added in extraction.
 
-Added in review (2026-12-27), not in the source: a delete that returns no row.
+Added in review (2026-12-27), not in the source: a delete that returns no row, the general form of the
+rule, and the two cases that are not failures. The source is about Supabase.
 
 ## Further reading
 
 - [Supabase, JavaScript update](https://supabase.com/docs/reference/javascript/update): updated rows are not returned unless
   the call ends with `.select()`.
 - [PostgreSQL, returning data from modified rows](https://www.postgresql.org/docs/current/dml-returning.html): the `RETURNING` clause.
+- [MySQL, mysql_affected_rows()](https://dev.mysql.com/doc/c-api/8.4/en/mysql-affected-rows.html): an update counts only the
+  rows that were actually changed, unless the client asks for the rows found.
 
 ## Sources
 

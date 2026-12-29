@@ -61,7 +61,7 @@ In **disposition**: `new` (a new atom was written; the note names other repos th
 | docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | postgres/update-needs-select-policy |  |
 | docs/architecture/SUPABASE_BEST_PRACTICES.md, Row Level Security (RLS), Notes | new | supabase/never-authorize-from-data-the-user-can-edit |  |
 | docs/architecture/SUPABASE_BEST_PRACTICES.md, Efficient Queries | new | database/cursor-pagination |  |
-| docs/architecture/SUPABASE_BEST_PRACTICES.md, API Keys - Publishable vs Secret | new | supabase/service-key-stays-on-the-server |  |
+| docs/architecture/SUPABASE_BEST_PRACTICES.md, API Keys - Publishable vs Secret | new | supabase/service-key-stays-on-the-server, web/no-secrets-in-client-code |  |
 | docs/architecture/CHROME_EXTENSION_TESTING_BEST_PRACTICES.md, Chrome API Mocking | new | testing/mock-the-host-api-once | also from davidshq/chatgpt-better |
 | docs/architecture/SUPABASE_BEST_PRACTICES.md, Session Lifecycle | new | supabase/confirm-the-user-on-the-server |  |
 | docs/architecture/CHROME_EXTENSION_TESTING_BEST_PRACTICES.md, Critical Issue: Directory Naming Restrictions | new | web/no-underscore-folders-in-an-extension |  |

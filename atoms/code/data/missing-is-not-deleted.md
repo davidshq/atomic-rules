@@ -1,7 +1,7 @@
 ---
 number: 22
 id: code/missing-is-not-deleted
-title: A missing record is not proof of a delete
+title: Missing does not mean deleted
 kind: rule
 summary: Delete the other copy only on positive evidence that the user deleted it; a failed lookup, a 404 or an entry missing from one snapshot means unknown.
 scope: universal

@@ -13,7 +13,6 @@ conflicts: []
 related:
   - tooling/expected-findings-allowlist
   - meta/enforce-a-rule-that-text-did-not-hold
-  - tooling/conventions-as-lint-rules
 enforced_by: []
 status: draft
 ---

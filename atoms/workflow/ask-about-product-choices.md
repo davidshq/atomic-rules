@@ -1,7 +1,7 @@
 ---
 number: 465
 id: workflow/ask-about-product-choices
-title: Ask when a request leaves a product choice open
+title: Ask when a product choice is open
 kind: rule
 summary: When a request is silent on a choice where either guess means rework (editable or display-only), ask before building; do not re-ask once stated.
 scope: universal

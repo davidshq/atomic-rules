@@ -12,8 +12,8 @@ params:
 requires: []
 conflicts: []
 related:
-  - tooling/conventions-as-lint-rules
-  - react/server-data-out-of-ui-store
+  - meta/enforce-a-rule-that-text-did-not-hold
+  - web/server-data-out-of-ui-store
 enforced_by: []
 status: draft
 ---
@@ -35,7 +35,7 @@ dealt with once.
 ## Notes
 
 A linter can enforce it by banning the client's import outside that folder;
-`tooling/conventions-as-lint-rules` shows a project that does.
+`meta/enforce-a-rule-that-text-did-not-hold` shows a project that does.
 
 ## In other rule sets
 

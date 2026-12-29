@@ -1,7 +1,7 @@
 ---
 number: 466
 id: workflow/check-existing-tools-first
-title: Check the existing tools before proposing a new check
+title: Check the existing tools before adding a check
 kind: rule
 summary: Before proposing a gate, script or check, read what the neighboring gate actually runs and confirm the tool does not already do it.
 scope: universal

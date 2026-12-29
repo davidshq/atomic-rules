@@ -1,7 +1,7 @@
 ---
 number: 80
 id: code/retry-with-backoff
-title: 'Retry with backoff: only transient errors, and a limited number of times'
+title: 'Retry with backoff: transient errors only, with a limit'
 kind: rule
 summary: Retry only failures that can pass on their own, a fixed number of times with growing delays, and log the attempt, the limit and the delay.
 scope: universal

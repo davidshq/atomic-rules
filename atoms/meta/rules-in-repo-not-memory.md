@@ -1,6 +1,6 @@
 ---
 number: 176
-id: meta/rules-live-in-the-repo-not-agent-memory
+id: meta/rules-in-repo-not-memory
 title: Rules live in the repo, not in the agent's memory
 kind: rule
 summary: Any rule, decision or fact worth keeping is written into the repo; the agent's private memory may hold a copy, never the only copy.

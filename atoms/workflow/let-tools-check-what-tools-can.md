@@ -14,7 +14,6 @@ related:
   - meta/enforce-a-rule-that-text-did-not-hold
   - workflow/check-existing-tools-first
   - workflow/no-unrequested-hardening
-  - tooling/conventions-as-lint-rules
   - testing/fix-only-mutants-that-show-a-real-gap
 enforced_by: []
 status: draft

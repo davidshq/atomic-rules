@@ -1,7 +1,7 @@
 ---
 number: 240
 id: safety/private-notes-repo
-title: Keep private project notes in a private repo beside the public one
+title: Keep private notes in a separate private repo
 kind: pattern
 summary: Notes that need version control but must never be public go in a separate private repo, not in an ignored file or in history to be stripped later.
 scope: universal

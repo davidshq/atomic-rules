@@ -1,7 +1,7 @@
 ---
 number: 383
 id: tooling/refuse-backslash-text
-title: Refuse shell commands that pass backslash text to a writer
+title: Refuse shell commands that write backslash text
 kind: guard
 summary: A pre-tool hook on Bash that refuses a backslash in a heredoc body or in a command that runs an inline script or writes with sed or awk.
 scope: stack

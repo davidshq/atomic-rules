@@ -1,7 +1,7 @@
 ---
 number: 299
 id: testing/skip-disruptive-tests
-title: Mark tests that disturb the user, and skip them on the workstation
+title: Mark disruptive tests and skip them on the workstation
 kind: guard
 summary: A test that opens a port, uses the clipboard or similar carries a marker; the runner skips it on the user's machine unless an opt-in variable is set.
 scope: universal

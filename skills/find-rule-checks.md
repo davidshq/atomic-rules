@@ -1,7 +1,7 @@
 ---
 number: 103
 id: skills/find-rule-checks
-title: Find every function that checks a rule before changing it
+title: Find every check of a rule before changing it
 kind: skill
 summary: When changing an access rule in the database, list every function and policy on that table from the catalog, then mark each updated or left on purpose.
 scope: universal

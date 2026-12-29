@@ -1,6 +1,6 @@
 ---
 number: 155
-id: git/rename-tracked-files-with-git-mv
+id: git/use-git-mv
 title: Move tracked files with git mv
 kind: rule
 summary: Move or rename a tracked file with `git mv`, never a plain `mv`, so that its history follows it.

@@ -52,9 +52,9 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | CLAUDE.md, Two databases | new | docs/explain-confusing-names | level 3: the principle under a project fact |
 | CLAUDE.md, Mutation Testing, incremental | merged | testing/incremental-mutation-testing |  |
 | CLAUDE.md, Mutation Testing, local only | new | testing/mutation-testing-stays-out-of-ci | `personal`; conflicts with testing/mutation-score-floor-in-ci |
-| CLAUDE.md, Cursor rules mandatory | merged | meta/one-rules-file-imported-per-tool | variant |
+| CLAUDE.md, Cursor rules mandatory | merged | meta/one-rules-file | variant |
 | database-local, SQL layer; eslint.config.js, dynamic SQL | new | database/parameterized-queries |  |
-| eslint.config.js, restricted syntax | merged | tooling/conventions-as-lint-rules |  |
+| eslint.config.js, restricted syntax | merged | meta/enforce-a-rule-that-text-did-not-hold |  |
 | design-review | merged | review/role-played-review-panel | a panel for interface work |
 | documentation-maintenance | merged | docs/code-change-updates-its-docs-in-the-same-change |  |
 | documentation-local | skipped |  | where one dashboard's patterns are documented |
@@ -68,7 +68,7 @@ The shared `*-standards.mdc` rules and the linked review commands are in the rep
 | test.mdc, keep tests in sync | skipped |  | covered by testing/new-logic-ships-with-its-test |
 | testing-local, code-style-local, project-standards, engineering-principles | skipped |  | layout, commands and paths of one codebase |
 | CODE conventions in CONTRIBUTING.md | skipped |  | Conventional Commits and set-up steps, with no reason given |
-| command recurring-checks | new | skills/review-rules | with mac-ai |
+| command recurring-checks | new | commands/review-rules | with mac-ai |
 | command recurring-checks, comment on alwaysApply | skipped |  | a quirk of one tool |
 | skill pragmatic-doc-review | new | commands/prioritize | with app-store-scraper-ts |
 | skill database-ops | skipped |  | scripts and folders of one codebase |
@@ -135,5 +135,5 @@ Where this table and an earlier one disagree about a passage, this one holds.
 | source | disposition | atom | note |
 |---|---|---|---|
 | .cursor/commands/update-doc.mdc, whole command | new | commands/update-doc | also from davidshq/mac, davidshq/mac-ai |
-| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: skills/review-rules, commands/prioritize |
+| recurring-checks command; pragmatic-doc-review skill | skipped |  | already procedures: commands/review-rules, commands/prioritize |
 | database-ops skill | skipped |  | scripts and folders of one codebase |

@@ -1,7 +1,7 @@
 ---
 number: 369
 id: tooling/own-folder-for-running-builds
-title: A program left running comes from a build folder of its own
+title: A build left running gets its own folder
 kind: rule
 summary: A session that leaves a build of the project running in the background builds it into a separate folder, never the shared debug or release folder.
 scope: stack

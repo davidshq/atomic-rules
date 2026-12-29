@@ -97,7 +97,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Scope, bullet 2 sub-bullet; JT property tests; DG visual checks | new | testing/never-weaken-a-check | three sources, one decision |
 | A, Scope, bullet 3 | new | workflow/fix-forward-ask-before-rollback | |
 | A, Scope, bullet 4; openspec rules.design | new | workflow/ask-before-structural-churn | |
-| A, Scope, "Rules go in this repo"; Execution, "fix it in the actual project file" | merged | meta/rules-live-in-the-repo-not-agent-memory | |
+| A, Scope, "Rules go in this repo"; Execution, "fix it in the actual project file" | merged | meta/rules-in-repo-not-memory | |
 | A, Scope, "each rule is stated once"; openspec context | new | meta/state-each-rule-once | |
 | A, Documentation, "audience and authority" | new | meta/human-guides-own-conventions | pattern |
 | A, Scope, "retiring or consolidating a skill or doc" | new | meta/carry-standing-rules-when-retiring-a-doc | |
@@ -114,8 +114,8 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | A, Docker, "Keep app immediately after docker compose exec" | new | tooling/match-the-allowlist | |
 | A, Docker, permission denied, one elevated retry | merged | safety/respect-hook-refusals | as a variant |
 | A, Docker, rebuild commands after CSS/JS | skipped | | project commands |
-| A, Shared agent skills | new | meta/one-skills-folder-for-every-tool | pattern |
-| CLAUDE.md, .claude/commands/review-chat.md | merged | meta/one-rules-file-imported-per-tool | |
+| A, Shared agent skills | new | meta/one-skills-folder | pattern |
+| CLAUDE.md, .claude/commands/review-chat.md | merged | meta/one-rules-file | |
 | A, Frontend, bullets 1-3; styleguide §10 | new | web/server-render-static-markup | |
 | A, Frontend, per-surface bullet; openspec context | new | workflow/keep-deliberate-differences | level 3 |
 | A, Backend (versions, Solr JSONP, Turbo) | skipped | | project facts |
@@ -197,7 +197,7 @@ In the **source** column, both passes use these short names: `A` is `AGENTS.md`,
 | source | disposition | atom | note |
 |---|---|---|---|
 | scripts/eslint/stimulus_conventions.mjs, its baseline; DG Stimulus conventions, closing paragraph | new | tooling/lint-ratchet | guard; enforces part of web/server-render-static-markup |
-| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; DG Stimulus HTTP conventions, opening | new | tooling/conventions-as-lint-rules | pattern, level 3 |
+| scripts/eslint/json_helpers.mjs; eslint.config.mjs `quepid-http` block; DG Stimulus HTTP conventions, opening | new | meta/enforce-a-rule-that-text-did-not-hold | pattern, level 3; first filed as an atom of its own, merged 2026-12-27 |
 | .git-blame-ignore-revs; JT Formatting conventions | new | git/separate-reformat-commit | |
 | bin/pre-commit-rubocop; DG Pre-commit hooks | new | tooling/use-this-checkouts-instance | level 3, from the hook's container choice |
 | .github/workflows/test.yml `--network none`, Ollama job; mutation.yml | new | testing/unit-tests-without-network | guard |

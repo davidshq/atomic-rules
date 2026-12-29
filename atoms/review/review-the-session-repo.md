@@ -1,7 +1,7 @@
 ---
 number: 215
 id: review/review-the-session-repo
-title: '"Review changes" means the repo the session is working in'
+title: '"Review changes" means the session''s repo'
 kind: rule
 summary: A review request refers to the repo the conversation has been working in, not the one whose file the editor happens to show; when in doubt, ask.
 scope: universal

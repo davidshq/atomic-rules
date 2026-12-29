@@ -1,7 +1,7 @@
 ---
 number: 15
 id: bash/set-path-in-scheduled-scripts
-title: Scheduled scripts do not rely on the login PATH
+title: Scheduled scripts set their own PATH
 kind: rule
 summary: A script run by cron or systemd sets the PATH it needs and checks that each command exists before it starts work.
 scope: stack

@@ -11,7 +11,7 @@ params: {}
 requires: []
 conflicts: []
 related:
-  - git/rename-tracked-files-with-git-mv
+  - git/use-git-mv
 enforced_by: []
 status: draft
 ---

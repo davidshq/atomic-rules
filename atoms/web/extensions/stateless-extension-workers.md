@@ -1,7 +1,7 @@
 ---
 number: 427
 id: web/stateless-extension-workers
-title: An extension's service worker keeps no state in memory
+title: Extension service workers keep no state in memory
 kind: rule
 summary: The browser can stop an extension's background worker at any time; keep what must last in extension storage and read it back on each event.
 scope: stack

@@ -1,7 +1,7 @@
 ---
 number: 207
 id: review/ask-for-premises-before-judging
-title: Ask for the premises a verdict rests on; do not assume them
+title: Ask for premises before judging
 kind: rule
 summary: Before a review or design verdict, list the facts it depends on (who uses it, scale, lifetime); ask about each one not stated instead of assuming it.
 scope: universal

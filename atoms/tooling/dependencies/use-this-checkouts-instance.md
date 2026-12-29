@@ -1,7 +1,7 @@
 ---
 number: 378
 id: tooling/use-this-checkouts-instance
-title: Pick the running instance that belongs to this checkout
+title: Use the running instance of this checkout
 kind: rule
 summary: A script that reuses a running container or server picks the one bound to this checkout, and stops with a message when there are several or only others.
 scope: universal

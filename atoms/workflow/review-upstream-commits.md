@@ -1,7 +1,7 @@
 ---
 number: 487
 id: workflow/review-upstream-commits
-title: Review the upstream project's new commits at each release
+title: Review new upstream commits at each release
 kind: rule
 summary: When a project ports, reimplements or forks another, read every new upstream commit at each merge into main and record a result for each.
 scope: universal

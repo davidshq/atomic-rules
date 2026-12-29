@@ -1,7 +1,7 @@
 ---
 number: 295
 id: testing/large-runs-at-the-end
-title: Large runs go once, at the end of a change
+title: Run the large suite once, at the end
 kind: rule
 summary: Check each step with fast targeted tests, run the large suite once at the end, size each run to the change, and do not repeat what just ran.
 scope: universal

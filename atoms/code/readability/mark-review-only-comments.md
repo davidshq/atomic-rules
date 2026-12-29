@@ -1,7 +1,7 @@
 ---
 number: 53
 id: code/mark-review-only-comments
-title: Mark comments meant only for the reviewer, and remove them before merge
+title: Mark reviewer-only comments and remove them before merge
 kind: rule
 summary: A comment that explains the change to the reviewer starts with a fixed marker such as "PR:" and is deleted before the pull request merges.
 scope: universal
